@@ -1,0 +1,29 @@
+# Initial qualification
+
+Local environment: Linux, Python 3.12.16, Node 24.24.0, Godot 4.8 stable. No API keys or provider calls.
+
+| Gate | Result / observed evidence |
+|---|---|
+| Fresh recursive clone of original PR | PASS: all eleven original Gitlinks checked out at exact pins; subsequent scan found two incompatible nested license sets, removed from candidate |
+| Root and nested source notices | PASS: nine remaining Gitlinks, exact source pins/notices, isolated nested licenses, no tracked GPL/AGPL declarations detected; full dependency coverage remains open |
+| Incompatible sources | Unity vendor Asset Store Tools license is Unity Companion/Package Distribution; Unreal bridge includes ReSID GPL source. Both excluded from external/ |
+| Godot MCP build | npm ci with lifecycle scripts disabled; explicit build succeeded from checked-out 1209744fad78f3998f98c7394fd0f6ef50da5281 |
+| MCP clients | Claude, Codex and Cursor snippets generated; direct stdio handshake returned protocol 2024-11-05, 14 tools and actual Godot version 4.8.stable.official.6b1d9928d |
+| Dependency rights | Godot lockfile declares MIT, ISC and Apache-2.0 packages. Installed separately for testing, not shipped in the Git tree. Full artifact-license and all other dependency audits NOT_RUN |
+| MCP scene wiring | PASS: copied the 2D template to a disposable directory, retrieved project info, created a scene, added a Sprite2D node, checked saved source and launched it headlessly. Upstream requires project-relative scene path without res:// for add_node; initial attempt with res:// failed. |
+| Starter projects | All three Godot projects returned PLAYTEST PASS and zero status using --headless -- --smoke; checks scripted movement and goal detection |
+| Asset validation | Five unit tests passed; actual 32×32 RGBA sprite and Blender-exported cube GLB (12 triangles) both validated; CRC/truncation/alpha/budget failures checked |
+| Human playability and full visual QA | NOT_RUN; headless tests are not interactive player acceptance |
+| Other MCP engines, external SaaS/API and local voice/3D generation | NOT_RUN; no service credentials, Unity or native Sculta runtime qualified |
+| README | Repository README Architect 1.0.0, Skillz source 994c1d3ca0a1d207b29026a148b175ae70f14434. Gold selected; original banner authorized and rendered. Skillz checker: zero local blockers, six anchors and 14 local files resolved; nine directory and three external link destinations not covered by checker. git diff --check passed. Independent reader success and rendered GitHub page remain NOT_RUN. |
+| Final release / merge | Draft PR until full source, dependency and reader acceptance; do not claim fully qualified. |
+
+## Reproduction
+
+From the candidate branch, run `python pipelines/bootstrap.py --strict`, `python pipelines/audit_licenses.py` and `python -m unittest discover -s tests -v`. Follow README for MCP build and handshake. Run `godot --headless --path templates/2d-top-down -- --smoke`, then repeat for hd-2d and 3d-prototype.
+
+## README provenance
+
+Banner: `docs/assets/banner.svg`, original vector geometry created for this project after owner authorization, MIT root, SHA-256 `73767326dd73343fa91f4d2fe63396fe0b89dcba7d1ccc163afdb652cad9f083`; informative alt text in README. Replace only with owner-approved project-specific identity. Inkscape raster render inspected locally. Badges state root MIT and Godot 4 prototype, link to LICENSE and actual template; no CI status or release claims.
+
+Prior README was a manually authored scaffold, no generated markers or formatter configuration in root tree. Preservation: introduction/status retained in opening; bootstrap retained in Quick start; MCP instructions superseded by local pinned builds in Connect your agent; validator claims updated for new checks; licensing retained in Licensing and contribution; reproducibility and outstanding limits retained in Architecture and verification and this evidence document. No direct main push or branch policy bypass.

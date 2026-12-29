@@ -43,19 +43,6 @@
       "last_commit_date": "2026-04-16"
     },
     {
-      "name": "unity-mcp",
-      "path": "external/unity-mcp",
-      "url": "https://github.com/CoplayDev/unity-mcp.git",
-      "commit": "e40654f80611bf838de431cfe450e172096bdb3b",
-      "license": "MIT",
-      "license_file": "LICENSE",
-      "capability": "Unity engine MCP",
-      "integration": "pinned Git submodule, see upstream setup",
-      "prerequisites": "Unity Editor; upstream server setup",
-      "stars_observed_2026_12_29": 17183,
-      "last_commit_date": "2026-12-29"
-    },
-    {
       "name": "scenario-skills",
       "path": "external/scenario-skills",
       "url": "https://github.com/scenario-labs/skills.git",
@@ -121,19 +108,6 @@
       "last_commit_date": "2026-10-14"
     },
     {
-      "name": "ue-audio-mcp",
-      "path": "external/ue-audio-mcp",
-      "url": "https://github.com/koshimazaki/UE-AUDIO-MCP.git",
-      "commit": "898aca64be83f7aa2183c5ca863c5be52c43baed",
-      "license": "MIT",
-      "license_file": "LICENSE",
-      "capability": "Unreal audio MCP",
-      "integration": "pinned Git submodule, see upstream setup",
-      "prerequisites": "Unreal Editor; optionally Wwise",
-      "stars_observed_2026_12_29": 8,
-      "last_commit_date": "2026-09-26"
-    },
-    {
       "name": "ludo-cli",
       "path": "external/ludo-cli",
       "url": "https://github.com/Ludo-AI/ludo-cli.git",
@@ -160,40 +134,87 @@
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "license": "GPL-3.0",
       "integration": "user-installed external process only; never bundled"
+    },
+    {
+      "name": "unity-mcp",
+      "path": "external/unity-mcp",
+      "url": "https://github.com/CoplayDev/unity-mcp.git",
+      "commit": "e40654f80611bf838de431cfe450e172096bdb3b",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Unity engine MCP",
+      "integration": "external-only; excluded from Gitlinks: Unity Companion / Package Distribution License in nested package",
+      "prerequisites": "Unity Editor; upstream server setup",
+      "stars_observed_2026_12_29": 17183,
+      "last_commit_date": "2026-12-29"
+    },
+    {
+      "name": "ue-audio-mcp",
+      "path": "external/ue-audio-mcp",
+      "url": "https://github.com/koshimazaki/UE-AUDIO-MCP.git",
+      "commit": "898aca64be83f7aa2183c5ca863c5be52c43baed",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Unreal audio MCP",
+      "integration": "external-only; excluded from Gitlinks: GPL ReSID source in plugin",
+      "prerequisites": "Unreal Editor; optionally Wwise",
+      "stars_observed_2026_12_29": 8,
+      "last_commit_date": "2026-09-26"
+    },
+    {
+      "name": "sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT (root); binary and asset provenance pending",
+      "integration": "candidate external-only until prebuilt WASM and all asset/dependency rights are cleared"
     }
   ],
   "mcp_entries": [
     {
       "name": "godot",
       "source": "godot-mcp",
-      "command": "npx",
+      "command": "node",
       "args": [
-        "--yes",
-        "@coding-solo/godot-mcp"
-      ]
+        "build/index.js"
+      ],
+      "integration": "build from pinned local checkout; no registry package execution"
     },
     {
       "name": "threejs",
       "source": "threejs-devtools-mcp",
-      "command": "npx",
+      "command": "node",
       "args": [
-        "--yes",
-        "threejs-devtools-mcp"
-      ]
+        "dist/index.js"
+      ],
+      "integration": "build from pinned local checkout; no registry package execution"
     },
     {
       "name": "bevy",
       "source": "bevy-buddy",
-      "command": "npx",
+      "command": "node",
       "args": [
-        "--yes",
-        "bevy-buddy"
-      ]
+        "dist/index.js"
+      ],
+      "integration": "build from pinned local checkout; no registry package execution"
     }
   ],
   "connectors": [
     "pixellab",
     "meshy",
     "scenario"
+  ],
+  "nested_licenses": [
+    {
+      "path": "external/scenario-skills/.agents/skills/skill-creator/LICENSE.txt",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "external/ludo-cli/test/corpus/webp/LICENSE-BSD",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "path": "external/ludo-cli/test/corpus/gif/LICENSE-MIT",
+      "license": "MIT"
+    }
   ]
 }

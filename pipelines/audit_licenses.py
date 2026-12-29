@@ -42,9 +42,36 @@ def audit():
             failures.append("missing exact upstream license in notices: " + name)
         else:
             local = ROOT / path / "LICENSE"
-            if local.is_file() and local.read_text(encoding="utf-8").strip() != match.group(1).strip():
+            if not local.is_file():
+                failures.append("missing initialized upstream LICENSE: " + name)
+            elif local.read_text(encoding="utf-8").strip() != match.group(1).strip():
                 failures.append("license drift vs pinned submodule: " + name)
-    # Scope: code authored here; fully examining external dependencies needs a separate audit.
+    # Detect named nested license files and common copyleft declarations in tracked files.
+    nested = {e["path"]: e["license"] for e in manifest.get("nested_licenses", [])}
+    seen = set()
+    for entry in manifest["submodules"]:
+        folder = ROOT / entry["path"]
+        if not (folder / ".git").exists():
+            continue
+        files = subprocess.run(["git", "-C", str(folder), "ls-files"], capture_output=True, text=True, check=True).stdout.splitlines()
+        for name in files:
+            path = entry["path"] + "/" + name
+            base = Path(name).name.lower()
+            if name == entry["license_file"] or not base.startswith(("license", "copying")) or base.endswith(".meta"):
+                continue
+            seen.add(path)
+            if nested.get(path) not in {"MIT", "Apache-2.0", "BSD-3-Clause"}:
+                failures.append("unclassified nested license: " + path)
+            elif (ROOT / path).read_text(encoding="utf-8").strip() not in notices:
+                failures.append("missing nested notice: " + path)
+        grep = subprocess.run(["git", "-C", str(folder), "grep", "-Il", "-i", "-e", "GNU GENERAL PUBLIC LICENSE", "-e", "GNU AFFERO GENERAL PUBLIC LICENSE", "-e", "CC-BY-NC"], capture_output=True, text=True)
+        if grep.returncode == 0:
+            failures.extend("copyleft declaration needs review: " + entry["path"] + "/" + line for line in grep.stdout.splitlines())
+        elif grep.returncode != 1:
+            failures.append("license content scan failed: " + entry["path"])
+    if seen != set(nested):
+        failures.append("nested license inventory mismatch")
+    # Scope: authored code and tracked upstream files; dependency/model rights need separate audit.
     for path in (ROOT / "pipelines").glob("*.py"):
         if re.search(r"(?i)\b(?:GPL-\d|AGPL-\d)\b", path.read_text(encoding="utf-8")):
             failures.append("prohibited license reference in authored pipeline: " + str(path))

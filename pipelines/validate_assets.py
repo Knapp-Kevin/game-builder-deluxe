@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Deterministic PNG-header and GLB-v2 triangle-budget validation, not visual QA."""
+"""Deterministic PNG integrity and GLB-v2 triangle-budget validation, not visual QA."""
 import argparse
 import json
 import struct
 import sys
+import zlib
 from pathlib import Path
 
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
@@ -11,15 +12,53 @@ GLB_MAGIC = b"glTF"
 
 def validate_png(path, max_dimension, require_alpha):
     with path.open("rb") as handle:
-        header = handle.read(33)
-    if len(header) < 33 or header[:8] != PNG_MAGIC or header[12:16] != b"IHDR":
-        raise ValueError("invalid PNG header")
-    width, height, depth, color, *_ = struct.unpack(">IIBBBBB", header[16:29])
-    if not (1 <= width <= max_dimension and 1 <= height <= max_dimension):
-        raise ValueError(f"out-of-range dimensions {width}x{height}")
-    if require_alpha and color not in (4, 6):
-        raise ValueError("PNG has no explicit alpha channel")
+        if handle.read(8) != PNG_MAGIC:
+            raise ValueError("invalid PNG signature")
+        data = bytearray()
+        width = height = depth = color = None
+        while True:
+            header = handle.read(8)
+            if len(header) != 8:
+                raise ValueError("truncated PNG chunk")
+            length, kind = struct.unpack(">I4s", header)
+            if length > 64 * 1024 * 1024:
+                raise ValueError("PNG chunk too large")
+            payload, crc = handle.read(length), handle.read(4)
+            if len(payload) != length or len(crc) != 4 or zlib.crc32(kind + payload) != struct.unpack(">I", crc)[0]:
+                raise ValueError("invalid PNG chunk CRC or length")
+            if width is None and kind != b"IHDR":
+                raise ValueError("IHDR must be first")
+            if kind == b"IHDR":
+                if width is not None or length != 13:
+                    raise ValueError("invalid IHDR")
+                width, height, depth, color, compression, filtering, interlace = struct.unpack(">IIBBBBB", payload)
+                if not (1 <= width <= max_dimension and 1 <= height <= max_dimension):
+                    raise ValueError(f"out-of-range dimensions {width}x{height}")
+                if depth != 8 or color not in (0, 2, 4, 6) or compression or filtering or interlace:
+                    raise ValueError("only non-interlaced 8-bit grayscale/RGB/alpha PNG supported")
+                if require_alpha and color not in (4, 6):
+                    raise ValueError("PNG has no explicit alpha channel")
+            elif kind == b"IDAT":
+                data += payload
+                if len(data) > 64 * 1024 * 1024:
+                    raise ValueError("compressed PNG too large")
+            elif kind == b"IEND":
+                if length or handle.read(1):
+                    raise ValueError("invalid IEND or trailing bytes")
+                break
+        stride = width * {0: 1, 2: 3, 4: 2, 6: 4}[color] + 1
+        expected = stride * height
+        if expected > 128 * 1024 * 1024:
+            raise ValueError("decoded PNG exceeds memory budget")
+        decoder = zlib.decompressobj()
+        try:
+            raw = decoder.decompress(bytes(data), expected + 1)
+        except zlib.error as exc:
+            raise ValueError("invalid PNG compressed stream") from exc
+        if len(raw) != expected or not decoder.eof or decoder.unused_data or any(raw[i] > 4 for i in range(0, expected, stride)):
+            raise ValueError("invalid decoded PNG scanlines")
     return {"width": width, "height": height, "bit_depth": depth, "color_type": color}
+
 
 def validate_glb(path, max_triangles):
     with path.open("rb") as handle:
@@ -35,7 +74,20 @@ def validate_glb(path, max_triangles):
         json_len, chunk_type = struct.unpack("<I4s", chunk_header)
         if chunk_type != b"JSON" or json_len + 20 > declared_size:
             raise ValueError("invalid JSON chunk")
+        if json_len % 4:
+            raise ValueError("unaligned JSON chunk")
         document = json.loads(handle.read(json_len))
+        binary_size = 0
+        if handle.tell() < declared_size:
+            next_header = handle.read(8)
+            if len(next_header) != 8:
+                raise ValueError("truncated BIN chunk header")
+            binary_size, chunk_kind = struct.unpack("<I4s", next_header)
+            if chunk_kind != b"BIN\x00" or binary_size % 4 or handle.tell() + binary_size != declared_size:
+                raise ValueError("invalid BIN chunk")
+        for buffer in document.get("buffers", []):
+            if "uri" in buffer or not 0 <= buffer.get("byteLength", -1) <= binary_size:
+                raise ValueError("external or truncated GLB buffer")
     if document.get("asset", {}).get("version") != "2.0":
         raise ValueError("unsupported glTF version")
     meshes, accessors = document.get("meshes", []), document.get("accessors", [])
@@ -49,6 +101,25 @@ def validate_glb(path, max_triangles):
             index = primitive.get("indices", primitive.get("attributes", {}).get("POSITION"))
             if not isinstance(index, int) or not 0 <= index < len(accessors):
                 raise ValueError("invalid or missing position/index accessor")
+            positions = primitive.get("attributes", {}).get("POSITION")
+            if not isinstance(positions, int) or not 0 <= positions < len(accessors):
+                raise ValueError("missing POSITION accessor")
+            for accessor_index in {positions, index}:
+                accessor = accessors[accessor_index]
+                views = document.get("bufferViews", [])
+                vi = accessor.get("bufferView")
+                if not isinstance(vi, int) or not 0 <= vi < len(views):
+                    raise ValueError("missing bufferView")
+                view = views[vi]
+                if view.get("buffer") != 0 or not 0 <= view.get("byteOffset", 0) <= binary_size or not 0 < view.get("byteLength", 0) <= binary_size - view.get("byteOffset", 0):
+                    raise ValueError("invalid bufferView bounds")
+                widths = {5120: 1, 5121: 1, 5122: 2, 5123: 2, 5125: 4, 5126: 4}
+                element_width = widths.get(accessor.get("componentType"), 0) * {"SCALAR": 1, "VEC3": 3}.get(accessor.get("type"), 0)
+                n = accessor.get("count", 0)
+                stride = view.get("byteStride", element_width)
+                offset = accessor.get("byteOffset", 0)
+                if not element_width or not isinstance(n, int) or n <= 0 or stride < element_width or offset < 0 or offset + (n - 1) * stride + element_width > view["byteLength"]:
+                    raise ValueError("accessor exceeds bufferView")
             count = accessors[index].get("count")
             if not isinstance(count, int) or count < 3 or count % 3:
                 raise ValueError("invalid triangle count")
@@ -78,7 +149,7 @@ def main():
             else:
                 raise ValueError("unsupported asset type")
             results.append({"path": str(file), "ok": True, "metrics": result})
-        except (OSError, ValueError, KeyError, json.JSONDecodeError) as exc:
+        except (OSError, ValueError, KeyError, TypeError, struct.error) as exc:
             failed = True
             results.append({"path": str(file), "ok": False, "error": str(exc)})
     print(json.dumps(results, indent=2))

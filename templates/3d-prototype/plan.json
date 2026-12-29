@@ -1,9 +1,15 @@
 {
   "template": "3d-prototype",
-  "engine": "threejs",
-  "genre": null,
-  "controls": [],
-  "gameplay_loop": null,
+  "engine": "godot",
+  "genre": "movement prototype",
+  "controls": [
+    "arrow keys"
+  ],
+  "gameplay_loop": "Move to the marker",
   "assets": [],
-  "acceptance": []
+  "acceptance": [
+    "movement advances player",
+    "goal detection returns true",
+    "headless smoke exits zero"
+  ]
 }

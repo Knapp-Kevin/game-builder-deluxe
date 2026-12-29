@@ -21,7 +21,7 @@ def main():
     missing = []
     for sub in manifest["submodules"]:
         path = ROOT / sub["path"]
-        if not path.is_dir() or not any(path.iterdir()):
+        if not (path / ".git").exists() or not (path / sub["license_file"]).is_file():
             missing.append(sub["path"])
     mismatches = []
     if tools["git"]:
@@ -33,6 +33,15 @@ def main():
                 mismatches = [line for line in proc.stdout.splitlines() if line.startswith(("-", "+", "U"))]
         except (OSError, subprocess.TimeoutExpired) as exc:
             mismatches.append(str(exc))
+    # A clean Gitlink alone does not imply an unmodified checkout.
+    for sub in manifest["submodules"]:
+        path = ROOT / sub["path"]
+        if sub["path"] in missing or not tools["git"]:
+            continue
+        for command, expected in ((["rev-parse", "HEAD"], sub["commit"]), (["status", "--porcelain"], "")):
+            result = subprocess.run(["git", "-C", str(path), *command], text=True, capture_output=True, timeout=20)
+            if result.returncode or result.stdout.strip() != expected:
+                mismatches.append(f"{sub['path']}: {' '.join(command)} mismatch")
     required_missing = [name for name in ("git", "python") if not tools[name]]
     report = {"tools": {k: {"found": bool(v), "path": v} for k, v in tools.items()}, "required_missing": required_missing, "uninitialized_submodules": missing, "submodule_mismatches": mismatches}
     print(json.dumps(report, indent=2))

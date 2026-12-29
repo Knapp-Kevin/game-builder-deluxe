@@ -7,13 +7,13 @@ Snapshot: 2026-12-29 (UTC). Star counts and most-recent-commit dates are observa
 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge/tree/b04eff2879d7197150dc0cc62ced638d3f0ddeb8) | 12939 | 2026-12-29 | MIT (pinned LICENSE) | 2D sprites/maps | Gitlink `external/agent-sprite-forge` | Python; optional image provider |
 | [diivi/aseprite-mcp](https://github.com/diivi/aseprite-mcp/tree/a7cda6ae73e288007df83e0b100248b26dc57d3f) | 1319 | 2026-12-21 | MIT (pinned LICENSE) | 2D pixel editing | Gitlink `external/aseprite-mcp` | Aseprite; Python/uv |
 | [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp/tree/1209744fad78f3998f98c7394fd0f6ef50da5281) | 7438 | 2026-04-16 | MIT (pinned LICENSE) | Godot 4 engine MCP | Gitlink `external/godot-mcp` | Node/npm; Godot 4 |
-| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp/tree/e40654f80611bf838de431cfe450e172096bdb3b) | 17183 | 2026-12-29 | MIT (pinned LICENSE) | Unity engine MCP | Gitlink `external/unity-mcp` | Unity Editor; upstream server setup |
+| [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp/tree/e40654f80611bf838de431cfe450e172096bdb3b) | 17183 | 2026-12-29 | MIT root; Unity Companion / Package Distribution nested license | Unity engine MCP | EXTERNAL ONLY; rejected Gitlink | Unity Editor; upstream server setup |
 | [scenario-labs/skills](https://github.com/scenario-labs/skills/tree/97d5988ceb54d6d29fce919bb1e3b199cd93c7f8) | 6203 | 2026-12-29 | MIT (pinned LICENSE) | Game agent skills | Gitlink `external/scenario-skills` | Agent skill host; BYOK for hosted features |
 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c) | 10256 | 2026-12-29 | MIT (pinned LICENSE) | 3D Blender skills | Gitlink `external/blender-skills` | Blender external binary |
 | [dhakalnirajan/blender-open-mcp](https://github.com/dhakalnirajan/blender-open-mcp/tree/30338db3b69d73dfdffb4768771e8356d3160360) | 128 | 2026-10-27 | MIT (pinned LICENSE) | 3D Blender MCP | Gitlink `external/blender-open-mcp` | Blender and MCP service |
 | [Blackjack200/mcp-bevy-buddy](https://github.com/Blackjack200/mcp-bevy-buddy/tree/3d15fab741fad184b321070e0f2cab5110e0910f) | 8 | 2025-11-07 | MIT (pinned LICENSE) | Bevy source/examples MCP | Gitlink `external/bevy-buddy` | Node, Rust, Cargo |
 | [DmitriyGolub/threejs-devtools-mcp](https://github.com/DmitriyGolub/threejs-devtools-mcp/tree/8151443ce29226096edac93d251ceff481111de0) | 162 | 2026-10-14 | MIT (pinned LICENSE) | Three.js scene MCP | Gitlink `external/threejs-devtools-mcp` | Node/npm and Three.js project |
-| [koshimazaki/UE-AUDIO-MCP](https://github.com/koshimazaki/UE-AUDIO-MCP/tree/898aca64be83f7aa2183c5ca863c5be52c43baed) | 8 | 2026-09-26 | MIT (pinned LICENSE) | Unreal audio MCP | Gitlink `external/ue-audio-mcp` | Unreal Editor; optionally Wwise |
+| [koshimazaki/UE-AUDIO-MCP](https://github.com/koshimazaki/UE-AUDIO-MCP/tree/898aca64be83f7aa2183c5ca863c5be52c43baed) | 8 | 2026-09-26 | MIT root; GPL ReSID vendor source | Unreal audio MCP | EXTERNAL ONLY; rejected Gitlink | Unreal Editor; optionally Wwise |
 | [Ludo-AI/ludo-cli](https://github.com/Ludo-AI/ludo-cli/tree/1746cf5f53dc32cdd4a7dd27fa43e617135bbe83) | 21 | 2026-12-29 | MIT (pinned LICENSE) | Asset/audio/BYOK CLI | Gitlink `external/ludo-cli` | Node/npm; optional hosted account |
 | [SubmitGame/awesome-ai-game-dev-tools](https://github.com/SubmitGame/awesome-ai-game-dev-tools) | 109 | 2026-12-29 | CC0-1.0 | Discovery/review | Discovery reference; excluded by strict allowlist | Independent setup |
 | [Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) | 1458 | 2026-12-24 | MIT | Discovery/review | Research list only; no new executable integration | Independent setup |
@@ -25,3 +25,7 @@ Snapshot: 2026-12-29 (UTC). Star counts and most-recent-commit dates are observa
 | [0x0funky/agent-game-forge](https://github.com/0x0funky/agent-game-forge) | 245 | 2026-05-20 | Apache-2.0 | Discovery/review | Separate IDE; optional reference, not bundled | Independent setup |
 
 MIT at root does not relicense third-party binaries, model outputs, game engines, SaaS APIs, assets or transitive packages. GPL software stays out-of-tree; Apache-2.0 routing skills stay separately installed and retain their notices.
+
+## Follow-up discovery
+
+See [additional candidate assessment](docs/ADDITIONAL_RESEARCH.md) for license and capability review of Sculta, Skillz and the resource catalog.

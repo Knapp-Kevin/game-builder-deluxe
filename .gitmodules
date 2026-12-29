@@ -7,9 +7,6 @@
 [submodule "external/godot-mcp"]
 	path = external/godot-mcp
 	url = https://github.com/Coding-Solo/godot-mcp.git
-[submodule "external/unity-mcp"]
-	path = external/unity-mcp
-	url = https://github.com/CoplayDev/unity-mcp.git
 [submodule "external/scenario-skills"]
 	path = external/scenario-skills
 	url = https://github.com/scenario-labs/skills.git
@@ -25,9 +22,6 @@
 [submodule "external/threejs-devtools-mcp"]
 	path = external/threejs-devtools-mcp
 	url = https://github.com/DmitriyGolub/threejs-devtools-mcp.git
-[submodule "external/ue-audio-mcp"]
-	path = external/ue-audio-mcp
-	url = https://github.com/koshimazaki/UE-AUDIO-MCP.git
 [submodule "external/ludo-cli"]
 	path = external/ludo-cli
 	url = https://github.com/Ludo-AI/ludo-cli.git
