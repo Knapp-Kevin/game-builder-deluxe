@@ -1,0 +1,8 @@
+{
+  "provider": "meshy",
+  "kind": "BYOK configuration template",
+  "enabled": false,
+  "api_key_environment_variable": "MESHY_API_KEY",
+  "server": null,
+  "note": "No verified official MCP endpoint. Add an MIT-owned adapter using the provider's API with a user's key. Never commit secrets."
+}

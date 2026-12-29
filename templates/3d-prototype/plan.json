@@ -1,0 +1,9 @@
+{
+  "template": "3d-prototype",
+  "engine": "threejs",
+  "genre": null,
+  "controls": [],
+  "gameplay_loop": null,
+  "assets": [],
+  "acceptance": []
+}

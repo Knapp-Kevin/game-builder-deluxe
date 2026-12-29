@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "project": "game-builder-deluxe",
+  "root_license": "MIT",
+  "submodules": [
+    {
+      "name": "agent-sprite-forge",
+      "path": "external/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge.git",
+      "commit": "b04eff2879d7197150dc0cc62ced638d3f0ddeb8",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "2D sprites/maps",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Python; optional image provider",
+      "stars_observed_2026_12_29": 12939,
+      "last_commit_date": "2026-12-29"
+    },
+    {
+      "name": "aseprite-mcp",
+      "path": "external/aseprite-mcp",
+      "url": "https://github.com/diivi/aseprite-mcp.git",
+      "commit": "a7cda6ae73e288007df83e0b100248b26dc57d3f",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "2D pixel editing",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Aseprite; Python/uv",
+      "stars_observed_2026_12_29": 1319,
+      "last_commit_date": "2026-12-21"
+    },
+    {
+      "name": "godot-mcp",
+      "path": "external/godot-mcp",
+      "url": "https://github.com/Coding-Solo/godot-mcp.git",
+      "commit": "1209744fad78f3998f98c7394fd0f6ef50da5281",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Godot 4 engine MCP",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Node/npm; Godot 4",
+      "stars_observed_2026_12_29": 7438,
+      "last_commit_date": "2026-04-16"
+    },
+    {
+      "name": "unity-mcp",
+      "path": "external/unity-mcp",
+      "url": "https://github.com/CoplayDev/unity-mcp.git",
+      "commit": "e40654f80611bf838de431cfe450e172096bdb3b",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Unity engine MCP",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Unity Editor; upstream server setup",
+      "stars_observed_2026_12_29": 17183,
+      "last_commit_date": "2026-12-29"
+    },
+    {
+      "name": "scenario-skills",
+      "path": "external/scenario-skills",
+      "url": "https://github.com/scenario-labs/skills.git",
+      "commit": "97d5988ceb54d6d29fce919bb1e3b199cd93c7f8",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Game agent skills",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Agent skill host; BYOK for hosted features",
+      "stars_observed_2026_12_29": 6203,
+      "last_commit_date": "2026-12-29"
+    },
+    {
+      "name": "blender-skills",
+      "path": "external/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills.git",
+      "commit": "7867ac6d76b274f6b7fce65d53d996e4aed3ef2c",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "3D Blender skills",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Blender external binary",
+      "stars_observed_2026_12_29": 10256,
+      "last_commit_date": "2026-12-29"
+    },
+    {
+      "name": "blender-open-mcp",
+      "path": "external/blender-open-mcp",
+      "url": "https://github.com/dhakalnirajan/blender-open-mcp.git",
+      "commit": "30338db3b69d73dfdffb4768771e8356d3160360",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "3D Blender MCP",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Blender and MCP service",
+      "stars_observed_2026_12_29": 128,
+      "last_commit_date": "2026-10-27"
+    },
+    {
+      "name": "bevy-buddy",
+      "path": "external/bevy-buddy",
+      "url": "https://github.com/Blackjack200/mcp-bevy-buddy.git",
+      "commit": "3d15fab741fad184b321070e0f2cab5110e0910f",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Bevy source/examples MCP",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Node, Rust, Cargo",
+      "stars_observed_2026_12_29": 8,
+      "last_commit_date": "2025-11-07"
+    },
+    {
+      "name": "threejs-devtools-mcp",
+      "path": "external/threejs-devtools-mcp",
+      "url": "https://github.com/DmitriyGolub/threejs-devtools-mcp.git",
+      "commit": "8151443ce29226096edac93d251ceff481111de0",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Three.js scene MCP",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Node/npm and Three.js project",
+      "stars_observed_2026_12_29": 162,
+      "last_commit_date": "2026-10-14"
+    },
+    {
+      "name": "ue-audio-mcp",
+      "path": "external/ue-audio-mcp",
+      "url": "https://github.com/koshimazaki/UE-AUDIO-MCP.git",
+      "commit": "898aca64be83f7aa2183c5ca863c5be52c43baed",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Unreal audio MCP",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Unreal Editor; optionally Wwise",
+      "stars_observed_2026_12_29": 8,
+      "last_commit_date": "2026-09-26"
+    },
+    {
+      "name": "ludo-cli",
+      "path": "external/ludo-cli",
+      "url": "https://github.com/Ludo-AI/ludo-cli.git",
+      "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Asset/audio/BYOK CLI",
+      "integration": "pinned Git submodule, see upstream setup",
+      "prerequisites": "Node/npm; optional hosted account",
+      "stars_observed_2026_12_29": 21,
+      "last_commit_date": "2026-12-29"
+    }
+  ],
+  "external_optional": [
+    {
+      "name": "awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "07bce98d05ba2a91b191a1e5fc543d9ea53dc6d1",
+      "license": "Apache-2.0",
+      "integration": "separately installed; preserve its LICENSE and NOTICE"
+    },
+    {
+      "name": "mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "license": "GPL-3.0",
+      "integration": "user-installed external process only; never bundled"
+    }
+  ],
+  "mcp_entries": [
+    {
+      "name": "godot",
+      "source": "godot-mcp",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@coding-solo/godot-mcp"
+      ]
+    },
+    {
+      "name": "threejs",
+      "source": "threejs-devtools-mcp",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "threejs-devtools-mcp"
+      ]
+    },
+    {
+      "name": "bevy",
+      "source": "bevy-buddy",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "bevy-buddy"
+      ]
+    }
+  ],
+  "connectors": [
+    "pixellab",
+    "meshy",
+    "scenario"
+  ]
+}
