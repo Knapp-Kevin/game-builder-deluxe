@@ -9,13 +9,13 @@ class AssetValidationTests(unittest.TestCase):
     def test_png_alpha(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "sprite.png"
-            path.write_bytes(b"\\x89PNG\\r\\n\\x1a\\n" + struct.pack(">I", 13) + b"IHDR" + struct.pack(">IIBBBBB", 16, 16, 8, 6, 0, 0, 0) + b"\\0" * 4)
+            path.write_bytes(b"\x89PNG\r\n\x1a\n" + struct.pack(">I", 13) + b"IHDR" + struct.pack(">IIBBBBB", 16, 16, 8, 6, 0, 0, 0) + b"\0" * 4)
             self.assertEqual(validate_png(path, 128, True)["width"], 16)
 
     def test_png_without_alpha_rejected(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "sprite.png"
-            path.write_bytes(b"\\x89PNG\\r\\n\\x1a\\n" + struct.pack(">I", 13) + b"IHDR" + struct.pack(">IIBBBBB", 16, 16, 8, 2, 0, 0, 0) + b"\\0" * 4)
+            path.write_bytes(b"\x89PNG\r\n\x1a\n" + struct.pack(">I", 13) + b"IHDR" + struct.pack(">IIBBBBB", 16, 16, 8, 2, 0, 0, 0) + b"\0" * 4)
             with self.assertRaises(ValueError):
                 validate_png(path, 128, True)
 
