@@ -6,7 +6,7 @@ import struct
 import sys
 from pathlib import Path
 
-PNG_MAGIC = b"\\x89PNG\\r\\n\\x1a\\n"
+PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 GLB_MAGIC = b"glTF"
 
 def validate_png(path, max_dimension, require_alpha):
