@@ -437,7 +437,7 @@
       "license": "Apache-2.0 root; mixed third-party materials excluded",
       "license_file": "LICENSE",
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
-      "integration": "55 isolated inert scoped source references (868 files); 5 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
+      "integration": "55 isolated inert scoped source references (869 files); 5 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
       "last_commit_date": "2026-12-29"
     }
   ],
@@ -842,7 +842,7 @@
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "2b1fe662316d4e4bfc0b016be65edb8491ed1d738f386ff7a74f0e6fae0a6521",
+    "sha256": "349c12af2c4a2519e0e4720c853e8bd919587109907883a9679b4d7dc677b7e4",
     "packages": [
       {
         "name": "kokoro-python-source",

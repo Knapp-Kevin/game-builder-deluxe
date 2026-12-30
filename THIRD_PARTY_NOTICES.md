@@ -14438,3 +14438,31 @@ Source: https://github.com/OpenDCAI/GameFactory-3A/blob/b185ac5bc627fb5ebd0d4588
    See the License for the specific language governing permissions and
    limitations under the License.
 ```
+
+### gamefactory-3a-unity-vfx-source-selection: upstream/inverse-vfx/executor_unity/LICENSE
+
+Source: https://huggingface.co/datasets/dongyu2005/Inverse-VFX/blob/89f1751925f2d8dc4a4f084b688a77f406ff4470/executor_unity/LICENSE
+
+```text
+MIT License
+
+Copyright (c) 2026 Dongge Yu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

@@ -5288,6 +5288,11 @@
           "git_blob": "63caacde5ac25340a06655fd58ab863ddf17725d",
           "mode": "100644"
         },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityLighting.hlsl": {
+          "sha256": "4eaceef7bc5ac07c6c97a0b1e48dc34a0483af6efe58c7821566ee97c1e2a261",
+          "git_blob": "e211d4ea63a80641f751f465baaebb2db483842a",
+          "mode": "100644"
+        },
         "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UePoints.shader": {
           "sha256": "93980182e478685216b0a0167c464c6b01cc80e9332e54a1d596574311987942",
           "git_blob": "436f2f55fb7748a94210a674d163952480681e67",
@@ -5350,11 +5355,6 @@
           "mode": "100644",
           "reason": "Verbatim fluid custom nodes from external UE project; provenance unresolved"
         },
-        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityLighting.hlsl": {
-          "git_blob": "e211d4ea63a80641f751f465baaebb2db483842a",
-          "mode": "100644",
-          "reason": "Unreal matching lighting implementation; exact upstream provenance not established"
-        },
         "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UePost.shader": {
           "git_blob": "c1c91cfca96046de90a9a0191c4f109632db4a6d",
           "mode": "100644",
@@ -5370,9 +5370,28 @@
         {
           "path": "LICENSE",
           "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        },
+        {
+          "path": "upstream/inverse-vfx/executor_unity/LICENSE",
+          "sha256": "3aa3a0f7edf62c01a23d6ba51335a23b5e7b3e367ad600c9a26421f99e02f569",
+          "repository": "https://huggingface.co/datasets/dongyu2005/Inverse-VFX",
+          "commit": "89f1751925f2d8dc4a4f084b688a77f406ff4470"
         }
       ],
-      "isolation": "external-process-only"
+      "isolation": "external-process-only",
+      "upstream_provenance": [
+        {
+          "repository": "https://huggingface.co/datasets/dongyu2005/Inverse-VFX",
+          "commit": "89f1751925f2d8dc4a4f084b688a77f406ff4470",
+          "files": {
+            "executor_unity/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityLighting.hlsl": {
+              "sha256": "6c83aa9c976e35a10efff7dc3f364a335c9b1649ce67658b9a3cdeff239f2f34",
+              "git_blob": "c445d0a14a4ddf5d9ab1f91a2070bedc97f94341",
+              "comparison": "byte-identical after CRLF-to-LF normalization"
+            }
+          }
+        }
+      ]
     },
     {
       "name": "gamefactory-3a-geometry-code-selection",
