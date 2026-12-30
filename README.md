@@ -53,7 +53,8 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 | 3D | [3D Godot template](templates/3d-prototype/README.md) | Runnable primitive geometry prototype |
 | Sprite art and maps | [Agent Sprite Forge](external/agent-sprite-forge), [Aseprite MCP](external/aseprite-mcp) | Upstream setup and applicable editor required |
 | Model cleanup and export | [Blender Skills](external/blender-skills), [Blender Open MCP](external/blender-open-mcp) | Separate Blender installation |
-| Other engine routes | [Three.js DevTools](external/threejs-devtools-mcp), [Bevy Buddy](external/bevy-buddy) | Upstream build required; Bevy is source/example assistance |
+| Bevy | [Read-only Bevy reference MCP](docs/ENGINE_QUALIFICATION.md#bevy-admitted-read-only-reference-route) | Actual Bevy 0.18.1 source lookup; not engine controls |
+| Three.js and Unity | [Engine qualification](docs/ENGINE_QUALIFICATION.md) | Three.js contained build/handshake passed; live routes held for security and editor acceptance |
 | Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
 | Local sprite export, procedural 3D and NPC speech | [External adapters](docs/EXTERNAL_ADAPTERS.md) | Pixelorama, Sculta and Kokoro; bounded Linux/Godot handoff passed, external only |
 | Branching narrative | [Narrative fixture](templates/narrative/harbor.json) | Structural validation with `pipelines/validate_narrative.py` |
@@ -76,7 +77,7 @@ python pipelines/smoke_mcp.py .local/claude.mcp.json
 
 The smoke check initializes the server over stdio, enumerates tools and invokes the read-only Godot version tool. Review the generated snippets before incorporating them into your client's settings. The generator never installs a package, changes a client configuration or reads credentials. Server executables are resolved from the pinned checkout's local build outputs, not floating npm packages.
 
-Three.js and Bevy bindings are available after their separately reviewed upstream builds; their runtime handshake has not been qualified here. Other tools need upstream-specific setup. [BYOK connector templates](connectors/) are disabled placeholders and do not assert that a provider has an official MCP endpoint.
+The original dependency-free Bevy reference MCP is available with an explicit examples directory. Raw Bevy Buddy and Three.js DevTools bindings are held pending security remediation; Unity remains external-only. See [engine qualification](docs/ENGINE_QUALIFICATION.md) for evidence and binding commands. Other tools need upstream-specific setup. [BYOK connector templates](connectors/) are disabled placeholders and do not assert that a provider has an official MCP endpoint.
 
 ## Validate assets
 

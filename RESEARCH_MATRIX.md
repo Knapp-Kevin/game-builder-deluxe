@@ -29,3 +29,11 @@ MIT at root does not relicense third-party binaries, model outputs, game engines
 ## Follow-up discovery
 
 See [additional candidate assessment](docs/ADDITIONAL_RESEARCH.md) for license and capability review of Sculta, Skillz and the resource catalog.
+
+## Engine qualification update
+
+- [Bevy v0.18.1](https://github.com/bevyengine/bevy/tree/f667c282dad2c1419afb5836ded22a3ec263970e): exact MIT/Apache dual license files inspected; external reference only, no source or assets bundled. Original read-only adapter passed.
+- Bevy Buddy and Three.js DevTools: pinned source references retained; raw MCP runtime configuration held pending security remediation.
+- [Unity Agent Client](https://github.com/nuskey8/UnityAgentClient/tree/e1ae59b57256c40958811a6e03e6c5cd6bac0f07): exact MIT root; binary provenance, editor and security gates held.
+
+See [engine qualification evidence](docs/ENGINE_QUALIFICATION.md).

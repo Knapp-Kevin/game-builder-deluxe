@@ -181,6 +181,13 @@
       "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
       "license": "Apache-2.0 (root only)",
       "integration": "Bounded external runtime smoke and Godot import passed; no Gitlink; see external_adapters.json"
+    },
+    {
+      "name": "unity-agent-client",
+      "url": "https://github.com/nuskey8/UnityAgentClient",
+      "commit": "e1ae59b57256c40958811a6e03e6c5cd6bac0f07",
+      "license": "MIT root; DLL provenance and Unity package terms not cleared",
+      "integration": "External-only held; editor acceptance and local endpoint security review required"
     }
   ],
   "mcp_entries": [
@@ -200,7 +207,8 @@
       "args": [
         "dist/index.js"
       ],
-      "integration": "build from pinned local checkout; no registry package execution"
+      "integration": "Source reference only; runtime configuration blocked pending security remediation and external dependency review",
+      "status": "held"
     },
     {
       "name": "bevy",
@@ -209,7 +217,17 @@
       "args": [
         "dist/index.js"
       ],
-      "integration": "build from pinned local checkout; no registry package execution"
+      "integration": "Source reference only; runtime configuration blocked pending security remediation and external dependency review",
+      "status": "held"
+    },
+    {
+      "name": "bevy-reference",
+      "source": "orchestrator",
+      "command": "python",
+      "args": [
+        "pipelines/bevy_reference_mcp.py"
+      ],
+      "integration": "Original stdlib read-only MCP; requires explicit examples root"
     }
   ],
   "connectors": [
