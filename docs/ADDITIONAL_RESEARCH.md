@@ -45,3 +45,7 @@ Use the exact reviewed method source, not an entire unqualified collection. The 
 6. TRELLIS.2 and Chatterbox: defer heavy model runtime qualification until resource and model-rights checks are approved.
 
 Repeat discovery periodically, but don't automatically install or promote newly discovered tools. Record exact pins, license text and sidecars, successful representative handoffs, failure/rollback behavior and a measured benefit over existing routes.
+
+## Admission-only follow-up
+
+The historical Godot Skills and Narrative Skills pins are now inert reference Gitlinks. Other candidates are recorded with explicit external-only dispositions in the [component admission register](COMPONENT_ADMISSION.md) and manifest. Earlier method rejection decisions remain binding; no automatic upstream execution. New feature expansion is paused.

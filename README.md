@@ -18,6 +18,7 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It co
 - [Native engine qualification](#native-engine-qualification)
 - [Portable scene control](#portable-scene-control)
 - [Quick start](#quick-start)
+- [Component inventory](#component-inventory)
 - [Choose a workflow](#choose-a-workflow)
 - [Connect your agent](#connect-your-agent)
 - [Validate assets](#validate-assets)
@@ -79,6 +80,10 @@ godot --headless --path templates/2d-top-down -- --smoke
 
 Expected output contains `PLAYTEST PASS` and the process exits zero. This checks movement and goal detection without claiming visual or human playability validation. If Git submodules were omitted, initialize them with `git submodule update --init --recursive` before bootstrapping.
 
+## Component inventory
+
+The [component admission register](docs/COMPONENT_ADMISSION.md) distinguishes pinned MIT source references from external-only, held, and rejected candidates. Source admission does not enable an upstream runtime. Current scope is incorporating already-discovered components; new scene features and engine controls are paused.
+
 ## Choose a workflow
 
 | Goal | Start here | Implementation boundary |
@@ -92,6 +97,7 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 | Unity / Unreal / web | [Engine starters](docs/ENGINE_STARTERS.md) | Native editor or browser workflow; [native qualification MCPs](docs/ENGINE_CONTROL.md) for Unity/Unreal |
 | Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
 | Local sprite export, procedural 3D and NPC speech | [External adapters](docs/EXTERNAL_ADAPTERS.md) | Pixelorama, Sculta and Kokoro; bounded Linux/Godot handoff passed, external only |
+| Game-engine and story methods | [Godot Skills](external/godot-skills), [Narrative Skills](external/narrative-skills) | MIT pinned reference-only; historical method restrictions, no automatic installation |
 | Branching narrative | [Narrative fixture](templates/narrative/harbor.json) | Structural validation with `pipelines/validate_narrative.py` |
 | Additional candidates | [Research extension](docs/ADDITIONAL_RESEARCH.md) | Further candidates and admission gates |
 

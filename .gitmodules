@@ -25,3 +25,9 @@
 [submodule "external/unreal-engine-skills"]
 	path = external/unreal-engine-skills
 	url = https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin.git
+[submodule "external/godot-skills"]
+	path = external/godot-skills
+	url = https://github.com/vl4dt/godot-skills.git
+[submodule "external/narrative-skills"]
+	path = external/narrative-skills
+	url = https://github.com/bladecoder/narrative-skills.git

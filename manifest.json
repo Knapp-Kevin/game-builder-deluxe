@@ -118,6 +118,32 @@
       "integration": "Pinned Git submodule; do not auto-install hooks or enable engine MCP",
       "prerequisites": "Compatible installed Unreal Editor with official MCP support; agent host",
       "last_commit_date": "2026-10-23"
+    },
+    {
+      "name": "godot-skills",
+      "path": "external/godot-skills",
+      "url": "https://github.com/vl4dt/godot-skills.git",
+      "commit": "1ae280d35f2cc3931d4d8eb63f4bac82d6acf4a0",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "4947852f43a69b00248297d0d06de66dd4691afa31bb6014bee8c46d0eb343d2",
+      "capability": "Godot-specific method reference; historical Skillz review not blanket approval",
+      "integration": "pinned source-reference Gitlink only; no automatic skill installation, scripts, hooks or MCP activation; historical restrictions retained",
+      "prerequisites": "Agent skill host; optional external Godot",
+      "last_commit_date": "2026-08-25"
+    },
+    {
+      "name": "narrative-skills",
+      "path": "external/narrative-skills",
+      "url": "https://github.com/bladecoder/narrative-skills.git",
+      "commit": "c0948f7970178b72bb9561030372e75d303d37b3",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "33f865e7173f462c9032c9e43e3828622dfc301f47a73ea320813b46430951ab",
+      "capability": "Narrative structure and interactive-fiction method reference",
+      "integration": "pinned source-reference Gitlink only; no automatic skill installation, scripts, hooks or MCP activation; historical restrictions retained",
+      "prerequisites": "Agent skill host; optional Ink runtime",
+      "last_commit_date": "2026-05-06"
     }
   ],
   "external_optional": [
@@ -165,7 +191,9 @@
       "url": "https://github.com/wrong-nebula/sculta",
       "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
       "license": "MIT (root); binary and asset provenance pending",
-      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json"
+      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json",
+      "license_file": "LICENSE",
+      "license_sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
     },
     {
       "name": "ludo-cli",
@@ -185,28 +213,36 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Bounded external runtime smoke and Godot import passed; no Gitlink; see external_adapters.json"
+      "integration": "Bounded external runtime smoke and Godot import passed; no Gitlink; see external_adapters.json",
+      "license_file": "LICENSE",
+      "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
     {
       "name": "kokoro",
       "url": "https://github.com/hexgrad/kokoro",
       "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
       "license": "Apache-2.0 (root only)",
-      "integration": "Bounded external runtime smoke and Godot import passed; no Gitlink; see external_adapters.json"
+      "integration": "Bounded external runtime smoke and Godot import passed; no Gitlink; see external_adapters.json",
+      "license_file": "LICENSE",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
     },
     {
       "name": "unity-agent-client",
       "url": "https://github.com/nuskey8/UnityAgentClient",
       "commit": "e1ae59b57256c40958811a6e03e6c5cd6bac0f07",
       "license": "MIT root; DLL provenance and Unity package terms not cleared",
-      "integration": "External-only held; editor acceptance and local endpoint security review required"
+      "integration": "External-only held; editor acceptance and local endpoint security review required",
+      "license_file": "LICENSE",
+      "license_sha256": "3811d4cdbd6a638d3039f6be8c20ba40fe5b387edc1069e3f085b7d44124aaf9"
     },
     {
       "name": "dcc-mcp-unreal",
       "url": "https://github.com/dcc-mcp/dcc-mcp-unreal",
       "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
       "license": "MIT root and packaging license",
-      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification"
+      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification",
+      "license_file": "LICENSE",
+      "license_sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
     },
     {
       "name": "UnrealMCP",
@@ -226,7 +262,118 @@
       "url": "https://github.com/dcc-mcp/dcc-mcp-unity",
       "commit": "e089a6b1b6ba264554625bfbad1add78c845e5e8",
       "license": "MIT root and UPM package exact LICENSE.md",
-      "integration": "External-only candidate: media rights, runtime deps and editor bridge security not cleared"
+      "integration": "External-only candidate: media rights, runtime deps and editor bridge security not cleared",
+      "license_file": "LICENSE",
+      "license_sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+    },
+    {
+      "name": "godsvg",
+      "url": "https://github.com/MewPurPur/GodSVG",
+      "commit": "53bda45eceead3cd810c869e7f1df030441173cc",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "a2e1a9795671794be3a25bd921a16f0fa9819ede1ead54a13da6edb34bfc0ee1",
+      "integration": "External-only: tracked OFL-1.1 Noto Sans and JetBrains Mono fonts outside the allowlist; Apache Droid Sans requires independent terms.",
+      "last_commit_date": "2026-12-29"
+    },
+    {
+      "name": "vecto3d",
+      "url": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4",
+      "integration": "External-only: tracked soundtrack, font and texture corpus with no verified exact individual asset licenses.",
+      "last_commit_date": "2026-12-10"
+    },
+    {
+      "name": "chatterbox",
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
+      "integration": "External-only: MIT root; Apache-2.0 source headers and third-party provenance, package/model/voice rights pending.",
+      "last_commit_date": "2026-12-25"
+    },
+    {
+      "name": "trellis2",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb",
+      "integration": "External-only: assets/hdri/license.txt declares CC0; model and native dependencies not cleared.",
+      "last_commit_date": "2026-06-05"
+    },
+    {
+      "name": "resource2skill",
+      "url": "https://github.com/microsoft/Resource2Skill",
+      "commit": "1d562f932f65a7fe7ecfc40f946ad97b4b4dc866",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322",
+      "integration": "External source reference only: 20,697 tracked files, extensive generated media and third-party runtime/resources not individually cleared.",
+      "last_commit_date": "2026-12-02"
+    },
+    {
+      "name": "game-web3d-skills",
+      "url": "https://github.com/j4flmao/agent-skills",
+      "commit": "982203e52afe0b726a7847599a8bfb293890e0c5",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "b6b8d73f01a48d1411da29d8196e2d85cd91cc9e8d7ae6ac4863ae7e06e6d314",
+      "integration": "External source reference only: broad multi-domain collection; use only historically reviewed game/Web3D methods; no blanket skill installation.",
+      "last_commit_date": "2026-10-28"
+    },
+    {
+      "name": "media-production-skills",
+      "url": "https://github.com/salomonMuriel/media-production-skills",
+      "commit": "6ba42845c9d355776fb10091e47ee32e035509fc",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "6153990a3e9f7c3e45b09ced9db901b250fa4a2346baeb27d16415d662fa258b",
+      "integration": "External source reference only: credits describe adapted algorithms and nonallowlist ideas; exact derived-source notices and destructive-script review pending.",
+      "last_commit_date": "2026-11-02"
+    },
+    {
+      "name": "dcc-mcp-blender",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-blender",
+      "commit": "8d8027fe4377b4d399d545869fc11b80e04ff785",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "24b2d12f8eae1106ed8f7c6554e01b47a4ed90696d49aaf92797807a1e78ab04",
+      "integration": "External-only: media, test PNG corpus, packaging and shared-core endpoint security not cleared.",
+      "last_commit_date": "2026-10-25"
+    },
+    {
+      "name": "agent-game-forge",
+      "url": "https://github.com/0x0funky/agent-game-forge",
+      "commit": "96c8e15e450fc6fa4c96c60d1ddef41b0df43276",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "license_sha256": "08aed572ee6b0b5ea2a212c32eca0fa4edf390771ec1ee3f94fc121e01152ac2",
+      "integration": "External-only: Apache-2.0 root, separate IDE; no auto-install or source bundling.",
+      "last_commit_date": "2026-05-20"
+    },
+    {
+      "name": "dcc-mcp-core",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-core",
+      "commit": "696e96494ecb779b6052f0dd4bf5e90dd6bf324b",
+      "license": "MIT root",
+      "license_file": "LICENSE",
+      "license_sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
+      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged."
+    },
+    {
+      "name": "bevy-engine",
+      "url": "https://github.com/bevyengine/bevy",
+      "commit": "f667c282dad2c1419afb5836ded22a3ec263970e",
+      "license": "MIT OR Apache-2.0",
+      "license_file": "LICENSE-MIT",
+      "license_sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1",
+      "integration": "External runtime/examples only; dual MIT/Apache-2.0 source, transitive dependencies and assets not cleared.",
+      "apache_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
     }
   ],
   "mcp_entries": [

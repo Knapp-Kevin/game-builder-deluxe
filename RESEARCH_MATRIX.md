@@ -58,3 +58,7 @@ Star counts were not obtained for these newly audited candidate pins; no inferre
 | [dcc-mcp/dcc-mcp-core](https://github.com/dcc-mcp/dcc-mcp-core) | 86 | 696e96494ecb779b6052f0dd4bf5e90dd6bf324b / 2026-11-28 | Exact MIT root inspected; release inventory not cleared | Shared DCC bridge; external-only, held after negative peer-authentication test | Python, websockets, separately reviewed native server and editor |
 
 See [qualification evidence](docs/DCC_BUDDY_QUALIFICATION.md).
+
+## Component admission follow-up
+
+See [component admission register](docs/COMPONENT_ADMISSION.md) for exact historical pins, root license hashes, additional asset/license findings and incorporation decisions. Godot Skills and Narrative Skills were admitted as source-only MIT Gitlinks; the remaining inspected sources have explicit external-only dispositions. Earlier rows preserve historical observations, not current admission status.
