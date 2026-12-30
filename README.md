@@ -10,11 +10,12 @@ Building a game with AI often means juggling disconnected art tools, 3D editors,
 
 Game Builder Deluxe brings those steps into a single open-source workflow. It connects independently pinned creative tools, provides agent routing rules, validates local assets, generates Model Context Protocol (MCP) client configurations and ships runnable 2D, HD-2D and 3D starter projects. Start with the engine that fits your game: Godot, Unity, Unreal Engine, Bevy, Phaser or Three.js. Each route has its own starter source, setup instructions, and explicit qualification status.
 
-**Status:** early development. Godot (three starters), Phaser and Three.js have passed bounded runtime playtests. Bevy has passed Rust rule tests and reference MCP qualification; Unity and Unreal have original source starters awaiting editor acceptance. This is not yet an autonomous, end-to-end game generator.
+**Status:** early development. Godot (three starters), Phaser and Three.js have passed bounded runtime playtests. Bevy has passed real headless ECS gameplay and graphical starter compile checks; Unity and Unreal have native qualification harnesses awaiting installed-editor acceptance. This is not yet an autonomous, end-to-end game generator.
 
 ## Contents
 
 - [Choose an engine](#choose-an-engine)
+- [Native engine qualification](#native-engine-qualification)
 - [Quick start](#quick-start)
 - [Choose a workflow](#choose-a-workflow)
 - [Connect your agent](#connect-your-agent)
@@ -27,9 +28,9 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It co
 | Engine | Starter projects | Verification | Agent control |
 |---|---|---|---|
 | **Godot 4** | [2D](templates/2d-top-down), [HD-2D](templates/hd-2d), [3D](templates/3d-prototype) | 3/3 headless playtests | Pinned Godot MCP qualified |
-| **Unity 6** | [3D C# project](templates/unity-3d) | Editor compilation and playmode pending | External Unity MCP/ACP candidates |
-| **Unreal Engine 5** | [3D C++ project](templates/unreal-3d) | Native build and PIE pending | [Epic MIT agent skills](external/unreal-engine-skills); official editor MCP external |
-| **Bevy 0.18.1** | [2D Rust project](templates/bevy-2d) | Simulation tests passed; engine compile/render pending | Original read-only reference MCP qualified |
+| **Unity 6** | [3D C# project](templates/unity-3d) | Batch build/player harness; editor acceptance pending | External Unity MCP/ACP candidates |
+| **Unreal Engine 5** | [3D C++ project](templates/unreal-3d) | UBT/map/game harness; native execution pending | [Epic MIT agent skills](external/unreal-engine-skills); official editor MCP external |
+| **Bevy 0.18.1** | [2D Rust project](templates/bevy-2d) | ECS gameplay and graphical compile passed; visual run pending | Original read-only reference MCP qualified |
 | **Phaser 3** | [2D browser project](templates/phaser-2d) | Headless browser playtest passed | Source-first agent workflow |
 | **Three.js** | [3D browser project](templates/threejs-3d) | Headless browser playtest passed | Source-first workflow; raw DevTools MCP held |
 
@@ -42,6 +43,10 @@ python pipelines/create_project.py --engine unreal --output ../my-unreal-game
 ```
 
 Use the generated project's README for setup. The factory copies only tracked starter source into a new directory, never installs engines or overwrites a project. See [engine coverage](docs/ENGINE_STARTERS.md) for evidence, optional upstream routes, license boundaries and remaining acceptance gates.
+
+## Native engine qualification
+
+Run the [native qualification harness](docs/NATIVE_ENGINE_QUALIFICATION.md) in a fresh external project with explicitly supplied engine tools. It records commands, source hashes, exit codes, markers and log hashes. Bevy is verified headlessly; Unity and Unreal remain pending native execution.
 
 ## Quick start
 

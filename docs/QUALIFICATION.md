@@ -39,3 +39,7 @@ See [engine qualification](ENGINE_QUALIFICATION.md) for the admitted read-only B
 ## Multi-engine starter expansion
 
 See [engine coverage and verification](ENGINE_STARTERS.md): Phaser and Three.js browser playtests, Bevy Rust tests, Unity/Unreal source starters and official Unreal skills. Native editor acceptance remains pending.
+
+## Native engine qualification
+
+See [native engine qualification](NATIVE_ENGINE_QUALIFICATION.md) for Bevy ECS execution, graphical compile checks and the implemented Unity/Unreal qualification runner. Native Unity and Unreal editor execution remains pending.

@@ -11,6 +11,7 @@
 #include "InputCoreTypes.h"
 #include "Misc/CommandLine.h"
 #include "Misc/Parse.h"
+#include "HAL/PlatformMisc.h"
 #include "UObject/ConstructorHelpers.h"
 
 namespace
@@ -42,25 +43,60 @@ void AGBDPawn::BeginPlay()
     if (GEngine) GEngine->AddOnScreenDebugMessage(-1,10,FColor::Yellow,TEXT("Reach the beacon: arrows / WASD; R resets"));
 }
 
+void AGBDPawn::ResetPlayer()
+{
+    SetActorLocation(Start);
+    bWon=false;
+}
+
+void AGBDPawn::Advance(float X, float Y, float DeltaSeconds)
+{
+    if (bWon) return;
+    FVector Next = GetActorLocation() + FVector(X,Y,0).GetClampedToMaxSize(1) * (300*FMath::Clamp(DeltaSeconds,0.f,.05f));
+    Next.X=FMath::Clamp(Next.X,-400.,400.); Next.Y=FMath::Clamp(Next.Y,-250.,250.);
+    SetActorLocation(Next);
+    bWon=FVector::Dist(Next,Goal)<45;
+}
+
 void AGBDPawn::Tick(float DeltaSeconds)
 {
     Super::Tick(DeltaSeconds);
     auto* PC = Cast<APlayerController>(GetController());
     if (!PC) return;
-    if (PC->WasInputKeyJustPressed(EKeys::R)) { SetActorLocation(Start); bWon=false; }
+    if (FParse::Param(FCommandLine::Get(), TEXT("GBDSmoke")))
+    {
+        Advance(1,0,.05f);
+        if (bWon)
+        {
+            const FVector Reached=GetActorLocation();
+            Advance(-1,0,.05f);
+            const bool bFrozen=GetActorLocation().Equals(Reached);
+            ResetPlayer();
+            if (!bFrozen || bWon || !GetActorLocation().Equals(Start))
+            {
+                UE_LOG(LogTemp,Error,TEXT("GBD_UNREAL_SMOKE_FAIL"));
+                FPlatformMisc::RequestExitWithStatus(false,1);
+                return;
+            }
+            UE_LOG(LogTemp,Display,TEXT("GBD_UNREAL_RUNTIME_PASS"));
+            FPlatformMisc::RequestExitWithStatus(false,0);
+        }
+        else if (++SmokeFrames>100)
+        {
+            UE_LOG(LogTemp,Error,TEXT("GBD_UNREAL_SMOKE_FAIL timeout"));
+            FPlatformMisc::RequestExitWithStatus(false,1);
+        }
+        return;
+    }
+    if (PC->WasInputKeyJustPressed(EKeys::R)) ResetPlayer();
     if (bWon) return;
-    const bool bSmoke = FParse::Param(FCommandLine::Get(), TEXT("GBDSmoke"));
     float X = float(PC->IsInputKeyDown(EKeys::Right) || PC->IsInputKeyDown(EKeys::D))
               - float(PC->IsInputKeyDown(EKeys::Left) || PC->IsInputKeyDown(EKeys::A));
     float Y = float(PC->IsInputKeyDown(EKeys::Up) || PC->IsInputKeyDown(EKeys::W))
               - float(PC->IsInputKeyDown(EKeys::Down) || PC->IsInputKeyDown(EKeys::S));
-    if (bSmoke) { X=1; Y=0; }
-    FVector Next = GetActorLocation() + FVector(X,Y,0).GetClampedToMaxSize(1) * (300*FMath::Min(DeltaSeconds,.05f));
-    Next.X=FMath::Clamp(Next.X,-400.,400.); Next.Y=FMath::Clamp(Next.Y,-250.,250.);
-    SetActorLocation(Next);
-    if (FVector::Dist(Next,Goal)<45)
+    Advance(X,Y,DeltaSeconds);
+    if (bWon)
     {
-        bWon=true;
         UE_LOG(LogTemp,Display,TEXT("PLAYTEST PASS"));
         if (GEngine) GEngine->AddOnScreenDebugMessage(-1,10,FColor::Green,TEXT("Goal reached!"));
     }

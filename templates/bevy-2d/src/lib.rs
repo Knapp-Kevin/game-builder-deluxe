@@ -33,3 +33,6 @@ mod tests {
         assert_eq!((state.x,state.y),(-4.,2.5));
     }
 }
+
+#[cfg(feature = "headless")]
+pub mod ecs;

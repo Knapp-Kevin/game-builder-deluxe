@@ -7,9 +7,9 @@ The orchestrator supports six distinct engine/runtime targets with eight origina
 | Engine / source | Admission | Evidence | Remaining |
 |---|---|---|---|
 | Godot 4 | Three original templates | Previously verified headless playtests | Visual/human review |
-| Unity 6 | Original C# project and editor scene creation command | Project structure and source review | Import/compiler, Play Mode, build and standalone smoke |
-| Unreal Engine 5.6 | Original C++ module, game/editor targets and default GameMode | Project structure and source review | Unreal Build Tool, create/save level, PIE and package |
-| Bevy 0.18.1 | Original Rust source | `rustc --edition 2024 --test src/lib.rs`: 2/2 rule tests | Cargo engine build, render, input |
+| Unity 6 | Original C# project and editor scene creation command | Original batch build and standalone smoke harness; runner unit tests | Installed-editor execution and visual Play Mode |
+| Unreal Engine 5.6 | Original C++ module, game/editor targets and default GameMode | Original UBT, map and standalone game harness; runner unit tests | Installed-editor execution, visual PIE and packaging |
+| Bevy 0.18.1 | Original Rust source | `rustc --edition 2024 --test src/lib.rs`: 2/2 rule tests; real headless ECS smoke and graphical cargo check | Visual rendering and physical input |
 | Phaser 3.90.0 | Original web project with local npm dependency lock | 2/2 Node tests; headless Chromium 131 actual keyboard goal and reset | Mobile and human acceptance |
 | Three.js 0.180.0 | Original web project with local npm dependency lock | 2/2 Node tests; headless Chromium 131 actual WebGL scene, keyboard goal and reset | Broader graphics/browser acceptance, raw MCP remediation |
 
@@ -21,7 +21,7 @@ The browser qualification installed dependencies in disposable sibling copies us
 - [DCC Buddy Unreal](https://github.com/dcc-mcp/dcc-mcp-unreal/tree/313058415cd82a65e6dc459b306e7efcf1fe99ae) (2026-12-28): exact MIT root (SHA-256 `996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e`) and packaging MIT license inspected, NOTICE reserves independently licensed content. External-only candidate; native adapter, media, transitive dependencies and endpoint authority not cleared.
 - [DCC Buddy Unity](https://github.com/dcc-mcp/dcc-mcp-unity/tree/e089a6b1b6ba264554625bfbad1add78c845e5e8) (2026-12-26): exact MIT root and nested Unity UPM LICENSE.md, both SHA-256 `93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228`. External-only candidate; loopback WebSocket bridge, media and dependencies need security/license qualification. CoplayDev and Unity Agent Client remain external-only per [previous audit](ENGINE_QUALIFICATION.md).
 - [NightVibes33/UnrealMCP](https://github.com/NightVibes33/UnrealMCP/tree/d6380f66740a6e7b9b1e10c1e50bfedb5c5f80e2) (2026-12-28): no controlling LICENSE located at pin, excluded.
-- Phaser, Three.js, and eventemitter3 package archives: exact MIT license texts verified, package SHA-512 integrity matched registry and locks; see [manifest](../manifest.json) and [notices](../THIRD_PARTY_NOTICES.md). Runtime-only local installs, no package code or assets redistributed. Bevy engine remains external; no full Cargo transitive or asset audit is claimed.
+- Phaser, Three.js, and eventemitter3 package archives: exact MIT license texts verified, package SHA-512 integrity matched registry and locks; see [manifest](../manifest.json) and [notices](../THIRD_PARTY_NOTICES.md). Runtime-only local installs, no package code or assets redistributed. Bevy engine remains external with a pinned Cargo dependency graph; no full Cargo transitive or asset audit is claimed. See [native qualification](NATIVE_ENGINE_QUALIFICATION.md).
 
 Unity and Unreal engines are proprietary external runtimes regardless of this repository's MIT license. Generated project sources are original MIT, and user-installed engines/plugins, runtime dependencies and user-supplied assets retain their own terms. No independent editor MCP endpoint is automatically activated by the project factory. Do not use an upstream server on a live project until authentication, authority and rollback are proven.
 

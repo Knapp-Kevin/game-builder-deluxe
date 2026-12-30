@@ -14,6 +14,9 @@ public:
     virtual void Tick(float DeltaSeconds) override;
 private:
     bool bWon = false;
+    int32 SmokeFrames = 0;
+    void Advance(float X, float Y, float DeltaSeconds);
+    void ResetPlayer();
 };
 
 UCLASS()

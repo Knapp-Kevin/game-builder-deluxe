@@ -304,19 +304,19 @@
       "id": "unity",
       "engine": "Unity 6",
       "path": "templates/unity-3d",
-      "qualification": "source starter; editor compilation/playmode pending"
+      "qualification": "native build and standalone smoke harness implemented; installed-editor execution pending"
     },
     {
       "id": "unreal",
       "engine": "Unreal Engine 5.6",
       "path": "templates/unreal-3d",
-      "qualification": "source starter; native editor compilation/playmode pending"
+      "qualification": "UBT/map/standalone smoke harness implemented; installed-editor execution pending"
     },
     {
       "id": "bevy",
       "engine": "Bevy 0.18.1",
       "path": "templates/bevy-2d",
-      "qualification": "Rust simulation tests passed; engine compile/render pending"
+      "qualification": "real headless Bevy ECS playtest and graphical cargo check passed; visual run pending"
     },
     {
       "id": "phaser",
@@ -356,5 +356,15 @@
       "license_sha256": "3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf",
       "lock": "templates/phaser-2d/package-lock.json"
     }
-  ]
+  ],
+  "native_qualification": {
+    "runner": "pipelines/qualify_engine.py",
+    "evidence": "docs/NATIVE_ENGINE_QUALIFICATION.md",
+    "engines": [
+      "bevy",
+      "unity",
+      "unreal"
+    ],
+    "external_runtime_only": true
+  }
 }
