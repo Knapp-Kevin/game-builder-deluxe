@@ -106,6 +106,18 @@
       "prerequisites": "Node/npm and Three.js project",
       "stars_observed_2026_12_29": 162,
       "last_commit_date": "2026-10-14"
+    },
+    {
+      "name": "unreal-engine-skills",
+      "path": "external/unreal-engine-skills",
+      "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin.git",
+      "commit": "0e27bde2b55c5d3f6948532f4296aaa3654d8f4b",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Official Unreal editor agent skills; source reference",
+      "integration": "Pinned Git submodule; do not auto-install hooks or enable engine MCP",
+      "prerequisites": "Compatible installed Unreal Editor with official MCP support; agent host",
+      "last_commit_date": "2026-10-23"
     }
   ],
   "external_optional": [
@@ -188,6 +200,33 @@
       "commit": "e1ae59b57256c40958811a6e03e6c5cd6bac0f07",
       "license": "MIT root; DLL provenance and Unity package terms not cleared",
       "integration": "External-only held; editor acceptance and local endpoint security review required"
+    },
+    {
+      "name": "dcc-mcp-unreal",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "license": "MIT root and packaging license",
+      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification"
+    },
+    {
+      "name": "UnrealMCP",
+      "url": "https://github.com/NightVibes33/UnrealMCP",
+      "commit": "d6380f66740a6e7b9b1e10c1e50bfedb5c5f80e2",
+      "license": "No controlling LICENSE found",
+      "integration": "Rejected from bundle and activation"
+    },
+    {
+      "name": "unreal-official-mcp",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor",
+      "license": "External proprietary engine runtime, not redistributed",
+      "integration": "Operator-enabled editor feature; runtime unqualified"
+    },
+    {
+      "name": "dcc-mcp-unity",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-unity",
+      "commit": "e089a6b1b6ba264554625bfbad1add78c845e5e8",
+      "license": "MIT root and UPM package exact LICENSE.md",
+      "integration": "External-only candidate: media rights, runtime deps and editor bridge security not cleared"
     }
   ],
   "mcp_entries": [
@@ -241,5 +280,81 @@
       "license": "Apache-2.0"
     }
   ],
-  "external_adapters_registry": "external_adapters.json"
+  "external_adapters_registry": "external_adapters.json",
+  "engine_starters": [
+    {
+      "id": "godot-2d",
+      "engine": "Godot 4",
+      "path": "templates/2d-top-down",
+      "qualification": "headless playtest passed"
+    },
+    {
+      "id": "godot-hd2d",
+      "engine": "Godot 4",
+      "path": "templates/hd-2d",
+      "qualification": "headless playtest passed"
+    },
+    {
+      "id": "godot-3d",
+      "engine": "Godot 4",
+      "path": "templates/3d-prototype",
+      "qualification": "headless playtest passed"
+    },
+    {
+      "id": "unity",
+      "engine": "Unity 6",
+      "path": "templates/unity-3d",
+      "qualification": "source starter; editor compilation/playmode pending"
+    },
+    {
+      "id": "unreal",
+      "engine": "Unreal Engine 5.6",
+      "path": "templates/unreal-3d",
+      "qualification": "source starter; native editor compilation/playmode pending"
+    },
+    {
+      "id": "bevy",
+      "engine": "Bevy 0.18.1",
+      "path": "templates/bevy-2d",
+      "qualification": "Rust simulation tests passed; engine compile/render pending"
+    },
+    {
+      "id": "phaser",
+      "engine": "Phaser 3.90.0",
+      "path": "templates/phaser-2d",
+      "qualification": "headless Chromium playtest and Node simulation tests passed"
+    },
+    {
+      "id": "threejs",
+      "engine": "Three.js 0.180.0",
+      "path": "templates/threejs-3d",
+      "qualification": "headless Chromium playtest and Node simulation tests passed"
+    }
+  ],
+  "external_runtime_dependencies": [
+    {
+      "name": "three",
+      "version": "0.180.0",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "lock": "templates/threejs-3d/package-lock.json"
+    },
+    {
+      "name": "phaser",
+      "version": "3.90.0",
+      "license": "MIT",
+      "license_file": "LICENSE.md",
+      "license_sha256": "080f3d5539e766bb556df5b8e86c4f5d581ece35c692b80956ca352b84d29134",
+      "lock": "templates/phaser-2d/package-lock.json"
+    },
+    {
+      "name": "eventemitter3",
+      "version": "5.0.1",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf",
+      "lock": "templates/phaser-2d/package-lock.json"
+    }
+  ]
 }

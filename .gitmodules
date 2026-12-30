@@ -22,3 +22,6 @@
 [submodule "external/threejs-devtools-mcp"]
 	path = external/threejs-devtools-mcp
 	url = https://github.com/DmitriyGolub/threejs-devtools-mcp.git
+[submodule "external/unreal-engine-skills"]
+	path = external/unreal-engine-skills
+	url = https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin.git

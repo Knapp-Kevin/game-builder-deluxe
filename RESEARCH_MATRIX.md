@@ -37,3 +37,16 @@ See [additional candidate assessment](docs/ADDITIONAL_RESEARCH.md) for license a
 - [Unity Agent Client](https://github.com/nuskey8/UnityAgentClient/tree/e1ae59b57256c40958811a6e03e6c5cd6bac0f07): exact MIT root; binary provenance, editor and security gates held.
 
 See [engine qualification evidence](docs/ENGINE_QUALIFICATION.md).
+
+## Expanded engine candidate review
+
+| Repository / version | Pin / date | License disposition | Runtime route |
+|---|---|---|---|
+| [Epic Unreal skills](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | `0e27bde2b55c` / 2026-10-23 | Exact MIT LICENSE verified; pinned Gitlink, reference only | Supported external Unreal Editor + official MCP |
+| [DCC Buddy Unreal](https://github.com/dcc-mcp/dcc-mcp-unreal) | `313058415cd8` / 2026-12-28 | Root and packaging MIT verified; external-only, media/deps/native code review pending | Unreal Editor + Python |
+| [DCC Buddy Unity](https://github.com/dcc-mcp/dcc-mcp-unity) | `e089a6b1b6ba` / 2026-12-26 | Root and nested UPM MIT verified; external-only, media/deps/bridge review pending | Unity Editor + Python |
+| [NightVibes33/UnrealMCP](https://github.com/NightVibes33/UnrealMCP) | `d6380f66740a` / 2026-12-28 | No controlling LICENSE; rejected | None |
+| [Phaser](https://github.com/phaserjs/phaser) | npm 3.90.0 | Exact MIT package LICENSE, external npm lock | Local browser 2D |
+| [Three.js](https://github.com/mrdoob/three.js) | npm 0.180.0 | Exact MIT package LICENSE, external npm lock | Local browser WebGL |
+
+Star counts were not obtained for these newly audited candidate pins; no inferred values. See [engine evidence](docs/ENGINE_STARTERS.md).

@@ -1,0 +1,14 @@
+{
+  "name": "gbd-phaser-2d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "3.90.0",
+    "eventemitter3": "5.0.1"
+  },
+  "scripts": {
+    "test": "node --test simulation.test.js"
+  }
+}

@@ -1,0 +1,31 @@
+import * as THREE from './node_modules/three/build/three.module.js';
+import { initial, advance } from './simulation.js';
+const status=document.querySelector('#status');
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x162734);
+const camera=new THREE.OrthographicCamera(-6,6,4,-4,.1,100);
+camera.position.set(0,10,8); camera.lookAt(0,0,0);
+const renderer=new THREE.WebGLRenderer({antialias:true});
+document.querySelector('#game').appendChild(renderer.domElement);
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+function resize(){ const aspect=innerWidth/innerHeight; const h=Math.max(4,6/aspect); camera.left=-h*aspect;camera.right=h*aspect;camera.top=h;camera.bottom=-h;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight); }
+addEventListener('resize',resize);resize();
+scene.add(new THREE.HemisphereLight(0xffffff,0x324453,2));
+const sun=new THREE.DirectionalLight(0xffffff,2.5);sun.position.set(4,8,3);scene.add(sun);
+const box=(w,h,d,color)=>new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshStandardMaterial({color}));
+const floor=box(8.6,.2,5.6,0x345163);floor.position.y=-.15;scene.add(floor);
+const player=box(.5,.65,.5,0x45d7a5);player.position.y=.325;scene.add(player);
+const goal=new THREE.Mesh(new THREE.CylinderGeometry(.4,.4,.12,32),new THREE.MeshStandardMaterial({color:0xf2c666,emissive:0x8b5e17}));goal.position.set(3,.06,0);scene.add(goal);
+const grid=new THREE.GridHelper(8,10,0x63818c,0x486673);grid.position.y=.001;grid.scale.z=5.5/8;scene.add(grid);
+let state=initial(), last=performance.now();
+const keys=new Set();
+addEventListener('keydown',e=>{if(e.key.startsWith('Arrow'))e.preventDefault();keys.add(e.key.toLowerCase());});
+addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));addEventListener('blur',()=>keys.clear());
+const axis=(a,b,c,d)=>Number(keys.has(a)||keys.has(b))-Number(keys.has(c)||keys.has(d));
+renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();renderer.setAnimationLoop(null);status.textContent='Graphics context lost; reload to restart.';});
+renderer.setAnimationLoop(now=>{
+  if(keys.has('r'))state=initial();
+  state=advance(state,axis('arrowright','d','arrowleft','a'),axis('arrowup','w','arrowdown','s'),(now-last)/1000);last=now;
+  player.position.set(state.x,.325,-state.y);
+  status.textContent=state.won?'Goal reached!':'Reach the gold beacon';
+  renderer.render(scene,camera);
+});

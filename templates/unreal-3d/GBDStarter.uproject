@@ -1,0 +1,7 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.6",
+  "Category": "Games",
+  "Description": "Original Game Builder Deluxe 3D starter",
+  "Modules": [{"Name":"GBDStarter","Type":"Runtime","LoadingPhase":"Default"}]
+}
