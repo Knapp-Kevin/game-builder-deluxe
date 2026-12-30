@@ -46,3 +46,21 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertTrue(audit_source_package_lock(ROOT, manifest, notices.replace("Copyright (c) 2026 loonghao", "Copyright altered")))
         self.assertIn("source package license notice mismatch: ### dcc-mcp-unreal-native-source: NOTICE",
                       audit_source_package_lock(ROOT, manifest, notices.replace("appreciated but optional", "changed")))
+
+    def test_isolated_scopes_fail_closed(self):
+        manifest = json.loads((ROOT / "manifest.json").read_text())
+        notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_text()
+        self.assertEqual(audit_source_package_lock(ROOT, manifest, notices, isolated=True), [])
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
+            file = root / "isolated-source-packages.lock.json"
+            for mutation in ({"license":"MIT"}, {"runtime_enabled":True}, {"isolation":"none"}, {"kind":"wheel"}):
+                changed_lock = copy.deepcopy(lock)
+                changed_lock["packages"][0].update(mutation)
+                file.write_text(json.dumps(changed_lock))
+                changed = copy.deepcopy(manifest)
+                changed["isolated_source_package_lock"]["sha256"] = hashlib.sha256(file.read_bytes()).hexdigest()
+                self.assertIn("disallowed source package: kokoro-python-source",
+                              audit_source_package_lock(root, changed, notices, isolated=True))
+            self.assertTrue(audit_source_package_lock(root, {}, notices, isolated=True))
