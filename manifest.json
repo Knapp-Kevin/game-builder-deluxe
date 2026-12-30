@@ -429,6 +429,16 @@
       "license_sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1",
       "integration": "External runtime/examples only; dual MIT/Apache-2.0 source, transitive dependencies and assets not cleared.",
       "apache_license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    {
+      "name": "gamefactory-3a",
+      "url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0 root; mixed third-party materials excluded",
+      "license_file": "LICENSE",
+      "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
+      "integration": "50 isolated inert scoped source references (769 files); no full Gitlink, runtime, models, vendor code, assets or installer execution. See component admission.",
+      "last_commit_date": "2026-12-29"
     }
   ],
   "mcp_entries": [
@@ -832,7 +842,7 @@
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "5e6793d16bb0951b4a45d424cce19dacccfee55b5e82d9e10b5e66e6ecbb6554",
+    "sha256": "c6a06c4f5ab6bc264566aadf34047bc747dcfe43dfeae942df6cc7b799902b02",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -849,6 +859,406 @@
         "kind": "git-subtree",
         "version": "1.2.1-source",
         "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec"
+      },
+      {
+        "name": "gamefactory-3a-skills",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-pipeline",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-common",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-engine-common",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-blender",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-browser-serving",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-three-js",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-common",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-audio",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-cg-video",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-image",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-motion",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-reasoning",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-tools",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-model-unified",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-object-edit",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-object-templates",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-object-model",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-scene-code",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-scene-model",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-scene-pointcloud",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-motion-procedural",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-operator-audio",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-operator-cg-video",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-operator-tpose",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-operator-ui",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-operator-vfx",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-operator-input",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-test-harness",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unity-vfx-runtime",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unreal-vfx-plugin",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unreal-vfx-editor",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-godot-assets",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-godot-examples",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-godot-playtest",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-godot-plugin",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-godot-saves",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ue5-assets",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ue5-examples",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ue5-playtest",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ue5-plugin",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ue5-saves",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unity3d-assets",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unity3d-examples",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unity3d-playtest",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unity3d-saves",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-trellis2-code",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ovoxel-python",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ovoxel-native",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-ovoxel-examples",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
       }
     ]
   }

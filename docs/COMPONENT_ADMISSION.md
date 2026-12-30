@@ -148,3 +148,22 @@ This follow-up supersedes the earlier held status only for the exact scopes belo
 Kokoro's Python and JavaScript paths are recorded in a distinct isolated-source-packages.lock.json registry; the existing MIT-only source gate is unchanged. Isolation is source-only, external-process-only, runtime disabled. The PyPI Kokoro 0.9.4 wheel (SHA-256 a129dc6364a286bd6a92c396e9862459d3d3e45f2c15596ed5a94dcee5789efd) contains no voice binaries but three Python files differ from the audited source commit; artifact admission withheld. Previous bounded opt-in runtime evidence is unrelated to source admission and does not authorize new execution.
 
 All six scopes are lock references with exact tree and file hashes, not copied source or installable packages. No new Gitlink, runtime binding, feature, model download, or dependency installation; strict license audit and negative isolation tests apply.
+
+## GameFactory-3A isolated admission (2026-12-30)
+
+[OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5), pin `b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5`, 2026-12-29, 2,040 stars at discovery. Exact tree `4af193904ddd5031e89d5709982ab2974126db86`, root LICENSE blob `211addd7d61a58cd64b8037096ec3a9ee0302aa3`: Apache-2.0, Copyright 2026 OpenDCAI. All 1,297 tracked paths enumerated; no nested Gitlinks or symlinks, two PNG files, no additional LICENSE/NOTICE files. The root grant does not override the documented third-party source obligations.
+
+**Admitted:** 50 disjoint git-subtree source-only references (769 exact files), all UTF-8 text, with per-file SHA-256 and Git blob SHA, full source tree SHA and exact notices in the existing isolated registry. No changes to the license allowlist, no upstream code copied to main, no dependency installation or runtime/MCP activation. Skills, pipelines, engine adapter code, model wrappers and operators are not a self-contained executable distribution. External APIs, model weights, assets and engine SDKs require independent qualification.
+
+| Scope family | Exact covered source |
+|---|---|
+| Agent skills, common and pipeline | `agent_skills`, `common`, `pipeline` |
+| Engine adapters | Complete text subtrees for Blender, browser serving, Three.js and engine-common. Unity, Unreal and Godot: assets, examples, playtest, saves, plugins where present; selected Unity VFX runtime and Unreal VFX editor/plugin subtrees. Root-level scripts in the partially admitted adapters are not included. |
+| Model wrappers | Common, audio, CG video, image, motion, reasoning, tools, unified model; source code only. The Woosh wrapper is Apache-2.0 source; **its CC-BY-NC weights remain explicitly excluded**. |
+| Asset operators | Object editing/templates/model cleanup, scene code/model/pointcloud, procedural motion, audio/video/T-pose/UI/VFX/input; source only. |
+| Evaluation | GPU-free smoke harness and stubs under `test/harness`; no claim that GameBench or native editor runs passed. |
+| Copied TRELLIS/O-Voxel | 74 TRELLIS Python files (72 exact matches, 2 local modifications to image feature extractor and pipeline weight-loading); 11 O-Voxel Python, 22 native, 5 example files all byte-exact to MIT upstream `75fbf0183001ed9876c8dbb35de6b68552ee08bd`. Preserve original MIT notice plus Apache root; GLIDE MIT notice at `69b530740eb6cef69442d6180579ef5ba9ef063e` for TRELLIS timestep adaptation. No native build or weights. |
+
+**Not admitted:** whole repository Gitlink; copied Tencent HunyuanWorld-Mirror subtree under its separately declared community license; Unity effect-tree VFX contains an explicit port of CPython random (PSF terms outside allowlist, exact attribution not cleared); Godot/UE effect-tree trees include unqualified PNG LUT and shader provenance; `operators/gen_3d_object/funcs/code/code_asset.py` credits unpinned img2threejs adaptation; motion retarget utility credits unpinned Puppeteer adaptation. Exclude asset catalogs and test-data prompts, model wrapper parent directories with mixed vendor trees, installer scripts, extension/reverse-engineering directories, and any other unlisted paths. Source references to proprietary SDKs, external or BYOK APIs and noncommercial checkpoints do not admit those materials. Direct file lists, exact boundaries and full license evidence live in [isolated-source-packages.lock.json](../isolated-source-packages.lock.json).
+
+The scope is source admission only. The strict MIT-only external Gitlink and existing isolated Apache/BSD gate remain unchanged.

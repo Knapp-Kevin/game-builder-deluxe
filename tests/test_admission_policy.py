@@ -64,3 +64,28 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
                 self.assertIn("disallowed source package: kokoro-python-source",
                               audit_source_package_lock(root, changed, notices, isolated=True))
             self.assertTrue(audit_source_package_lock(root, {}, notices, isolated=True))
+
+    def test_gamefactory_scopes_are_inert_and_disjoint(self):
+        lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
+        entries = [item for item in lock["packages"] if item["name"].startswith("gamefactory-3a-")]
+        self.assertEqual(len(entries), 50)
+        files = set()
+        for item in entries:
+            self.assertEqual(item["commit"], "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5")
+            self.assertEqual(item["license"], "Apache-2.0")
+            self.assertEqual(item["kind"], "git-subtree")
+            self.assertTrue(item["source_only"])
+            self.assertFalse(item["runtime_enabled"])
+            self.assertEqual(item["isolation"], "external-process-only")
+            self.assertFalse(files.intersection(item["files"]))
+            files.update(item["files"])
+        self.assertEqual(len(files), 769)
+        forbidden = ("world_mirror_utils/", "/effect_tree/", "/retarget_utils/",
+                     "/funcs/load/", "/funcs/placement/", "scripts/", "test_data/",
+                     "extensions/exe2code/", "code_asset.py")
+        self.assertFalse([path for path in files if any(s in path for s in forbidden
+                         if s not in ("scripts/", "extensions/exe2code/"))])
+        self.assertFalse([path for path in files if path.startswith(("scripts/", "extensions/"))])
+        trellis = next(item for item in entries if item["name"] == "gamefactory-3a-trellis2-code")
+        self.assertEqual(len(trellis["upstream_provenance"]), 2)
+        self.assertEqual(len(trellis["licenses"]), 3)
