@@ -19,3 +19,7 @@ cargo check --offline --locked --bin gbd-bevy-starter
 ```
 
 See the [native qualification runner](https://github.com/Knapp-Kevin/game-builder-deluxe/blob/main/docs/NATIVE_ENGINE_QUALIFICATION.md) for evidence and the separately qualified read-only Bevy reference MCP for API examples. This is not a running scene control service.
+
+## Headless agent controls
+
+Build `cargo build --offline --locked --no-default-features --features headless --bin gbd-bevy-control` and configure the original [Bevy control MCP](https://github.com/Knapp-Kevin/game-builder-deluxe/blob/main/docs/ENGINE_CONTROL.md) with the resulting trusted executable. It runs an isolated headless ECS session, not the graphical application.

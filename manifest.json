@@ -267,6 +267,33 @@
         "pipelines/bevy_reference_mcp.py"
       ],
       "integration": "Original stdlib read-only MCP; requires explicit examples root"
+    },
+    {
+      "name": "bevy-control",
+      "source": "orchestrator",
+      "command": "python",
+      "args": [
+        "pipelines/engine_control_mcp.py"
+      ],
+      "integration": "Original stdio controls for an isolated Bevy headless ECS worker; explicit trusted built executable"
+    },
+    {
+      "name": "unity-qualification",
+      "source": "orchestrator",
+      "command": "python",
+      "args": [
+        "pipelines/engine_control_mcp.py"
+      ],
+      "integration": "Original one-shot native qualification MCP; trusted editor and new external output required; editor execution pending"
+    },
+    {
+      "name": "unreal-qualification",
+      "source": "orchestrator",
+      "command": "python",
+      "args": [
+        "pipelines/engine_control_mcp.py"
+      ],
+      "integration": "Original one-shot native qualification MCP; trusted editor, UBT and new external output required; editor execution pending"
     }
   ],
   "connectors": [

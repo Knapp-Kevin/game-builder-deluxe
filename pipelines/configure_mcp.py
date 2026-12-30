@@ -10,7 +10,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def bindings(manifest, names, root=ROOT, bevy_examples=None):
+def bindings(manifest, names, root=ROOT, bevy_examples=None, engine_options=None):
+    if __package__:
+        from .engine_control_mcp import Native, explicit_tool
+    else:
+        from engine_control_mcp import Native, explicit_tool
+    engine_options = engine_options or {}
     entries = {}
     sources = {s["name"]: s for s in manifest["submodules"]}
     for item in manifest["mcp_entries"]:
@@ -18,6 +23,22 @@ def bindings(manifest, names, root=ROOT, bevy_examples=None):
             continue
         if item.get("status") == "held":
             raise ValueError(f"Engine route held: {item['name']}. See docs/ENGINE_QUALIFICATION.md")
+        if item["name"] in ("bevy-control", "unity-qualification", "unreal-qualification"):
+            engine = item["name"].split("-")[0]
+            options = engine_options.get(engine, {})
+            if not options.get("tool"):
+                raise ValueError(f"Explicit trusted executable required for {item['name']}")
+            args = [str(root / "pipelines/engine_control_mcp.py"), "--engine", engine,
+                    "--tool", explicit_tool(options["tool"])]
+            if engine != "bevy":
+                if not options.get("output"):
+                    raise ValueError(f"Explicit external output required for {item['name']}")
+                native = Native(engine, options["tool"], options["output"], options.get("build_tool"))
+                args += ["--output", str(native.output)]
+                if native.build_tool:
+                    args += ["--build-tool", native.build_tool]
+            entries[item["name"]] = {"command": sys.executable, "args": args}
+            continue
         if item["name"] == "bevy-reference":
             if bevy_examples is None:
                 raise ValueError("--bevy-examples is required for the reference route")
@@ -55,12 +76,22 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--enable", action="append", choices=[e["name"] for e in manifest["mcp_entries"]], default=[])
     p.add_argument("--bevy-examples", type=Path)
+    p.add_argument("--bevy-worker", type=Path)
+    p.add_argument("--unity-editor", type=Path)
+    p.add_argument("--unity-output", type=Path)
+    p.add_argument("--unreal-editor", type=Path)
+    p.add_argument("--unreal-build-tool", type=Path)
+    p.add_argument("--unreal-output", type=Path)
     p.add_argument("--force", action="store_true")
     args = p.parse_args()
     if args.output.exists() and not args.force:
         p.error("Output exists; supply --force to replace")
     try:
-        entries = bindings(manifest, set(args.enable), bevy_examples=args.bevy_examples)
+        entries = bindings(manifest, set(args.enable), bevy_examples=args.bevy_examples, engine_options={
+            "bevy": {"tool": args.bevy_worker},
+            "unity": {"tool": args.unity_editor, "output": args.unity_output},
+            "unreal": {"tool": args.unreal_editor, "output": args.unreal_output, "build_tool": args.unreal_build_tool},
+        })
     except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         p.error(str(exc))
     if args.client == "codex":
