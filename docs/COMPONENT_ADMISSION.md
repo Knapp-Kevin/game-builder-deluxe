@@ -167,3 +167,19 @@ All six scopes are lock references with exact tree and file hashes, not copied s
 **Not admitted:** whole repository Gitlink; copied Tencent HunyuanWorld-Mirror subtree under its separately declared community license; Unity effect-tree VFX contains an explicit port of CPython random (PSF terms outside allowlist, exact attribution not cleared); Godot/UE effect-tree trees include unqualified PNG LUT and shader provenance; `operators/gen_3d_object/funcs/code/code_asset.py` credits unpinned img2threejs adaptation; motion retarget utility credits unpinned Puppeteer adaptation. Exclude asset catalogs and test-data prompts, model wrapper parent directories with mixed vendor trees, installer scripts, extension/reverse-engineering directories, and any other unlisted paths. Source references to proprietary SDKs, external or BYOK APIs and noncommercial checkpoints do not admit those materials. Direct file lists, exact boundaries and full license evidence live in [isolated-source-packages.lock.json](../isolated-source-packages.lock.json).
 
 The scope is source admission only. The strict MIT-only external Gitlink and existing isolated Apache/BSD gate remain unchanged.
+
+## GameFactory-3A VFX, geometry and motion follow-up (2026-12-30)
+
+Same exact source pin `b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5`. Five isolated file-selection boundaries admit 99 additional text source files, without copying them. The selected and excluded inventories are disjoint and together reconstruct the full pinned Git subtree SHA; every excluded path carries its exact blob and reason. This license-audit-only refinement leaves the MIT and Apache/BSD allowlists, no-runtime rule, and all feature boundaries unchanged.
+
+| Scope | New files | Exclusions |
+|---|---:|---|
+| Godot VFX | 39 | PNG LUT; VAT shader bodies from external fluid masters. |
+| Unreal VFX | 15 | PNG LUT; eight already-admitted editor/plugin source files. |
+| Unity VFX | 31 | CPython random port, fluid/VAT master-derived shaders, unqualified post/tonemap and lighting sources; two previously admitted runtime files. |
+| Geometry code | 2 | 17 previously admitted template files. Explicit img2threejs attribution resolved to a historical Apache-2.0 source snapshot `1df8b89281bb2f2d940ee82bad64d48a870690da` dated 2026-08-25, prior to the first GameFactory code_asset.py commit (2026-08-26). Exact root license and five relevant geometry/review files pinned. The author's exact historical checkout is not claimed. |
+| Motion utilities | 12 | 40 already-admitted procedural files; noncommercial motion fetching route and rig_io.py held. Puppeteer exact Apache-2.0 root at `1c0f9fc6ad209667a0ec5ceac9b59964938a8b51`, dated 2025-09-19; export.py is present, but the separately credited export_glb.py could not be recovered from inspected upstream history. |
+
+The selected VFX sources reference authored shader blocks and executor functions at this same GameFactory commit. Unverified external source bodies, exported engine content, dataset, LUT, SDKs and model weights are not admitted. Source-only selections are incomplete runtime packages; no shader compilation, editor playtest, dependency installation or runtime promotion is claimed.
+
+Updated GameFactory count: 55 isolated boundaries / 868 unique files. Prior admission evidence is retained; this follow-up supersedes the earlier blanket holds only for the explicitly selected files.

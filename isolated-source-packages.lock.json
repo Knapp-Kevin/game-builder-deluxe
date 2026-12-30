@@ -4774,6 +4774,1050 @@
           "modified_paths": []
         }
       ]
+    },
+    {
+      "name": "gamefactory-3a-godot-vfx-source-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "engine_adapters/godot/vfx",
+      "tree_sha": "b9d63624a7cabdd4298fc1c5f331e105e11b05b2",
+      "files": {
+        "engine_adapters/godot/vfx/effect_tree/README.md": {
+          "sha256": "6ab9886346701d2735e14d7f7fd37dee0ec6040a938a593d9b3da2dac09a8eb1",
+          "git_blob": "2fb824f0c44d899c7af3cb0d3d0445d9865a5516",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/__init__.py": {
+          "sha256": "0a2390905973453156acff8803d3426ae4a9b9b5578ecf30aa69182c81b6114b",
+          "git_blob": "f4774dc9a009048801e5cdb9063e0204d2e87916",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/agent_ext.py": {
+          "sha256": "3c839c4b26cdaa2e22d32a357037b99c96f7132a3e25ced90d9617247ab16656",
+          "git_blob": "9f05c742f350236c23527cc08181dd5baf159b71",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/common.py": {
+          "sha256": "165893d4c70c8227b2da366be9294a541e033b2d5263a0ade70ca32380cdc3b7",
+          "git_blob": "267b9843425d39332db565eece0e995774faca3b",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/core.py": {
+          "sha256": "6c0b66f4430b44d8800fb3895c013d3a6b14c2d0e979e6a5fde4b7c0b93f3055",
+          "git_blob": "5679922207f60a5a54b4e925c8cdb3d50080c04b",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/custom_mat.py": {
+          "sha256": "30d7905154b536dde291a3d698c8e0335419467242f7035b5503f3721a2671d1",
+          "git_blob": "5856583d31de53785aadf01276c586c491d6f214",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/decal.py": {
+          "sha256": "499c426d278d849bb9bdd2d22252fc6c5211f003fa6a662ea9e27675de90ea6d",
+          "git_blob": "4279c7784bd092f7358c4e55fb5cc855148bc1a0",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/draw.py": {
+          "sha256": "468b48d60917ea932fc79610a786ba4816c004cdf336e77cde7cac9273ab9ecb",
+          "git_blob": "88179efdda17aa9b76db4725d5d82d30eadc7a48",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission.py": {
+          "sha256": "d214f18ae89751fb21e3eb883d96d7211919d6e8ae7bea0c7348969def8af221",
+          "git_blob": "b005568d38fbd4b69b676bbb1a0da4ca8e7b535c",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission_gd.py": {
+          "sha256": "9f1fe342d2e719f20801cf5b00333632b7db9f5db0b17eef9188442ee26e8fa8",
+          "git_blob": "3cd8db37138301dd39935114bd5357bca2238f01",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission_niagara.py": {
+          "sha256": "53e417dee5ceeb4bc2ff92978f4f82d5d5b71e4eb7b13a605ab3f627d24c3550",
+          "git_blob": "a50a4b461ae77f4cc400e3920adc2d82757e689f",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission_ue.py": {
+          "sha256": "a462f31ede42887e20802a1b2037669616c2215c695218d8a5ca4b0436bcf164",
+          "git_blob": "c140b5c59a6c5fb92bdd1edf71f913f9675ab694",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/ext.py": {
+          "sha256": "c3b42ed6bfc2cf286d49be04d66fb86f1e11829b65c278b78594ec0f6413d0a8",
+          "git_blob": "9eb5143f9e762cda7b1f1a9e8c2008d87692042e",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/gen.py": {
+          "sha256": "951807304f5851feb2252fa7976ad4039a40d52c80463d22867e0ff5d76d5ce4",
+          "git_blob": "778269b169093a9a7fb5de0f8b03d60baf7d2f77",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/gen_cards.py": {
+          "sha256": "dba6905ffff8ad26863bd04420a51cf896cd5e843a9ed40e4a6163abcf4c78bc",
+          "git_blob": "a154531f43590f9955f2001a967dc6b15e04094b",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry.py": {
+          "sha256": "f1aa150f48c62304db9021baf289ad092bb2489d9e097e26c41ecb9746cc7b9d",
+          "git_blob": "ff5845ab906441c58f7a5c7958f01d6ea9a6b8a1",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_convert.py": {
+          "sha256": "a87f7e99cf42ec3b26dc2c3633147c038db1d1c5a1932bd3f1dcd0040bf9b9e6",
+          "git_blob": "3e7a7b19433b130022274461b6e926e86a34cd96",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_plan.py": {
+          "sha256": "29b38e243b258c6bd857a88fab3998b6c486601099de94b9772621bd2dd07d52",
+          "git_blob": "914e316e5ea5ecf4bb158fb96285837b601f0eb1",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_prims.py": {
+          "sha256": "2e1830047bf326bd9eff27ee023b5a172cd362dd04bb65eb2bb8156d49e15712",
+          "git_blob": "f5f3bfc781a466001e00753fbb01a61c89f452c9",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_runtime.py": {
+          "sha256": "68d03582bfd018a567c323fa2a22a809c53c3e1951bf475bd3467b774318b5a9",
+          "git_blob": "eaa44598628233a6583681223700b821fc12f399",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_xform.py": {
+          "sha256": "606a9f0f457b0836e8f94b2c8b1a02a087e4ea0d5692de3ccb01e119d86406f7",
+          "git_blob": "b4c4a937c61173f82c8deed6ac9a637b05ca542a",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/hlsl.py": {
+          "sha256": "e558390b20636d57bf59ee633f20dbd3a4bb7b70618e8ea7c2ccb043c836d16d",
+          "git_blob": "5ddceadea8e9d5986d910930a30b2dd77ba7821e",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/materials.py": {
+          "sha256": "48fd49243c6920e6153453ae8ba14822e356770adf4ac9265a8c74e8be6beaa4",
+          "git_blob": "f62e420e43971029092a7400c338498d6d7ff0c2",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/materials_ue.py": {
+          "sha256": "8deccc2d1df0629757b4c3de1051f1fc34b2044d67ff55977d6304293a0794b1",
+          "git_blob": "2d6b29437ee1d8b17d59cc877b2d132f1d89d5d3",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/preset.py": {
+          "sha256": "01112c69516b9082743770e46b2ecd8874eda35761d7b9764ba15ffbbd5656a4",
+          "git_blob": "6c0b44a686e134047ef1ba2c2ba1ed27bfd4b6c1",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/relations.py": {
+          "sha256": "3c32161250020b1e58449e061194efd939746de2ce77fab1428384ce94fd4861",
+          "git_blob": "0835685a6b1196c622dff677f6094d1b8387c100",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/screen.py": {
+          "sha256": "04b840899e25f509e16d533d6896a143a7945985876d4b08ce65116a44139697",
+          "git_blob": "d7014c6daa2dfd5c7e9f98f91f7c077728d6dd6f",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/screen_shader.py": {
+          "sha256": "382c631c77e7cd6e49650131c0a554961828735fa4714455ccc19860cfa12997",
+          "git_blob": "88e06c332eba0dbf213df2c9025732cfee640036",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/sixway.py": {
+          "sha256": "b26b6c45abbfe64dc52b1877bbd42919dc6c40e908f690f05defcdc70cac6bb2",
+          "git_blob": "4b60d25d540d685129824ba36172c7b80bfc3d0d",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/stage_props.py": {
+          "sha256": "940c354451719dc971ab6c98463c5139e84572c9b14824f34d55aaa3edd92473",
+          "git_blob": "ebc31f7037338ea44b186670c9159b04d568819d",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/strips.py": {
+          "sha256": "be4cd7078954b6f3dc3e079b73fd2c7492c4ab808f750a8a21ef7cdff71a5303",
+          "git_blob": "a81821fbde9c26b09687c63bbf851183d39862bb",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/strips_geom.py": {
+          "sha256": "31bdbae10e6ae18d922645acfe5c1e07aeadb207ab058312b158f9d55f836145",
+          "git_blob": "8250ce72f047d28aa607dfbf9d97dd1f7d769c27",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/strips_mat.py": {
+          "sha256": "218c4853d4181a48a361df63bb99ccc5d60ba32c7c95869a28510d839aa22c5e",
+          "git_blob": "aae1da39acf3afd24249b3a45122b212272d38b4",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/vat.py": {
+          "sha256": "b3eef4f60d84f774f58793e2efc18e7dd255a4ff0f6f619d8c3eb397daae3fa1",
+          "git_blob": "3cabe9f5a95edfad138879362795f7e5f0c4a410",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/render.py": {
+          "sha256": "8ee8a2bcdd5a6be434dda80f615035f970b9d8cadbe884ca58fffe089a41c51e",
+          "git_blob": "bdfb1779c7fb3f8c3d5056aabb37e6b35b9dc888",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/run_trees.py": {
+          "sha256": "d3ddb5ab361def8d28e80292a5c60a6ab229c135dd936746a921b1f220365d2a",
+          "git_blob": "185a1608819a4d72a91a7b60c0b648e28a0b87d9",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/stage/effect_ctx.gd": {
+          "sha256": "c3131fef932e61bc371b07c983ff0607fdd9f3a18571241782a76e1517b64d48",
+          "git_blob": "9a977f2b2de96683841098faefe09627aa87a063",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/stage/runner.gd": {
+          "sha256": "341d896662c5af14cbb76804605029d2f4fc8cc8bc79cd0e40212864a9482fab",
+          "git_blob": "fcc6e8e49143a9fb01f2384e6835b757f7780f55",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/vfx/effect_tree/stage/stage.gd": {
+          "sha256": "5f42c2ce9acc0247abdbff7ec48380f34e42e6224dc37e416ffbf5f49fa4f401",
+          "git_blob": "1f365d680e8f149dcefecbd2ff2f86e5992c6ee9",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/luts/lut_iridescent.png": {
+          "git_blob": "5dc727985dbe5a48193a34d513ded94ce89ddbb4",
+          "mode": "100644",
+          "reason": "Unverified binary LUT asset provenance"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/vat_shaders.py": {
+          "git_blob": "bd6ff43516f00dd7923f1e300ec82d1bb50259d1",
+          "mode": "100644",
+          "reason": "Fluid master HLSL originates from separately shipped Unreal project; exact permissive source not established"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "gamefactory-3a-unreal-vfx-source-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "engine_adapters/ue5/vfx",
+      "tree_sha": "fd5daf601b4b9a5281ca3bde3a9edc2ccb2dc36f",
+      "files": {
+        "engine_adapters/ue5/vfx/__init__.py": {
+          "sha256": "0273c87a86b764e617c9b9a629e066f7b642616ce00e186af60415549d868b09",
+          "git_blob": "eb0abad650df71ba87d9e678c26254f71c1febf7",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/README.md": {
+          "sha256": "3d8c5a726bebfaf69e2fea873528366d3ad7292fc8997ef3d25424c9f6877102",
+          "git_blob": "acc355a43bdce43be28bd74ace557bced06af545",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/apply_report.py": {
+          "sha256": "2e153a4450086d7cbc8f06e8d39854bef4bf70046a89848c3b4fb428e0aa8dd4",
+          "git_blob": "e01353f1a550a7c6b20a90e01127521600a55cc2",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/build_mrq_queue.py": {
+          "sha256": "1944a174933f09ceae3f5d9d8e91566e82eccf6952465276d3a672c3d0bb2af6",
+          "git_blob": "f98c5927a1d56531b3c476e7c48ebc26a6d60cf1",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/compile_many.py": {
+          "sha256": "56bf3fef51c93bfbe04d9150fdcf42e04e6732f6ead8f66599c3e659b61ea53e",
+          "git_blob": "9566aefe8973c72c99314d644472d212d1c1e768",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/tex_import.py": {
+          "sha256": "282d9192b00590365bc5993838adaac9a7b2225ecbe6dd1961cbd18f1624fb10",
+          "git_blob": "a9d86de9157f0604526b87312b8b916852c0c917",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/tree_compile_b.py": {
+          "sha256": "f39a3d0d1300cba7619bf7a8ddefb08b4b346a1958aa9499448ebaaf45fdad50",
+          "git_blob": "479cf85253748f64fb8cfdfe055abf649fbe73b0",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/tree_compile_points.py": {
+          "sha256": "71900c643f529703db6d8fc7a97db9b48469cd516885ca702bddcfdc458de551",
+          "git_blob": "4603511a29dcb3b202a4eb93bbb1291658c6b05a",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/agent_draw.py": {
+          "sha256": "fd296ceabc115db3c7ba64d0a47192edc8bc0d28f02bd7f38639369a32d48ae4",
+          "git_blob": "b9b1e94267a81108611fdacbf2ef8280b638975b",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/agent_ext.py": {
+          "sha256": "3c839c4b26cdaa2e22d32a357037b99c96f7132a3e25ced90d9617247ab16656",
+          "git_blob": "9f05c742f350236c23527cc08181dd5baf159b71",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/agent_gen.py": {
+          "sha256": "295bc2e778603d54024fd506814a4ba788b3e2d24a76a9322be866d2d0a71890",
+          "git_blob": "1c27491599360653e777b22d6a73f532cc5fc7bf",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/hold_frames.py": {
+          "sha256": "55553fd8624a686ada4963d9d3e0545b18a507805cbf7f90a0103f317a08fde9",
+          "git_blob": "4f07be48385e41f15673d0061eb3ccbecaf78bfd",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/tree_compile_agent.py": {
+          "sha256": "505e3e013b49e3d5c477393d35bc2594afd3019aae039b2e3aacc1938b3c4743",
+          "git_blob": "80fb9b722a1b066ac141dd7f2bb0d49fa728accd",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/run_trees.py": {
+          "sha256": "af57533b09a99b2fcb7d90bafd68f79760a113204600c7978b10091f82c8a1c5",
+          "git_blob": "187652f26dc3e491fc089ed663f7588a029e9c69",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/vfx/presets.json": {
+          "sha256": "0863a422ba7ef61b73dbf8456b94fd75aedc735bf2a6bf87ceae47040bc2c8c5",
+          "git_blob": "9c179d2766eb7c50fb17c896b153379a74a123cd",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "engine_adapters/ue5/vfx/A3GameVFX/A3GameVFX.uplugin": {
+          "git_blob": "b86f8d179e12a20ab26bf0173cfc86cd751d981e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/A3GameVFX/Source/A3GameVFX/A3GameVFX.Build.cs": {
+          "git_blob": "47afb7f7eae8e9eaeacab6b9698e434dd3953948",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/A3GameVFX/Source/A3GameVFX/Private/A3GameVFXLibrary.cpp": {
+          "git_blob": "f92863e8f28612ab420723065b2ae07770bc1c62",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/A3GameVFX/Source/A3GameVFX/Public/A3GameVFXLibrary.h": {
+          "git_blob": "3e89e3886dd6b03d5714ce7f3f3d2a9f36241b87",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/__init__.py": {
+          "git_blob": "b8a6ab57ced4bc2be2e2461dac1db2774659fa20",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/action_binding.py": {
+          "git_blob": "00919158d1b01d4f6f165e0707e7ef0df60f3e1e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/style_presets.py": {
+          "git_blob": "a5e305363c8af3caffdee99c4bcf5686116f777e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/vfx_functions.py": {
+          "git_blob": "b3e528a83f6203041508a1f33a798c7070a726b9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/luts/lut_iridescent.png": {
+          "git_blob": "5dc727985dbe5a48193a34d513ded94ce89ddbb4",
+          "mode": "100644",
+          "reason": "Unverified binary LUT asset provenance"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "gamefactory-3a-unity-vfx-source-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "engine_adapters/unity3d/vfx",
+      "tree_sha": "a7c70db5537cafff7391f7bbdc20941538835f10",
+      "files": {
+        "engine_adapters/unity3d/vfx/A3GameParticlePresets.cs": {
+          "sha256": "8904649024fac741f54d5725cbb02097f34a08798ff74844690543931e74b73b",
+          "git_blob": "f64f3251e6795c5719c7ec3aa2d7033be8ca23d7",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/A3GameSoftParticle.shader": {
+          "sha256": "77452e46a9c592849f21b5a8a836535be753e159e004ffa27bdb64e066e5b5d2",
+          "git_blob": "3562be951064bf9a115a5e94c15b73b427c3c962",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/A3GameVFX.cs": {
+          "sha256": "732069d02637a26d1cc13d4a170eab41c3ae4c52ab604906783344197d3b9f30",
+          "git_blob": "a5f9714a9148e5eef8a779baa06d09ca31d59ec4",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/A3GameVFXGraph.cs": {
+          "sha256": "aa7d95b484bc7905c411b9282d6978dbe8f386f71bc8112573aec1d28b6a5a85",
+          "git_blob": "4d50eb81220f94e31b1a997370f12947692bc540",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/README.md": {
+          "sha256": "1ce64edd698e0607d3ba41810333c59a3ee88792e3087a0fa53bb6642c7b6eb5",
+          "git_blob": "a17bac8b51153ec3c11a92e3c72eacedde789974",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/run_trees.py": {
+          "sha256": "98c9df7d21acb95223beade2dd08c79705713982004946bfbbdee496019848b5",
+          "git_blob": "60191ad3dfcd7d24ea894ec754b40aec60faf0c6",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Editor/UeParityRenderer.cs": {
+          "sha256": "10ac3721f58027916437d6f6c16c960a7151b89f1ed6712ef7b571b833c1b842",
+          "git_blob": "c174ecc264213e35b348245d84a5878e8f76b0f8",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/Modules/TreeJson.cs": {
+          "sha256": "244f77ece3abc352790f7ef711633e916547ed454ce1de3cf3a32568d6cdc2d8",
+          "git_blob": "2f7f737c678379b50641502d8d01ad6da72ec912",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/ParityStage.cs": {
+          "sha256": "e9d7a23139ff5e0e95cfe6f4a350be9c7d07b1581b0f7c869950d44c7b797cf9",
+          "git_blob": "8d3be338c4e5bd9d7d9f3ee0fa5c184d66744721",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeAssets.cs": {
+          "sha256": "e898749a65d6987eed3841fdfaa60c56df9a7ce354e8af3694f3d1e978297e0b",
+          "git_blob": "6d3d87d6323350a033bcf7a86efd7c7113b52239",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCompiler.cs": {
+          "sha256": "f83bb758f5590f31926ab27ea69ab5726d6edd19aca3615b49cb7e2032080fd7",
+          "git_blob": "984a525a01cb8dc029ff561f8e3931ecf366ba3c",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCompilerPlace.cs": {
+          "sha256": "39402aa3f101fc41e15ecaea5b3888c7e5d6d1786e56b7f4e36d8eb92a384150",
+          "git_blob": "1728d0659aeab24cc365b98094c6814e7b4da141",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCore.cs": {
+          "sha256": "fecdbedc217ea7a2025aa0efb4fc7190619b878c369f4716c8ac198285554ee0",
+          "git_blob": "df8f7adc2466de11a386ae2b4631baa2113274d7",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCustomMaterial.cs": {
+          "sha256": "599fe2b4198581a69f71a21057059b7d0e20488d5a49e01a78be094908f71172",
+          "git_blob": "3c0cb7a41e78cca09940ec7aae34023254d897b6",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeFluid.cs": {
+          "sha256": "64082c346524dd40fdb45722f4b7cc1d8d81544ce2aad7e838710d58552802f9",
+          "git_blob": "e27db82801ac4f43eb841ac134ea5982ad4b15a3",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeGenCards.cs": {
+          "sha256": "48080beb0ceb6b6b3e96a0377e3a3c2caf65759abf9124b380fd5ca6ceb4acaa",
+          "git_blob": "d34a56d7e152df9371a16c0dae5bac2275339254",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeGeometry.cs": {
+          "sha256": "7810ba985c6b2dc8afbf6adaed147aab031b4fc6987ca7c1b844fc104a0ffeff",
+          "git_blob": "75f53e74fa4ca6b36faa0872788fc14777787df9",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UePostChain.cs": {
+          "sha256": "438ca29b34737ba49ae2dc0dd30aa08eebedf6a5d4d22cbdbcf6092eac8ea2b0",
+          "git_blob": "bd05d670ec26df666e7133057662d66f66c0c17f",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeScene.cs": {
+          "sha256": "397743f8b8b8467216c275163ba3836131cfb5f57a2c760ed2f00eb9beac0fe1",
+          "git_blob": "ff66dad24f5b8510234b08afedea96115e37a3ce",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeSpecs.cs": {
+          "sha256": "a3406c0b29a7ecb672384a8df4706717726a66e34279190f8a7460483d94b131",
+          "git_blob": "7a2004bee6998dcc87792a22fb3537b56707c77d",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeStage.cs": {
+          "sha256": "84d9ecbea0138587795657a479e6ff8aa20b34d9ead14efc378f5667bbabd5e0",
+          "git_blob": "8fa8963feb86d1515830c31b4534d2847a5032cb",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeUnityAssets.cs": {
+          "sha256": "5706915c55458f01c1f40a46263c36692c3bd954f9a4bb8dd1ca556992ae99e3",
+          "git_blob": "f7b51ff7d748ae38ad3fd13360aaa68bdb68dd64",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeVat.cs": {
+          "sha256": "baee2f39a15d885a2504bdfeab7f1f0e24eeb74d40db55c87705ab04fe07b66e",
+          "git_blob": "75c8989406735d73a8dd0d3796cbc2c42db560cc",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/ParityDepth.shader": {
+          "sha256": "b1e28d83307ea50c17e6b6193565eb31f68ba52fe0a972bbdfac87c11e3bc5a2",
+          "git_blob": "1a2b68e60267e8d85d77d98cd6981d1720739600",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeDecal.shader": {
+          "sha256": "acd6e55bbaf43d73fb3a6ac15425af12f9126c03e0bf5ebbe1ad03bc7b9e92bf",
+          "git_blob": "371f067a192d852387ce8c36a6bb19fe7b06f7cb",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityCommon.hlsl": {
+          "sha256": "2bf1a49d018773706205259814e14fbec076bc157c7472c1703adec53432f1f7",
+          "git_blob": "63caacde5ac25340a06655fd58ab863ddf17725d",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UePoints.shader": {
+          "sha256": "93980182e478685216b0a0167c464c6b01cc80e9332e54a1d596574311987942",
+          "git_blob": "436f2f55fb7748a94210a674d163952480681e67",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeSixWay.shader": {
+          "sha256": "6e5e0bbf99ae495ed72e18be083769653a0ba253a60fcfb80bc30cba45d590d1",
+          "git_blob": "f5900307cd6afd6d8788417ec5e0206d8e7d0604",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeSky.shader": {
+          "sha256": "273967a4ca02651fe8db5e42c94f6a085869d3e6460763217ea6dfb0f32f117a",
+          "git_blob": "bcf7856303240b57866dc212e40b42233b9f48ea",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeTreeMaster.shader": {
+          "sha256": "1314a55b3901138ef9754db75c80e0ffb1bbeac1ad32790461cccedf5eeb83c9",
+          "git_blob": "fa220f3c95bc169f649c9237bbc008626e566ceb",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/vfx/presets.json": {
+          "sha256": "07757dc29f879fdc24cc8e11677f71742f6b3f6df88e47830dcd9c5f4c6ed120",
+          "git_blob": "e1382eacc996ed1a3a0ffac8dd0400d5a27a0f5e",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "engine_adapters/unity3d/vfx/Runtime/A3Game.VFX.Runtime.asmdef": {
+          "git_blob": "acf7244a6e016b646a785f6c4a27259d4010d07c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/Runtime/A3Game_VFX.cs": {
+          "git_blob": "1d541b656d40305afd378855c1a43e40146e6b6f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/PyRandom.cs": {
+          "git_blob": "b7bdb7a88f4092a90b3574156a19f1e53b014193",
+          "mode": "100644",
+          "reason": "Express CPython 3.11 random port; PSF terms outside allowlist"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/ParityScreen.shader": {
+          "git_blob": "e29fdec21d2928b064c0d1925e7ae97e29ee720f",
+          "mode": "100644",
+          "reason": "Includes held UE post/tonemap code; exact separable provenance unresolved"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/ParityTonemap.hlsl": {
+          "git_blob": "c7c3f512f086e3a38204e4efd980d8e968f10f86",
+          "mode": "100644",
+          "reason": "Derived from held UePost shader"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeFluid.shader": {
+          "git_blob": "b0de4649274b743003decf0a49b54d585b6e5bc0",
+          "mode": "100644",
+          "reason": "External UE fluid master port, exact source not cleared"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeFluidNodes.hlsl": {
+          "git_blob": "8c23a7f69aef53085d10d3c76cbd064725acfdf0",
+          "mode": "100644",
+          "reason": "Verbatim fluid custom nodes from external UE project; provenance unresolved"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityLighting.hlsl": {
+          "git_blob": "e211d4ea63a80641f751f465baaebb2db483842a",
+          "mode": "100644",
+          "reason": "Unreal matching lighting implementation; exact upstream provenance not established"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UePost.shader": {
+          "git_blob": "c1c91cfca96046de90a9a0191c4f109632db4a6d",
+          "mode": "100644",
+          "reason": "UE FilmToneMap/CombineLUT, upstream source provenance unresolved"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeVat.shader": {
+          "git_blob": "25715e21b136a9c9a98f361d6a912fefac653b87",
+          "mode": "100644",
+          "reason": "External UE VAT master material port, exact source not cleared"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "gamefactory-3a-geometry-code-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "operators/gen_3d_object/funcs/code",
+      "tree_sha": "3279894223c47865a4e17872e8acdb5740a77425",
+      "files": {
+        "operators/gen_3d_object/funcs/code/build_object.py": {
+          "sha256": "8dfa241c70ff8c1e6f856787ac992000f94d9b56756d46ddb34a339561080e69",
+          "git_blob": "2cc8de5ae6418fdaf5daffb1f98c38bcdffc52a7",
+          "mode": "100644"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset.py": {
+          "sha256": "61a0bd2fa8aea3406f5be616be9466905351b8ea41f63dff218779298e584a91",
+          "git_blob": "cd9a0ae8ea0dfc0cb6a02ee7556d8642f4dd1f78",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "operators/gen_3d_object/funcs/code/code_asset_templates/__init__.py": {
+          "git_blob": "52b2692e6ae986f05c1b93806b335aa8f817ce8d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/assembly.py": {
+          "git_blob": "b7253150dfc9d70da68cecabb1bec014ba1062a8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/compose.py": {
+          "git_blob": "e2ba30612eccc55ca77637bea8abe9772320b9e7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/__init__.py": {
+          "git_blob": "dc12d48712cfaae77a7c0152a9fabc29c7e61eee",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/_wearable_blender.py": {
+          "git_blob": "b1d56caf7702b059c13d5dec2b3670e17c324766",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/armour_fit.py": {
+          "git_blob": "f176be71e36bcc719aa25fb47059c9dfde94afaf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/combine.py": {
+          "git_blob": "0274ce5a5dd6fd1fe29cada749735bac788e1b15",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/figure_fit.py": {
+          "git_blob": "ca21a6bd5ef7851bffec65e4f0e3f2ea2ea28a85",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/humanoid.py": {
+          "git_blob": "df2989d061db7fc048998f922879ae80456b9eb2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/plate_armour.py": {
+          "git_blob": "287b5d8dd4c3f5b633c683267c8afb42dd0020ab",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/segment.py": {
+          "git_blob": "968208660b16e035ccd9a46cd91bc7ba66e74865",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/sockets.py": {
+          "git_blob": "88690f1e7abea5c7b889ae4c24f97ebd5243f4e0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/synth.py": {
+          "git_blob": "0e3faeaf77db3cd282f6b99d20fcab6605e55665",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/human_template/wearable_fit.py": {
+          "git_blob": "7d12c376dd14a21d843afefd434f849962c9e36e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/rigid_template/__init__.py": {
+          "git_blob": "691d2bc6c6624d1f1d54d27b26bc5647834535ce",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/routing.py": {
+          "git_blob": "f239ead67fa08f8b81d5b202c273bb2a2257ee13",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_3d_object/funcs/code/code_asset_templates/surface.py": {
+          "git_blob": "2904011a39c7526f5d43fb7909b80ae6e35e2c5f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        },
+        {
+          "path": "upstream/img2threejs/LICENSE",
+          "sha256": "4595055948a67e91177115c57e154804046878e77ff223de22accc880012827a",
+          "repository": "https://github.com/img2threejs/img2threejs",
+          "commit": "1df8b89281bb2f2d940ee82bad64d48a870690da"
+        }
+      ],
+      "isolation": "external-process-only",
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/img2threejs/img2threejs",
+          "commit": "1df8b89281bb2f2d940ee82bad64d48a870690da",
+          "files": {
+            "forge/stage4_review/geometry_integrity.py": {
+              "sha256": "ff47eaf829ed1fa6518eb6a41f097d8667959173c17bd7835ba0c67f9ebc6930",
+              "git_blob": "31e4ffe6ebed5d77708b8922b766bd109b18ae8a"
+            },
+            "forge/stage4_review/check_part_coverage.py": {
+              "sha256": "ef806daf7b44e36a4f62284b8c233a5bdfb59bd3ee1b03cee6022eca01ec7183",
+              "git_blob": "950b10503bf3c36ba9ed5cf6ed8de1181849384e"
+            },
+            "forge/stage4_review/self_intersection.py": {
+              "sha256": "f6581c1ccca653832ae9ef5e7b7fae7be7e29f1403e42355a906203b222f784a",
+              "git_blob": "d0eecfbacf534bb71ef11b401938de5a4e8de896"
+            },
+            "grimoire/build/geometry_patterns.md": {
+              "sha256": "0bdc21470da58b9fcfa600c08d72d9246dd10481368c4e9d8224e1bf90a16235",
+              "git_blob": "90e268f25451ad978d8fd879928d67dab8793bbf"
+            },
+            "forge/stage4_review/correction_loop.py": {
+              "sha256": "0078aaf38c27ebe4d1f87e559c5fe2077998d2a463dc25c3933aa01c87d87db6",
+              "git_blob": "22df69a85867cf2ba53201408ac72c72b9bd0a9d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "gamefactory-3a-motion-utils-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "operators/gen_motion/funcs",
+      "tree_sha": "d95d700e1071eb1b9ba974664ca3e26fe40870f6",
+      "files": {
+        "operators/gen_motion/funcs/__init__.py": {
+          "sha256": "9a6000e9b871a29ea96c58f51196a965d8ac69cd138300e16e9291eb03be83f7",
+          "git_blob": "95bfd49e80a3cb14a10350133bd6850005488424",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/cloud_rig_animate.py": {
+          "sha256": "5ad235ad1aeadffe0e50098601eeb278563a87a66aac2a8fe5b5147c8273e19c",
+          "git_blob": "6f84813290b427b839b557a4c573d5461aadb323",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/generate_motion.py": {
+          "sha256": "59b1d18c673b1d97ac38d83a09adb840841785185c1057b653f6ac54b60c5c79",
+          "git_blob": "41149c08af84f30d9ff08537af953c087d1509db",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_motion.py": {
+          "sha256": "b910ab22fba64ad4fe4335fc6038fc784ccf31b1a2fb71ce8f87e64be700670b",
+          "git_blob": "e1d93f740ff144acb108cbfe36e5b4fa1ee68ba4",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_utils/__init__.py": {
+          "sha256": "129ec1b170f10b64a8b97cf90ea3d3b6e7257cbbe9d5487549202369a2fa6b23",
+          "git_blob": "0e9235d10d5602f30b7524e4a84034bacc510d04",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_utils/formats.py": {
+          "sha256": "676c91a4bf6fef050eefdacc9f2b571c9f6fefcfe1643cb35ee311b367011ea3",
+          "git_blob": "8466f838143b224f223ebf9bc7d8e2337963f250",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_utils/inspect_fbx.py": {
+          "sha256": "4eaaa2b260d888b663e5cf1756eb1fcc78fa8863824c902efc8d3cfa07ae6cc7",
+          "git_blob": "84a6f98fb5a51347c86a429e06569c6cd441841d",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_utils/mapping_auto.py": {
+          "sha256": "fd83c95325ca37c2986b8ccb67f2e8fc8f7e0b1cdac586d3d55084204e356b79",
+          "git_blob": "b5053ed9c48091d077214fe676c5c097bec23196",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_utils/mapping_presets.py": {
+          "sha256": "340e8c1348f96ce3a3c0f147e009635e56b4d1a539a69d0a55e1a9d3dbc32a34",
+          "git_blob": "f9fed5b9194274d3dae5f8a34b6c6d405f51be4f",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_utils/validate_mapping.py": {
+          "sha256": "a675919b883ab9849bbc6db5aad20c23676213665a9963ea66c97e211905ffd6",
+          "git_blob": "83e50bafbbc3aad5017c9d68b09bbfa0bc8e0079",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/retarget_utils/world_delta.py": {
+          "sha256": "29f2e8dd7922c42ff2234262613a70d0244798e683f16189a9e323916c99d0a4",
+          "git_blob": "4a38528ac7a69e1e2fcce3e38915513c239999b8",
+          "mode": "100644"
+        },
+        "operators/gen_motion/funcs/rig_character.py": {
+          "sha256": "dff62182bb35cf59827be067dac2a37af02310ba013aeb9440394f2a87fea206",
+          "git_blob": "972e558aa3850ebaea8bb4ef1a42da7a96fd7f3b",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "operators/gen_motion/funcs/fetch_motion.py": {
+          "git_blob": "a38cb1353e1284affca4c1406b11f6b8c4de79e1",
+          "mode": "100644",
+          "reason": "Noncommercial motion source route; separate rights required"
+        },
+        "operators/gen_motion/funcs/retarget_utils/rig_io.py": {
+          "git_blob": "eb6716871edecbb3bcc8fafdd76e8860b6d2fb45",
+          "mode": "100644",
+          "reason": "Adapted from Puppeteer export.py and export_glb.py; latter not recovered at upstream pin or history"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/__init__.py": {
+          "git_blob": "d2b018b837fce2b51a503c09bf89fbb5d3656476",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/bvh.py": {
+          "git_blob": "dfbe2665a05107865cae3882d8fc6aea4a4f163f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/io.py": {
+          "git_blob": "d06f69e7e219bb0d0f1cf78ef54b202940a00cc6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion.py": {
+          "git_blob": "26a312eda737fa5b20d571118ef577d751e36508",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/__init__.py": {
+          "git_blob": "dbf38dbb9afe0118bfb67d848c70c1d6f6017e4d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/arm_constraints.py": {
+          "git_blob": "8ceb0c6fa851f80ba2025b075cc402551e01e087",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/asset.py": {
+          "git_blob": "3e65ebc38016741060729ed4d7f56a49e3896842",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/coordination.py": {
+          "git_blob": "867ea1095e31c2f5ce51d8332def25881cead42c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/dynamics.py": {
+          "git_blob": "ca8a8ececb931d8fd3569b363886548f269185b5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/generate.py": {
+          "git_blob": "37856e789dd5584899c1003db6315b9ad82dfdbe",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/kinematics.py": {
+          "git_blob": "90b3f0ae1ca6a6d0547958d8ad23389e58af1b49",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/mesh_checks.py": {
+          "git_blob": "a89b7c4da5310d85f27cf0143a2195cc11f4fe90",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/program.py": {
+          "git_blob": "a9124136283f2f4f3c40457dcf401a3e5872870d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/root_motion.py": {
+          "git_blob": "adeb84c8fe1cd61c28139e517c83c5c82554dd75",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/skeleton.py": {
+          "git_blob": "8e2d6640e4ae17d236175f8988e3d8ee1f17ca7f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/skeleton_templates.py": {
+          "git_blob": "b5db54ffc7ebae723a6fae9abdbab347d64ec07f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/skinned_rig.py": {
+          "git_blob": "ec37c1466caec9255cb641569ffe9f98da662800",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/targets.py": {
+          "git_blob": "79841fe5422b0e3a61d105225ed0812ff581c832",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/timing.py": {
+          "git_blob": "d840440fadfa4b17aaf88683399672dac1eecbcf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/motion_utils/units.py": {
+          "git_blob": "05d1b4ca6c8cdc96719ce74df7f0d840ba65d6e0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/pipeline.py": {
+          "git_blob": "2aa37719a9ecc8e2e83adea65ebe5f9f9e550ef0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/__init__.py": {
+          "git_blob": "7b222494a6de997693aaa55d66adebe1d8b9cc20",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/checks.py": {
+          "git_blob": "d2ed68265b6ed5e39182b7221a1ef24a08864f83",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/estimation.py": {
+          "git_blob": "2cd6e50af607ea9f0d8478ada4e6c32fc409816d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/export.py": {
+          "git_blob": "72371d5a63ea07dec05b35c1379c261c608a59a1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/generate.py": {
+          "git_blob": "68222f289a3a62d7ada82d888dc534666ab1c9d1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/limbs.py": {
+          "git_blob": "3a047a5c0dd58c6989cd827c851bc26dbb611650",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/mesh.py": {
+          "git_blob": "2ea6af7fae945deb5bb07ebbd435d55c02d8a84c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/orientation.py": {
+          "git_blob": "6c8be74c54374b679f731e32d8040cdcd6ae8823",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/probe.py": {
+          "git_blob": "1d2c570c0341d3dbd8de94873ed71b66087f304a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/sections.py": {
+          "git_blob": "86b1db1574792af06546cbda7f0eeaf07b2e11b7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/skin_checks.py": {
+          "git_blob": "f48f9339b79814b4a6ac37dc1bf6ba2bb9218dc1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/skin_gating.py": {
+          "git_blob": "082732c65219ce3629ab7ea4d8e48c550db00542",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/skin_generate.py": {
+          "git_blob": "8b031942e5011c8aedb6b218d0fc04fdc4e8c778",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/skin_templates.py": {
+          "git_blob": "b0f80f9ed40237362c3d1c000250b4b5f6510c3b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/skin_units.py": {
+          "git_blob": "8abca75f9280824ace955a797323a5471bc725d4",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/templates.py": {
+          "git_blob": "3b0c3fe40f6e871d26702caf6588cc1837bfc61b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/rigging_utils/types.py": {
+          "git_blob": "212ef145d8423e45e0fc9f7e9c91a80c0181add7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/skeleton.py": {
+          "git_blob": "cf69c071bd30791a0dc799a45554ffe4be62985c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "operators/gen_motion/funcs/vibe_motion_utils/skinning.py": {
+          "git_blob": "9c48ea8fed400bac4c45e01823b7a24684d97936",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only"
     }
   ]
 }

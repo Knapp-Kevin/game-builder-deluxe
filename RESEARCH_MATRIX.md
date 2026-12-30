@@ -133,3 +133,7 @@ See [source attribution evidence](docs/COMPONENT_ADMISSION.md#chatterbox-kokoro-
 | [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | 2,040 / 2026-12-29 | Exact Apache-2.0 root; mixed third-party content (Tencent community license, CPython port and MIT TRELLIS/GLIDE). Agent skills, assets, engine controls, code generation and QA. | 50 isolated scoped source references (769 files). No full Gitlink or runtime. Python, engine SDKs, Node, GPU model runtimes, BYOK API credentials and asset rights are separate gates if later authorized. |
 
 See [admission and exclusions](docs/COMPONENT_ADMISSION.md#gamefactory-3a-isolated-admission-2026-12-30). Existing model and adapter scope freeze preserved.
+
+## GameFactory-3A VFX and utility follow-up (2026-12-30)
+
+Five additional inert Apache-2.0 selections (99 files) at the existing pin: Godot, Unreal and Unity VFX, geometry code, and motion utilities. img2threejs geometry provenance verified against the 2026-08-25 Apache-2.0 snapshot `1df8b89281bb2f2d940ee82bad64d48a870690da`; Puppeteer Apache-2.0 root verified but credited export_glb.py unresolved. See [admission and explicit exclusions](docs/COMPONENT_ADMISSION.md#gamefactory-3a-vfx-geometry-and-motion-follow-up-2026-12-30). These upstreams are attribution evidence, not new runtime components.

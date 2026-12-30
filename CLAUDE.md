@@ -26,3 +26,26 @@ Use the [portable scene contract](docs/SCENE_CONTROL.md) for shared primitive op
 Prioritize incorporation of already-discovered component repositories with verified appropriate licensing. Do not expand scene features, engine-control surfaces, tools, or discovery scope without a new owner directive. Source-only reference Gitlinks do not authorize installing skills, running upstream scripts, loading agent hooks or activating MCP endpoints. Preserve historical rejected-method decisions and separate license admission from runtime qualification.
 
 Keep `external/` MIT-only; `isolated/` is reserved for explicitly documented Apache-2.0/BSD-3-Clause inert source references, never runtime MCP entries. The separate `isolated-source-packages.lock.json` records inert Apache-2.0/BSD-3-Clause source subtrees only; never auto-fetch, install, import or bind these references. Agent Game Forge and the gamedev router are reference-only and do not introduce IDE integration or automatic routing.
+
+<!-- BEGIN QORTARA GOVERNANCE: managed by qortara repository init -->
+## Qortara governance for Claude
+
+Read AGENTS.md at the repository root first and apply its Qortara governed-work
+routing together with existing Claude instructions. Follow the accepted
+GOVERNANCE.md, SECURITY.md, architecture entrypoint, and Qortara lifecycle
+checks, routed by AGENTS.md's host-capability routing: the native CLI is
+optional, partial evidence is never a pass, and a gate with no equivalent path
+holds only the operation that depends on it. Do not bypass a failing check,
+claim owner approval, or edit .qortara/ history by hand. Stop on conflicting
+instructions or unverified authority; request the authorized owner's
+resolution. Record NOT_ESTABLISHED owner policy as an open owner action and
+continue only work that does not depend on it.
+For principal-dependent work, follow AGENTS.md's canonical owner-register
+identity mapping before claiming an enrolled agent or independent reviewer.
+Claude's model, account, session and role labels are not a protected host
+binding. Report AGENT_PRINCIPAL_NOT_ESTABLISHED if independently verified
+principal evidence is absent; do not silently replace the repository owner's
+identity contract. Existing host-authorized ordinary work retains its own
+separate governance and admission checks.
+Claude instructions are guidance, not a substitute for runtime enforcement.
+<!-- END QORTARA GOVERNANCE -->

@@ -68,24 +68,47 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
     def test_gamefactory_scopes_are_inert_and_disjoint(self):
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         entries = [item for item in lock["packages"] if item["name"].startswith("gamefactory-3a-")]
-        self.assertEqual(len(entries), 50)
+        self.assertEqual(len(entries), 55)
         files = set()
         for item in entries:
             self.assertEqual(item["commit"], "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5")
             self.assertEqual(item["license"], "Apache-2.0")
-            self.assertEqual(item["kind"], "git-subtree")
+            self.assertIn(item["kind"], ("git-subtree", "git-file-selection"))
             self.assertTrue(item["source_only"])
             self.assertFalse(item["runtime_enabled"])
             self.assertEqual(item["isolation"], "external-process-only")
             self.assertFalse(files.intersection(item["files"]))
             files.update(item["files"])
-        self.assertEqual(len(files), 769)
-        forbidden = ("world_mirror_utils/", "/effect_tree/", "/retarget_utils/",
-                     "/funcs/load/", "/funcs/placement/", "scripts/", "test_data/",
-                     "extensions/exe2code/", "code_asset.py")
-        self.assertFalse([path for path in files if any(s in path for s in forbidden
-                         if s not in ("scripts/", "extensions/exe2code/"))])
-        self.assertFalse([path for path in files if path.startswith(("scripts/", "extensions/"))])
+        self.assertEqual(len(files), 868)
+        forbidden = ("world_mirror_utils/", "/funcs/load/", "/funcs/placement/",
+                     "PyRandom.cs", "lut_iridescent.png", "vat_shaders.py",
+                     "UeFluidNodes.hlsl", "UeFluid.shader", "UeVat.shader",
+                     "UePost.shader", "ParityTonemap.hlsl", "ParityScreen.shader",
+                     "UeParityLighting.hlsl", "rig_io.py", "fetch_motion.py")
+        self.assertFalse([path for path in files if any(s in path for s in forbidden)])
+        self.assertFalse([path for path in files if path.startswith(("scripts/", "extensions/", "test_data/"))])
         trellis = next(item for item in entries if item["name"] == "gamefactory-3a-trellis2-code")
         self.assertEqual(len(trellis["upstream_provenance"]), 2)
         self.assertEqual(len(trellis["licenses"]), 3)
+
+
+    def test_selected_tree_requires_complete_partition_and_exclusions(self):
+        from pipelines.audit_licenses import selection_matches_tree
+        lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
+        selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
+        self.assertEqual(len(selections), 5)
+        for entry in selections:
+            self.assertTrue(selection_matches_tree(entry))
+            altered = copy.deepcopy(entry)
+            path = next(iter(altered["excluded_files"]))
+            del altered["excluded_files"][path]
+            self.assertFalse(selection_matches_tree(altered))
+            altered = copy.deepcopy(entry)
+            altered["excluded_files"][path]["reason"] = ""
+            self.assertFalse(selection_matches_tree(altered))
+            altered = copy.deepcopy(entry)
+            altered["excluded_files"][path]["git_blob"] = "0" * 40
+            self.assertFalse(selection_matches_tree(altered))
+            altered = copy.deepcopy(entry)
+            altered["files"][path] = altered["excluded_files"][path]
+            self.assertFalse(selection_matches_tree(altered))
