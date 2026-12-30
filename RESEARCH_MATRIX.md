@@ -125,3 +125,11 @@ See [exact pins and scope evidence](docs/COMPONENT_ADMISSION.md#isolated-router-
 | Kokoro | Two isolated Apache-2.0 source scopes (11 files), Python and JavaScript; StyleTTS2 root MIT at 5cedc71c333f8d8b8551ca59378bdcc7af4c9529 (2024-03-06), four exact cited files verified. Published wheel differs from inspected pin; no runtime, voices or models admitted. |
 
 See [source attribution evidence](docs/COMPONENT_ADMISSION.md#chatterbox-kokoro-and-trellis2-source-attribution-follow-up-2026-12-30), exact license notices and both source locks. GLIDE and StyleTTS2 are attribution evidence only, not new component admissions. Existing star/date observations retained.
+
+## GameFactory-3A qualification (2026-12-30)
+
+| Repository | Stars / last commit | Verified license and capability | Integration / prerequisites |
+|---|---|---|---|
+| [OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | 2,040 / 2026-12-29 | Exact Apache-2.0 root; mixed third-party content (Tencent community license, CPython port and MIT TRELLIS/GLIDE). Agent skills, assets, engine controls, code generation and QA. | 50 isolated scoped source references (769 files). No full Gitlink or runtime. Python, engine SDKs, Node, GPU model runtimes, BYOK API credentials and asset rights are separate gates if later authorized. |
+
+See [admission and exclusions](docs/COMPONENT_ADMISSION.md#gamefactory-3a-isolated-admission-2026-12-30). Existing model and adapter scope freeze preserved.
