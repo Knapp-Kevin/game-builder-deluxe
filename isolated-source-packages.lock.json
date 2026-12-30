@@ -10739,6 +10739,44 @@
           "repository": "https://github.com/FunAudioLLM/CosyVoice",
           "commit": "b6c5f9dfd2253c591969c8b13d72a6586e18de72",
           "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/wenet/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "repository": "https://github.com/wenet-e2e/wenet",
+          "commit": "d2c41cb34258b4e696bc3e87f88b20ee76e4bae8",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/espnet/LICENSE",
+          "sha256": "4696c3c9551da6fef1368be1e4ed2c80cf13e55448c6dcf2aba9462f5ff29ef5",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/espnet/conformer/convolution.py.copyright-header",
+          "sha256": "fee9e8136fe3ef373fc374fbd5c06bcdb40d95f281dbe5d33ad8319e04b2877a",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "espnet/nets/pytorch_backend/conformer/convolution.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/conformer/encoder_layer.py.copyright-header",
+          "sha256": "cf307a420cba06848718b56fb44bc75693e1ad7b607fd20869e8c15dc0ddaeba",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "espnet/nets/pytorch_backend/conformer/encoder_layer.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/transformer/encoder_layer.py.copyright-header",
+          "sha256": "03fd364d81bb00ad3467dd6c8ae273d0f5ec348567fda0bdcdb187a8c1a753de",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "espnet/nets/pytorch_backend/transformer/encoder_layer.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
         }
       ],
       "isolation": "external-process-only",
@@ -10776,6 +10814,16 @@
         "src/chatterbox/models/s3gen/transformer/attention.py": {
           "git_blob": "95e1d84035e84b27cfa88680c3d42fc84c0b7aed",
           "sha256": "28c38f1e3ea1aeac1526e98f8349d9f068e25f1f6ae246c60badc3d540d62794",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/transformer/convolution.py": {
+          "git_blob": "4d5d96149154776000991a681a666fbe55e562fe",
+          "sha256": "eb5f41f324a97225c73b9c430af8bb231bd77386ef18450bb0fd329f469ab4e1",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/transformer/encoder_layer.py": {
+          "git_blob": "efbb12dd365770bebe8bca75276fe63be260a08f",
+          "sha256": "1920582be2c9b7cf7835e7b539118ec1eb9da8f2c711c6257f8598b3792951b9",
           "mode": "100644"
         }
       },
@@ -10835,18 +10883,8 @@
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
-        "src/chatterbox/models/s3gen/transformer/convolution.py": {
-          "git_blob": "4d5d96149154776000991a681a666fbe55e562fe",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
         "src/chatterbox/models/s3gen/transformer/embedding.py": {
           "git_blob": "eae8c8ecabb15b4174cc3aa73c070ae702bb5f82",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/transformer/encoder_layer.py": {
-          "git_blob": "efbb12dd365770bebe8bca75276fe63be260a08f",
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
@@ -10913,6 +10951,46 @@
             "cosyvoice/transformer/attention.py": {
               "git_blob": "8c0c0983a833a6a91cae306a8198ebb2ca82696f",
               "sha256": "41d269b2d5e3a3952c0a538f46480aff8570767eb88e80452f367436cef628b1"
+            },
+            "cosyvoice/transformer/convolution.py": {
+              "git_blob": "4d5d96149154776000991a681a666fbe55e562fe",
+              "sha256": "eb5f41f324a97225c73b9c430af8bb231bd77386ef18450bb0fd329f469ab4e1"
+            },
+            "cosyvoice/transformer/encoder_layer.py": {
+              "git_blob": "efbb12dd365770bebe8bca75276fe63be260a08f",
+              "sha256": "1920582be2c9b7cf7835e7b539118ec1eb9da8f2c711c6257f8598b3792951b9"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/wenet-e2e/wenet",
+          "commit": "d2c41cb34258b4e696bc3e87f88b20ee76e4bae8",
+          "files": {
+            "wenet/transformer/convolution.py": {
+              "git_blob": "80c8cda0696b7660c62a00122b2be3642a2408ab",
+              "sha256": "0a55946b5151888543783aecf0fa361eea6f6966d66ad65cd823761e079f5329"
+            },
+            "wenet/transformer/encoder_layer.py": {
+              "git_blob": "6b4629a6802a90422fa1494f82f46488f2553c16",
+              "sha256": "2b6a38a9c42bc398681e495a932d75c0ed5770ca0a8dd71779e8c542bc3d5e99"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "files": {
+            "espnet/nets/pytorch_backend/conformer/convolution.py": {
+              "git_blob": "c6c36821d6d12349ca528aef4b0215419dd5389e",
+              "sha256": "2e5ed04f9bd83be655ed8f67523d8608386eb9ee39ca2fec6c7f36035fc6fd3f"
+            },
+            "espnet/nets/pytorch_backend/conformer/encoder_layer.py": {
+              "git_blob": "a7082c798ba56f8d9e81c232e6eac8ef1ea7fc98",
+              "sha256": "e2a76a90a560da61a618998dd803128957af419d1f174f4087654a37cd936114"
+            },
+            "espnet/nets/pytorch_backend/transformer/encoder_layer.py": {
+              "git_blob": "68ec43d7075dc3ff9a340809255897d3abcf20e2",
+              "sha256": "0e94da53b0257728cd4d59d1eeedd90037dd20efabf921e1659c41a757d73c23"
             }
           }
         }

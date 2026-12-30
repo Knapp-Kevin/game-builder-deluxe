@@ -382,7 +382,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
-      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Whole distribution, s3gen, models/voices and runtime held. Seven S3Gen flow/pitch, class registry, mask and attention files with explicit Apache-2.0 headers and exact historical CosyVoice license/source provenance now isolated; remaining mixed S3Gen and runtime held.",
+      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Whole distribution, s3gen, models/voices and runtime held. Nine S3Gen flow/pitch, class registry, mask, attention, convolution and encoder-layer files with explicit Apache-2.0 headers and exact historical CosyVoice, WeNet and ESPnet license/source provenance now isolated; remaining mixed S3Gen and runtime held.",
       "last_commit_date": "2026-12-25"
     },
     {
@@ -1115,7 +1115,7 @@
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "de83bab204594c690b3c54de33f15b64b1ecfb71603308130a3dc3c7648e81cf",
+    "sha256": "06cb8462005a6a58501415a9fe9ce4bc767cabb2181347ed139ea5fe863f2b2d",
     "packages": [
       {
         "name": "kokoro-python-source",
