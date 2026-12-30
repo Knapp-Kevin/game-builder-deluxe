@@ -134,7 +134,7 @@ Generated art and model weights are not automatically MIT-licensed. Preserve pro
 
 ## Architecture and verification
 
-See the [architecture index](ARCHITECTURE_INDEX.md), [governance draft](GOVERNANCE.md), [security policy draft](SECURITY.md) and [repository preparation actions](docs/repository-preparation.md). Owner acceptance and native Qortara checks remain pending.
+See the [architecture index](ARCHITECTURE_INDEX.md), [governance](GOVERNANCE.md), [security policy](SECURITY.md), [maintainer roster](MAINTAINERS.md) and [repository preparation actions](docs/repository-preparation.md). Kevin Knapp is the accountable owner, private vulnerability reporting is enabled and only main is supported. Native Qortara checks remain pending.
 
 ```mermaid
 flowchart LR

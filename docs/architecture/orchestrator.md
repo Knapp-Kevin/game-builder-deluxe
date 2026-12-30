@@ -1,6 +1,6 @@
-# Orchestrator architecture (source-grounded draft)
+# Orchestrator architecture
 
-Status: draft, owner acceptance NOT_ESTABLISHED. This page routes to existing detailed contracts rather than replacing them.
+Accountable owner: Kevin Knapp, as recorded in the [maintainer roster](../../MAINTAINERS.md). This page documents the current source-grounded architecture and routes to existing detailed contracts; it does not approve new architecture.
 
 ## Boundaries and existing contracts
 
@@ -13,4 +13,4 @@ Status: draft, owner acceptance NOT_ESTABLISHED. This page routes to existing de
 
 From the root, run `python pipelines/audit_licenses.py`, `python pipelines/bootstrap.py --strict` and `python -m unittest discover -s tests -q`. Local availability of native tools limits the tests performed; the [qualification register](../QUALIFICATION.md) is the existing acceptance evidence, not a guarantee of end-to-end generation.
 
-No accepted ADRs were observed in the tracked tree. Owner identities, review decisions and architecture acceptance are pending; see [governance actions](../repository-preparation.md).
+No accepted ADRs were observed in the tracked tree. The owner is confirmed; authenticated agent bindings, independent review decisions and native governance checks are not established; see [governance actions](../repository-preparation.md).
