@@ -1,11 +1,10 @@
 # Repository governance
 
 ## Roles
-The accountable owner and maintainer decision authority are NOT_ESTABLISHED.
-Complete MAINTAINERS.md to identify people and scopes; the roster grants no approval authority.
+Kevin Knapp (GitHub: Knapp-Kevin) is the accountable repository owner and ultimate decision authority.
 
 ## Decisions
-The required review, decision, and approval process is NOT_ESTABLISHED.
+Protected operations require explicit owner approval. Ordinary source-only admissions may proceed under existing explicit owner authorization, with strict licensing and verified acceptance; feature expansion remains paused.
 
 ## Amendments
-The authority for policy changes, exceptions, and escalation is NOT_ESTABLISHED.
+Only the accountable owner may approve governance policy changes, exceptions or escalations; no agent or contributor may self-approve.
