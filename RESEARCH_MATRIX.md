@@ -85,3 +85,14 @@ The prior star observations are retained; no new star count was obtained for the
 | [DCC Buddy Unreal 0.3.19](https://pypi.org/project/dcc-mcp-unreal/0.3.19/) | Exact wheel hash, no included LICENSE, plugin icon retained | Metadata MIT only; exact release license absent | Held; newer source package also has unresolved derivative notice |
 
 See [scoped admission evidence](docs/COMPONENT_ADMISSION.md#scoped-package-admission-2026-12-30). No new discovery scope, dependencies installed, or features enabled.
+
+## Native Unreal and release wheel follow-up (2026-12-30)
+
+| Component | Exact scope | License | Admission |
+|---|---|---|---|
+| [DCC Buddy Unreal native source](https://github.com/dcc-mcp/dcc-mcp-unreal/tree/313058415cd82a65e6dc459b306e7efcf1fe99ae/unreal/plugin/Source) | 12 source files, 313058415cd82a65e6dc459b306e7efcf1fe99ae | MIT root and Fab license, author NOTICE | Inert source subtree; whole plugin, wheel and attributed Python skill held |
+| [DCC Buddy Blender 0.2.35](https://pypi.org/project/dcc-mcp-blender/0.2.35/) | Published wheel and source f4321fd9d0174adcbc05eaf6822b606e6a70d5af, 2026-12-26 | Exact MIT root/license member | Inert wheel lock; Core and editor not approved |
+| [Coplay Unity server 10.4.0](https://pypi.org/project/mcpforunityserver/10.4.0/) | Published wheel and source a2918e7255010d5dfa7ce0dfc149f4411635f228 | Exact MIT root and Server/license | Inert wheel lock; Unity editor package excluded |
+| [DCC Buddy Core 0.22.7](https://pypi.org/project/dcc-mcp-core/0.22.7/) | Pure Python wheel | MIT root; generated 710-package inventory not cleared | Held |
+
+[Evidence and applicable limits](docs/COMPONENT_ADMISSION.md#native-unreal-and-release-wheel-follow-up-2026-12-30). New source package locks are dependency references, not Gitlinks or installed runtimes; no engine/control features added.
