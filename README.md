@@ -16,6 +16,7 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It co
 
 - [Choose an engine](#choose-an-engine)
 - [Native engine qualification](#native-engine-qualification)
+- [Portable scene control](#portable-scene-control)
 - [Quick start](#quick-start)
 - [Choose a workflow](#choose-a-workflow)
 - [Connect your agent](#connect-your-agent)
@@ -28,9 +29,9 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It co
 | Engine | Starter projects | Verification | Agent control |
 |---|---|---|---|
 | **Godot 4** | [2D](templates/2d-top-down), [HD-2D](templates/hd-2d), [3D](templates/3d-prototype) | 3/3 headless playtests | Pinned Godot MCP qualified |
-| **Unity 6** | [3D C# project](templates/unity-3d) | Batch build/player harness; editor acceptance pending | Original qualification MCP; live Unity MCP/ACP held |
-| **Unreal Engine 5** | [3D C++ project](templates/unreal-3d) | UBT/map/game harness; native execution pending | Original qualification MCP; [Epic MIT skills](external/unreal-engine-skills); live editor MCP held |
-| **Bevy 0.18.1** | [2D Rust project](templates/bevy-2d) | ECS gameplay and graphical compile passed; visual run pending | Original reference and headless ECS control MCPs qualified |
+| **Unity 6** | [3D C# project](templates/unity-3d) | Batch build/player harness; editor acceptance pending | Original scene planner + qualification MCP; live editor held |
+| **Unreal Engine 5** | [3D C++ project](templates/unreal-3d) | UBT/map/game harness; native execution pending | Original scene planner + qualification MCP; [Epic MIT skills](external/unreal-engine-skills); live editor MCP held |
+| **Bevy 0.18.1** | [2D Rust project](templates/bevy-2d) | ECS gameplay and graphical compile passed; visual run pending | Reference, gameplay and ECS scene control MCPs qualified |
 | **Phaser 3** | [2D browser project](templates/phaser-2d) | Headless browser playtest passed | Source-first agent workflow |
 | **Three.js** | [3D browser project](templates/threejs-3d) | Headless browser playtest passed | Source-first workflow; raw DevTools MCP held |
 
@@ -47,6 +48,10 @@ Use the generated project's README for setup. The factory copies only tracked st
 ## Native engine qualification
 
 Run the [native qualification harness](docs/NATIVE_ENGINE_QUALIFICATION.md) in a fresh external project with explicitly supplied engine tools. It records commands, source hashes, exit codes, markers and log hashes. Bevy is verified headlessly; Unity and Unreal remain pending native execution.
+
+## Portable scene control
+
+The [common scene contract](docs/SCENE_CONTROL.md) supports primitive spawning, transform, deletion and serialization in a real headless Bevy ECS session and identical staged Unity/Unreal scene plans. Native editor imports are implemented but still awaiting execution.
 
 ## Quick start
 

@@ -18,3 +18,5 @@ Consult [the qualification queue](docs/ADDITIONAL_RESEARCH.md) for source-review
 For native starter qualification, use `pipelines/qualify_engine.py` with explicit trusted local executables and a new external directory. See [native qualification](docs/NATIVE_ENGINE_QUALIFICATION.md). Do not treat runner tests, static compilation, ECS simulation or headless smoke as visual/physical-input acceptance.
 
 Use [engine-control MCPs](docs/ENGINE_CONTROL.md) for bounded Bevy headless state, movement and reset, and pre-authorized Unity/Unreal qualification jobs. The native jobs have a fixed target, executable and new output; never represent fixture acceptance as live editor acceptance or enable an upstream bridge based solely on an inventory handshake.
+
+Use the [portable scene contract](docs/SCENE_CONTROL.md) for shared primitive operations. Bevy manipulates live isolated ECS entities; Unity/Unreal manipulate staged plans until separately qualified editor import. Do not claim identical rendering or promote held DCC Buddy bridges.

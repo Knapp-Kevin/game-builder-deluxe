@@ -294,6 +294,24 @@
         "pipelines/engine_control_mcp.py"
       ],
       "integration": "Original one-shot native qualification MCP; trusted editor, UBT and new external output required; editor execution pending"
+    },
+    {
+      "name": "unity-scene",
+      "source": "orchestrator",
+      "command": "python",
+      "args": [
+        "pipelines/engine_control_mcp.py"
+      ],
+      "integration": "Original portable scene plan and native importer; materialization qualified, live editor import pending"
+    },
+    {
+      "name": "unreal-scene",
+      "source": "orchestrator",
+      "command": "python",
+      "args": [
+        "pipelines/engine_control_mcp.py"
+      ],
+      "integration": "Original portable scene plan and native importer; materialization qualified, live editor import pending"
     }
   ],
   "connectors": [
@@ -393,5 +411,15 @@
       "unreal"
     ],
     "external_runtime_only": true
+  },
+  "scene_contract": {
+    "version": 1,
+    "schema": "schemas/scene-v1.schema.json",
+    "engines": {
+      "bevy": "actual headless ECS operations qualified",
+      "unity": "staged plan qualified; editor import pending",
+      "unreal": "staged plan and mock API import qualified; editor import pending"
+    },
+    "evidence": "docs/SCENE_CONTROL.md"
   }
 }

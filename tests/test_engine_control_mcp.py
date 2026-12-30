@@ -126,7 +126,7 @@ class RealBevyTests(unittest.TestCase):
         result = subprocess.run([config["command"], *config["args"]], input="\n".join(map(json.dumps,requests))+"\n", text=True, capture_output=True, check=True, timeout=15)
         rows = [json.loads(line) for line in result.stdout.splitlines()]
         self.assertEqual([r["id"] for r in rows], list(range(1,11)))
-        self.assertEqual(len(rows[1]["result"]["tools"]),3)
+        self.assertEqual(len(rows[1]["result"]["tools"]),7)
         values = [json.loads(r["result"]["content"][0]["text"]) for r in rows[2:]]
         self.assertEqual(values[0], {"x":-3,"y":0,"won":False})
         self.assertTrue(values[1]["won"])

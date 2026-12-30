@@ -50,3 +50,11 @@ See [engine qualification evidence](docs/ENGINE_QUALIFICATION.md).
 | [Three.js](https://github.com/mrdoob/three.js) | npm 0.180.0 | Exact MIT package LICENSE, external npm lock | Local browser WebGL |
 
 Star counts were not obtained for these newly audited candidate pins; no inferred values. See [engine evidence](docs/ENGINE_STARTERS.md).
+
+## Shared-core security follow-up
+
+| Candidate | Stars observed 2026-12-29 ET | Exact evaluated pin / timestamp | License | Layer / integration | Runtime prerequisites |
+|---|---:|---|---|---|---|
+| [dcc-mcp/dcc-mcp-core](https://github.com/dcc-mcp/dcc-mcp-core) | 86 | 696e96494ecb779b6052f0dd4bf5e90dd6bf324b / 2026-11-28 | Exact MIT root inspected; release inventory not cleared | Shared DCC bridge; external-only, held after negative peer-authentication test | Python, websockets, separately reviewed native server and editor |
+
+See [qualification evidence](docs/DCC_BUDDY_QUALIFICATION.md).
