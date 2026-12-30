@@ -10777,6 +10777,91 @@
           "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
           "upstream_path": "espnet/nets/pytorch_backend/transformer/encoder_layer.py",
           "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/transformer/embedding.py.copyright-header",
+          "sha256": "03fd364d81bb00ad3467dd6c8ae273d0f5ec348567fda0bdcdb187a8c1a753de",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "espnet/nets/pytorch_backend/transformer/embedding.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/transformer/subsampling.py.copyright-header",
+          "sha256": "03fd364d81bb00ad3467dd6c8ae273d0f5ec348567fda0bdcdb187a8c1a753de",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "espnet/nets/pytorch_backend/transformer/subsampling.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/conformer/encoder.py.copyright-header",
+          "sha256": "03fd364d81bb00ad3467dd6c8ae273d0f5ec348567fda0bdcdb187a8c1a753de",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "espnet/nets/pytorch_backend/conformer/encoder.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/transformer/encoder.py.copyright-header",
+          "sha256": "03fd364d81bb00ad3467dd6c8ae273d0f5ec348567fda0bdcdb187a8c1a753de",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "5410797ebc8c4db040a3c0e23eb47051ababe684",
+          "upstream_path": "espnet/nets/pytorch_backend/transformer/encoder.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/transformer/embedding.py-20210219.copyright-header",
+          "sha256": "03fd364d81bb00ad3467dd6c8ae273d0f5ec348567fda0bdcdb187a8c1a753de",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "4aa87ea8f4b51bad6655b79d56264975df499aa1",
+          "upstream_path": "espnet/nets/pytorch_backend/transformer/embedding.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/conformer/swish.py-20210219.copyright-header",
+          "sha256": "fee9e8136fe3ef373fc374fbd5c06bcdb40d95f281dbe5d33ad8319e04b2877a",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "4aa87ea8f4b51bad6655b79d56264975df499aa1",
+          "upstream_path": "espnet/nets/pytorch_backend/conformer/swish.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines, excluding shebang and encoding marker"
+        },
+        {
+          "path": "upstream/espnet/LICENSE-20210219",
+          "sha256": "4696c3c9551da6fef1368be1e4ed2c80cf13e55448c6dcf2aba9462f5ff29ef5",
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "4aa87ea8f4b51bad6655b79d56264975df499aa1",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/snake/LICENSE",
+          "sha256": "9901fe7833ce27a6754368e4b2be5dc1ecc887e5ab5b3afc296e9ddb3c779188",
+          "repository": "https://github.com/EdwardDixon/snake",
+          "commit": "3d3cc95b82c43a885501720f87e4698f50965d99",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/bigvgan/LICENSE",
+          "sha256": "da9858d516047d82096d01c112a61bd67f26d289039464d668a1d45f91738ecc",
+          "repository": "https://github.com/NVIDIA/BigVGAN",
+          "commit": "c79aa203b409e1fd52842552f09672189aaaa839",
+          "upstream_path": "LICENSE",
+          "trailing_newline": false
+        },
+        {
+          "path": "upstream/bigvgan/incl_licenses/LICENSE_2",
+          "sha256": "7441474b0fe03def0efc41a6340b4818359453c7cb32423c647839f8799e68df",
+          "repository": "https://github.com/NVIDIA/BigVGAN",
+          "commit": "c79aa203b409e1fd52842552f09672189aaaa839",
+          "upstream_path": "incl_licenses/LICENSE_2",
+          "trailing_newline": false
+        },
+        {
+          "path": "upstream/whisper/LICENSE",
+          "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+          "repository": "https://github.com/openai/whisper",
+          "commit": "e58f28804528831904c3b6f2c0e473f346223433",
+          "upstream_path": "LICENSE"
         }
       ],
       "isolation": "external-process-only",
@@ -10824,6 +10909,26 @@
         "src/chatterbox/models/s3gen/transformer/encoder_layer.py": {
           "git_blob": "efbb12dd365770bebe8bca75276fe63be260a08f",
           "sha256": "1920582be2c9b7cf7835e7b539118ec1eb9da8f2c711c6257f8598b3792951b9",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/transformer/activation.py": {
+          "git_blob": "8cea54816385d3b6585ccc2417bc71630d578177",
+          "sha256": "a4a96caea9f7b05111286de5ea760bdfdf9c4e53448f53420857dc04a50440c2",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/transformer/embedding.py": {
+          "git_blob": "eae8c8ecabb15b4174cc3aa73c070ae702bb5f82",
+          "sha256": "3646e748783fe6c069b424cc9cbfe81bc54a5ccfea1ae7041df398a603cccd3e",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/transformer/subsampling.py": {
+          "git_blob": "e17c2e324e3afb24e1b619effe29cef07c9c5b3a",
+          "sha256": "31fc0347a851abc1205dfd4cf68099c0c416589c3e99a07b250e8630cece19d0",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/transformer/upsample_encoder.py": {
+          "git_blob": "766a5e4e77070ff5579b1a567607c2879391bf8a",
+          "sha256": "1794ff01b678791ad665d7b0c0999448e760fc1dcb3bc8208de5f58510c1f68c",
           "mode": "100644"
         }
       },
@@ -10878,28 +10983,8 @@
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
-        "src/chatterbox/models/s3gen/transformer/activation.py": {
-          "git_blob": "8cea54816385d3b6585ccc2417bc71630d578177",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/transformer/embedding.py": {
-          "git_blob": "eae8c8ecabb15b4174cc3aa73c070ae702bb5f82",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
         "src/chatterbox/models/s3gen/transformer/positionwise_feed_forward.py": {
           "git_blob": "b7a2cf6e7315e3a5ed2794423daff0a59cc5b208",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/transformer/subsampling.py": {
-          "git_blob": "e17c2e324e3afb24e1b619effe29cef07c9c5b3a",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/transformer/upsample_encoder.py": {
-          "git_blob": "766a5e4e77070ff5579b1a567607c2879391bf8a",
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
@@ -10959,6 +11044,22 @@
             "cosyvoice/transformer/encoder_layer.py": {
               "git_blob": "efbb12dd365770bebe8bca75276fe63be260a08f",
               "sha256": "1920582be2c9b7cf7835e7b539118ec1eb9da8f2c711c6257f8598b3792951b9"
+            },
+            "cosyvoice/transformer/activation.py": {
+              "git_blob": "8cea54816385d3b6585ccc2417bc71630d578177",
+              "sha256": "a4a96caea9f7b05111286de5ea760bdfdf9c4e53448f53420857dc04a50440c2"
+            },
+            "cosyvoice/transformer/embedding.py": {
+              "git_blob": "ba20d71bec11baa7081bed522399cf3a2046ef56",
+              "sha256": "b50c30be5c66c39c95e0db1015814c545fcd062a936c0ea7ad4c01508b2595dc"
+            },
+            "cosyvoice/transformer/subsampling.py": {
+              "git_blob": "e17c2e324e3afb24e1b619effe29cef07c9c5b3a",
+              "sha256": "31fc0347a851abc1205dfd4cf68099c0c416589c3e99a07b250e8630cece19d0"
+            },
+            "cosyvoice/transformer/upsample_encoder.py": {
+              "git_blob": "6ffda6acad25cc0cfcf1bc07b9211c326ca8d49f",
+              "sha256": "a8003c212ce64697ce43001f776902ee60696a3b7e373935479029dccaf7d569"
             }
           }
         },
@@ -10973,6 +11074,22 @@
             "wenet/transformer/encoder_layer.py": {
               "git_blob": "6b4629a6802a90422fa1494f82f46488f2553c16",
               "sha256": "2b6a38a9c42bc398681e495a932d75c0ed5770ca0a8dd71779e8c542bc3d5e99"
+            },
+            "wenet/transformer/swish.py": {
+              "git_blob": "b4250f5c93104f38958d145572e363256e03fcb0",
+              "sha256": "23611ea240c9c37c0190bfedec5e16759382a3b8561c07dd137c99e220b968c0"
+            },
+            "wenet/transformer/embedding.py": {
+              "git_blob": "6bd620c80325d1b6545b8612e5d4dc205503e3a5",
+              "sha256": "597e111773c567f2e0f87a02587cb6743990d3aa92c09f54831f8611942956e1"
+            },
+            "wenet/transformer/subsampling.py": {
+              "git_blob": "6dc962cec25efd8d81a51970700ab21a6a111734",
+              "sha256": "bd3ba617c1b6ebb4bea7753a346682c1c07b66fd0a46e98454f01dfe445418c4"
+            },
+            "wenet/transformer/encoder.py": {
+              "git_blob": "9add7e892cc7b8be2ca7891833700fe8be555bd8",
+              "sha256": "a47d3cc0d48bd07b43b8f3cd14808b9120c98519671e0959a16f3211ae268b3b"
             }
           }
         },
@@ -10991,6 +11108,66 @@
             "espnet/nets/pytorch_backend/transformer/encoder_layer.py": {
               "git_blob": "68ec43d7075dc3ff9a340809255897d3abcf20e2",
               "sha256": "0e94da53b0257728cd4d59d1eeedd90037dd20efabf921e1659c41a757d73c23"
+            },
+            "espnet/nets/pytorch_backend/transformer/embedding.py": {
+              "git_blob": "fa3199cf7e3da2ed834d4781b694cf4ccb2a433c",
+              "sha256": "a9631e63a7d799c91b4d2a279f17520d98bc66e5be81cc2817957e75b1bf7a2e"
+            },
+            "espnet/nets/pytorch_backend/transformer/subsampling.py": {
+              "git_blob": "0b6f9c3a00786940230d8549109dc15f5922d8d4",
+              "sha256": "ae0ba68a3ca46585c53447de77082208d20801c44b9072da11f1b7a16c61c8b6"
+            },
+            "espnet/nets/pytorch_backend/conformer/encoder.py": {
+              "git_blob": "5210e8fb29c69d6fc8de17d78fd916e4fb8e8e16",
+              "sha256": "9432d9943c60338b2c7c5db03ab829b1b722d63ce5558a30bcefc0faaefd43c4"
+            },
+            "espnet/nets/pytorch_backend/transformer/encoder.py": {
+              "git_blob": "6ae0cc33149951f5292bc7f0261d1f143f420a17",
+              "sha256": "0af26af8dbe5caefd80414b89bc289b0065e26b40cfc84bc32186700bb96b1a7"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/espnet/espnet",
+          "commit": "4aa87ea8f4b51bad6655b79d56264975df499aa1",
+          "files": {
+            "espnet/nets/pytorch_backend/transformer/embedding.py": {
+              "git_blob": "3a92e0f8cc9091744d3b9434fb9dfe8f8231c9df",
+              "sha256": "d1d205ea89731bba6621ccb3f8df5dd6cdd3ac16d22f85644305e3b8e5002259"
+            },
+            "espnet/nets/pytorch_backend/conformer/swish.py": {
+              "git_blob": "c53a7a98bfc6d983c3a308c4b40f81e315aa7875",
+              "sha256": "c0c67deeb12ad7a16e59f5d1a71c3dc1546ac52e5299d45d448f217064a9903e"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/EdwardDixon/snake",
+          "commit": "3d3cc95b82c43a885501720f87e4698f50965d99",
+          "files": {
+            "snake/activations.py": {
+              "git_blob": "738a0d054882b0e017272e92098c5e0ab0335024",
+              "sha256": "a2bc3c43aeae9ff9577f10eeb07acf0b5b843dddbad63ad3cd8bd77f575e1f1d"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/NVIDIA/BigVGAN",
+          "commit": "c79aa203b409e1fd52842552f09672189aaaa839",
+          "files": {
+            "activations.py": {
+              "git_blob": "61f2808a5466b3cf4d041059700993af5527dd29",
+              "sha256": "3ba94028aebabfc994bcd746bf9cbe92ecace528434c922c480be6ada182cad6"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/openai/whisper",
+          "commit": "e58f28804528831904c3b6f2c0e473f346223433",
+          "files": {
+            "whisper/model.py": {
+              "git_blob": "a6782839749a18b1f07b7bcd8677da60590fb590",
+              "sha256": "17ffd2a7b8cdce2868550bb4144eb97a7ca93bbb56408192a21892bafc64480a"
             }
           }
         }

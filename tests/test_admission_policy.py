@@ -229,12 +229,19 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(set(ch["files"]), {ch["source_path"] + "/" + path for path in (
             "decoder.py", "f0_predictor.py", "flow.py", "flow_matching.py",
             "utils/class_utils.py", "utils/mask.py", "transformer/attention.py",
-            "transformer/convolution.py", "transformer/encoder_layer.py")})
-        self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 9)
-        self.assertEqual({p["repository"]: len(p["files"]) for p in ch["upstream_provenance"]},
-                         {"https://github.com/FunAudioLLM/CosyVoice": 9,
-                          "https://github.com/wenet-e2e/wenet": 2, "https://github.com/espnet/espnet": 3})
-        self.assertEqual(len(ch["licenses"]), 7)
+            "transformer/convolution.py", "transformer/encoder_layer.py",
+            "transformer/activation.py", "transformer/embedding.py",
+            "transformer/subsampling.py", "transformer/upsample_encoder.py")})
+        self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 13)
+        self.assertEqual({(p["repository"], p["commit"]): len(p["files"]) for p in ch["upstream_provenance"]},
+                         {("https://github.com/FunAudioLLM/CosyVoice", "b6c5f9dfd2253c591969c8b13d72a6586e18de72"): 13,
+                          ("https://github.com/wenet-e2e/wenet", "d2c41cb34258b4e696bc3e87f88b20ee76e4bae8"): 6,
+                          ("https://github.com/espnet/espnet", "5410797ebc8c4db040a3c0e23eb47051ababe684"): 7,
+                          ("https://github.com/espnet/espnet", "4aa87ea8f4b51bad6655b79d56264975df499aa1"): 2,
+                          ("https://github.com/EdwardDixon/snake", "3d3cc95b82c43a885501720f87e4698f50965d99"): 1,
+                          ("https://github.com/NVIDIA/BigVGAN", "c79aa203b409e1fd52842552f09672189aaaa839"): 1,
+                          ("https://github.com/openai/whisper", "e58f28804528831904c3b6f2c0e473f346223433"): 1})
+        self.assertEqual(len(ch["licenses"]), 18)
         self.assertEqual(ch["upstream_provenance"][0]["commit"], "b6c5f9dfd2253c591969c8b13d72a6586e18de72")
         sonic = [e for e in lock["packages"] if e["name"].startswith("sonic-rift-")]
         self.assertEqual({e["source_path"]: len(e["files"]) for e in sonic},
