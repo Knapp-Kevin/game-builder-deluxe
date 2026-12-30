@@ -216,6 +216,20 @@
       "integration": "Pinned inert v1.0.0 source reference; no automatic install, router activation, skills, upstream scripts or MCP bindings. Isolated Apache-2.0 source, no runtime approval.",
       "prerequisites": "Independent agent skill host only if separately approved",
       "last_commit_date": "2026-06-25"
+    },
+    {
+      "name": "ludo-cli",
+      "path": "external/ludo-cli",
+      "url": "https://github.com/Ludo-AI/ludo-cli.git",
+      "commit": "fbe6961f592826e3e61685a24568fbdaf58ee3cb",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "eaea0184079866bc2e29fe14602b58e476c6b92892e1cc42fd6bd8ab2484a42f",
+      "capability": "Historical asset-generation CLI source reference",
+      "source_only": true,
+      "integration": "Pinned v0.1.10 source only, no install, service call, skill activation, telemetry or automatic routing. Does not include later toolbox codecs.",
+      "prerequisites": "Node >=20 and authorized Ludo account/API access only after separate runtime qualification",
+      "last_commit_date": "2026-10-16"
     }
   ],
   "external_optional": [
@@ -278,7 +292,7 @@
       "license": "MIT",
       "license_file": "LICENSE",
       "capability": "Asset/audio/BYOK CLI",
-      "integration": "External-only candidate; CC0 fixtures outside allowlist and ambiguous third-party WebP corpus The src/ subtree also contains minimp3 CC0-derived code and third-party codec notices; no whole source package admitted. Exact MIT-pinned skill and published OpenAPI document locked as inert references; no CLI install, proprietary backend, codecs or service activation.",
+      "integration": "External-only candidate; CC0 fixtures outside allowlist and ambiguous third-party WebP corpus The src/ subtree also contains minimp3 CC0-derived code and third-party codec notices; no whole source package admitted. Exact MIT-pinned skill and published OpenAPI document locked as inert references; no CLI install, proprietary backend, codecs or service activation. Separate historical v0.1.10 MIT Gitlink admitted, exact commit fbe6961f592826e3e61685a24568fbdaf58ee3cb; current full source/runtime hold unchanged.",
       "prerequisites": "Node/npm; optional hosted account",
       "stars_observed_2026_12_29": 21,
       "last_commit_date": "2026-12-29"
@@ -288,7 +302,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only. Four additional MIT source subtrees (cels, layers, utility tools and 3D shape editor) source-locked; full drawing-tool and editor distribution remain excluded. Seven MIT animation/canvas and related UI source subtrees source-locked; original Godot MIT derivative notices preserved. Mixed drawing tool and shader holds remain. Four further MIT editor-control, brush/pattern, global-options and tool-panel subtrees source-locked; exact historical Material Maker MIT notices preserved for curve and gradient derivatives. Three further MIT scopes: effect-dialog and helper source plus rotation-shader source; exact OmniScale and cleanEdge MIT provenance retained. Other shader holds unchanged.",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only. Four additional MIT source subtrees (cels, layers, utility tools and 3D shape editor) source-locked; full drawing-tool and editor distribution remain excluded. Seven MIT animation/canvas and related UI source subtrees source-locked; original Godot MIT derivative notices preserved. Mixed drawing tool and shader holds remain. Four further MIT editor-control, brush/pattern, global-options and tool-panel subtrees source-locked; exact historical Material Maker MIT notices preserved for curve and gradient derivatives. Three further MIT scopes: effect-dialog and helper source plus rotation-shader source; exact OmniScale and cleanEdge MIT provenance retained. Other shader holds unchanged. Preferences and top-menu source scopes locked; SmartSlicer preview attribution in dialog helpers corrected; region unpacker/Allegro hold unchanged.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -368,7 +382,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
-      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Whole distribution, s3gen, models/voices and runtime held.",
+      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Whole distribution, s3gen, models/voices and runtime held. Four S3Gen flow/pitch files with explicit Apache-2.0 headers and exact historical CosyVoice license/source provenance now isolated; remaining mixed S3Gen and runtime held.",
       "last_commit_date": "2026-12-25"
     },
     {
@@ -439,6 +453,25 @@
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
       "integration": "61 isolated inert scoped source references (929 files); 11 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
       "last_commit_date": "2026-12-29"
+    },
+    {
+      "name": "sonic-rift",
+      "url": "https://github.com/Knapp-Kevin/sonic-rift",
+      "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8",
+      "license": "Apache-2.0 (owned source only)",
+      "license_file": "LICENSE",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "notice_sha256": "842fb3a8e64366d90944b74cb50e3dfe0a7a84b6ef01671bdc4e15daa32edd53",
+      "integration": "Three isolated inert source scopes: soundscape, engine adapters, local API. Windows-first alpha; optional model rights, dependency, security and runtime acceptance external; no activation.",
+      "capability": "Multi-engine voice and soundscape authoring, local HTTP speech/transcription API"
+    },
+    {
+      "name": "optic-rift",
+      "url": "https://github.com/Knapp-Kevin/optic-rift",
+      "commit": "23ac7e4553ddc49a8d813c4af155238f036a0de3",
+      "license": "Unverified: no controlling LICENSE in exact tree",
+      "integration": "Evaluation-only referral; no source admission, runtime or release qualification. Owner license decision and exact scope audit required.",
+      "capability": "Local-first image/video creation, model discovery and media editing"
     }
   ],
   "mcp_entries": [
@@ -636,7 +669,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "ab890bead44cd77bf5c96d8912faa55a60b8b56fca2ae2c57776fe962fd7a206",
+    "sha256": "cedc38b2b3ac0ba3d5b3903e734a39d2d995f85a33b75e2b09ff4a9c0170cc39",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1061,12 +1094,28 @@
         "kind": "git-subtree",
         "version": "commit-1746cf5f53dc",
         "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83"
+      },
+      {
+        "name": "pixelorama-preferences-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-top-menu-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "396ce9057218dc73cb4682a0f3f256d8e060069bbb0f6c7c370475a4266d6ed2",
+    "sha256": "da20059e49c04e6ee2c025515024f92439623ec07f5154736dacac24f140e722",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1571,6 +1620,38 @@
         "kind": "git-file-selection",
         "version": "commit-b185ac5bc627",
         "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "chatterbox-s3gen-flow-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-cc812d31d4a9",
+        "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
+      },
+      {
+        "name": "sonic-rift-soundscape-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-ead609899804",
+        "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8"
+      },
+      {
+        "name": "sonic-rift-engine-adapters-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-ead609899804",
+        "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8"
+      },
+      {
+        "name": "sonic-rift-local-api-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-ead609899804",
+        "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8"
       }
     ]
   }

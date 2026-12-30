@@ -46,3 +46,6 @@
 [submodule "isolated/awesome-gamedev-agent-skills"]
 	path = isolated/awesome-gamedev-agent-skills
 	url = https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git
+[submodule "external/ludo-cli"]
+	path = external/ludo-cli
+	url = https://github.com/Ludo-AI/ludo-cli.git

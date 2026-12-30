@@ -10715,6 +10715,364 @@
           "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
         }
       }
+    },
+    {
+      "name": "chatterbox-s3gen-flow-source-selection",
+      "version": "commit-cc812d31d4a9",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "source_path": "src/chatterbox/models/s3gen",
+      "tree_sha": "953849ef6f71e638a0b8449e9ce1ca3503cc161d",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
+          "trailing_newline": false
+        },
+        {
+          "path": "upstream/cosyvoice/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "repository": "https://github.com/FunAudioLLM/CosyVoice",
+          "commit": "b6c5f9dfd2253c591969c8b13d72a6586e18de72",
+          "upstream_path": "LICENSE"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "src/chatterbox/models/s3gen/decoder.py": {
+          "git_blob": "ccd913a1488cde2a37343e36c72b2473f3d1a9c6",
+          "sha256": "40d093fd61549a09f5f71d74081585df1e3871b3a8e6b6fafde12bb447701810",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/f0_predictor.py": {
+          "git_blob": "172c5f50bdece3d4ac2b3874b0a32deb9f957b93",
+          "sha256": "917825eec353b9601b9f7af0c0e3603eb1061d8b641539225e78c910d7bc2255",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/flow.py": {
+          "git_blob": "12f6715ecfc27f2114cdb66894ec78d448b97c75",
+          "sha256": "1e9bc8219eb0832b6db2b86bf7e4085dc9d0c0de47e5c496eb94bbd38b01511d",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/flow_matching.py": {
+          "git_blob": "6a9635bb0c12ad19f4511632333a4b4856bff031",
+          "sha256": "63fc979521e1b758f0e8f3bee00a496a53184a714ef1a7a723b319a58158d612",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "src/chatterbox/models/s3gen/__init__.py": {
+          "git_blob": "bef618df9cff52479712a67364c1922b2e27ebff",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/configs.py": {
+          "git_blob": "b09b2e52c2873095c81a0d1d7cb97130cefdc7f5",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/const.py": {
+          "git_blob": "ef86d13e752a9571646c2a78f8fffa106ac1ce58",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/hifigan.py": {
+          "git_blob": "33f9387e8018169d175fba777a9d70d89035348a",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/matcha/decoder.py": {
+          "git_blob": "6919f32d9d0a04a0c734190d8b815abb40ad69db",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/matcha/flow_matching.py": {
+          "git_blob": "add7b08c4661ae7b56a19898cab3e088414a1b40",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/matcha/text_encoder.py": {
+          "git_blob": "276eee7350b884cd37fd313f1e44db487a77f577",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/matcha/transformer.py": {
+          "git_blob": "dd1afa3aff5383912209e508676c6885e13ef4ee",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/s3gen.py": {
+          "git_blob": "1207616c3fd4761d5f7bb71bc4bd7e24664e4366",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/activation.py": {
+          "git_blob": "8cea54816385d3b6585ccc2417bc71630d578177",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/attention.py": {
+          "git_blob": "95e1d84035e84b27cfa88680c3d42fc84c0b7aed",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/convolution.py": {
+          "git_blob": "4d5d96149154776000991a681a666fbe55e562fe",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/embedding.py": {
+          "git_blob": "eae8c8ecabb15b4174cc3aa73c070ae702bb5f82",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/encoder_layer.py": {
+          "git_blob": "efbb12dd365770bebe8bca75276fe63be260a08f",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/positionwise_feed_forward.py": {
+          "git_blob": "b7a2cf6e7315e3a5ed2794423daff0a59cc5b208",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/subsampling.py": {
+          "git_blob": "e17c2e324e3afb24e1b619effe29cef07c9c5b3a",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/transformer/upsample_encoder.py": {
+          "git_blob": "766a5e4e77070ff5579b1a567607c2879391bf8a",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/utils/class_utils.py": {
+          "git_blob": "cd31e48029ce1ee11728a2edbffec479cc0a1bd6",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/utils/intmeanflow.py": {
+          "git_blob": "a83e712ebc0602c9ca76b720dc4d75f116fda596",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/utils/mask.py": {
+          "git_blob": "12e7e4ba299500f9839cf5ee11bf912dfff22b4f",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/utils/mel.py": {
+          "git_blob": "907d2b5770d2690b3e53a05e1952e3848b96ee41",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "src/chatterbox/models/s3gen/xvector.py": {
+          "git_blob": "6eb99af4aad25b33698211aa033d182d2f753379",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/FunAudioLLM/CosyVoice",
+          "commit": "b6c5f9dfd2253c591969c8b13d72a6586e18de72",
+          "files": {
+            "cosyvoice/flow/decoder.py": {
+              "git_blob": "97768a459fbb89a2c99f98de302628d8ccafda67",
+              "sha256": "ef5eceb9db7f63ddda1d5bca6bfa6b28b8ea11656c4b1f9c109d28f656cbbf29"
+            },
+            "cosyvoice/flow/flow.py": {
+              "git_blob": "a068288f889aff4079b0c54c612897d31d08882a",
+              "sha256": "a8497feb58336e7566b1f085d11acff9cb4f1a24949abd2c244fbf97c76f9b6d"
+            },
+            "cosyvoice/flow/flow_matching.py": {
+              "git_blob": "704ced3cc4d28e3de99d3ab5dcd84d062fec0bdb",
+              "sha256": "10f84a684392b431e0ea190cbab8fa8f562bca1c716ca54f5b47d28a0b055b12"
+            },
+            "cosyvoice/hifigan/f0_predictor.py": {
+              "git_blob": "5797c31aada757ac7ef65a70ff8ee21867a25df8",
+              "sha256": "ba8ca6088a1d02d6086fea21d04d69ee9817bdd8ea2028998099cb0971a18669"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "sonic-rift-soundscape-source",
+      "version": "commit-ead609899804",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Knapp-Kevin/sonic-rift",
+      "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8",
+      "source_path": "this_voice_thing/core/soundscape",
+      "tree_sha": "c9b23db815400a67805bc2134f7b3d2c41e40edc",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "842fb3a8e64366d90944b74cb50e3dfe0a7a84b6ef01671bdc4e15daa32edd53"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "this_voice_thing/core/soundscape/__init__.py": {
+          "git_blob": "59c244ac1342f415fad55b6525a4b5561bfcb421",
+          "sha256": "d9b5d61f533f67b84c1fc4a465b8b4f86b96df7820fcfdbb0e2a1c141d28921f"
+        },
+        "this_voice_thing/core/soundscape/assets.py": {
+          "git_blob": "bf0015fee3e77171a3c8b9b63632f4029f8e7fa5",
+          "sha256": "a01658af5821873c50e8ce12014a7bc5166ec5ce1f18fac9ddefa303aebf8775"
+        },
+        "this_voice_thing/core/soundscape/catalog.py": {
+          "git_blob": "6666737c7bc7453c5cb592698eaccccff1622506",
+          "sha256": "b66f7a556461a42725555c50b2f42a86c422c28d7b38c72a6a5e4a1614dc749b"
+        },
+        "this_voice_thing/core/soundscape/mastering.py": {
+          "git_blob": "1fead16f0962f4f71c579629d9322a8a972e9569",
+          "sha256": "b98a0951977f0539686a2a3e987e53ffca7ad505e2561fcc3dfa3a8484041146"
+        },
+        "this_voice_thing/core/soundscape/procedural.py": {
+          "git_blob": "973c603ec7697ed8cd2b8f4bfd8a5d64ce01d499",
+          "sha256": "fd627c7d7ba8e860e8cefc4b87db6518c77c14f45c8b6c29817270b098fcb8b6"
+        },
+        "this_voice_thing/core/soundscape/render.py": {
+          "git_blob": "9ff87bbe046d6689882c56cdeb95a8a3b5374c6f",
+          "sha256": "294fe14f439ea149eca006ec5f7db065813a5a4f2a16db6ac6883e7d58fe6935"
+        }
+      }
+    },
+    {
+      "name": "sonic-rift-engine-adapters-source",
+      "version": "commit-ead609899804",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Knapp-Kevin/sonic-rift",
+      "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8",
+      "source_path": "this_voice_thing/engines",
+      "tree_sha": "79a2fa86ce3212e5ea4dd67f8721d8f83146f211",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "842fb3a8e64366d90944b74cb50e3dfe0a7a84b6ef01671bdc4e15daa32edd53"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "this_voice_thing/engines/__init__.py": {
+          "git_blob": "daad05166ffe624136f6778c1e033835bfa11914",
+          "sha256": "30992bc5ea4ac118121945439776835d6f634e529a40b4877a3160379bacd7d3"
+        },
+        "this_voice_thing/engines/chatterbox_backend.py": {
+          "git_blob": "e6d95abdaea8e769b40b6398a70050a7c6f74436",
+          "sha256": "5e31211345ec00cba2d0d2918a8d55a69a3be42b7a6c8aed9f2465ba158a984b"
+        },
+        "this_voice_thing/engines/chatterbox_provider.py": {
+          "git_blob": "63062afd2fed1515cc3bdab9e31743f9153199f9",
+          "sha256": "492a800d76e1480cf2538ed0eda880c7eccc864b835482d538601a30862c4031"
+        },
+        "this_voice_thing/engines/kokoro.py": {
+          "git_blob": "494a628e7f3fe4bb7eb5e39dcd018d1f6d2972f2",
+          "sha256": "d68252741cdf22768ccb5c8f89fde706d2e910e662fbe414db000adb9d52613e"
+        },
+        "this_voice_thing/engines/music_models.py": {
+          "git_blob": "bbf2f1bbedce799226a0c98bb0485604a2b2127d",
+          "sha256": "4da24ad8855947c2db068c318a3b82b2874ecb1a439ecb382847cb856dccc7ca"
+        },
+        "this_voice_thing/engines/omnivoice.py": {
+          "git_blob": "55cc90ae72affb8d82effbc09c17fdf377671735",
+          "sha256": "b98151feaa9f30ab9e6a1e692fdae4fa86e85939d6f4d97357b5c09e01251386"
+        },
+        "this_voice_thing/engines/qwen.py": {
+          "git_blob": "4a29870949c6a0708762a51de9fcf031dc516235",
+          "sha256": "4568f379d2d23c6ce5f7fdad7417e82af2d7f3288dbe2bc96a9a94c315855dbb"
+        },
+        "this_voice_thing/engines/rvc.py": {
+          "git_blob": "ab2e8fd2e81f639dcc7f562b87c1089e7f8d3440",
+          "sha256": "4524c41af4a821a613eebaa953a46413e5ace745215beca8e5b0e98230312c48"
+        },
+        "this_voice_thing/engines/rvc_feasibility.py": {
+          "git_blob": "b20851f29dbf50270b6656a23e6f536f8c55f70c",
+          "sha256": "6481f68dcc612fe6b75a8ba1a41ac83f8f77b218e6c396599726a589569b89ae"
+        },
+        "this_voice_thing/engines/sound_models.py": {
+          "git_blob": "3f2a45a7da07050fc0c54110c753b6493414b0e6",
+          "sha256": "3c1df74cdeda7056386ce856a85451154969ff657137343d535cba5d2841e476"
+        },
+        "this_voice_thing/engines/vibevoice.py": {
+          "git_blob": "430f6b61f7797229b10f3c2b68dcc4d7025bbf14",
+          "sha256": "176736df078791ee0df9d75748a63cdb6ac6eb4b00642c4c4a8fd623fa6466fd"
+        },
+        "this_voice_thing/engines/voxcpm.py": {
+          "git_blob": "a8725e4a901e4d24dd6fd6c23d68adbc53b8a918",
+          "sha256": "d55b092680488fd29d1fa78e6c8d0d59da5dcaf0fd69f2919864aa5a9eeb49eb"
+        },
+        "this_voice_thing/engines/worker.py": {
+          "git_blob": "189f8c51bb8b3893fabaf60b81e5a513a63e6d3f",
+          "sha256": "267d5ea56ff1faac7b94b1d8de3555ccad819087f31805908e6176a811f2864d"
+        }
+      }
+    },
+    {
+      "name": "sonic-rift-local-api-source",
+      "version": "commit-ead609899804",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/Knapp-Kevin/sonic-rift",
+      "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8",
+      "source_path": "this_voice_thing/integrations",
+      "tree_sha": "60fe9d787c5f534a33ddc2920f823e3b85fce4d4",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "842fb3a8e64366d90944b74cb50e3dfe0a7a84b6ef01671bdc4e15daa32edd53"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "this_voice_thing/integrations/local_api.py": {
+          "git_blob": "c456986af160c3e64f5b528488d0c722b8ec192c",
+          "sha256": "e3d50f53cbd0143dd7fa7def70f24ddcc526a0c6c632e47f52a32148cbddfef5",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "this_voice_thing/integrations/__init__.py": {
+          "git_blob": "e109ffd8b02b45b6b6ebc9e8be49265d098accb8",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        },
+        "this_voice_thing/integrations/google_docs.py": {
+          "git_blob": "df9c767837d1e6036cdc6cd67b5827bab8c3dff0",
+          "mode": "100644",
+          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+        }
+      }
     }
   ]
 }

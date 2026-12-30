@@ -184,3 +184,15 @@ See [detailed evidence](docs/COMPONENT_ADMISSION.md#editor-control-provenance-an
 - Vecto3d: five additional MIT scoped source trees (23 files) at the existing pin, controls, editing, previews, forms and hooks; whole distribution and assets held.
 - Ludo CLI: exact MIT public skill and OpenAPI specification at existing pin, inert documentation only. Full mixed codec/asset package and runtime held; BYOK route subject to service and output rights.
 - [External referral guide](docs/EXTERNAL_REFERRALS.md) and README reflect these source boundaries. See [detailed evidence](docs/COMPONENT_ADMISSION.md#rotation-shader-provenance-svg-to-3d-and-asset-guidance-2026-12-30).
+
+### Historical CLI and audio/visual candidate follow-up (2026-12-30)
+
+| Source | Verified revision | License / status | Scope / prerequisites |
+|---|---|---|---|
+| [Ludo CLI historical](https://github.com/Ludo-AI/ludo-cli/tree/fbe6961f592826e3e61685a24568fbdaf58ee3cb) | v0.1.10, 2026-10-16 | MIT exact LICENSE; Gitlink | 60 text/config files, no codec corpus; source-only, Node >=20, service account only independently approved |
+| [CosyVoice derivative provenance](https://github.com/FunAudioLLM/CosyVoice/tree/b6c5f9dfd2253c591969c8b13d72a6586e18de72) | 2025-05-27 | Apache-2.0 exact LICENSE | Evidence for four Chatterbox flow/pitch files; not a new runtime or dependency |
+| [SmartSlicer derivative provenance](https://github.com/Variable-Interactive/SmartSlicer/tree/fd2b423497a377937dbc988e309cc95afd1436ca) | exact cited pin | MIT exact LICENSE for preview | Corrected notice only; region unpacker attribution remains held |
+| [Sonic Rift](https://github.com/Knapp-Kevin/sonic-rift/tree/ead6098998040a64cf5bc070bda2a2725eb954f8) | exact main pin | Apache-2.0 / NOTICE; three isolated source scopes | Windows-first alpha, soundscape, provider adapters and local speech API; separate model/dependency/consent/security gates |
+| [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | exact main pin | no controlling license; hold | Local-first image/video studio and model discovery; no validated video generation; evaluation-only |
+
+No new star observations obtained. Pixelorama preferences and top-menu source scopes added under exact root MIT; Chatterbox source-only flow/pitch selection isolated. README and external referrals synchronized. See [admission evidence](docs/COMPONENT_ADMISSION.md#historical-cli-speech-and-rift-qualification-2026-12-30).
