@@ -36,3 +36,20 @@ These discovered candidates are incorporated as explicit, pinned manifest entrie
 Earlier external-only entries remain in the manifest: CoplayDev Unity MCP (nested Unity terms), UE Audio MCP (GPL vendor source), Sculta (prebuilt binary and assets), Ludo CLI (CC0 and ambiguous fixtures), Pixelorama (asset terms), Kokoro (Apache-2.0 and model/voice terms), Unity Agent Client (DLL provenance), DCC Buddy Unity/Unreal (media, dependent core/security), Epic official Unreal MCP (proprietary runtime), and the separately installed Apache-2.0 gamedev router. NightVibes UnrealMCP is rejected for no controlling license; GPL/AGPL sources stay out-of-tree. Discovery lists are research references, not installed components.
 
 The [manifest](../manifest.json) contains source URLs, exact pins where verified, license hashes newly captured in this pass and admission dispositions. The [research matrix](../RESEARCH_MATRIX.md) preserves the wider discovery history and original metrics. No unqualified editor activation or feature development is implied by this component inventory.
+
+
+## Final admission follow-up
+
+Source admission is distinct from activating or bundling an installed runtime. The exact historical j4flmao source tree has 4,808 tracked text/configuration files, a single MIT controlling license, no vendored binary/media packages, no nested Gitlinks, and no flagged denylisted license declaration. It is now pinned under `external/game-web3d-skills` at `982203e52afe0b726a7847599a8bfb293890e0c5`. Only historically reviewed game/Web3D methods remain eligible for consultation; no automatic installer, hooks, or unrelated-domain activation.
+
+Agent Game Forge at `96c8e15e450fc6fa4c96c60d1ddef41b0df43276` is a separate, explicitly Apache-2.0 licensed source reference at `isolated/agent-game-forge`. The 239 tracked files include project branding and screenshots identified as its own application in README, no nested license files, Gitlinks, vendored binary packages or separately identified third-party media. The upstream README expressly permits use, modification, forking and distribution under Apache-2.0. Exact LICENSE is preserved in the notices; there is no tracked NOTICE at this pin. Its package dependencies, runtime, generated games, assets and services remain external and unqualified. The root MIT license does not cover the isolated source. The audit rejects non-MIT in `external/`, requires isolated Apache/BSD source to be inert with no MCP binding and checks all Gitlinks. No runtime or feature change.
+
+Additional confirmed hold evidence:
+
+- Pixelorama: `installer/utils/LICENSE` is GPL-3.0; `addons/aimg_io/COPYING.txt` is a public-domain dedication and `addons/dockable_container/LICENSE` is CC0. External binary only.
+- Awesome gamedev agent skills: Apache-2.0 root and author NOTICE inspected, but six tracked website fonts and sponsor artwork lack individually verified license texts. External-only.
+- DCC Buddy core: tracked application icons identify third-party DCC products, and exact media rights remain unresolved as well as the authenticated-peer blocker.
+- Media production skills: exact MIT root and author credits inspected again. Adapted algorithms credited to other repositories without exact revision/license provenance; no whole-tree admission.
+- Chatterbox: Apache-2.0 headers and a third-party MIT adaptation referencing an absent included license directory; no complete derivative notice clearance.
+
+These are source admission decisions only. No new capabilities, models, assets, engine controls or package installs were introduced.

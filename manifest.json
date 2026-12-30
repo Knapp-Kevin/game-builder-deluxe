@@ -144,6 +144,34 @@
       "integration": "pinned source-reference Gitlink only; no automatic skill installation, scripts, hooks or MCP activation; historical restrictions retained",
       "prerequisites": "Agent skill host; optional Ink runtime",
       "last_commit_date": "2026-05-06"
+    },
+    {
+      "name": "game-web3d-skills",
+      "path": "external/game-web3d-skills",
+      "url": "https://github.com/j4flmao/agent-skills.git",
+      "commit": "982203e52afe0b726a7847599a8bfb293890e0c5",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "b6b8d73f01a48d1411da29d8196e2d85cd91cc9e8d7ae6ac4863ae7e06e6d314",
+      "capability": "Historically reviewed game and Web3D methods; other domains outside scope",
+      "source_only": true,
+      "integration": "Pinned inert source-reference Gitlink; no automatic install, runtime, hooks, skills or MCP activation. Only historically reviewed game/Web3D methods may be consulted.",
+      "prerequisites": "Agent skill host (not enabled)",
+      "last_commit_date": "2026-10-28"
+    },
+    {
+      "name": "agent-game-forge",
+      "path": "isolated/agent-game-forge",
+      "url": "https://github.com/0x0funky/agent-game-forge.git",
+      "commit": "96c8e15e450fc6fa4c96c60d1ddef41b0df43276",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "license_sha256": "08aed572ee6b0b5ea2a212c32eca0fa4edf390771ec1ee3f94fc121e01152ac2",
+      "capability": "Standalone game authoring IDE reference only",
+      "source_only": true,
+      "integration": "Pinned inert source-reference Gitlink; no automatic install, runtime, hooks, skills or MCP activation. Isolated Apache-2.0 source; not part of MIT external tree.",
+      "prerequisites": "Independent Node/npm runtime (not installed)",
+      "last_commit_date": "2026-05-20"
     }
   ],
   "external_optional": [
@@ -152,7 +180,10 @@
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "commit": "07bce98d05ba2a91b191a1e5fc543d9ea53dc6d1",
       "license": "Apache-2.0",
-      "integration": "separately installed; preserve its LICENSE and NOTICE"
+      "integration": "External-only; exact Apache-2.0 LICENSE and NOTICE inspected, tracked website fonts and sponsor artwork have unresolved individual rights.",
+      "license_file": "LICENSE",
+      "license_sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+      "notice_sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
     },
     {
       "name": "mcp-for-blender",
@@ -213,7 +244,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Bounded external runtime smoke and Godot import passed; no Gitlink; see external_adapters.json",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -317,16 +348,6 @@
       "last_commit_date": "2026-12-02"
     },
     {
-      "name": "game-web3d-skills",
-      "url": "https://github.com/j4flmao/agent-skills",
-      "commit": "982203e52afe0b726a7847599a8bfb293890e0c5",
-      "license": "MIT root",
-      "license_file": "LICENSE",
-      "license_sha256": "b6b8d73f01a48d1411da29d8196e2d85cd91cc9e8d7ae6ac4863ae7e06e6d314",
-      "integration": "External source reference only: broad multi-domain collection; use only historically reviewed game/Web3D methods; no blanket skill installation.",
-      "last_commit_date": "2026-10-28"
-    },
-    {
       "name": "media-production-skills",
       "url": "https://github.com/salomonMuriel/media-production-skills",
       "commit": "6ba42845c9d355776fb10091e47ee32e035509fc",
@@ -347,23 +368,13 @@
       "last_commit_date": "2026-10-25"
     },
     {
-      "name": "agent-game-forge",
-      "url": "https://github.com/0x0funky/agent-game-forge",
-      "commit": "96c8e15e450fc6fa4c96c60d1ddef41b0df43276",
-      "license": "Apache-2.0",
-      "license_file": "LICENSE",
-      "license_sha256": "08aed572ee6b0b5ea2a212c32eca0fa4edf390771ec1ee3f94fc121e01152ac2",
-      "integration": "External-only: Apache-2.0 root, separate IDE; no auto-install or source bundling.",
-      "last_commit_date": "2026-05-20"
-    },
-    {
       "name": "dcc-mcp-core",
       "url": "https://github.com/dcc-mcp/dcc-mcp-core",
       "commit": "696e96494ecb779b6052f0dd4bf5e90dd6bf324b",
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
-      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged."
+      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged. Tracked vendor DCC application icons not cleared."
     },
     {
       "name": "bevy-engine",
