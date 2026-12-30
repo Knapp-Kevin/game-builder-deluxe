@@ -226,7 +226,10 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         manifest = json.loads((ROOT / "manifest.json").read_text())
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         ch = next(e for e in lock["packages"] if e["name"] == "chatterbox-s3gen-flow-source-selection")
-        self.assertEqual(len(ch["files"]), 4)
+        self.assertEqual(set(ch["files"]), {ch["source_path"] + "/" + path for path in (
+            "decoder.py", "f0_predictor.py", "flow.py", "flow_matching.py",
+            "utils/class_utils.py", "utils/mask.py", "transformer/attention.py")})
+        self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 7)
         self.assertEqual(ch["upstream_provenance"][0]["commit"], "b6c5f9dfd2253c591969c8b13d72a6586e18de72")
         sonic = [e for e in lock["packages"] if e["name"].startswith("sonic-rift-")]
         self.assertEqual({e["source_path"]: len(e["files"]) for e in sonic},

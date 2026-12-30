@@ -10762,6 +10762,21 @@
           "git_blob": "6a9635bb0c12ad19f4511632333a4b4856bff031",
           "sha256": "63fc979521e1b758f0e8f3bee00a496a53184a714ef1a7a723b319a58158d612",
           "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/utils/class_utils.py": {
+          "git_blob": "cd31e48029ce1ee11728a2edbffec479cc0a1bd6",
+          "sha256": "02f3cb3a55ee124c279777245b09061fa15a8182e6e7d7762f8fa45c0a631948",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/utils/mask.py": {
+          "git_blob": "12e7e4ba299500f9839cf5ee11bf912dfff22b4f",
+          "sha256": "902c85fbbd1e30a0cb9792cdcf1b9acd97804bd5cb3b5d6a440dc236f274bb3e",
+          "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/transformer/attention.py": {
+          "git_blob": "95e1d84035e84b27cfa88680c3d42fc84c0b7aed",
+          "sha256": "28c38f1e3ea1aeac1526e98f8349d9f068e25f1f6ae246c60badc3d540d62794",
+          "mode": "100644"
         }
       },
       "excluded_files": {
@@ -10820,11 +10835,6 @@
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
-        "src/chatterbox/models/s3gen/transformer/attention.py": {
-          "git_blob": "95e1d84035e84b27cfa88680c3d42fc84c0b7aed",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
         "src/chatterbox/models/s3gen/transformer/convolution.py": {
           "git_blob": "4d5d96149154776000991a681a666fbe55e562fe",
           "mode": "100644",
@@ -10855,18 +10865,8 @@
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
-        "src/chatterbox/models/s3gen/utils/class_utils.py": {
-          "git_blob": "cd31e48029ce1ee11728a2edbffec479cc0a1bd6",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
         "src/chatterbox/models/s3gen/utils/intmeanflow.py": {
           "git_blob": "a83e712ebc0602c9ca76b720dc4d75f116fda596",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/utils/mask.py": {
-          "git_blob": "12e7e4ba299500f9839cf5ee11bf912dfff22b4f",
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
@@ -10901,6 +10901,18 @@
             "cosyvoice/hifigan/f0_predictor.py": {
               "git_blob": "5797c31aada757ac7ef65a70ff8ee21867a25df8",
               "sha256": "ba8ca6088a1d02d6086fea21d04d69ee9817bdd8ea2028998099cb0971a18669"
+            },
+            "cosyvoice/utils/class_utils.py": {
+              "git_blob": "c49de00c873340e6c45dd05299b684d81f19c5a4",
+              "sha256": "75d6977f7574304f8464cdb50c889564ca557a99a112419918b2981f0e8dcfc2"
+            },
+            "cosyvoice/utils/mask.py": {
+              "git_blob": "5d3dfd6ca6cd84e95f237a9aef4467cb7d2d4c33",
+              "sha256": "852c6e4b14201a238ab076396db599c157b2ee5a5a2aacf0f277ddce8c648976"
+            },
+            "cosyvoice/transformer/attention.py": {
+              "git_blob": "8c0c0983a833a6a91cae306a8198ebb2ca82696f",
+              "sha256": "41d269b2d5e3a3952c0a538f46480aff8570767eb88e80452f367436cef628b1"
             }
           }
         }

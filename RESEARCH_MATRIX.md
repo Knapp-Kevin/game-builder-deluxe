@@ -196,3 +196,11 @@ See [detailed evidence](docs/COMPONENT_ADMISSION.md#editor-control-provenance-an
 | [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | exact main pin | no controlling license; hold | Local-first image/video studio and model discovery; no validated video generation; evaluation-only |
 
 No new star observations obtained. Pixelorama preferences and top-menu source scopes added under exact root MIT; Chatterbox source-only flow/pitch selection isolated. README and external referrals synchronized. See [admission evidence](docs/COMPONENT_ADMISSION.md#historical-cli-speech-and-rift-qualification-2026-12-30).
+
+## S3Gen and Optic Rift follow-up (2026-12-30)
+
+| Candidate | Exact revision | Disposition |
+|---|---|---|
+| [Chatterbox](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a/src/chatterbox/models/s3gen) | `cc812d31d4a9b05452a1b906b086f5417a4cbd4a` | Three additional Apache-2.0 file references in existing isolated S3Gen selection (seven total); root MIT and historical CosyVoice Apache notices reverified. Remaining mixed stack held. |
+| [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | `23ac7e4553ddc49a8d813c4af155238f036a0de3` | 49 preliminary source files across frontend, Rust core and Python workers; effective published license absent at reviewed pin. Evaluation only. |
+| [GameFactory-3A licensing clarification](https://github.com/OpenDCAI/GameFactory-3A/issues/121) | Existing pinned source | No upstream clarification received; unresolved VFX and motion material stays held. |
