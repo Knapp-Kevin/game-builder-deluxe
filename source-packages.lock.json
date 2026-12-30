@@ -10057,6 +10057,118 @@
           }
         }
       ]
+    },
+    {
+      "name": "chatterbox-voice-encoder-source",
+      "version": "commit-cc812d31d4a9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "source_path": "src/chatterbox/models/voice_encoder",
+      "tree_sha": "092b2fd71998f5ef95bb77487ef26d4a34328153",
+      "files": {
+        "src/chatterbox/models/voice_encoder/__init__.py": {
+          "sha256": "adf1bcef74e90dae0fcb5c2945103cbc0bd9af15cc9be4288f960ad7d22ce678",
+          "git_blob": "529e1e63e89f179ec06829bfc5f1afc80912433f"
+        },
+        "src/chatterbox/models/voice_encoder/config.py": {
+          "sha256": "0b41d794a16fd94929b37fd229dc61d3634178a11046a6b5834e109109a8e3c8",
+          "git_blob": "8e9782a20eac8bc41afaf38d80a8af862adac232"
+        },
+        "src/chatterbox/models/voice_encoder/melspec.py": {
+          "sha256": "0f5fea173841c5150fa6ea9236160798c8ee24afba724d65da61dce78a4d48e8",
+          "git_blob": "69147fc8c591c9364ff829a157af0ea3fcbd5770"
+        },
+        "src/chatterbox/models/voice_encoder/voice_encoder.py": {
+          "sha256": "4b12e9d49cbb7ce81e6731c02d4f37a9b763ef7419dba95a7e66ea078d49a9c3",
+          "git_blob": "d986f17fd6afab59364863b5e92fd56eec21236b"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
+          "trailing_newline": false
+        },
+        {
+          "path": "upstream/real-time-voice-cloning/LICENSE.md",
+          "sha256": "eb1c64d44a2206d59e5209c98cbd8fd9bb040ee818e800af9a7666bb9e0dc76b",
+          "repository": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+          "commit": "911679d0c27fb57cde8ef2b5967e9ed2dd543e10"
+        }
+      ],
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+          "commit": "911679d0c27fb57cde8ef2b5967e9ed2dd543e10",
+          "files": {
+            "encoder/inference.py": {
+              "sha256": "5e38f818ec350235c7fdf16a39c6c120d682985c491324d2dcdba6b4f0303be4",
+              "git_blob": "43862e43e663dc5b2053c0f784dfac98cb0bacb3"
+            },
+            "encoder/model.py": {
+              "sha256": "4c3ffd2fd8eb64d01bbd69df4fc134fbef208b636b4744236c283a6ccdae48a0",
+              "git_blob": "e050d3204d8f1becdf0f8b3133470708e5420cea"
+            },
+            "encoder/params_data.py": {
+              "sha256": "fc2ffe7e3973ab1dba0b6e453270afe9f1f448d3f2e70e84a748e69e2ea64894",
+              "git_blob": "bdb1716ed45617f2b127a7fb8885afe6cc74fb71"
+            },
+            "encoder/params_model.py": {
+              "sha256": "39bf3f26bf5002be90d88ebb7a1834e1e8e7fc9d680103b0148fcd2352b6dcf5",
+              "git_blob": "3e356472fb5a27f370cb3920976a11d12a76c1b7"
+            },
+            "encoder/audio.py": {
+              "sha256": "d84342991c8af413573d8e32ced43658739264c245280ba0daf1c67ad06a2788",
+              "git_blob": "799aa835499ce8b839290f28b2c8ffb629f37565"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "trellis2-ovoxel-examples-source",
+      "version": "commit-75fbf0183001",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/microsoft/TRELLIS.2",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "source_path": "o-voxel/examples",
+      "tree_sha": "0fa72f43511ad0c1e5eb00f90a25d2cb801aca17",
+      "files": {
+        "o-voxel/examples/mesh2ovox.py": {
+          "sha256": "0537044b0f4c3f7ee1c2f13a2ba9b2ab2b7aeed8882f2bcd6e9d5380349bc09c",
+          "git_blob": "54d0c9b9d94941bd3d6854002264d636f64a1338"
+        },
+        "o-voxel/examples/ovox2glb.py": {
+          "sha256": "92651afd55afb91b7ce32a46d70c076e49227d5e39ce6dddbd4aa680fd5f7823",
+          "git_blob": "230631084997d686e9c66468d3314e8c142571a3"
+        },
+        "o-voxel/examples/ovox2mesh.py": {
+          "sha256": "d37d353ba51d386c7dddbac416677095fb2f8744a479faedad9d55c14d4123e3",
+          "git_blob": "eb5a6be5a91c6af9b8152051a1badcbd7fb73074"
+        },
+        "o-voxel/examples/render_ovox.py": {
+          "sha256": "ee3b9be38fc895635334cabd1544c156cee9d572eca8a7d0cfa6f5e00e785511",
+          "git_blob": "a4a27c09c7fda6183dca42099e78b375f29f2515"
+        },
+        "o-voxel/examples/utils.py": {
+          "sha256": "a0ce4d858172cc74f7497399541a510190ab1434ff367714a2c77cd9ca0de68c",
+          "git_blob": "f9a8a6a26271d6fd37d53b039d5e8bedb8548280"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb",
+          "trailing_newline": false
+        }
+      ]
     }
   ]
 }

@@ -368,7 +368,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
-      "integration": "Three MIT source scopes locked: t3, s3tokenizer, tokenizers. Whole distribution, voice encoder, s3gen, models/voices and runtime held.",
+      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Whole distribution, s3gen, models/voices and runtime held.",
       "last_commit_date": "2026-12-25"
     },
     {
@@ -378,7 +378,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb",
-      "integration": "Exact MIT O-Voxel Python/native and trellis2 model source scopes locked; GLIDE MIT attribution pinned and preserved. Excludes Eigen Gitlink, assets, weights and runtime/native dependencies.",
+      "integration": "Exact MIT O-Voxel Python/native/example and trellis2 model source scopes locked; GLIDE MIT attribution pinned and preserved. Examples inert, no sample asset download or execution. Excludes Eigen Gitlink, assets, weights and runtime/native dependencies.",
       "last_commit_date": "2026-06-05"
     },
     {
@@ -636,7 +636,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "53c25d4d59eea404395a8d66e3e8dbb00956b40e1b601466208611b212f58e99",
+    "sha256": "b19d490a6523ed2d25ed5bbf3a7c43d92f62d59ece9a6a121cc88e21b1d00e31",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -832,6 +832,22 @@
       },
       {
         "name": "trellis2-model-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-75fbf0183001",
+        "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd"
+      },
+      {
+        "name": "chatterbox-voice-encoder-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cc812d31d4a9",
+        "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
+      },
+      {
+        "name": "trellis2-ovoxel-examples-source",
         "license": "MIT",
         "source_only": true,
         "kind": "git-subtree",
