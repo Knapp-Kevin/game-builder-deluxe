@@ -280,3 +280,13 @@ No new star observations. See [exact evidence](docs/COMPONENT_ADMISSION.md#gamef
 | [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | Unchanged upstream pin | Owner-controlled license-only candidate tree verified, publication/CI/review pending. No source admitted. |
 
 No new star observations. See [scope evidence](docs/COMPONENT_ADMISSION.md#independent-scene-helpers-and-exact-optic-publication-candidate-2026-12-30).
+
+## Engine forwarding and complete MIT source scope evidence (2026-12-30)
+
+| Candidate | Reviewed revision | Disposition |
+|---|---|---|
+| [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing pin | Apache-2.0 20 CLI forwarding scripts admitted as isolated source references; 68 scopes / 1004 unique files. No installers, runtime or disputed shader/motion source. |
+| [Sculta](https://github.com/wrong-nebula/sculta/tree/36d0cfe89252ebdfd3bd8918f3783af2e897d275) | Existing pin | MIT four additional complete source trees; CAD subtree held for ISO table provenance. |
+| [Vecto3d](https://github.com/lakshaybhushan/vecto3d/tree/d8078ffb7df9e03c32bad0c58f6dad743b0bafd7) | Existing pin | MIT two additional complete source trees; stylesheet/UI template provenance, media and runtime held. |
+
+No new star observations; existing runtime prerequisites unchanged. See [scope evidence](docs/COMPONENT_ADMISSION.md#engine-cli-wrappers-and-complete-mit-source-boundaries-2026-12-30).
