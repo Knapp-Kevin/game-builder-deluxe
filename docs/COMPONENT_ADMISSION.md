@@ -195,3 +195,11 @@ The Inverse-VFX dataset at [89f1751925f2d8dc4a4f084b688a77f406ff4470](https://hu
 - **Held:** `rig_io.py`. Official Seed3D/Puppeteer Apache-2.0 pin `1c0f9fc6ad209667a0ec5ceac9b59964938a8b51` contains `export.py`, but the separately credited `export_glb.py` is absent from the inspected history. A public search did not establish its source. Require exact upstream file/revision and controlling notice or upstream clarification.
 
 No runtime promotion, shader compilation, native editor testing, dependency installation or feature expansion.
+
+### Upstream clarification requested (2026-12-30)
+
+[OpenDCAI/GameFactory-3A #121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) is the active upstream request for the remaining shader and retarget-source provenance. It asks for exact source revisions and controlling permissive notices for the fluid/VAT custom HLSL, Unreal-derived post-processing blocks, and separately credited Puppeteer exporter. It was open with zero comments on submission verification; a request is not a license grant.
+
+Additional verification: both GameFactory's live default branch and the inspected pin are `b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5`. Its motion installer explicitly pins [Seed3D/Puppeteer](https://github.com/Seed3D/Puppeteer) at `1c0f9fc6ad209667a0ec5ceac9b59964938a8b51`. The newly inspected advertised PR heads `717589133c490c20792ffec8ad192648a73dbd2e` (#4) and `7a0976ad9fb23af7d3e0ba54c177edc8faf0d3f0` (#26) contain `export.py` but no `export_glb.py` anywhere in their reachable history. The GameFactory `rig_io.py` attribution first appears at `b2873aa031abae76ed46dd8025aeb281bd255550` (2026-08-11). An attempt to ask Seed3D directly returned GitHub HTTP 403; no Seed3D issue was created. Do not infer that the missing file never existed or that it shares the root license.
+
+**Acceptance:** await an authoritative maintainer reply or a pinned exact source with controlling permissive notices; verify the applicable rights and record digests before moving any held file into the existing file selections. No license exception, new component, model/asset, or runtime admission. GameFactory remains at 55 isolated boundaries / 869 unique files.
