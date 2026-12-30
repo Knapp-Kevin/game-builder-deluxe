@@ -157,6 +157,8 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             "src/UI/Recorder": 3, "src/UI/ColorPickers": 3,
             "src/UI/Nodes": 38, "src/UI/Buttons": 12,
             "src/UI/GlobalToolOptions": 5, "src/UI/ToolsPanel": 4,
+            "src/UI/Dialogs/ImageEffects": 61, "src/UI/Dialogs/HelperScripts": 4,
+            "src/Shaders/Effects/Rotation": 10,
         }
         self.assertEqual({e["source_path"]: len(e["files"]) for e in packages}, expected)
         self.assertEqual(len(packages), len(expected))
@@ -166,6 +168,9 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         nodes = next(e for e in packages if e["source_path"] == "src/UI/Nodes")
         self.assertEqual(len(nodes["licenses"]), 3)
         self.assertEqual({p["commit"] for p in nodes["upstream_provenance"]}, {"7f3b8f0e6c63dc924ee6a2923574c01c0c3437d0", "5dbd41da982dec4a165fc7da36a6977a3d917f42"})
+        rotation = next(e for e in packages if e["source_path"] == "src/Shaders/Effects/Rotation")
+        self.assertEqual(len(rotation["licenses"]), 4)
+        self.assertEqual({p["commit"] for p in rotation["upstream_provenance"]}, {"5dfee6e89cd955dd01dccfe70c9979f9b55bb1bf", "43671bc6eb921e013b19ea74effecc3368fbd58c"})
         files = set()
         for e in packages:
             self.assertEqual(e["license"], "MIT")
@@ -190,3 +195,23 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
                     f"({len(kokoro)} Kokoro and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
         readme = (ROOT / "README.md").read_text()
         self.assertIn(expected, readme, "Update the README inventory alongside any source admission")
+
+    def test_ludo_vecto_references_are_inert_and_referral_synchronized(self):
+        packages = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
+        for prefix, expected in (
+            ("ludo-cli-", {"skills/ludo": 1, "spec": 1}),
+            ("vecto3d-", {"lib": 13, "components/controls": 5, "components/edit": 7,
+                         "components/previews": 6, "components/forms": 2, "hooks": 3}),
+        ):
+            entries = [e for e in packages if e["name"].startswith(prefix)]
+            self.assertEqual({e["source_path"]: len(e["files"]) for e in entries}, expected)
+            self.assertEqual(len(entries), len(expected))
+            for entry in entries:
+                self.assertTrue(entry["source_only"])
+                self.assertFalse(entry["runtime_enabled"])
+                self.assertEqual(entry["license"], "MIT")
+        guide = (ROOT / "docs/EXTERNAL_REFERRALS.md").read_text()
+        readme = (ROOT / "README.md").read_text()
+        for url in ("https://github.com/Ludo-AI/ludo-cli", "https://github.com/lakshaybhushan/vecto3d"):
+            self.assertIn(url, guide)
+            self.assertIn(url, readme)
