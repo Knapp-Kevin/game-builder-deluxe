@@ -288,7 +288,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only.",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only. Four additional MIT source subtrees (cels, layers, utility tools and 3D shape editor) source-locked; full drawing-tool and editor distribution remain excluded.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -437,7 +437,7 @@
       "license": "Apache-2.0 root; mixed third-party materials excluded",
       "license_file": "LICENSE",
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
-      "integration": "58 isolated inert scoped source references (909 files); 8 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
+      "integration": "59 isolated inert scoped source references (921 files); 9 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
       "last_commit_date": "2026-12-29"
     }
   ],
@@ -636,7 +636,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "dde7bdf24d45152aa3f5443690242067135dad3f25441c7fff435b4875df720d",
+    "sha256": "a6406546de28f5e5287db14eead869f786a1e3d47370f56a25241eb4f60259c1",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -861,12 +861,44 @@
         "kind": "git-subtree",
         "version": "commit-f6ea1d2ec4a8",
         "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-cel-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-layer-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-utility-tools-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-3d-tools-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "039f2e6d8e19a1ce2d0a99aa8d8969f492a8c72a7e41bb363f2172b6d3cfb556",
+    "sha256": "0be0c2a20c86682acc02a7b1dc103ba4294087ea5d8c1a1419f6b9adf8badbae",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1342,6 +1374,14 @@
       },
       {
         "name": "gamefactory-3a-object-model-entrypoints-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-regression-source-selection",
         "license": "Apache-2.0",
         "source_only": true,
         "kind": "git-file-selection",

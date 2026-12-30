@@ -158,3 +158,8 @@ Five additional inert Apache-2.0 selections (99 files) at the existing pin: Godo
 ### Existing asset-routing source follow-up (2026-12-30)
 
 - GameFactory-3A: [operator dispatchers](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5/operators) (six Python files) and [3D object-model entrypoints](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5/models/gen_3d_object) (seven Python files). Exact Apache-2.0 root notice and pinned file selections; nested vendor/asset/dependency code excluded. Inert references to existing generation routes, no API use, execution or feature expansion. See the [admission evidence](docs/COMPONENT_ADMISSION.md#existing-object-scene-and-motion-routing-source-qualification-2026-12-30).
+
+### Existing pixel-art and regression source follow-up (2026-12-30)
+
+- Pixelorama: four additional [MIT cel/layer and utility/3D tool source scopes](https://github.com/Orama-Interactive/Pixelorama/tree/f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa/src) (48 files); exact root notice, source hashes and attribution screening. Whole-tree, drawing/selection and parser attribution holds remain.
+- GameFactory-3A: [selected adapter and model regression source](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5/test) (12 Python files); Apache-2.0 isolated reference with full exclusion inventory. No test execution, dependencies, assets or upstream API calls. See [admission evidence](docs/COMPONENT_ADMISSION.md#existing-pixel-art-and-regression-source-qualification-2026-12-30).
