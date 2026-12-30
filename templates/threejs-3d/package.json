@@ -1,0 +1,13 @@
+{
+  "name": "gbd-threejs-3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "scripts": {
+    "test": "node --test simulation.test.js"
+  }
+}

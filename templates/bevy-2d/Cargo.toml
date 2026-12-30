@@ -1,0 +1,15 @@
+[package]
+name = "gbd-bevy-starter"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT"
+[dependencies]
+bevy = { version = "=0.18.1", optional = true, default-features = false, features = ["2d", "x11"] }
+[features]
+default = ["engine"]
+engine = ["dep:bevy"]
+[[bin]]
+name = "gbd-bevy-starter"
+path = "src/main.rs"
+required-features = ["engine"]

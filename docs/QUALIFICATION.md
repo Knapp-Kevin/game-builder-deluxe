@@ -35,3 +35,7 @@ See [external adapter evidence](EXTERNAL_ADAPTERS.md) for Linux Pixelorama, Scul
 ## Engine qualification follow-up
 
 See [engine qualification](ENGINE_QUALIFICATION.md) for the admitted read-only Bevy MCP, the contained Three.js build/handshake, Unity static audit and held runtime gates.
+
+## Multi-engine starter expansion
+
+See [engine coverage and verification](ENGINE_STARTERS.md): Phaser and Three.js browser playtests, Bevy Rust tests, Unity/Unreal source starters and official Unreal skills. Native editor acceptance remains pending.

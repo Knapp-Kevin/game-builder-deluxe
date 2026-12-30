@@ -3,16 +3,18 @@
 ![Game Builder Deluxe: a tile grid, a 3D cube and connected pipeline nodes](docs/assets/banner.svg)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-2d947f)](LICENSE)
-[![Prototype engine: Godot 4](https://img.shields.io/badge/prototype-Godot%204-478cbf)](templates/2d-top-down/README.md)
+[![Engine starters: 8](https://img.shields.io/badge/engine%20starters-8-478cbf)](#choose-an-engine)
+[![Engine targets: 6](https://img.shields.io/badge/engine%20targets-6-2d947f)](#choose-an-engine)
 
 Building a game with AI often means juggling disconnected art tools, 3D editors, game engines and agent instructions. Each handoff creates another opportunity for incompatible assets, broken builds or unclear licensing.
 
-Game Builder Deluxe brings those steps into a single open-source workflow. It connects independently pinned creative tools, provides agent routing rules, validates local assets, generates Model Context Protocol (MCP) client configurations and ships runnable 2D, HD-2D and 3D starter projects. Start with a working Godot prototype, then choose the tools that fit your game.
+Game Builder Deluxe brings those steps into a single open-source workflow. It connects independently pinned creative tools, provides agent routing rules, validates local assets, generates Model Context Protocol (MCP) client configurations and ships runnable 2D, HD-2D and 3D starter projects. Start with the engine that fits your game: Godot, Unity, Unreal Engine, Bevy, Phaser or Three.js. Each route has its own starter source, setup instructions, and explicit qualification status.
 
-**Status:** early development. The Godot starter smoke tests, Godot MCP handshake and temporary-scene wiring have been exercised locally. This is not yet an autonomous, end-to-end game generator or a qualified multi-engine release.
+**Status:** early development. Godot (three starters), Phaser and Three.js have passed bounded runtime playtests. Bevy has passed Rust rule tests and reference MCP qualification; Unity and Unreal have original source starters awaiting editor acceptance. This is not yet an autonomous, end-to-end game generator.
 
 ## Contents
 
+- [Choose an engine](#choose-an-engine)
 - [Quick start](#quick-start)
 - [Choose a workflow](#choose-a-workflow)
 - [Connect your agent](#connect-your-agent)
@@ -20,9 +22,30 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It co
 - [Architecture and verification](#architecture-and-verification)
 - [Licensing and contribution](#licensing-and-contribution)
 
+## Choose an engine
+
+| Engine | Starter projects | Verification | Agent control |
+|---|---|---|---|
+| **Godot 4** | [2D](templates/2d-top-down), [HD-2D](templates/hd-2d), [3D](templates/3d-prototype) | 3/3 headless playtests | Pinned Godot MCP qualified |
+| **Unity 6** | [3D C# project](templates/unity-3d) | Editor compilation and playmode pending | External Unity MCP/ACP candidates |
+| **Unreal Engine 5** | [3D C++ project](templates/unreal-3d) | Native build and PIE pending | [Epic MIT agent skills](external/unreal-engine-skills); official editor MCP external |
+| **Bevy 0.18.1** | [2D Rust project](templates/bevy-2d) | Simulation tests passed; engine compile/render pending | Original read-only reference MCP qualified |
+| **Phaser 3** | [2D browser project](templates/phaser-2d) | Headless browser playtest passed | Source-first agent workflow |
+| **Three.js** | [3D browser project](templates/threejs-3d) | Headless browser playtest passed | Source-first workflow; raw DevTools MCP held |
+
+Create a standalone project without copying the orchestrator or its dependencies:
+
+```sh
+python pipelines/create_project.py --list
+python pipelines/create_project.py --engine unity --output ../my-unity-game
+python pipelines/create_project.py --engine unreal --output ../my-unreal-game
+```
+
+Use the generated project's README for setup. The factory copies only tracked starter source into a new directory, never installs engines or overwrites a project. See [engine coverage](docs/ENGINE_STARTERS.md) for evidence, optional upstream routes, license boundaries and remaining acceptance gates.
+
 ## Quick start
 
-Install Git, Python 3.10 or newer and Godot 4. Node.js/npm are needed only for Node MCP servers. Optional tools include FFmpeg, Blender, Aseprite, uv, Rust/Cargo, Unity and Unreal, depending on the selected route.
+Install Git and Python 3.10 or newer. Engines and tools are selected per project: Godot for Godot starters; Node/npm and a browser for Phaser/Three.js; Rust/Cargo for Bevy; separately licensed Unity or Unreal editors for native projects. Optional asset tools include FFmpeg, Blender, Aseprite and uv.
 
 Clone the current development baseline from main:
 
@@ -31,6 +54,8 @@ git clone --recurse-submodules https://github.com/Knapp-Kevin/game-builder-delux
 cd game-builder-deluxe
 python pipelines/bootstrap.py --strict
 python pipelines/audit_licenses.py
+python pipelines/create_project.py --list
+# Example: Godot 2D (requires Godot on PATH)
 godot --path templates/2d-top-down
 ```
 
@@ -54,7 +79,7 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 | Sprite art and maps | [Agent Sprite Forge](external/agent-sprite-forge), [Aseprite MCP](external/aseprite-mcp) | Upstream setup and applicable editor required |
 | Model cleanup and export | [Blender Skills](external/blender-skills), [Blender Open MCP](external/blender-open-mcp) | Separate Blender installation |
 | Bevy | [Read-only Bevy reference MCP](docs/ENGINE_QUALIFICATION.md#bevy-admitted-read-only-reference-route) | Actual Bevy 0.18.1 source lookup; not engine controls |
-| Three.js and Unity | [Engine qualification](docs/ENGINE_QUALIFICATION.md) | Three.js contained build/handshake passed; live routes held for security and editor acceptance |
+| Unity / Unreal / web | [Engine starters](docs/ENGINE_STARTERS.md) | Native editor or browser workflow; see explicit status |
 | Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
 | Local sprite export, procedural 3D and NPC speech | [External adapters](docs/EXTERNAL_ADAPTERS.md) | Pixelorama, Sculta and Kokoro; bounded Linux/Godot handoff passed, external only |
 | Branching narrative | [Narrative fixture](templates/narrative/harbor.json) | Structural validation with `pipelines/validate_narrative.py` |

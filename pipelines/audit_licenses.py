@@ -71,6 +71,26 @@ def audit():
             failures.append("license content scan failed: " + entry["path"])
     if seen != set(nested):
         failures.append("nested license inventory mismatch")
+    # The web starter locks may reference only explicitly reviewed package versions.
+    lock_inventory = {}
+    for entry in manifest.get("external_runtime_dependencies", []):
+        key = entry["lock"]
+        if entry["license"] not in {"MIT", "Apache-2.0", "BSD-3-Clause"}:
+            failures.append("disallowed external runtime license: " + entry["name"])
+        lock_inventory.setdefault(key, {})["node_modules/" + entry["name"]] = (entry["version"], entry["license"])
+        if f"### {entry['name']}@{entry['version']}" not in notices:
+            failures.append("missing external package notice: " + entry["name"])
+    for lock_path, expected in lock_inventory.items():
+        try:
+            packages = json.loads((ROOT / lock_path).read_text(encoding="utf-8"))["packages"]
+            actual = {name: (entry.get("version"), entry.get("license")) for name, entry in packages.items() if name}
+            if actual != expected:
+                failures.append("unreviewed web runtime lock entry: " + lock_path)
+            for name, entry in packages.items():
+                if name and not entry.get("integrity", "").startswith("sha512-"):
+                    failures.append("missing SHA-512 package integrity: " + name)
+        except (OSError, ValueError, KeyError) as exc:
+            failures.append("cannot read external package lock: " + str(exc))
     # Scope: authored code and tracked upstream files; dependency/model rights need separate audit.
     for path in (ROOT / "pipelines").glob("*.py"):
         if re.search(r"(?i)\b(?:GPL-\d|AGPL-\d)\b", path.read_text(encoding="utf-8")):
