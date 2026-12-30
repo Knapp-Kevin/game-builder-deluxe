@@ -172,6 +172,34 @@
       "integration": "Pinned inert source-reference Gitlink; no automatic install, runtime, hooks, skills or MCP activation. Isolated Apache-2.0 source; not part of MIT external tree.",
       "prerequisites": "Independent Node/npm runtime (not installed)",
       "last_commit_date": "2026-05-20"
+    },
+    {
+      "name": "dcc-mcp-core",
+      "path": "external/dcc-mcp-core",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-core.git",
+      "commit": "adabad4fb64d983d52b4f148147497351354633d",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
+      "capability": "Foundational DCC action and protocol source reference; historical release",
+      "source_only": true,
+      "integration": "Pinned inert historical source reference (v0.10.0); no dependency installation, upstream code execution, editor loading, skills or MCP activation.",
+      "prerequisites": "Python only if separately qualified; not installed or paired with Blender v0.1.25",
+      "last_commit_date": "2026-03-28"
+    },
+    {
+      "name": "dcc-mcp-blender",
+      "path": "external/dcc-mcp-blender",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-blender.git",
+      "commit": "11c2e462f31ad8b4a9ec5aaaba5e3aa05f4e5ef9",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "24b2d12f8eae1106ed8f7c6554e01b47a4ed90696d49aaf92797807a1e78ab04",
+      "capability": "Historical Blender scene, modeling and interchange source reference",
+      "source_only": true,
+      "integration": "Pinned inert historical source reference (v0.1.25); no dependency installation, upstream code execution, editor loading, skills or MCP activation.",
+      "prerequisites": "External Blender and core >=0.19.17,<1.0.0 only if separately qualified; not installed",
+      "last_commit_date": "2026-07-12"
     }
   ],
   "external_optional": [
@@ -222,7 +250,7 @@
       "url": "https://github.com/wrong-nebula/sculta",
       "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
       "license": "MIT (root); binary and asset provenance pending",
-      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json",
+      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json. Upstream benchmark and launch generators identified; prebuilt WASM is also included in the upstream npm files list, not a clean source-only package. No media-free release tag found.",
       "license_file": "LICENSE",
       "license_sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
     },
@@ -244,7 +272,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded.",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -358,23 +386,23 @@
       "last_commit_date": "2026-11-02"
     },
     {
-      "name": "dcc-mcp-blender",
+      "name": "dcc-mcp-blender-runtime",
       "url": "https://github.com/dcc-mcp/dcc-mcp-blender",
       "commit": "8d8027fe4377b4d399d545869fc11b80e04ff785",
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "24b2d12f8eae1106ed8f7c6554e01b47a4ed90696d49aaf92797807a1e78ab04",
-      "integration": "External-only: media, test PNG corpus, packaging and shared-core endpoint security not cleared.",
+      "integration": "External-only: media, test PNG corpus, packaging and shared-core endpoint security not cleared. Historical clean source is separately pinned at external/dcc-mcp-blender; this newer candidate remains held and is not the admitted pin.",
       "last_commit_date": "2026-10-25"
     },
     {
-      "name": "dcc-mcp-core",
+      "name": "dcc-mcp-core-runtime",
       "url": "https://github.com/dcc-mcp/dcc-mcp-core",
       "commit": "696e96494ecb779b6052f0dd4bf5e90dd6bf324b",
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
-      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged. Tracked vendor DCC application icons not cleared."
+      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged. Tracked vendor DCC application icons not cleared. Historical clean source is separately pinned at external/dcc-mcp-core; this newer candidate remains held and is not the admitted pin."
     },
     {
       "name": "bevy-engine",

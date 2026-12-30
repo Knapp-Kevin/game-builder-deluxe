@@ -64,3 +64,13 @@ See [qualification evidence](docs/DCC_BUDDY_QUALIFICATION.md).
 See [component admission register](docs/COMPONENT_ADMISSION.md) for exact historical pins, root license hashes, additional asset/license findings and incorporation decisions. Godot Skills and Narrative Skills were admitted as source-only MIT Gitlinks; the remaining inspected sources have explicit external-only dispositions. Earlier rows preserve historical observations, not current admission status.
 
 Final admission follow-up: historical game/Web3D reference Gitlink (MIT) and separately isolated Agent Game Forge reference Gitlink (Apache-2.0) are incorporated, with exact notices and unchanged runtime gates. See [current dispositions](docs/COMPONENT_ADMISSION.md).
+
+## Focused license resolution
+
+| Repository / version | Exact pin / date | Verified license | Disposition |
+|---|---|---|---|
+| [DCC Buddy Blender v0.1.25](https://github.com/dcc-mcp/dcc-mcp-blender/tree/11c2e462f31ad8b4a9ec5aaaba5e3aa05f4e5ef9) | 11c2e462f31ad8b4a9ec5aaaba5e3aa05f4e5ef9 / 2026-07-12 | MIT exact LICENSE | Inert Gitlink `external/dcc-mcp-blender`; runtime and newer pin held |
+| [DCC Buddy Core v0.10.0](https://github.com/dcc-mcp/dcc-mcp-core/tree/adabad4fb64d983d52b4f148147497351354633d) | adabad4fb64d983d52b4f148147497351354633d / 2026-03-28 | MIT exact LICENSE | Inert Gitlink `external/dcc-mcp-core`; not a compatible runtime dependency of Blender v0.1.25 |
+| [Pixelorama's standalone GIF addon upstream](https://github.com/jegor377/godot-gdgifexporter/tree/76bd1f8b3f47ffe977a20673c13a0e16de7c5e61) | 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61 / 2025-11-06 | MIT root and two nested licenses; sample media unverified | Source-boundary investigation only; external-only, no Gitlink or new feature |
+
+The prior star observations are retained; no new star count was obtained for these historic tags or the GIF addon. See [focused evidence](docs/COMPONENT_ADMISSION.md#focused-licensing-blocker-resolution-2026-12-29) for Sculta, Pixelorama and DCC Buddy Unity/Unreal exclusions and runtime prerequisites.

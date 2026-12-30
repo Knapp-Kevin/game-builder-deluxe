@@ -37,3 +37,9 @@
 [submodule "isolated/agent-game-forge"]
 	path = isolated/agent-game-forge
 	url = https://github.com/0x0funky/agent-game-forge.git
+[submodule "external/dcc-mcp-core"]
+	path = external/dcc-mcp-core
+	url = https://github.com/dcc-mcp/dcc-mcp-core.git
+[submodule "external/dcc-mcp-blender"]
+	path = external/dcc-mcp-blender
+	url = https://github.com/dcc-mcp/dcc-mcp-blender.git
