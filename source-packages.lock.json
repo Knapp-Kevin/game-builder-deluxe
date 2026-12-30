@@ -5022,6 +5022,2191 @@
           "mcpforunityserver-10.4.0.dist-info/licenses/LICENSE": "6efe650c965012ac418238dcd6b9116e4130a5220717ef0dfb539dd159c4245c"
         }
       }
+    },
+    {
+      "name": "dcc-mcp-core-python-source",
+      "version": "0.22.7-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/dcc-mcp/dcc-mcp-core",
+      "commit": "5e4466b6043b48a3f61ebb24681da6574445ec80",
+      "source_path": "python/dcc_mcp_core",
+      "tree_sha": "b02564593fcd86032d55aeda767cfc162c9ee618",
+      "files": {
+        "python/dcc_mcp_core/__init__.py": {
+          "sha256": "c58408a1232cb30e6e2d5fd2c10c8571348d4976f7660e842e928e6e27f39570",
+          "git_blob": "781dc1a4900bedf1c8a566cf41c891a710183b04"
+        },
+        "python/dcc_mcp_core/__main__.py": {
+          "sha256": "05bc5a6beaba1cbef1b17af6921957a0a1bbf4049a50b55c4d399fd6eba7ffa2",
+          "git_blob": "48dabb549c86fdc7cb73c2910b899cf4507da011"
+        },
+        "python/dcc_mcp_core/_buddy.py": {
+          "sha256": "46f08a7e7c284c71895a8c2bd6476e043dae64cd9f4e78b1cdff3854d14e7dbd",
+          "git_blob": "eca3450e54c0292ce5d9afa4b42e1df7bb4ea39d"
+        },
+        "python/dcc_mcp_core/_core.pyi": {
+          "sha256": "fd686065d8b4bbab25b8c0e683a8c9a0623dadeee2cc181b01b76894b97b158f",
+          "git_blob": "9b3b64c7b21c137dc5f25754b09921fada3be684"
+        },
+        "python/dcc_mcp_core/_exports.py": {
+          "sha256": "b59a5e2704466bd5a3f83b540b3ca96f7fd9a4fc93074aa1f8e4c1267f87363b",
+          "git_blob": "c4a950e820d37bb606e46d7ae2d33300cb3220b1"
+        },
+        "python/dcc_mcp_core/_install_lifecycle_process.py": {
+          "sha256": "c318884155c69ce2afee8c85a1dee918ac472fb8002bcc5350878b5a8d415b2b",
+          "git_blob": "3a7c3c6ee15d0894d8ecb6c65ab1f995548cc0af"
+        },
+        "python/dcc_mcp_core/_install_lifecycle_readiness.py": {
+          "sha256": "8c48641e9772740c3693bdb600d7032e4dbec50d743d500a3a1d1fa9ed00d4cd",
+          "git_blob": "9bbcd7ef897419ff3be59e91350f26e62d09ce24"
+        },
+        "python/dcc_mcp_core/_install_lifecycle_runtime.py": {
+          "sha256": "a015dee75bdf8dd2b5c9fbb1de56758c98ab72389759e1bbc7bd3603394249cb",
+          "git_blob": "1f9e2d15a5dc2771c921b67280f83dff1b9539d9"
+        },
+        "python/dcc_mcp_core/_install_lifecycle_sidecar.py": {
+          "sha256": "30adfe645a6acce06da68324f268b3efc248aad5afd6749f6c5a01846465f0c8",
+          "git_blob": "9e1ea9e17430d69b1e11089b5f3cb82a57a160d6"
+        },
+        "python/dcc_mcp_core/_json_codec.py": {
+          "sha256": "8ed27c810d090c8d8f50c74f5c969e718a2e307f31aac57df431936645fdb0ee",
+          "git_blob": "90aba7500b0f4ffd7f41cccf5081ce9e5022c8b2"
+        },
+        "python/dcc_mcp_core/_lazy.py": {
+          "sha256": "f50f0301471bb271950607cf940c70362f4dc498f12c54ef428d0851ccc5561c",
+          "git_blob": "6a9c58cc8adbbd5d5982921894ad6e589ef67455"
+        },
+        "python/dcc_mcp_core/_lifecycle_events.py": {
+          "sha256": "8cb19d4c3e00a05f98a2796e8c1a6abbb1fac3112256267aa5e90ac54aeac90d",
+          "git_blob": "b14a4fe049669b52610d21fe12de7b38f1800205"
+        },
+        "python/dcc_mcp_core/_lite_fallback.py": {
+          "sha256": "29df341c9f974dc74116578bec4fca84251a737cf4b70b41ead6407fa1678812",
+          "git_blob": "532a261a10c58e56eab3d1385b138d1829c6553e"
+        },
+        "python/dcc_mcp_core/_path_util.py": {
+          "sha256": "38e6643df120e28c5de8fb0bd16f090d9b32a7f2cda5f7bdc585e769ae56b973",
+          "git_blob": "edfe69b95763920f913ec683d3f0811e4d3adef7"
+        },
+        "python/dcc_mcp_core/_py37_fallback.py": {
+          "sha256": "c4e43e0f4b7391f57f3888beffddd202522d6b5af8b791698fababa51f34a009",
+          "git_blob": "89e035cbbcb04f02633ba1e3d100c8dce081fef2"
+        },
+        "python/dcc_mcp_core/_registration.py": {
+          "sha256": "36dbdc2665ae8e95eef4cc053d849b71a8aafff547715cb747696a3e8b18a1e6",
+          "git_blob": "c15250bf58d02d8df1975c60c3e5cabf4eb2da85"
+        },
+        "python/dcc_mcp_core/_runtime/__init__.py": {
+          "sha256": "6280d3554a7f2e01d167d00e09741bf1acdc0ebf46ca271e980276b16fed8638",
+          "git_blob": "e7df803c53a3c1c3a7ab3f052e4e80a0a43063c7"
+        },
+        "python/dcc_mcp_core/_runtime/config_bridge.py": {
+          "sha256": "2929d3183b77668bbc2a2d90e5c800f32866ced90eac1c5325ba9f3eae37cc94",
+          "git_blob": "ac8775bdfe4643458721820dcf12ffe9f3aa7c7d"
+        },
+        "python/dcc_mcp_core/_runtime/core_availability.py": {
+          "sha256": "8944852c1b892761338379ce820a5d075d716f24f1ba8ea8da5aa9e94cdacc02",
+          "git_blob": "0423acb6973578d495e27e495e229a8f5d7730db"
+        },
+        "python/dcc_mcp_core/_runtime/instance_identity.py": {
+          "sha256": "cb771e30d365d59ca461abbbf2a4966ba2bdeae0dbba4300086e987f38cfe78f",
+          "git_blob": "1d251dd862069a8074e7a68bd9ae7ed282a10af2"
+        },
+        "python/dcc_mcp_core/_runtime/instance_reuse.py": {
+          "sha256": "e4f4914a433783db522ebc4e684b2b05e715a1567440043a5da60a3e5d0a667c",
+          "git_blob": "51517162343f37e3cc43769641ce7cd5ba37305a"
+        },
+        "python/dcc_mcp_core/_runtime/mcp_http_config.py": {
+          "sha256": "8ba4471d2523f4c238e8e5727182105b6da9b849ca393fcab7d4217c7b02bbdc",
+          "git_blob": "94ae5c4a693f5919b44eed6d31fcc34506b33f39"
+        },
+        "python/dcc_mcp_core/_runtime/pure_skill_catalog.py": {
+          "sha256": "981465130915c339315e5bb08189072c761bb28d8bd8856a207fd385aca434e1",
+          "git_blob": "18f1655342dc343206d7b9900620c3d728c61fd5"
+        },
+        "python/dcc_mcp_core/_runtime/recipe_schema.py": {
+          "sha256": "1776c9b0750b4f37341c22b1325f85df656298d389d405b8388ac42a54cd049c",
+          "git_blob": "da8e036b9bbc139b029d4ebd8717cf8e86e37976"
+        },
+        "python/dcc_mcp_core/_runtime/recipe_schema_patterns.py": {
+          "sha256": "24f533a2fe5241983cf911a09d97878031ef2ce5f4b1245492842c97fec750f6",
+          "git_blob": "03c5e262bc7d730c027d97500952a9c4bd4a45e9"
+        },
+        "python/dcc_mcp_core/_runtime/server_factory.py": {
+          "sha256": "ec1d3725a71af6b51dee34594debfe58aafa04d0fa4f8bc4af5af5ed8e3d66ee",
+          "git_blob": "8da90987c9ad41ecfac55bb04122f8e000deb232"
+        },
+        "python/dcc_mcp_core/_runtime/sidecar_skill_server.py": {
+          "sha256": "30f475206d930470424f02fb06f02c2fb8a28aee0e90304acf43f44b228b698a",
+          "git_blob": "8b2105a5032ce38b149bd1c09dbae87e3daa3064"
+        },
+        "python/dcc_mcp_core/_runtime/skill_paths.py": {
+          "sha256": "f2532480c5e7a9675aac1f22f8eafef856185d112aee279b8c7e765c4f0e0d4a",
+          "git_blob": "867253830e96aaf2626b81718dcc597cd02d02c0"
+        },
+        "python/dcc_mcp_core/_runtime/tool_registry_py.py": {
+          "sha256": "70d04fb8baa685bbb3a60aea42bcf8c675eb029d30a5b0b15403667ed83cac70",
+          "git_blob": "43dfe41fb8be293db9d383e51b81bac64ab72357"
+        },
+        "python/dcc_mcp_core/_server/__init__.py": {
+          "sha256": "69f6a657f0242786db401a455bba7b1423bbe989a041858af1ec22f9d38eae9c",
+          "git_blob": "10949d977bcfd24b4ce5e36939533e4e3a8a2cb4"
+        },
+        "python/dcc_mcp_core/_server/_continuation_lifecycle.py": {
+          "sha256": "45bda563b5aced92a475905123d6609f57ec872c7d7314874ca133036095e932",
+          "git_blob": "4e4c665e57e94fc00ab554c3371428bd9f339b21"
+        },
+        "python/dcc_mcp_core/_server/_gateway_guardian_patrol.py": {
+          "sha256": "160ff886421b94aecef502c02d7f2c9fc64a8fdb3f9d594f00f782e1166a6e96",
+          "git_blob": "e3cfc7e7f9fbd76fe0cd95721f85e329b655a3c4"
+        },
+        "python/dcc_mcp_core/_server/_gateway_registry.py": {
+          "sha256": "3992cc8553c209466a4893dc75089e74c8a25321f38d17f087d7abe55b4d2990",
+          "git_blob": "a63e9655109dca3698ac8f7ff3b2147585348fa7"
+        },
+        "python/dcc_mcp_core/_server/_gateway_server_bin.py": {
+          "sha256": "99fa0d46ecaea8665b4feac1cc6e260aa6870607744a579d6327519dd125f821",
+          "git_blob": "5b8b4ccf97c4649fb062f53d2746472972ff04ab"
+        },
+        "python/dcc_mcp_core/_server/_inprocess_contracts.py": {
+          "sha256": "d0f1331ade950aee12a8b1d354a5d4af79f95abcae205681f12df92bd237ce2b",
+          "git_blob": "6560ea5a7d20ccb9674abab34134eee30df7dc02"
+        },
+        "python/dcc_mcp_core/_server/_inprocess_results.py": {
+          "sha256": "17971fbd4f75b325234fa9c4eeabdb7a1eac020f05091680f53582ae9a3a2a08",
+          "git_blob": "d523e70b1c77b971ff0b04466ab99b0d89a7760a"
+        },
+        "python/dcc_mcp_core/_server/_script_invocation.py": {
+          "sha256": "e394e4a84ff3117c20395cc737b5cc0f0e7c09dbeefdd9ebe0a2bbe1a014d26f",
+          "git_blob": "77ef371e980ad5d9ecb6fe7786362a47b68a0f15"
+        },
+        "python/dcc_mcp_core/_server/callable_dispatcher.py": {
+          "sha256": "7c52447784646ea8063dcdb5e55e7a51757836034bb8f2c58e3d8722795f785f",
+          "git_blob": "c7381a1b0295157b25f5711617e6ed04ef4264ba"
+        },
+        "python/dcc_mcp_core/_server/config.py": {
+          "sha256": "ba7255230a183a3f84cede65746e60280bdbb73061c380084200762a6070a015",
+          "git_blob": "42467884409360267925255a31f6999f6d78f3f6"
+        },
+        "python/dcc_mcp_core/_server/diagnostic_state.py": {
+          "sha256": "a9fae04a1cbc047d40fb7beddbf71553256f81b3dcabd88c6bf5e614b31f3e98",
+          "git_blob": "0cde6d554849974d9420ea57e58ebb6dfbfb0b59"
+        },
+        "python/dcc_mcp_core/_server/execution_bridge.py": {
+          "sha256": "3cc0ee6f6ef6cc48f732c952ce833228666b8374f886eef66fd33be571c00aff",
+          "git_blob": "64603c06f9c537e7bd53222e7c73dd745f9c6d3e"
+        },
+        "python/dcc_mcp_core/_server/finding_context.py": {
+          "sha256": "7fb57fd76caa39a35b53aa7cb988bdc2869e497e0212621d865ae3db6ebd06cf",
+          "git_blob": "f8f06b4edcac0f9e5e9c07911922dc70156ecfdb"
+        },
+        "python/dcc_mcp_core/_server/gateway_guardian.py": {
+          "sha256": "f0486f2eb8288efc1ec23b69ff7f3a01afe6f6c2be1409e929b855a5f35adcab",
+          "git_blob": "25bebf1712450ae045773bf4931761943f119a6d"
+        },
+        "python/dcc_mcp_core/_server/host_capability_registration.py": {
+          "sha256": "17720f867deb84aaff9b4542efd5b137f143bc1ab0b5a0c3c8f8454581ff7fe7",
+          "git_blob": "683db1c3bbeb3025bb1aa81a269538bd0f137aaf"
+        },
+        "python/dcc_mcp_core/_server/host_pump.py": {
+          "sha256": "68593806bbf04cab8085be8316cfe51ecca94aab4dd6a113f6783939379fc38c",
+          "git_blob": "64418157529dadca9c5db1e0372a50c2b9efa210"
+        },
+        "python/dcc_mcp_core/_server/host_ui_dispatcher.py": {
+          "sha256": "365370ba9854468c5b0b07c2f067795f6ba207681f741611a50fca5dd0520d71",
+          "git_blob": "09490afb156463d9243d00065a73b34c7e3c6051"
+        },
+        "python/dcc_mcp_core/_server/inprocess_executor.py": {
+          "sha256": "9bb1124e7b1fbcd152107f6d87087904f39f45c1e8d0ea56779680dda8c2f122",
+          "git_blob": "b31964c3ec190a180bcfc24e1ac1bcb6db674e00"
+        },
+        "python/dcc_mcp_core/_server/lifecycle.py": {
+          "sha256": "23d29da228727c694c26b4ca99333cbc8444501657120cd0e53c2d0922e47423",
+          "git_blob": "219bfa2e89301c5dd0694e29e39a88f22369df7e"
+        },
+        "python/dcc_mcp_core/_server/lifecycle_controller.py": {
+          "sha256": "7abb49f6b4b1d582d1633b4d6834f4b53323c9e82e728fbfb788c9304372c4d6",
+          "git_blob": "f0b31107443cd25e5177ef1c1a7c559d96b8960d"
+        },
+        "python/dcc_mcp_core/_server/minimal_mode.py": {
+          "sha256": "512cba0008ccbdcd8ea261b9b30d071903bc27611ba56fb931f5a22e7dda3608",
+          "git_blob": "96d4ae867fcd860e9beaa39e0ce6ba2dfb890ec8"
+        },
+        "python/dcc_mcp_core/_server/observability.py": {
+          "sha256": "7073ddaa060c155fa5450260e5b2cd65599d95d2c4f119d01d0a5714bf7f5b57",
+          "git_blob": "fcf73a4e423fa861e2d6178d8b7de4ed770f6433"
+        },
+        "python/dcc_mcp_core/_server/observability_facade.py": {
+          "sha256": "32b4a7c66c2169aec5b9ccd2844fb4a34e73b162c98d7ddaef51af0e003845c3",
+          "git_blob": "9fc804b6f06a40cf0add32f488c393f14837f38b"
+        },
+        "python/dcc_mcp_core/_server/options.py": {
+          "sha256": "e6eec9e53481972d493bc5a52060a407161a46ac3195d096f9b4adf34eba637f",
+          "git_blob": "aa5f18ab7f2f47a686f07aaafd3e0241acb0a21f"
+        },
+        "python/dcc_mcp_core/_server/runtime.py": {
+          "sha256": "78bef4f68a0c5706f661ea9ea8003c1a05bcb15518890a460f3de4fd2a90dc40",
+          "git_blob": "61e3b444b691848c7bf7d11760343e9c7c686ae1"
+        },
+        "python/dcc_mcp_core/_server/skill_discovery.py": {
+          "sha256": "eb38ade382fd36e2bdeb8ada16232069dae1ddb9cd4e3db7c8f4d539ac92d308",
+          "git_blob": "2f2c699268fca13b7917f4777573bad00fa3b407"
+        },
+        "python/dcc_mcp_core/_server/skill_query.py": {
+          "sha256": "a64b162150491e38ed7f1f16b037a9c39de6206b4ad33b78699ecb64596845c9",
+          "git_blob": "c48a6a012d37691371c1945e261a869a01c149a8"
+        },
+        "python/dcc_mcp_core/_server/skill_query_mixin.py": {
+          "sha256": "e971aa4abb6af1ad82a43189b18bf9dbe3ac1e0be2f5cf4a287638bc966933c3",
+          "git_blob": "f2659e0ba00ca5b6a44bd1be4727420fcc27acf9"
+        },
+        "python/dcc_mcp_core/_server/tools_list_policy.py": {
+          "sha256": "24cca7145242ebf4a103ce3c6d4a0bd71dcdd62a74bc9d48c80dad98e29b136a",
+          "git_blob": "aeb443fe801b53dceccd2dacecfc3237584c239a"
+        },
+        "python/dcc_mcp_core/_server/window_resolver.py": {
+          "sha256": "47e2684a1f322aa9c5037011161b4d0e20f24753541c8f8021f5b3ffca3b6061",
+          "git_blob": "13b304d57cd8f4d666944103649d350e41d2cc2d"
+        },
+        "python/dcc_mcp_core/_tool_registration.py": {
+          "sha256": "91e5e5995dc8018e555eff6c45d2e329e570ba068bc3611d851fd7dba587a075",
+          "git_blob": "87839b84f9c12df5f52773957e8ef6f56bae459b"
+        },
+        "python/dcc_mcp_core/_typing.py": {
+          "sha256": "17e174c0c08795996289b37a5bbd457855c80022473de6019ebf09f7461f1420",
+          "git_blob": "3a60b693bcab59cc5b2458bd57cd62f34d1e6e68"
+        },
+        "python/dcc_mcp_core/_version_check.py": {
+          "sha256": "a8da97afb61c24a9c741a72d5bae6c1a4e20234d0a1777e960b4299b159bd2ae",
+          "git_blob": "fe893e3f125643522d92330561e6a930c722e85c"
+        },
+        "python/dcc_mcp_core/_version_util.py": {
+          "sha256": "e0709f3c25629170cbca39ac2b0fc46d7ddc67ba60ac68f284b1d885766b6e7d",
+          "git_blob": "01a1feaa5dda03bf8035d11ecfa59954d8023164"
+        },
+        "python/dcc_mcp_core/_windows_dll_search.py": {
+          "sha256": "7dcba6aafeb8eb0b19b1e0a74c7bb0f607fd2f5aa73a40e6323bbe513407df81",
+          "git_blob": "713fb09ee79273e8d502892a6aa3a0616d6e1d9b"
+        },
+        "python/dcc_mcp_core/adapter_context.py": {
+          "sha256": "eeeb9833307f0eb41f09975a5f6b9b34d84427d736b026b6526a4d3eecc0e7ed",
+          "git_blob": "4e837f8c2cbb9416897136086d0c561d1176b2a9"
+        },
+        "python/dcc_mcp_core/adapter_contracts.py": {
+          "sha256": "50b3daad0ace9bd08f82f9cb2bc860cd14a3913414140e71534d352a19367767",
+          "git_blob": "9a3ed4b5872706a3914c8cdab057c5863f980655"
+        },
+        "python/dcc_mcp_core/adapters/__init__.py": {
+          "sha256": "e69af2273ea0a629cf45c6355efe433c96723d5e7c9be55606afa86790365d22",
+          "git_blob": "376a1fa5613d7d9a612f40c351fd49c5444d1348"
+        },
+        "python/dcc_mcp_core/adapters/webview.py": {
+          "sha256": "946f50ff97956d3b730290547365dcd10842455fcdd8ca34e8ef1337254f80a2",
+          "git_blob": "1b7d500ed266007c533b64043ed96d18371c4d1f"
+        },
+        "python/dcc_mcp_core/admin_sqlite_lane.py": {
+          "sha256": "ee56b7795c4dd5762f6dafab98cba91bf6b65ba831554087e97ca2970f4de05c",
+          "git_blob": "1682f5a3e0584a4405abb60e598fa7b74b119985"
+        },
+        "python/dcc_mcp_core/admin_tools.py": {
+          "sha256": "0793059bee6ea377b69498823355590aedb466221f5aeed5b5ab990d25ee864b",
+          "git_blob": "a08c65ffbc1c2b2ed996ea0257ea7b725df5d3e3"
+        },
+        "python/dcc_mcp_core/agent_memory.py": {
+          "sha256": "a6d1d388769bed20e0e2418ccf92fe5e64a5c99e60663fa95ca7f499b98afb35",
+          "git_blob": "60ca21308be91cf8d1ce96108eb0890c2720f58e"
+        },
+        "python/dcc_mcp_core/asset_import.py": {
+          "sha256": "4c3b99c85a7d6253f064f7af96518c42114171a847f614040aa00a6cbb4aff9a",
+          "git_blob": "c498fced4b2ec8a48d33b6bef5193e1eb0442bac"
+        },
+        "python/dcc_mcp_core/asset_sync.py": {
+          "sha256": "598859f8b5e6827b6bee710002edb7f2f0e529ce1d003b10d8c6a730219b485b",
+          "git_blob": "fddd05b6cb6765b81658ce3bb9662b9fa6682127"
+        },
+        "python/dcc_mcp_core/auth.py": {
+          "sha256": "8a19621aa1999b18f44164fb8932949a1eb4e24b6240efba36da1ea2ea8206d2",
+          "git_blob": "004df4186d60352e473abb0f865c389d8e3fc906"
+        },
+        "python/dcc_mcp_core/batch.py": {
+          "sha256": "e0eb0e995f4822daabddca843ed06d251a1db84422672b9213dcf84c6685052f",
+          "git_blob": "131b481fb145dd002b44fd78059923ba44212ff7"
+        },
+        "python/dcc_mcp_core/bridge.py": {
+          "sha256": "cdf03f9c3e2c5a8313104429c13012569eb589aba5be85b201f4d8d3e436a340",
+          "git_blob": "22e4ac2ae1284e479136705c034db8d27688819a"
+        },
+        "python/dcc_mcp_core/bridge_capacity.py": {
+          "sha256": "21e387601852c1fbc4544c7ce9ab96df0836ff56825a26462dcfacaafa30e634",
+          "git_blob": "fe79a6a808cc2c9ca147935d109d7dcd8a2ab907"
+        },
+        "python/dcc_mcp_core/cancellation.py": {
+          "sha256": "5e011b89beb0dcd36eaba00d7680fdd0a2919161bade7c7dd4a68a2e29e8963e",
+          "git_blob": "258526883b4aaf5bba0ac9137a71f1a081c17b3b"
+        },
+        "python/dcc_mcp_core/capabilities.py": {
+          "sha256": "ea83c11eee049e26da6b5e12ee1d010bd0b57c08bf24524c5a79a64df80f318f",
+          "git_blob": "d1a42de1c0df1e7952ead8c48ec4e6c3c0832768"
+        },
+        "python/dcc_mcp_core/capability_graph.py": {
+          "sha256": "f6a6b88a71fb896c87ddea6596dcf052e3ea7d055c869c4a8377b98a0d00b985",
+          "git_blob": "a780bed5c63ba8764273a5b1f97f881a17391d2e"
+        },
+        "python/dcc_mcp_core/checkpoint.py": {
+          "sha256": "2b3bf53c83cd938d2f39bc8f7d31313a62cf7d725de3eae489983c0e7dae5935",
+          "git_blob": "5305a92f73f92a397c1dc926623b8651ace114ba"
+        },
+        "python/dcc_mcp_core/chunked_runner.py": {
+          "sha256": "65ca86a3ecae800a0d1748b55309fc8368bf2a09ee3c1c5dde81a4b35eb7100c",
+          "git_blob": "d4b31e708be1effe41ad3c59f887faf14ab442d3"
+        },
+        "python/dcc_mcp_core/constants.py": {
+          "sha256": "a9de06cb8e9fdb568cc67cbe7d041ad65f2834faf44e4f14447a7aaa66e205d4",
+          "git_blob": "aefd50961692c37db0215ac4550340ecbda90075"
+        },
+        "python/dcc_mcp_core/cua_cli.py": {
+          "sha256": "9d8f5dc117c695fa7a00ba01c89b099987f85ce7a71f97a398527edbb501df55",
+          "git_blob": "90380fa0dec6d23d65b7c7ebee413b781e4e1428"
+        },
+        "python/dcc_mcp_core/daemon_launch.py": {
+          "sha256": "58b742ce643da91458791dae7a35099598e73551f7e82e9454436ca3bfef3780",
+          "git_blob": "f1c42e6e8f0f04e60757ca0eb600177a0730a051"
+        },
+        "python/dcc_mcp_core/dcc_api_executor.py": {
+          "sha256": "226340f702d0294c5fac7d5534a1f42066f023d8f2953ae68f10f1ea72d3d720",
+          "git_blob": "9468091e7809f17bcbd01f2411b61e066779c31b"
+        },
+        "python/dcc_mcp_core/dcc_server.py": {
+          "sha256": "fef6eff4d1817b844c5d927cc7aac025be88faf4c61828381f89f1ba7f3d87aa",
+          "git_blob": "14d29a063079d32200ae415853a7bc7f0c894809"
+        },
+        "python/dcc_mcp_core/deployment/__init__.py": {
+          "sha256": "805afcb1ce149d62ee7c0b858e9c3f9461447ad6ba6fd1ec89773769cd820e87",
+          "git_blob": "857c7d068fc6a67ccefc98949bda305c9a651fd8"
+        },
+        "python/dcc_mcp_core/deployment/core_bounds.py": {
+          "sha256": "2aac9415cc79f03fdf0341cecc5065c491c6a90204106182cc98b677cab995a6",
+          "git_blob": "62ec1a32cdd34dad9a2b433cdc4e1273e559335c"
+        },
+        "python/dcc_mcp_core/deployment/core_bounds_runtime.py": {
+          "sha256": "369cbf84780f467df5c191daebc73eea9ec8546040e1f52ae968d7474023cd16",
+          "git_blob": "b17d8b8baa8e496bfa304b46294648a29a0ac050"
+        },
+        "python/dcc_mcp_core/deployment/install_sop.py": {
+          "sha256": "83ca96b51e71d955d703040c8514a75220d81d6c27fe584bac7447b0b5785285",
+          "git_blob": "bfd96f1dd0464ae2c317b469d9809ffb080d307d"
+        },
+        "python/dcc_mcp_core/deployment/native_core.py": {
+          "sha256": "98436430790787180afeb73ca6934ddf3ce10ec6032484c8a041f3dcccd1a766",
+          "git_blob": "a869cfcfd2ebefd09f00328fe965dec9b2c22512"
+        },
+        "python/dcc_mcp_core/deployment/sidecar_registration.py": {
+          "sha256": "438a9c90920cf7986343f95d116e808634b3a6cf4f089bbf9d1a12b3e685117d",
+          "git_blob": "30bef4750b93bf0373cb78fe3c2d10fc3b6429bc"
+        },
+        "python/dcc_mcp_core/docs_resources.py": {
+          "sha256": "ad72e12f9a14b75801e08275522f9ca944aafa9fad5666224bf3ed06d0fee1df",
+          "git_blob": "160bf8b239b881693494cb975449a8b3ab2bf154"
+        },
+        "python/dcc_mcp_core/elicitation.py": {
+          "sha256": "3e684a3490ae8b497eac4449b2aefc2036485f3db8beab38c88f5b3e5ea95cb8",
+          "git_blob": "f4bb101e67fbae7188afe7512b2b70d4152fa1c3"
+        },
+        "python/dcc_mcp_core/env.py": {
+          "sha256": "bc20205d085aeaf2dce3812d2a6ccd5450d7a3c62ebdd6fceb900deb9239f64e",
+          "git_blob": "42bd3d88bb88e3c7e440a821742d76a9142a584d"
+        },
+        "python/dcc_mcp_core/errors.py": {
+          "sha256": "1adf4249d7b36fc3adf47443c2829fbfd2b08da3a670a6e178334805a1815880",
+          "git_blob": "1353c0275a4da55feed2cf7de67372c0cf9c57f1"
+        },
+        "python/dcc_mcp_core/escape_hatch_policy.py": {
+          "sha256": "b9e758c1079276e51fa11387fd77cce710ee01bb04f943b8accbd082823f88b9",
+          "git_blob": "fa16ea2577aa0de6ce063015d0742f89a08893e0"
+        },
+        "python/dcc_mcp_core/exchange/__init__.py": {
+          "sha256": "6c9b3947431de5adb0df9d8de79549542f671c96c2aaf2245fb817df685531fe",
+          "git_blob": "fd6c74ffbea99dff4ffb97c737f8aa9aab92f3a8"
+        },
+        "python/dcc_mcp_core/exchange/coordinates.py": {
+          "sha256": "8aed0d733e955ac28eee4c76f5ca98190fd03bf8dff13fb3694c6843c2c9b492",
+          "git_blob": "61b7049f196b4b375e69ad496c0b08819681f666"
+        },
+        "python/dcc_mcp_core/exchange/manifest.py": {
+          "sha256": "137d6906b9841378bf7ba04c99a4930f106bfb802fbf9f1310b17a70eaf402b2",
+          "git_blob": "1b582c1075b95b9c6092bf455d3e237436074f6e"
+        },
+        "python/dcc_mcp_core/exchange/snippets.py": {
+          "sha256": "ccde5d39f4a2e44bd4fe84777ed0a9b447db622ed92c75cb98f750050d10a853",
+          "git_blob": "7b2978bbe620641f0ab3a165a84c6910dadc19d9"
+        },
+        "python/dcc_mcp_core/experimental/__init__.py": {
+          "sha256": "728ac13b31c68d42f381e9bce7ae7cd2663200d8e405de4d88f669dfe2d23cce",
+          "git_blob": "bc1d4f0cec48a8774e273cd9f67f1d2ecf59aabb"
+        },
+        "python/dcc_mcp_core/experimental/design_bridge.py": {
+          "sha256": "2c201479b0f1803c96a46f757cdef4885d7537ba9fc89f5c4de6286444381f47",
+          "git_blob": "63d998599c6c5e4744ecc6d1f765313e18120eae"
+        },
+        "python/dcc_mcp_core/factory.py": {
+          "sha256": "3e570f2916b3d6a6a6eb99223c0534c8a5fb17f80e5480ae0ade66654692c107",
+          "git_blob": "1d57e1c8e3e8eec2c2cb12ca2305d8b1cb8128e6"
+        },
+        "python/dcc_mcp_core/feedback.py": {
+          "sha256": "6bec134c06c0def04c179a125ab5ce8b7e4b6fa4ee1c98e17f3bb534ab9d4ffd",
+          "git_blob": "90a9641b54e908f84d25129eb6bde5ca4a47ed3c"
+        },
+        "python/dcc_mcp_core/gateway_election.py": {
+          "sha256": "6261828eeb565281ade9644fb22cf8484934e93fc8d53b89fb37e54822fc10cd",
+          "git_blob": "d59750db880b355951ccbc6bfea92f190f58841e"
+        },
+        "python/dcc_mcp_core/guardrails.py": {
+          "sha256": "c424e73a51d57eec29ca113010127128a2d404ecaad0a80a12c3dae572649cf1",
+          "git_blob": "fe74f97f538e686a40c6303e7697a44051145e70"
+        },
+        "python/dcc_mcp_core/host/__init__.py": {
+          "sha256": "4e5f9373564fdf5d68309dd29f351f2166a704e104bf04066e0cdbfc09e1d202",
+          "git_blob": "852dbfc8a66eaf026bab7573bc5aff9d6d9075f2"
+        },
+        "python/dcc_mcp_core/host/_adapter.py": {
+          "sha256": "201fec743dcd0d8bc66cc70cad0a7e8f4380329d189acba328ffe3aeabe9a34a",
+          "git_blob": "b4b70b91d0c47a0c7f15ca80877fffcad74b9e5f"
+        },
+        "python/dcc_mcp_core/host/_fallback.py": {
+          "sha256": "e386c01c52ee56e4aa0fd781cfd146ef62fed0973ffc9a9c7e8a4fba9b85b34d",
+          "git_blob": "759c1c3007909edc7200f0fb4ef281baccee8d73"
+        },
+        "python/dcc_mcp_core/host/_protocols.py": {
+          "sha256": "1117ed512918d5bef7d473a492c9bfc8d9be822c83cbaa93276508355e210a5c",
+          "git_blob": "c40e29c87a22fb534f61e38c56a12b170ae39f54"
+        },
+        "python/dcc_mcp_core/host/_standalone.py": {
+          "sha256": "d78b9fafe8ee9cd554f9e72ec2307791e0ed357bfe821a945ef2a2847a88015c",
+          "git_blob": "475f51cc5c887b5f3e92e0cc02c8b1fcd0ccb6a9"
+        },
+        "python/dcc_mcp_core/host/capabilities.py": {
+          "sha256": "c417e5513622fdddac2d16d4f6b3eb98f239db4265c5ee098dfdcb986d797a43",
+          "git_blob": "fff70868610bb5d53bfca180469a1500caddf1f8"
+        },
+        "python/dcc_mcp_core/host/capability_contract.py": {
+          "sha256": "372a702ac2dbce46677c2f112c4219b52a2e0ae88e89442a1ce13932d18825df",
+          "git_blob": "85cc69b409cc6025918f89273c1c9c7ef83be071"
+        },
+        "python/dcc_mcp_core/host/capability_tier.py": {
+          "sha256": "771cd15c5598bf9f9098bf56f511d4b85618c1a08269ffc23e8440320eff6c83",
+          "git_blob": "453e8da2d8afdfcca5b499c5f456f23253e5fc68"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_cleanup.py": {
+          "sha256": "4f3d92768218bb25662c18f2cfe4e0ccc8b2f7fecf1846af287c2ef925935c4f",
+          "git_blob": "317825a2d5527b95c6140e5048c3ad8b3a1948a8"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_client.py": {
+          "sha256": "50bca031cf8b5a727ad5bf17db9d2ab60b1e6fc3f1b65b06b05b7e23e31c8c5e",
+          "git_blob": "9c4f5daa76c362e7ae1471426b6c3b2f7dee46bb"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_errors.py": {
+          "sha256": "57bb41e11f064407302adee40d48408ff5754850a0df7f34ec707997000c2079",
+          "git_blob": "620d24ec9cc22666cff6ae9d32d0f027a8a6a7e0"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_geometry.py": {
+          "sha256": "8f09771f352f56695c096999f9028f73eb8ae5aa4498963074086887b41c42d9",
+          "git_blob": "6bedcea0d5faa21a402268b9105cd756d79efd47"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_keyboard.py": {
+          "sha256": "3e4020811dc0f98dba65489a5efbf377d40f95462aa98eb24f32766020f084ab",
+          "git_blob": "5e9888d8eec8636c8ca87337ce1ba02ae04b1b4b"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_managed_process.py": {
+          "sha256": "0ff1c84ad86f30e9723131db3cba790283ab448ccce9302488a6b03ffb21e7e5",
+          "git_blob": "06f92d336998178783d4bc14f833dc6aba235f81"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_pointer.py": {
+          "sha256": "d0beeab02d61889f88103878d6117d5d367e92f87318d33fd74182e6c11777d7",
+          "git_blob": "0a31783493b4d45258adcc2b03a55c6a075851ec"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_popup.py": {
+          "sha256": "46dfdac89f1252f63e220c1fb043122113b6c17033c17f5d9d53b17c400a8138",
+          "git_blob": "07bb1bedd04d561d99a2f44d58770f5ccc9cb653"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_preparation.py": {
+          "sha256": "707c362a8f66b2789e245a21d6b9bf63502eb66289ad39bd6e08e513cab97836",
+          "git_blob": "222bc34201624ec71c1eeb49e84e56bd0d0c8a4e"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_recording.py": {
+          "sha256": "166414943fab8ed42e56092947507511f8358de9b18bcb66c87ce94481de213b",
+          "git_blob": "a3d8d6ff27c98b42d53d3a9b7fd6ad64bbbadf5c"
+        },
+        "python/dcc_mcp_core/host/cua_mcp_transport.py": {
+          "sha256": "08465a9f9e91d0aa185508e21ee85d6e13cb835bc0ad0cf3a2efd02c37dd87c6",
+          "git_blob": "4c29f999adddfad2541e97d3230cae59e8949402"
+        },
+        "python/dcc_mcp_core/host/cua_preparation_contract.py": {
+          "sha256": "961ca954415d1212cc825935ae75131bac7e881f320dd1c46853685eb1cca7d8",
+          "git_blob": "daabe77e86eda3931ae92a163b8fa449fdf43460"
+        },
+        "python/dcc_mcp_core/host/native_mcp_bridge.py": {
+          "sha256": "5afb5162d8a400938e8d8266333c6d58201995f25b894f2f8ee1f7d3ae1a173d",
+          "git_blob": "b86f4b4b6e909d5b9c729bb5c3b53dc8ecb88815"
+        },
+        "python/dcc_mcp_core/host/qt_dispatcher.py": {
+          "sha256": "b5ceadca9f427164798252de57871f66117d4818ded90c62a05e73fd4e7ffa1b",
+          "git_blob": "d55d26706414b9b8846e47913cf60689c308cd45"
+        },
+        "python/dcc_mcp_core/host/sidecar_metadata.py": {
+          "sha256": "5c082645434767784b79b262be053439c020739f64685643d7bf937184a13a81",
+          "git_blob": "f7891e4d25d8d59228e85a7669abc8a650be0065"
+        },
+        "python/dcc_mcp_core/host/ui_control_options.py": {
+          "sha256": "e45ce59446b9343c50b8bfcb661ef906946c53586ae81c744d745a38565a43a1",
+          "git_blob": "4871a58acaf0b33f641eb59117f4645036f7e09e"
+        },
+        "python/dcc_mcp_core/host_errors.py": {
+          "sha256": "cf8c4724d7e6c059ba5ed7c945ba1addb77e1f72ad20600212e071fdc8f64105",
+          "git_blob": "cdfe737c5e7bb27199479ae9f49b68afc6499db1"
+        },
+        "python/dcc_mcp_core/hotreload.py": {
+          "sha256": "6b1942ba4afb3c48817e9801d0915780e1c7b5f95e590d5b987dcedf0bcf8740",
+          "git_blob": "215dca79630e5cbd9bfef290870e92f90fa76e20"
+        },
+        "python/dcc_mcp_core/install_lifecycle.py": {
+          "sha256": "7624e5caf4e35656884308acf979c4074adf93fe579395b2d5d7c712e7454475",
+          "git_blob": "dae5bdd4a60f8da2299ce4710ae8a06f64141b1f"
+        },
+        "python/dcc_mcp_core/install_lifecycle_cli.py": {
+          "sha256": "eccb2ab23cd574ff24dc521122265fc8d6996728be51359493abda9fa0f16d08",
+          "git_blob": "8061602f405141cd38a91035938cb8999efdc96a"
+        },
+        "python/dcc_mcp_core/introspect.py": {
+          "sha256": "38c7bc581b7b843bc0a0e3275df1dc7b5c2307b095f4331a0f916560dfe2f24d",
+          "git_blob": "a5578b18132f90431eaca20f99d1083c592c63b2"
+        },
+        "python/dcc_mcp_core/lifecycle_hooks.py": {
+          "sha256": "3ea2b8a1c2ba3255900c1d4855db8ea2b1118c2e4006c9d47e4ea26a4b777c88",
+          "git_blob": "878b80c1f4ad5333b9c50bbf2b4ebb14c1cf9c98"
+        },
+        "python/dcc_mcp_core/loaded_state_store.py": {
+          "sha256": "7c9ef7b53510051314f41c4c74b49949271cbb894cbc5e55652232cede07afce",
+          "git_blob": "7790aa6130c61ce278ac8a58095cf25c7adb84a8"
+        },
+        "python/dcc_mcp_core/metadata_registration.py": {
+          "sha256": "61da5aaf6b05206ac73e51213a0ee57cf696062f470885e9443ac640356e65aa",
+          "git_blob": "a6babeab4052dee812e893e6635516aedfe1f81d"
+        },
+        "python/dcc_mcp_core/observability_query.py": {
+          "sha256": "2634e1b58e0020fd9b8791baf834c1295ff7dfae8dfc821b380ea809d06d393b",
+          "git_blob": "125f357438fddf7fa47873fcd62585846e99c72c"
+        },
+        "python/dcc_mcp_core/plugin_manifest.py": {
+          "sha256": "bae9a3684cd42a1839f0297c8cd07267e3b714ab8d53eb2002f4034e58b02fd7",
+          "git_blob": "0b9bb1ae4cd7207fcbc37276ed8708bdc9ac9919"
+        },
+        "python/dcc_mcp_core/project.py": {
+          "sha256": "55abb6f9305f83998c9a553763446c619159dcebf1a3b98890039a4b718ad6b5",
+          "git_blob": "659188985f22f72de16120bcfa36233749fff91f"
+        },
+        "python/dcc_mcp_core/py.typed": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        "python/dcc_mcp_core/qt_dispatcher.py": {
+          "sha256": "557e699506d241e1e6584a2ba351a6a2f9f533b7e30a66599cebae58db5fbd90",
+          "git_blob": "f605fea5d646f92f9208eeb015378afe4bc9b48f"
+        },
+        "python/dcc_mcp_core/readiness.py": {
+          "sha256": "6b6bd12a14c003e57bb0cd15a3950274b5ae93a7d60e73af6b968450e22a0f5d",
+          "git_blob": "787730efa88ea1c3d28ffc43f7a754c65953ac66"
+        },
+        "python/dcc_mcp_core/recipes.py": {
+          "sha256": "be50013ecce861c943ffe431af1355a256e88d6f4de237df8db9d4141244fe81",
+          "git_blob": "627a05321e737eb5460785ccf0f0a2ca6fbfeca4"
+        },
+        "python/dcc_mcp_core/result_envelope.py": {
+          "sha256": "d9800e5d165241aa3553351c19f14de5705d93e80331faffeae64a480b56fa05",
+          "git_blob": "c1533f32915d924974e4474dc9409912729b7c41"
+        },
+        "python/dcc_mcp_core/rich_content.py": {
+          "sha256": "60b2e70ee4c5cbb703227e27219fac02c1bce9c9f9f0c19aaccf565346f4c05f",
+          "git_blob": "3fd4bacebd73083d2bfd143b7e66620b07d79149"
+        },
+        "python/dcc_mcp_core/runtime/__init__.py": {
+          "sha256": "78be7933fd21ec1db23a85e5c22543f3cb42594d923e36d0fb5dfb91b57724fa",
+          "git_blob": "8a31d378b52fe7bbbb9695af5de6e58e258916a5"
+        },
+        "python/dcc_mcp_core/runtime/capture_contract.py": {
+          "sha256": "da30208172d48ce6a986cb06d223428eb381bd1fa2978de3bbff8f0fd60c9e97",
+          "git_blob": "4b9e4e62a4889245dd75b9631cbde5d72c1b8ff1"
+        },
+        "python/dcc_mcp_core/runtime/memory_provider.py": {
+          "sha256": "127c8d7d72c37a995f2255605057abde711d2140b160d56c9ce516547bf15ab4",
+          "git_blob": "807d323afa1ad36f80c60ae2394a6709f4533619"
+        },
+        "python/dcc_mcp_core/runtime/postcondition.py": {
+          "sha256": "b4b93a6f95f1499d4b4129e1e890e1bab72dff96e379215b380c9ef0f7998be2",
+          "git_blob": "c2c217e1426d862f97a516747cd43e0bbbb5e3ae"
+        },
+        "python/dcc_mcp_core/runtime/scene_digest.py": {
+          "sha256": "7ea3cb495508a37261d9bf6b4d0d5e6e8a3c2b9ab309080728ca45fd876e137b",
+          "git_blob": "cfb970d0a8a1fe7135623956f38652609bf128b4"
+        },
+        "python/dcc_mcp_core/runtime/scene_digest_envelope.py": {
+          "sha256": "e5e9e62a56321fb95b7af34e94f15c7df2a6f1a57d12ef5a4cd1fc871ab04418",
+          "git_blob": "11940787c7c5e7a296bb06fd78fac7846c8e41ee"
+        },
+        "python/dcc_mcp_core/runtime/scene_digest_execution.py": {
+          "sha256": "47531f750f7d71599a167f2f026e8f6cb91abe39b966ed82bf9965a437350bda",
+          "git_blob": "1c3a3b3e392c5d27d97798f5e7b233702dd6d022"
+        },
+        "python/dcc_mcp_core/runtime/script_execution_context.py": {
+          "sha256": "b647e585efe3304711675cc86c7b0477041ddc2d6b1d0cd0eb7b21941dd4ff56",
+          "git_blob": "f23b4b0bc6dbe01f321237df30bac5c05df2599d"
+        },
+        "python/dcc_mcp_core/runtime/script_execution_helpers.py": {
+          "sha256": "b36c560206c6a6ae034976b7d517fba7fa1a15ef0249f4831582029505d50532",
+          "git_blob": "4e7a397211f4cad4d8a70b9839b9d7534b39d3f2"
+        },
+        "python/dcc_mcp_core/runtime/script_tempfile.py": {
+          "sha256": "808839710dd75562c612134b3fea42e48f8742631a9ac1ffbb9af878d05c51eb",
+          "git_blob": "1081b414400a1e67cb67a9174e49d7b09a91b321"
+        },
+        "python/dcc_mcp_core/schema.py": {
+          "sha256": "53085554ee3430a0c2db032e9dcbae931d17332741ac1ce9b6cdbab7d84fb687",
+          "git_blob": "96c1a45533fbadca5449daaee62e697cdf4572dd"
+        },
+        "python/dcc_mcp_core/schemas/__init__.py": {
+          "sha256": "d9b20933a42fbd11b54aecf6024d5b82f4ea3dabf1820ced03947e0e4978da68",
+          "git_blob": "c7d4e3f0a65d322b0044f085d7a1122bd7e0212c"
+        },
+        "python/dcc_mcp_core/schemas/adapter-install-sop-v1.schema.json": {
+          "sha256": "2b3a8a101384a5163c7569c4a2b0de6586c672c5ee291735f94334a33b7d37a0",
+          "git_blob": "e77d039fbe70c0e6a29200416889779483a6cef7"
+        },
+        "python/dcc_mcp_core/schemas/adapter-install-sop-v2.schema.json": {
+          "sha256": "daa5840e07c956d7c9269e5709d6993a3988b905f986c06e7c4c02f5023e9422",
+          "git_blob": "40014ae50957a303e5181503addd97a415765bf4"
+        },
+        "python/dcc_mcp_core/schemas/anim-curves-v1.schema.json": {
+          "sha256": "8d3b595e3e6ba0c829f995d44450d40a991132a38c1d951952ac747226f88649",
+          "git_blob": "b7d50f1e01b8ad4f368ff5ed973f2bf71b83a601"
+        },
+        "python/dcc_mcp_core/schemas/eval-report-v1.schema.json": {
+          "sha256": "5d47c74376e5ae1a6cb65d6d05dfc39d003ad08d2ae9f39a332caa2b4f938229",
+          "git_blob": "764d6bfd018a9e099e8b165a8dfb9128ee252682"
+        },
+        "python/dcc_mcp_core/schemas/eval-set-v1.schema.json": {
+          "sha256": "40956db50b220f989d53b19d8e46fea5afff921091e843bd3d2420aed9cdeca5",
+          "git_blob": "b4bbdce0f75f46ab8c185e903c2c0e618c14fb65"
+        },
+        "python/dcc_mcp_core/schemas/feedback-finding-v1.schema.json": {
+          "sha256": "30f653dd662bca7e5feb9f1f5a69d1935998030753edc1cc783b56b720540be7",
+          "git_blob": "1824514638084a83bf63e7162a93ea923f0eb850"
+        },
+        "python/dcc_mcp_core/schemas/finding.py": {
+          "sha256": "cdf595cb77eadd775d817163c705876a5f95d6141380dfaef457d37a2cd80230",
+          "git_blob": "bfa66b2c259bfeddb69781222f21914acc4f3590"
+        },
+        "python/dcc_mcp_core/schemas/graph-state-v1.schema.json": {
+          "sha256": "a132bfd956ba224403eeae2a66c3b775747af4e080a65d9f9c64e46c03331c56",
+          "git_blob": "f6c6569bf06f7e0a7cc82cca36e0dcfc5e177078"
+        },
+        "python/dcc_mcp_core/schemas/host-capabilities-v1.schema.json": {
+          "sha256": "ad43b2dd7d81be6e12d30c683a00d16d7d62f3e4fa0791fd95deb363c6bef6ea",
+          "git_blob": "32a098935d0f7d86904012bf7eff28028b626b41"
+        },
+        "python/dcc_mcp_core/schemas/model-spec-v1.schema.json": {
+          "sha256": "110ac96445e8c4666f1609105a54c38621b93f3f91a48ecb51feb0071328da70",
+          "git_blob": "05936e91daaa5e01efe471927b43da045daa800c"
+        },
+        "python/dcc_mcp_core/schemas/model-spec-v2.schema.json": {
+          "sha256": "800099f13db5203de592f24debd89ea3c1c261253a0663b9a12df8ae60d58a7a",
+          "git_blob": "a4eb76a3269969c68ee0457649921b1d9009ec98"
+        },
+        "python/dcc_mcp_core/schemas/model-state-v1.schema.json": {
+          "sha256": "a1c5f845610f56cf22beaa1c9c0a46068146af93dc5a169b34eb1088e606bb4a",
+          "git_blob": "dee766edbf0c6ddc6b51e853b6ffd960e7299ce8"
+        },
+        "python/dcc_mcp_core/schemas/production-acceptance-v1.schema.json": {
+          "sha256": "3c37c1f24cf2ce5e9c9566a5a5cda8c7d904a9cf638e539c96ce857f7d6b65f5",
+          "git_blob": "90e355c0c1ac51d2cfd90b51eb93d3b35bfeefc6"
+        },
+        "python/dcc_mcp_core/schemas/rig-state-v1.schema.json": {
+          "sha256": "753bda0aabd4ada6b667a26c13861e3e06f7bf9d97cc5f5d92290f7293cbf476",
+          "git_blob": "e495e446d75f91fed7e2b065f8b124d7afd5a75f"
+        },
+        "python/dcc_mcp_core/schemas/sim-status-v1.schema.json": {
+          "sha256": "3c8a9297930add70ebf61b2bde7fc8d3e79f93dfe34d61b8bb5603835e916c72",
+          "git_blob": "8f3234aa713d2ece68600b2a48495db707038d89"
+        },
+        "python/dcc_mcp_core/script_execution.py": {
+          "sha256": "52a550056402c2571970dcd63029160e6f4ed52f5a77cdf697a8c3dbf9db1075",
+          "git_blob": "ea56bd247506814db964e5833b443afebcb416bb"
+        },
+        "python/dcc_mcp_core/script_materialization.py": {
+          "sha256": "6e2602f3ce2b3e247fad426f22aab09865d52c9e96b9d887f20d0774ad47c690",
+          "git_blob": "ae45a2459bae13176f2cc92acb3c2223bb72e051"
+        },
+        "python/dcc_mcp_core/script_materialization_tools.py": {
+          "sha256": "5608006030af91e40c45d6fc0a06ff987f87a5a316482c237cdf86b2ef70e5a0",
+          "git_blob": "3e4699ca5a9a38dcce6ceb0364f969c13f416f33"
+        },
+        "python/dcc_mcp_core/semantic_skill_index.py": {
+          "sha256": "df454254ead0c743ebccd687b6697e8deaeb733246c6435dc5000324f6879093",
+          "git_blob": "66de00c4199f9735c6e202aea4299758f243f2a7"
+        },
+        "python/dcc_mcp_core/server/__init__.py": {
+          "sha256": "e6d534398c24617c5ee71faac221aab127ca30e70bed36e7a494ed6fdff886df",
+          "git_blob": "3cae68b802614a0bfd722b4ba2f91f640706a814"
+        },
+        "python/dcc_mcp_core/server_base.py": {
+          "sha256": "5950aa884733629f1d434b062b07767d761d88ab724cfbf3e5a5dab5ed5c9034",
+          "git_blob": "65056759ce48747c0d70e0c8b1400f08186ac0a4"
+        },
+        "python/dcc_mcp_core/sidecar.py": {
+          "sha256": "3a6d93b162c765dc5cdec25e496b76ed48c8a7c2bb207634893f06fdd59eeb1f",
+          "git_blob": "0f249a545c6f3d08f788ff6435d689c40a3b1db8"
+        },
+        "python/dcc_mcp_core/skill.py": {
+          "sha256": "d891cd6de59f3a0920e81f295b3700b7b8fed8ea2abdad30759fdf0d66632adb",
+          "git_blob": "20c3da272816ed4ab672913dd632d4a56bda43e7"
+        },
+        "python/dcc_mcp_core/skill_index/__init__.py": {
+          "sha256": "c8e175aa2fc7820725963d9a747653ef58514e7a6e13cf3145e5942ac76ca396",
+          "git_blob": "e3247db778f583d6cd47e0c6cc585b42d928eb60"
+        },
+        "python/dcc_mcp_core/skill_index/_fusion.py": {
+          "sha256": "998229d4af6cd4c2be850e89cb4157d884062df976ef06129e22eb3f9a088b51",
+          "git_blob": "5a80d7f7e4364e976f5ebf276e86e200049d4101"
+        },
+        "python/dcc_mcp_core/skill_index/_lexical.py": {
+          "sha256": "3ccec3d4164cf5a2134648741406cf43d9be0fb6270059c10dca7471e021662d",
+          "git_blob": "d9ef65a9a0a64ae3ad2c3616d243ad70b16ec1a7"
+        },
+        "python/dcc_mcp_core/skill_index/_protocol.py": {
+          "sha256": "fa540a45b5e20a8f9705027e17998124f64df54c2d2056bbffcaaaf63a066ac0",
+          "git_blob": "eddd14e1f85fe18c8f93e14536f182e2bd03d42c"
+        },
+        "python/dcc_mcp_core/skill_index/_vector.py": {
+          "sha256": "54dcfd05d4b26ec95503ebbb9a9ae47a720962865648b1d81a0a5296bf491033",
+          "git_blob": "a7438b6638f6cad2192acbc77056b3631d26dac9"
+        },
+        "python/dcc_mcp_core/skill_promotion.py": {
+          "sha256": "38388fd9a5197538f63ce18dc74a5e6a0a2efcee311bfd9ea2764b6a2055a9cf",
+          "git_blob": "6fadfa61c4fc22720f402e07432b3c352983e030"
+        },
+        "python/dcc_mcp_core/skill_reference_docs.py": {
+          "sha256": "7a9236f574a92e77e7d28bb8d363ac7e082737d4994c19c0225838dff7aa9fe8",
+          "git_blob": "700801089458b20b942a3b6a1138b8607479304f"
+        },
+        "python/dcc_mcp_core/skills/__init__.py": {
+          "sha256": "194b3723b671a2e51c6347ac719d9a2f9e2ce118e4b82c90bf55a1e2b4cccced",
+          "git_blob": "0beb9ccc2385f094db633f0d8c99653af4fb6efb"
+        },
+        "python/dcc_mcp_core/skills/builtin.py": {
+          "sha256": "ffc2f627c68cf76ad76a21b4db48d76c3e3ac553d739d754f217c7f6a69fa2e4",
+          "git_blob": "b9d733ade9507bdc639b689bd10ad386c2215625"
+        },
+        "python/dcc_mcp_core/skills/dcc-diagnostics/SKILL.md": {
+          "sha256": "6af06fb8bed0cc8b816bebc57d948a85fa8599bc3f131a338d0329809d49ee5e",
+          "git_blob": "812ca5a905a6bc2c2456972edd5442f348c96d21"
+        },
+        "python/dcc_mcp_core/skills/dcc-diagnostics/scripts/audit_log.py": {
+          "sha256": "b3a52f211a1c299db5b316f2d702a2931385d7eff047d7e9164000dcf5fdb328",
+          "git_blob": "7a25c34566192f9f683c060a2c1061063ce70cca"
+        },
+        "python/dcc_mcp_core/skills/dcc-diagnostics/scripts/error_report.py": {
+          "sha256": "020edf48bb8e2f2485d5942edcf1e4e361f731a9d7e25c68933ff10abd5fdf41",
+          "git_blob": "200427e2fa34e23132f82c658eb4151db00ddf00"
+        },
+        "python/dcc_mcp_core/skills/dcc-diagnostics/scripts/process_status.py": {
+          "sha256": "b0dde08e0d6ee3642f44fbc3de6d8485c804bcace8d136120b6d727d99fc7753",
+          "git_blob": "e78cc121a23abb4e6a5c3a35f63715e3bb5350c3"
+        },
+        "python/dcc_mcp_core/skills/dcc-diagnostics/scripts/screenshot.py": {
+          "sha256": "025993f63b6c739c9963b95cb6d36bc8eecf4c8e5692bbd6746f250592d81808",
+          "git_blob": "d46739dcec75d5c60653420f31260152722ff377"
+        },
+        "python/dcc_mcp_core/skills/dcc-diagnostics/scripts/tool_metrics.py": {
+          "sha256": "57e6154b234d512cf568ef0aa15a43f56c5401cc192c58dcf36a04b56530936a",
+          "git_blob": "c7687760b18c5fa2b4dccec128bda6398599593b"
+        },
+        "python/dcc_mcp_core/skills/dcc-diagnostics/tools.yaml": {
+          "sha256": "3de5991893e403717af5b676bc69c910992a230617504767ca5c09abb06842ea",
+          "git_blob": "9704c43ebf13f32ae40f143638cf846931ac87c6"
+        },
+        "python/dcc_mcp_core/skills/media/SKILL.md": {
+          "sha256": "8433e217d2dc9f55c023c7577f440ccb04828cce55a998f1201973fdf24ec6e6",
+          "git_blob": "5b277476e9cd69a52ffc630668d7be314688793e"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/_media_audio.py": {
+          "sha256": "140fb879195a97dc07d7c8f3538b6af5ec5bb63fea900a1fd1d029d01e933337",
+          "git_blob": "2e2757ed9377f034a3dca49c3adc37b52d79d8f2"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/_media_audio_process.py": {
+          "sha256": "1a3b3783eceb24cb599054c4d1c4271158a61941539089cfe2c0f1e3ca6c2c59",
+          "git_blob": "441d7f1ec07e8ed31cde9c4c18106b46db43ec95"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/_media_common.py": {
+          "sha256": "039e39af3e2f2206e631a0596b381fa4fc6164422e90aa302b3a3e8604a4fc2d",
+          "git_blob": "15cc6694254ca89923a5293646c0ae928c8a89f5"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/_media_image_stats.py": {
+          "sha256": "4672fa0884c6a7d963b4cd335b19a66265003a2acb747dbd7a0f56de85ed54af",
+          "git_blob": "d7d12edaa761fe49aa556e0d213f294726ba8660"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/_media_runtime.py": {
+          "sha256": "9a284bfbb84aef3d198202320bc71fceb0ae9933e6d18c868247ec2d5c0a40f1",
+          "git_blob": "a590aa626bce8916a3df60bb09c80e3b9be4dec6"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/_vx_bootstrap.py": {
+          "sha256": "1a66d6cf702793da0f078b28644839c824e129b805059971f4d3799b8bb46072",
+          "git_blob": "727229a9a4e08bb3298a3bfe6bcb3cc9a1ccd9a7"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/check_runtime.py": {
+          "sha256": "42f091aa59396bd1e3c6d87715e7eb1589afe49ff33058c5a249f2c9cdc78624",
+          "git_blob": "ef5bd3629f806cf623a397bebdc683188648ca82"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/extract_frames.py": {
+          "sha256": "dc9899832d69152db99496b605b243b26e663ea896194e61e89667ceab91a7cf",
+          "git_blob": "8bdc22a4e980dbc99b0b0528091bb0d6e309604f"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/image_stats.py": {
+          "sha256": "2fe947f7530301d2ac1c4553cb124e5d5eff62517840d756408815f16ee63ab4",
+          "git_blob": "3015b8d182f89a6336f177e5c53527b69df6a1ca"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/probe.py": {
+          "sha256": "0867082ef9ac6a7d50261369d2df6c53f5d8839ff861679d5da2121d9ca67ffd",
+          "git_blob": "9accea00fb2e0da9c7d40e5663fa7460e1ceca88"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/sequence_to_mp4.py": {
+          "sha256": "bbece6eedd69e0f2d67d1992b611b3d0999d6aa6eaa55eb04a1b40c0fee9b8ab",
+          "git_blob": "d72b7e6941afec72cb2a20ccda86a6bd5d7446e0"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/thumbnail.py": {
+          "sha256": "dedb677199e7378dc1f17c93bad3c9e90f93999f34f7e82384560c9320222a55",
+          "git_blob": "2781d7b0ef7a61ab016c3b6d01484aca728a9637"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/transcode.py": {
+          "sha256": "1f2e5a5a6193e1650da6a79a0fc11fe511a9d3fbf8baec999a23792d0598f72a",
+          "git_blob": "cc1e3c238cc1dbf749abac3873a316c3fcfde805"
+        },
+        "python/dcc_mcp_core/skills/media/scripts/transcode_audio.py": {
+          "sha256": "44688ae60e0c1fd79e7b6b5663af14e9478aa1c9a97707fc5bf450efe60a36f5",
+          "git_blob": "3e683947b85a3415f9e0c65d5c3b03cdc17fb05d"
+        },
+        "python/dcc_mcp_core/skills/media/tools.yaml": {
+          "sha256": "ce89a313c5207be2e9b000ceeadf38d677f25ad2bf9682e80efa0a4da7a9c794",
+          "git_blob": "950799d17954a86a94cf3b158fde3d7f99f93f1f"
+        },
+        "python/dcc_mcp_core/skills/qt-ui-inspector/SKILL.md": {
+          "sha256": "4056887fbcb7f3c46e3a88bc2e35343127ee84a5d496e1097acc743b1ca6095a",
+          "git_blob": "7ccbfb60fd568f3949d4437d1d21e5a525ac6e06"
+        },
+        "python/dcc_mcp_core/skills/qt-ui-inspector/scripts/describe_widget.py": {
+          "sha256": "0af47927308082b87b418d02c77dc6a2afe44e5ef10e6dbb92cc53c524fe14b1",
+          "git_blob": "cc83adb93ae6c1ca4caed2b8553fe311f71fde31"
+        },
+        "python/dcc_mcp_core/skills/qt-ui-inspector/scripts/find_widgets.py": {
+          "sha256": "b43e45d3ee3d9244ea6ba9bef1462fe223efa1144407d8b49fda8d68b4f51467",
+          "git_blob": "d23387c14241330c1c7e209d3e769a7510aeceb0"
+        },
+        "python/dcc_mcp_core/skills/qt-ui-inspector/scripts/list_windows.py": {
+          "sha256": "288281d3eaf77047bc72a89f8aea973033791dc43421c2152a909d4ccde963a7",
+          "git_blob": "a0370bb86edbf5ac02e5bf5e0ec6687c9f716cc4"
+        },
+        "python/dcc_mcp_core/skills/qt-ui-inspector/scripts/snapshot_tree.py": {
+          "sha256": "df96bd62bc79d2e49d2cf573f6f29e34400361f66a380372fc4d9ce5e4684855",
+          "git_blob": "ee34639fce2e8f5d1045cafe7aff57bbbc273e10"
+        },
+        "python/dcc_mcp_core/skills/qt-ui-inspector/scripts/wait_for_widget.py": {
+          "sha256": "b41607847820d76714c73a6c36e02ea1c9b86d7db7bf35c7955bdd2ef26dd820",
+          "git_blob": "3ffe68f3943b569cbdf046a4b6c4c33050a80574"
+        },
+        "python/dcc_mcp_core/skills/qt-ui-inspector/tools.yaml": {
+          "sha256": "5ef4999abada7058a7b7194e00ff07b138562097778cdaf00beb18c89a7c6209",
+          "git_blob": "d80d80cf762f64c7620b6b9ce8459a505f496023"
+        },
+        "python/dcc_mcp_core/skills/qt_ui_inspector.py": {
+          "sha256": "b86664987ced59e4de0b958566d80d1a0defad2ef71206875825f8cfe6fd3227",
+          "git_blob": "3ea75485be6086bf2a72c7c8e569e649a921f549"
+        },
+        "python/dcc_mcp_core/skills/ui-control/SKILL.md": {
+          "sha256": "562e1f91654915975bfbc81746dfd3051d56634f51473c27e770046b48aebb0f",
+          "git_blob": "cec1e3e5e8699a1ad537a98d402b1760de721dd7"
+        },
+        "python/dcc_mcp_core/skills/ui-control/references/OWNED_PIXELS_MCP.md": {
+          "sha256": "6b48c52fa6cbf1ab42fe0e29cb32e2cd5e4b78be17a70141076b0ff6d2e33608",
+          "git_blob": "8749e471261a20301610ff28d55cc6b9577bae44"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_backend.py": {
+          "sha256": "0e84f606e1859f5f51aa0ea086e4e2a6a58f081d14438845524ca382a4913e4b",
+          "git_blob": "686347b0ce3239fd4b628488a95b9cb2ae2a8bdb"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cdp_runtime.py": {
+          "sha256": "e7eebe765303568c83ef4f5715c466345e4a84c3d21772ffe9912f7366c688ed",
+          "git_blob": "873da32b0adfa6fcdba76ca4dee9afaa5b16babb"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_chrome_backend.py": {
+          "sha256": "2d74ad86d9a720f67cacf6189ed11be78fc9c3576c445076537650974a780e09",
+          "git_blob": "ec5d9132efdedf0aefb019b6372155713a060fab"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_backend.py": {
+          "sha256": "826de64ed66d3ebc5e7145f28c34f7abe7265f757d0a1f61c58314fb86a142bd",
+          "git_blob": "861e8a6ba901a7cf4eeac527804ea41ccbf84868"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_cli_host_client.py": {
+          "sha256": "a22b5e9d3c74401d8b8b209613dce64dd3c8cfec73b48c335c37b9e23a91f74f",
+          "git_blob": "c10c1e9eb931755331096ec3a85848f30ba2c65b"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_lifecycle.py": {
+          "sha256": "c07d80a39bfea71a5099f9843a42c1c72c7b9d5440968f7e0b41d94df8fb250f",
+          "git_blob": "b8525850921d0af8cb5296f31a1158cf73136bea"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_passive_preparation.py": {
+          "sha256": "951e8f80f04d87431949bde9f0444cd4c6097dae03d930cbaf0687af44ef953d",
+          "git_blob": "fe88ad12a85387e53b3d1674bbb275567e560d23"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_pixels.py": {
+          "sha256": "7df0730f07f64d314aad6ba8b1d381ca7b172fcd3697f06e8dec9b4ccda904c0",
+          "git_blob": "47f0a92498c7a48fb1d7b0707ad1b175c6a80e46"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_preparation.py": {
+          "sha256": "32d345f3cb7f3acdca2408b229f9c45194190bb27a39f3c079717c666b75909b",
+          "git_blob": "82c8a068d2d1b08aa128c8b76d2ace7c050a2324"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_snapshot_result.py": {
+          "sha256": "5c1731a8090f1536359c77faff896f054f0e40c84ad6ef532935d2910d4a9146",
+          "git_blob": "f58de595b79903d84a93febb19c32fb33a18d6be"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_support.py": {
+          "sha256": "569adcc60fa9c8208a35c9cfa1f2b52091a9296e9061f1bc6b5a8b85ac8a7bd3",
+          "git_blob": "095730c5d6ab2fe96c4d58472469545798efa0ac"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_cua_window_frame.py": {
+          "sha256": "e21692bde05c69b2744f15a63e8b3dc119bd5824ef83e4d081037bef5c418777",
+          "git_blob": "4db974c04a483fb2c6c7dff3ab629e140a826518"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_entrypoint.py": {
+          "sha256": "35f9cb93d99d376e44cc00394d6104b8a260574792d2140c888f47b281259fcf",
+          "git_blob": "667c5bd4d3b6f2d6a97de1734aa6305f37c0b3f9"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/_scenario.py": {
+          "sha256": "9a67c159cdbbdea9cd0ed6e15a2c8941bf34929344a13f220def9e4dbe8196a9",
+          "git_blob": "77ec1dd614eb0fb6fc9f07d18f55589f780ee11b"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/act.py": {
+          "sha256": "270a4019ecac354b49a53e751f416542012accc161b68225e38eab49ae5729e7",
+          "git_blob": "e9c6f5edebe918c3d5d009a94d195f765bf3c5d0"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/capture_preparation.py": {
+          "sha256": "e6ec082c05655c2c618c3f34574b10ecd46fd920816722c00e481ca16d928b44",
+          "git_blob": "8f851a9514c578266ce8b6cafb9a81913514a573"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/find.py": {
+          "sha256": "94ab108d1914d8fa9058ccadba7a83db95ba9a3fc3ce28d95fa64c94d81e948b",
+          "git_blob": "df1bd0e7226cf4f5fa50255968c248956803bee9"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/prepare_foreground.py": {
+          "sha256": "b41b1e9e1a778621482159942aa65022b9b71e6d796ae00142b2e4d49f61274f",
+          "git_blob": "de55e092e9124bc5e89e4fe55b3674a1cc4d8dc6"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/recording_start.py": {
+          "sha256": "6f3d7599bba837bacb67a16a269b8ca92361db24bb4401be88f888b2632c2118",
+          "git_blob": "5fe220f1cc08ab766679687dc5f70890d9c0a043"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/recording_state.py": {
+          "sha256": "b4beb7e162fab60ae1ac88e8f5d86cd257c080f8cd07bbd6a96ff52e379d7fe2",
+          "git_blob": "47d234793830933a1614754a86d7d8acc51e2c47"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/recording_stop.py": {
+          "sha256": "b52619879c68d49ad6aa47efe9e8fe725a2a261490b9fa3a155f408e1bbbfdc0",
+          "git_blob": "85bd0d4c0cd24ab913890a9056bdfe855615ed4f"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/snapshot.py": {
+          "sha256": "208b3815ef57ce46ea26fa7eb5b761c1e99f354de885e47e406fee7ade396960",
+          "git_blob": "f805b3623ee97bfc19d5f8a5439cd1988e12c1c7"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/stop_computer_use.py": {
+          "sha256": "9f044d08efe6a0b3eba2455b94189c71e08eec927395a96342006aaa26ae0c88",
+          "git_blob": "3647171b79fc30404131eaaddb3c343ff9b8ef0a"
+        },
+        "python/dcc_mcp_core/skills/ui-control/scripts/wait_for.py": {
+          "sha256": "5195d8cd0c4c7d1dcc866cfe67637c4f2a85865d795f0825a39f46715acf9a5d",
+          "git_blob": "691c17b101e1f1ffb6e35644d82b1255c78d6afe"
+        },
+        "python/dcc_mcp_core/skills/ui-control/tools.yaml": {
+          "sha256": "b5b373425fbf7e55ab068371f0bf5f738c282490547ac5255d06c67cad9ad4a7",
+          "git_blob": "80207516ca456e0182adc3940562a0a2c61bdc90"
+        },
+        "python/dcc_mcp_core/skills/verification/SKILL.md": {
+          "sha256": "51961390647b35f109c4f4067fffef2f1cd1bbb20141b6905effc35278553649",
+          "git_blob": "08a7321da811179c6ae12ee4b3be9b01df3201b0"
+        },
+        "python/dcc_mcp_core/skills/verification/scripts/_common.py": {
+          "sha256": "e9ea86b01cd9351ba4eab87743caf22c422fdbcb6c33669491f68a2cbcb4f1b6",
+          "git_blob": "3d42012add6153eae3a4e63249264007bff4e9e7"
+        },
+        "python/dcc_mcp_core/skills/verification/scripts/capture_review_views.py": {
+          "sha256": "26a01ac6a47afe2930ceea68235498b78f9a1a2e40b68ef3a5c653650e059d0b",
+          "git_blob": "a9615faddf8e2208901483970f0c5dafed7cdad4"
+        },
+        "python/dcc_mcp_core/skills/verification/scripts/image_stats.py": {
+          "sha256": "0709caf73303b9e06f072bd27bd24b7e21237c65064ab2a1faf2087e802f97ef",
+          "git_blob": "f96385b6d0ee3e969044cd504b9ec4e08047fd2a"
+        },
+        "python/dcc_mcp_core/skills/verification/scripts/make_comparison_sheet.py": {
+          "sha256": "c65e734a87d53ad21b41ed4f4cf6b096c9d1a72d2855c27310ba5455c51b353e",
+          "git_blob": "8d2736d6a3d6958ee8aada6ee9c2c0e4e1324cf6"
+        },
+        "python/dcc_mcp_core/skills/verification/scripts/review_capture.py": {
+          "sha256": "1e2c2174c26cf416128e7ed2e26755adaa7389f8e864a80e2592fb6c5b01cba0",
+          "git_blob": "45ae5ec5f43044592970151b0d4d3bfbef6d71fc"
+        },
+        "python/dcc_mcp_core/skills/verification/scripts/validate_scene_vs_spec.py": {
+          "sha256": "36994d4297f558caabc65c5f2950e045b173dd85ccbc4d1df4605fd9a469efbb",
+          "git_blob": "781ea72ce240fbe57af0b44db93c6ca5353bcbcb"
+        },
+        "python/dcc_mcp_core/skills/verification/scripts/validate_spec_strict.py": {
+          "sha256": "3f75219499ec71eeb02f3af2f6750e6bedc0ed06962d867d328fe1d2000bb1f0",
+          "git_blob": "e17725f73739eedd4aab16413644c00f25b55b13"
+        },
+        "python/dcc_mcp_core/skills/verification/tools.yaml": {
+          "sha256": "5ce613a8cfc44fa19b62524909d955fb2a85ed35663b08281e83c4673cb17ce8",
+          "git_blob": "655da216870075d890baf5efad1702c1d00bb088"
+        },
+        "python/dcc_mcp_core/skills/workflow/SKILL.md": {
+          "sha256": "9d4788ff889f8a4f9b99be8a05f09c25b9c13a56f0bca552a0eac1ef74f685ea",
+          "git_blob": "7f6eed34e770fe35323e7da27371a2df523e8020"
+        },
+        "python/dcc_mcp_core/skills/workflow/scripts/run_chain.py": {
+          "sha256": "8d8ca8fc2f8a18bc6026eea3667bb0b2513e71d4d55aa3a01583c8a4431d006f",
+          "git_blob": "4e135e21d0bba9bf020cf1698660a33b9626793a"
+        },
+        "python/dcc_mcp_core/skills/workflow/tools.yaml": {
+          "sha256": "9dacf2ddae032f3b9e3c493a5fad256d67e6d0e199f4c992eea9da90c9dee769",
+          "git_blob": "9ab455c3d65fe22994843cee850b8171b152c51f"
+        },
+        "python/dcc_mcp_core/skills_helper.py": {
+          "sha256": "0057f436a1c7f3d885bbc781a782d0ae3df7eb71b04dcfe87265fc8e454185c3",
+          "git_blob": "b072b879585a9c536576cc00ac959842b2078aae"
+        },
+        "python/dcc_mcp_core/spatial.py": {
+          "sha256": "21363ee37c6a754ded2839d53d93651fd6c64318f3aa3f055c37ab6fa7ebb7e5",
+          "git_blob": "c5f78ea44f1d927dad781fc21aa5d8e87ba1f3ef"
+        },
+        "python/dcc_mcp_core/ui_control_server.py": {
+          "sha256": "c35d5cc7aee11b4e5c0ce806ed90182b9cda15570ece2a958f0b4b15330766b9",
+          "git_blob": "46400a725f9a298e6887542b8fb22269f22d4931"
+        },
+        "python/dcc_mcp_core/usd_resources.py": {
+          "sha256": "18e7102ef7d2aa9edbea46dc49cc3e8d4af37fe1ef2e19ad9c30bfa92c5b03a7",
+          "git_blob": "dfdd3f7282748b5c44f5224cc3711eff15c6fd01"
+        },
+        "python/dcc_mcp_core/vector_embedder.py": {
+          "sha256": "593c1c75cdd5e78c8c9f43adca4a4a275f4bb803c04adf087bd7fad425262468",
+          "git_blob": "ac986e644c7d5e33f8d6d7ad6cb37fa270a4f3fe"
+        },
+        "python/dcc_mcp_core/vector_skill_index.py": {
+          "sha256": "04e969177ef15580f3671e65e1199501ccb23938980d6a07315ab437c093fd6b",
+          "git_blob": "359505f6d6f251c93a90fa6d5a3850bd53833e8a"
+        },
+        "python/dcc_mcp_core/verification/__init__.py": {
+          "sha256": "67f432562f3fe9789a2a62f3f5e6f8d98e070bbea4ed0eee625df5b0bc0e7fbb",
+          "git_blob": "94a6d435b35dae00fa14d37c03a1baa013f04818"
+        },
+        "python/dcc_mcp_core/verification/acceptance.py": {
+          "sha256": "0a6e2f28a33ad3f9a51fe8b0c9934e6c0043adb705ee55341e1b74c5d603c4e8",
+          "git_blob": "eed5a23bfd6ca2c34a60caa6f9413457c81c7e50"
+        },
+        "python/dcc_mcp_core/verification/acceptance_fixtures.py": {
+          "sha256": "2fe3d19ee79fd94732dce689b56040e49f81f82e4d9c5111e00ae5b5e3aacaa0",
+          "git_blob": "a31ba167c044ed486b9326f2dd091f7c00924e60"
+        },
+        "python/dcc_mcp_core/verification/assertions.py": {
+          "sha256": "17f6fe4f6cd25a3d55d125454192653329564b426f6479e1642eaaac7b96ebb1",
+          "git_blob": "98622486a76847fa9c4bad2698615f6d3b6938a1"
+        },
+        "python/dcc_mcp_core/verification/benchmark.py": {
+          "sha256": "6f4b416fc65eb2c57c2bc02aae80488b24133e923dd30798918888931389dba5",
+          "git_blob": "f1123e6da6011d7c6aff9102ef0769496349f07a"
+        },
+        "python/dcc_mcp_core/verification/disagreement.py": {
+          "sha256": "43da002fed51c3eeb4b6f88097b66eed0d7e9e70f7ce7010b2a319f4018df9a5",
+          "git_blob": "b278369a578bc792792367fcb973f32590d1fd00"
+        },
+        "python/dcc_mcp_core/verification/evalset.py": {
+          "sha256": "80d2a50fde91187bad7545879f7532acb3fdc59ebff2b03821f1e7023cad3565",
+          "git_blob": "e3dcd0976ae972d252be10a9c2ae19adb6af963c"
+        },
+        "python/dcc_mcp_core/verification/image_stats.py": {
+          "sha256": "d3768084ae0942b3c4cf2fff15318c2b4cde88008dd3281eba5d5b130d047422",
+          "git_blob": "98393a53df56175a2da17998e8207e24e8f294df"
+        },
+        "python/dcc_mcp_core/verification/lint.py": {
+          "sha256": "b43b4d6f8035e47710a1c5b0d8b8ffb604a5e41cfb300d8e241dab56f4f2e7be",
+          "git_blob": "da9ed229b72228ffb94da1a4e6f04f00f9eaf384"
+        },
+        "python/dcc_mcp_core/verification/pixel_metrics.py": {
+          "sha256": "e5bfa4951c10ceac5468ea4220e6f0c95bc6df1cce64c96939008bffbfc69415",
+          "git_blob": "5b3f968542be660029f29edd4b06bf2befa3e101"
+        },
+        "python/dcc_mcp_core/verification/review.py": {
+          "sha256": "848d7a97f75a157a4851edc6d9461297295c768a6dbc57884e09583b45858b74",
+          "git_blob": "83578101864c5d0543e5d5c0a5a3386beb9c9cb0"
+        },
+        "python/dcc_mcp_core/verification/scene_spec.py": {
+          "sha256": "86d7a59b93b60b6d3baf08fabc366d98abf3a0448d6bd237efcd10620646d027",
+          "git_blob": "497891a0803c40611f08b81dc167a8340985bdde"
+        },
+        "python/dcc_mcp_core/verification/schemas.py": {
+          "sha256": "45f5f8f932be3e05a788502fbcee2e27863fda251f06af8f4feb17f2703e33a9",
+          "git_blob": "1ae479df5518dfc1610c646f033eca7896a2f7fc"
+        },
+        "python/dcc_mcp_core/verification/spec_gate.py": {
+          "sha256": "797b32c07459e521fad517d6ac586e8dfd5411c8d0f53eb2e6afbd7c7785a73f",
+          "git_blob": "1c67af7164355c86f433da103c70b8f372eb5b23"
+        },
+        "python/dcc_mcp_core/verifier.py": {
+          "sha256": "f32b666b73371be601d2a148b128aa346a79756687727c4b9ef60e6f6cd5df18",
+          "git_blob": "0f12e05194423833837cb281bb9d5759adbfec41"
+        },
+        "python/dcc_mcp_core/wire/__init__.py": {
+          "sha256": "db4072d84ed594c44ef3c3c65bb30794b4632b17a3b5e28b1963fca47921f37d",
+          "git_blob": "9bbe64e8e8cff7a186c9e2a1893f5e55aa7c3649"
+        },
+        "python/dcc_mcp_core/wire/_fallback.py": {
+          "sha256": "fc611163275322a44700c749098a5350c4e6a0e47e2f7aa0557f9853424dc84f",
+          "git_blob": "b648cd71650de5c991c26074a0db00ca87974586"
+        },
+        "python/dcc_mcp_core/wire/capacity.py": {
+          "sha256": "b7ed060b673ed8194673c546213132bd0e074f04c61f7050ac5ca53ae37899dc",
+          "git_blob": "d815f3133cf8f3b023411a23243b28e66ce4031c"
+        },
+        "python/dcc_mcp_core/workflow_yaml.py": {
+          "sha256": "abcdd98e606fd7d9e70be0c9f0504cd0ec9de44b354f88966f513e5a12c2b35d",
+          "git_blob": "26891c0f4dcab2260cb092dea0f7005a93c7882c"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "d055a41fa1273930eb7ad7fb5c5901af1107ed2703325bd51c70c6a88819f5b7"
+        }
+      ]
+    },
+    {
+      "name": "dcc-mcp-unreal-actors-source",
+      "version": "0.3.20-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-actors",
+      "tree_sha": "4f848e4e6d8bf8b6f2eaf8e65b888618554a9b80",
+      "files": {
+        "src/dcc_mcp_unreal/skills/unreal-actors/SKILL.md": {
+          "sha256": "528168f0dee710bea833719eacaf3fe7e96d4b541cecfd97c2cd2336b1774690",
+          "git_blob": "88d46a7595e4fd38a528c76dcc864e5ee06491e1"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/attach_actor.py": {
+          "sha256": "f4cea766b544ea1dbb953fb329a5068897972412a1aca96d0e7a78cd20842913",
+          "git_blob": "442e27b6136c0cdd4a98dd2f7c07175d9ac66e9b"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/configure_camera_exposure.py": {
+          "sha256": "b9df293ee82f10515f72ff5363d80ed5b75821632d2cc2bf5669e480a6b71144",
+          "git_blob": "d0e531ef771b6a2b82c4b0c41a67dd7076af7ac1"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/configure_light.py": {
+          "sha256": "2d076041fbf888829cab950ae8c7948cbc2afc8cfd2e18366e4cc62d00092b43",
+          "git_blob": "e7576f4a6891eb8afdce2697c27c868eb43b7d23"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/configure_sky_light.py": {
+          "sha256": "0255aec7a630261f3c74f7b8c53a951f529061b92441b0af063277b44435803e",
+          "git_blob": "54f2c9112180768fa66bdab497ad23574284ffd6"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/delete_actor.py": {
+          "sha256": "aba791ce5d408dc2175d031cda2c0191dbf885216b3a343a6bff06d7f6921711",
+          "git_blob": "3bf73b3bc421d3b81dd0bac91b04da2fe3004eb1"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/get_actor_transform.py": {
+          "sha256": "dbd00ae2a4e8e439ee26ade4a0c18d52c8e2f37d8ba4f1e7cc65b2bf38f8c03d",
+          "git_blob": "a80d777239acad6212db27c9835b09b583231b25"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/list_actors.py": {
+          "sha256": "9e62a212c397efbe90d8ccdc6f02b91952ae76e1b12dc584cfd827fa7bf728b6",
+          "git_blob": "95b8859665912f41ebf7d95aa659d0358de22c85"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/set_actor_transform.py": {
+          "sha256": "4d2fe254b5ae866d51aca8bf88e7613d57ec622e173935da9dec442ce2f3ebef",
+          "git_blob": "df9ab45fbb71cdfda6aa658c79a98af408a781d1"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/scripts/spawn_actor.py": {
+          "sha256": "173ecf73b779c727ffd1d8e5f736db7bafca6d2b543b19faed2295b524e1ca0d",
+          "git_blob": "c03f5d46a2405ee1a9bbea22e9d60a724a41d5c0"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-actors/tools.yaml": {
+          "sha256": "8ca995e254977209375d3cbe1aa9f0cf1f7df3fa8033eb52e9563d44cb59900d",
+          "git_blob": "5b8c6a5eb73e245b4d42b686b53020932f1fb36d"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "7121aab57d4e05d744a85b73699482e5fa87c599a0672eed68b187339e4caa0d",
+          "trailing_newline": false
+        }
+      ]
+    },
+    {
+      "name": "dcc-mcp-unreal-assets-source",
+      "version": "0.3.20-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-assets",
+      "tree_sha": "008a722bc4879c69a11a9ccb3019a486aee74236",
+      "files": {
+        "src/dcc_mcp_unreal/skills/unreal-assets/SKILL.md": {
+          "sha256": "8eb85af71dd235f7ab2768f0896d5de30b39e312b5db5245cc5504d0d01e2b6b",
+          "git_blob": "7035be130e189c884ae42b78230c20a8272ea960"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/references/INTERCHANGE_MANIFEST.md": {
+          "sha256": "f740ce31c941aafb2a8886e806d5146d8ad627328a25dea64cbe493828a51fc8",
+          "git_blob": "5eb649c922377b50b40a12ab0e496a8bd3757130"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/_asset_data.py": {
+          "sha256": "4d816cfe99a099ec455a41dc1c9408a6faadda8bfb019c2fdfc5e1be6e3d5f34",
+          "git_blob": "223f278fdee581a245355d6f5cdf32bc26fc9cb2"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/_asset_import.py": {
+          "sha256": "e2841e05bcbaaad172f896a633b2e54cd879f749067c88abca728eff902ad0aa",
+          "git_blob": "c287cc69bfd88214e26a30e262fe72814ca7daa3"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/_groom_cache_import.py": {
+          "sha256": "a34dfcbbae8991fde8057e93abba4ff120c8acbb74e064f0e399398b5bd3aea8",
+          "git_blob": "a13510ff8d067094462411cbbeb60540510b57a8"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/_groom_import.py": {
+          "sha256": "248bd6d6c2b8e70664856393afb435177885e126f497e5508543223787238239",
+          "git_blob": "27f76d32bf2b0ffb6a98c36693d60f0f24374409"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/_interchange_manifest.py": {
+          "sha256": "0ed795edb6c8e8d8d31ad47f4f02b0fddce6fbe26b37b04f7c75455deb712452",
+          "git_blob": "512e93adae01c6bf36b93c2c14cf72a4e85e746e"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/apply_asset_handoff.py": {
+          "sha256": "263f59d3de7e792b259dd5c3adef06f701178d35861eef637b0cd68ef19afa66",
+          "git_blob": "41eae183bbba32e72a79d56955d7a3a9fa52379d"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/create_blueprint.py": {
+          "sha256": "56447462354098bf889a15d38d78c744b9e1c5c45391a51fd61c0dd7d55106eb",
+          "git_blob": "af4237ad23365ffdc8c0c438f1d07369211344b3"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/create_ocio_configuration.py": {
+          "sha256": "ae20399be7f4bf47c90621eb2d83323babd6afebf6350c51f8a73507b2d32e2f",
+          "git_blob": "910c49ab9b4ac521e09c9f242cf9a676e11a4a38"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/create_texture_material.py": {
+          "sha256": "8b21d130f27fd50c33a125249a9f917d1c9aa663593b69133d4f075e23658654",
+          "git_blob": "1d689d2f4afc9f60aecaae8449a56e946433eb5a"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/delete_asset.py": {
+          "sha256": "d6472bc3d48e84a558553753bd9dfef128b4ef786212b937163ec503ad3d2cb6",
+          "git_blob": "ea250d3bd614e1ce78c99be8431db5016248d7d5"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/export_asset.py": {
+          "sha256": "a97dda84a627951b84c265db3a9909cc471005309437ebabf54af022b54b6c59",
+          "git_blob": "0e9912cbd05e9dfb7a6edef1ddc9a0970e6b895b"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/get_asset_info.py": {
+          "sha256": "7e4770231f5e8b12f9e4b5a16ad5e44b966d77a5b973f85d7925c248ceeb109e",
+          "git_blob": "02712b04676f731e484dedd2c03a030ef2e0bb89"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/import_asset.py": {
+          "sha256": "051e569f1789869707105775b74d60e00b50122a500c01a5b6f68697f56d8284",
+          "git_blob": "45a27a2a2c3146f97a0a61e2e1975dfcbb729e3e"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/import_groom_cache.py": {
+          "sha256": "750d0c6cf008ed23cdfcf92c89c588a302e4e2931eb18b6f355569395fa5d631",
+          "git_blob": "bd3076c45f8a52cfd43b457dc0999d19737e6227"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/import_interchange_manifest.py": {
+          "sha256": "5abb62cf25becc5d45916c99f597e38dcdcabd4162036e1a4c66b36c70391330",
+          "git_blob": "da70938cf097794a28d752e27bded98d74fb34b2"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/import_static_groom.py": {
+          "sha256": "eb45a327bc42b940d7fd26fdde0ad64cb89218c90852f8a7f41510d46ea765ce",
+          "git_blob": "5effd0ff391740389a353114c68a9f21d7af4138"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/list_assets.py": {
+          "sha256": "b086c59c4fb5dc627d623a8c448d627b4109120a165cf06a388535836d929a1a",
+          "git_blob": "f98d00a24a72d0a945d9fbd6821af35844edc94e"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/plan_asset_handoff.py": {
+          "sha256": "a15eeaf744670539512da660b340ee6a861d8c7cafcc14d36e65970e10f3cf8a",
+          "git_blob": "da7e4a5ceaed16855a5e924fdd8a379b2608337e"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/sample_animation_landmarks.py": {
+          "sha256": "affd9807a1996a50a716c554aa847df79f63c4613384accc112d44b6d1907933",
+          "git_blob": "9688909b1e9e84609656b09c000ff8b84d6bcc94"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/scripts/verify_asset_handoff.py": {
+          "sha256": "5adc1566ad393b8016bfbb9b2fbb974d013c6541d8e70a6a8e9497d797c3e51e",
+          "git_blob": "38f51feb3cdf855efb4fa709dc71d2071ce8cef3"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-assets/tools.yaml": {
+          "sha256": "1b0fb43d4f09009bd97e3cf15346a9fba794640765bcb304232a77bcd41af42f",
+          "git_blob": "08b819397fa54d0da337799ddbfed00feb600657"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "7121aab57d4e05d744a85b73699482e5fa87c599a0672eed68b187339e4caa0d",
+          "trailing_newline": false
+        }
+      ]
+    },
+    {
+      "name": "dcc-mcp-unreal-level-source",
+      "version": "0.3.20-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-level",
+      "tree_sha": "ea7bfb70b0df3132fda4439a1e57319afc2aa7fc",
+      "files": {
+        "src/dcc_mcp_unreal/skills/unreal-level/SKILL.md": {
+          "sha256": "aa50307e639a20e80a259cc739b8ceef730ab94e28061d8f0d993b44e910cb46",
+          "git_blob": "4aadf711b7bce8f6744b848ac090c505a5b88378"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/create_level.py": {
+          "sha256": "41a459ac2b80d1bb21d567a552c561710478d470266865960d5222bbebaba744",
+          "git_blob": "7c5ced8cf887a0c5d4ab80312f98eec1344c4ee2"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/focus_level_editor_viewport.py": {
+          "sha256": "f4426a89adb4d13530f1b4b366c8dbf9d5beca323d80a315d5f9bdec0cb5315d",
+          "git_blob": "e187a3793ce5ba53570feeddc9a61439eba29a0a"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/get_level_info.py": {
+          "sha256": "bb345a3b7891f9955efa774889ef8a7fad7e70a205ef7a3a1a7aff503bbce6ab",
+          "git_blob": "68059a8222e95525d4c4116d95ce4255da680ce2"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/get_world_settings.py": {
+          "sha256": "d2cf569ff08a1f464cfc2c13106d0bcb024afb9a829a3066621a809c9622852f",
+          "git_blob": "c7056c1504b3a7c0980476e4ad9c736699afbfd5"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/line_trace.py": {
+          "sha256": "e88bd68cc79263c7dfa5f8af2ab4be78abc53a858744d6615dca76cfe2e99025",
+          "git_blob": "6707957a2e0b6c6058f2e2ed05cd94807f57cbd5"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/load_level.py": {
+          "sha256": "4fddae8154c6127384b1c4111e20414266a5e7a6d421f8834f8c62d408a55d31",
+          "git_blob": "fbfc287b3d9145de25d41c97be57914f834f9633"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/save_level.py": {
+          "sha256": "5006e5bbc51bdb14800ab8c4ecf339e7ff69b4324b6e5ff89e93acbb4168b310",
+          "git_blob": "2f782dc5e2630be7f250728cfcd412f52153056d"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/scripts/set_world_settings.py": {
+          "sha256": "8f95d414ad3cd773a6cbdec6bf6e4576ffd1ec789be5bc5c9b2a04d8295a6cb5",
+          "git_blob": "eda2fce0c8b8960565bd4684930b403c4150144a"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-level/tools.yaml": {
+          "sha256": "89b2b285a8415b9d65fb78f638158b25cbaed0e035f236a5faedc1d2f46dc59a",
+          "git_blob": "801ce94ee307b90c16a1ade83c80f98e105a8289"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "7121aab57d4e05d744a85b73699482e5fa87c599a0672eed68b187339e4caa0d",
+          "trailing_newline": false
+        }
+      ]
+    },
+    {
+      "name": "dcc-mcp-unreal-pie-source",
+      "version": "0.3.20-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-pie",
+      "tree_sha": "f6c106cd76cfd83476b7e1da2a54f2c75ea97125",
+      "files": {
+        "src/dcc_mcp_unreal/skills/unreal-pie/SKILL.md": {
+          "sha256": "f6cbbc34fe1e67bc94a98d069da9423a3846d03a516655ea9b8013fdf7232826",
+          "git_blob": "8061de96d6a7a290bfbc28436e32bc7f331a8d0b"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/_pie_helpers.py": {
+          "sha256": "dfa4adb6eef6db4d66304e9562f7e73c94412039736e3c6743cd8189ba245198",
+          "git_blob": "b5904926038a6f5e3234e1a1045c095e581ed5a6"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_cancel_job.py": {
+          "sha256": "c4a82bbb7905e0ee45b7a844fc5f7d5935a7d46ba05f30eaa15a1b45a95d4474",
+          "git_blob": "5bf98851455e18146cc73f9d4641d763fd4419c5"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_capture_screenshot.py": {
+          "sha256": "bb08d652f4474afb1980c8e7984515fdaa0bc1ee591c9e03ddf99f48fc76488c",
+          "git_blob": "02b03a19e81e782dc396237428534de76f00e0d2"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_control.py": {
+          "sha256": "7f093d50cc0aba6c984d155151f8dfd95d7995d88531f6e0e9a21fd67257b63b",
+          "git_blob": "d12f345e78cecf58d85762122c6602af5c5a06d2"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_get_screenshot_job.py": {
+          "sha256": "b2e87882c3850a7a604d6f5bbe04a0d7636b3ce4d8a59cef668e21286227be03",
+          "git_blob": "39dcb77eccc2fe0c196aa65217c9a8563c5f2c5b"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_get_status.py": {
+          "sha256": "84f8b73a3ccc1602a6cfc4f6771d91202d07da13ea96a6d672b7efb2cc82ac75",
+          "git_blob": "128751a144c6d3c21cdab314a85c964f5e3c3e4e"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_inject_input.py": {
+          "sha256": "b8ca840ae57fb1e018d8c06d0d7d85e99a7fa0becce2c9d8c4fa0186a664c69d",
+          "git_blob": "67336c1d93d7255b60a9f85ba47b633857678172"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_poll_test.py": {
+          "sha256": "938f062e87f03207ab3a8e0667a12ac974ae7bf8f42f51f3ba425ad13d29b432",
+          "git_blob": "3095940657d27bff587df0a7351e2031fe2dd1bd"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_run_test.py": {
+          "sha256": "a809f30fe8bf654a1604eec3473ed16845c3fd7c264c8149f56f6235b3422883",
+          "git_blob": "602e658bfdeb7c6d6e808e254acdd49e16ba5be5"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/scripts/pie_snapshot_log.py": {
+          "sha256": "5287ceacd8e8196d3375a3c2da6267758a065e77e3140fb9d93a2f62585d0cfa",
+          "git_blob": "c149b08be20bfa99a9dcf9a88f6d07f825a41511"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-pie/tools.yaml": {
+          "sha256": "5a2cf7df955ca9883c2925e14bd7c8612c111d9e44fc8477d667fac5411e69b5",
+          "git_blob": "925c35fde441c140a7334d2265a01e454f05e37b"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "7121aab57d4e05d744a85b73699482e5fa87c599a0672eed68b187339e4caa0d",
+          "trailing_newline": false
+        }
+      ]
+    },
+    {
+      "name": "dcc-mcp-unreal-playtest-agent-source",
+      "version": "0.3.20-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-playtest-agent",
+      "tree_sha": "179bbbbb74aa8b7d8bf89530a8e727c68b2545fb",
+      "files": {
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/SKILL.md": {
+          "sha256": "f635a18dd7088f44c8ac86dec54584cc88789059824c58a84d82cd9030b548f0",
+          "git_blob": "0d897479f9c6a749a5ae771bc3b31c429aaa42de"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/metadata/depends.md": {
+          "sha256": "5ae2e89ac49ee7f1fb650b6f7525bc644b262fc7ea71bbd0cd5322e34fbd17ad",
+          "git_blob": "1e0c92fd6451c65bb1fc122b4e80b66afc226c98"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/scripts/_playtest_runtime.py": {
+          "sha256": "ef27942fef52a1c3d308c61474989ef8b9cad6b7a026b6dc3ecbe967f6959e84",
+          "git_blob": "fb3268705fcb9a0279fc23560490d6c4762a31ec"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/scripts/playtest_episode_control.py": {
+          "sha256": "bdcf302df42b5bc3574b698afe5b11a7b5bb3d82f677b3c8d04ecd1507adf588",
+          "git_blob": "e0216915212494da0558fd3b15d8c0c0b43b104b"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/scripts/playtest_execute_action.py": {
+          "sha256": "abd7de813e12bd4053ce0bb8807100f654db947246a13b6c49719d6b0a4c011c",
+          "git_blob": "0eef1139fedd41589a9915067c70b56b4b1adb94"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/scripts/playtest_observe.py": {
+          "sha256": "b09395b7271d09dd54b96c5fdd7136c9dedbd3025b945b2e3d5147fa9a02dc72",
+          "git_blob": "2f4da83fc6bea8b598421615521bde9f6e35f458"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/scripts/playtest_poll_action.py": {
+          "sha256": "cd6993a0f1ee6d083e1707e697b4692faa4eae88e1846f801e990c21ac6e1122",
+          "git_blob": "4adef759db5585457c299b41cbe2f5154ac53ea2"
+        },
+        "src/dcc_mcp_unreal/skills/unreal-playtest-agent/tools.yaml": {
+          "sha256": "bcc8d4bfd17663b097902db4b8cd7fc8a9526f70cda75ef1dc97b392cd117577",
+          "git_blob": "6007034b87adf10b9f28d98090a341abe75a9a9d"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "7121aab57d4e05d744a85b73699482e5fa87c599a0672eed68b187339e4caa0d",
+          "trailing_newline": false
+        }
+      ]
+    },
+    {
+      "name": "sculta-mcp",
+      "version": "0.6.0-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-mcp",
+      "tree_sha": "1fb95f4d1a802e2de2b0446d324a64723279b3dd",
+      "files": {
+        "crates/sculta-mcp/Cargo.toml": {
+          "sha256": "0efa2561268ac3cbd51b30167f7d1281b481cc291d38ed44fae736bd64338e7c",
+          "git_blob": "a66567053af59c0731ca93ac5cddc94c4240a4d0"
+        },
+        "crates/sculta-mcp/src/main.rs": {
+          "sha256": "a0ed846919d598b6ab8c3009a3abf1daec2a4c1d179362ac9b69aa894999c724",
+          "git_blob": "2f73c32817331130d271c70c37c542af274903ac"
+        },
+        "crates/sculta-mcp/tests/root_args.rs": {
+          "sha256": "34b1fc66d7ce0f6f942529287164633bd68969ada7fd6a80523bd115e6f47b16",
+          "git_blob": "6bac9fdc7f3f96167d1717fafd757281fa7f4958"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-cli",
+      "version": "0.6.0-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-cli",
+      "tree_sha": "b567f5c0858f4b215bdbaddeda969bac704fa919",
+      "files": {
+        "crates/sculta-cli/Cargo.toml": {
+          "sha256": "99ce0f50b1caf87411697e2762f3ece4761be9594005ba70284beedfd9b44079",
+          "git_blob": "f5ddf09322b57001aec5817caec8da5a48f16f92"
+        },
+        "crates/sculta-cli/src/camera.rs": {
+          "sha256": "f474e33b931e090342f4fabe3496461fc81e80aa4999246fe06d9a5e7f24fce9",
+          "git_blob": "68eaf345ee71b09974b9b0f856532fec84b1f462"
+        },
+        "crates/sculta-cli/src/convert_cmd.rs": {
+          "sha256": "fc4f90efbf58d9543f91f4304bf07105578502953b10ef2ff933e03e4d9e91ea",
+          "git_blob": "7c99c3ffe177bedd5ffeacda75ea09a4b2f03922"
+        },
+        "crates/sculta-cli/src/ledger.rs": {
+          "sha256": "0b2e71b1d7265885b480552a1904a9544140546edc243b5f1a936508a5ac6005",
+          "git_blob": "d06c706e8893967a9125df90b86b6524bbc9877d"
+        },
+        "crates/sculta-cli/src/main.rs": {
+          "sha256": "cfa54c9d7beb286f37177edc7ae640c73f8ab6bf32b5fbbeaa99205398eb3503",
+          "git_blob": "a8b91f4664a0fb8b1f2e960cf8ba9b34f0a746b1"
+        },
+        "crates/sculta-cli/tests/cli_boolean_approximate.rs": {
+          "sha256": "b58d66c7e2aa173bf4d52973293e93e42dc12087ddc3882b609ea605c35211f5",
+          "git_blob": "3739e839d547f111a39a80f240c72ddfbc3caac5"
+        },
+        "crates/sculta-cli/tests/cli_exit_codes.rs": {
+          "sha256": "f7abef371fec36fbbe82584f23f29e9401d2cc378cce119f7ebd41fb0a98c061",
+          "git_blob": "e412252a86c6c5c29bf99fb94876127a4eed2bf8"
+        },
+        "crates/sculta-cli/tests/cli_export_flags.rs": {
+          "sha256": "aba080c9c2cdec6ffee8233d9e25b34e107a281132ea8c43530d2090bd538668",
+          "git_blob": "dca543d6d01a5bf9caa52107f4cfdcead1ac9e2c"
+        },
+        "crates/sculta-cli/tests/cli_fs_guard.rs": {
+          "sha256": "314be9e1f8aadd72e99b7ff7197369df010393cbb283518e1cf2aafbb1631ff4",
+          "git_blob": "ef82f5aae934b3657153f545bce80ab2c59abc49"
+        },
+        "crates/sculta-cli/tests/cli_same_output_every_run.rs": {
+          "sha256": "2e75cfbb910b66f8b0fc76cb3d17de15c02c7162f2c9ad9286fe71474cd4c7a9",
+          "git_blob": "3c33faf2235dc05d03a2045cdf6c2f03e6a2a988"
+        },
+        "crates/sculta-cli/tests/cli_turntable.rs": {
+          "sha256": "d90afa5787fb3de8a656b3584516e7c8731e2ca0d80a418ca40055b06cd7f916",
+          "git_blob": "70dca41c5a7a5a719da4be7162f3107a15c0a748"
+        },
+        "crates/sculta-cli/tests/convert_cli.rs": {
+          "sha256": "6682cd5815f1fa3191a9c4fe93acc398fa2fb5205df5929b5c6bdd98844dcf2b",
+          "git_blob": "5b75cc94f91082f7cbb6d93530b174d3fefa2cad"
+        },
+        "crates/sculta-cli/tests/draw_callouts.rs": {
+          "sha256": "94d123b1435a0fdfb0b3292e6b2ef5afc11a487b57d83ab0b6f632304b232d7c",
+          "git_blob": "168b7f603e4f533d48529841a8683ab6d4f9d511"
+        },
+        "crates/sculta-cli/tests/inspect_glb_parts.rs": {
+          "sha256": "bca1ddfaee9b3d521c5fbd1210832372b20f9a09489aa22345cbf4a78db0c399",
+          "git_blob": "f43a872b730f2c0d520f844ff8d51de867992747"
+        },
+        "crates/sculta-cli/tests/inspect_units.rs": {
+          "sha256": "5b142bb78e13ab6780310b5c11aced3bd78d5bbc34f6b3f6ddb5b47ddbde5dc3",
+          "git_blob": "2bf5f4602fb9cb20d5ea5b5888de861d8e536d14"
+        },
+        "crates/sculta-cli/tests/inspect_wt_reason.rs": {
+          "sha256": "414d361b9662cde46dcac7dee5f94a02d4aa0369cc4e6effb45b8d2819def8e6",
+          "git_blob": "0b9aae59b70690acc25320295c42f14215f5c531"
+        },
+        "crates/sculta-cli/tests/overlap_hint.rs": {
+          "sha256": "43dc18fae9a416b5d54ed94e90313912f938e7269d51b102518ea26585783176",
+          "git_blob": "1e029edd5f2693f7f9db9382e373e3f186dfc112"
+        },
+        "crates/sculta-cli/tests/scene_materials_cli.rs": {
+          "sha256": "6e65405e6126c48fd0fce32f5c3556c00e4ccf0218079556e5d6532090f13743",
+          "git_blob": "f5f7e7e19cd0f644e2350750867f72db45a03234"
+        },
+        "crates/sculta-cli/tests/subcommand_help.rs": {
+          "sha256": "b3ebc35b62eeb2c3f04ab67801e0b81826f86c491a582eb6d236f31916d22c41",
+          "git_blob": "3fb5b0ec0859c40c4babe8a252d4a88172465720"
+        },
+        "crates/sculta-cli/tests/token_ledger_cli.rs": {
+          "sha256": "7aabf8f5b330106c8fc467abb31e7f53f63464826db86ac095019ffe0a5f5012",
+          "git_blob": "775a30c11401ac0fe94f2a7c9b2b36b13f727d71"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-lang",
+      "version": "0.6.0-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-lang",
+      "tree_sha": "d409137cbf999ea5c07d6067582a2587ca21c2c4",
+      "files": {
+        "crates/sculta-lang/Cargo.toml": {
+          "sha256": "fbcc52d89b0dec5d4d4ce368e833c3df459433a42f4cca55a6cf7fa833dc7780",
+          "git_blob": "fffca155dae49554d0dd8a6acdc756564f801221"
+        },
+        "crates/sculta-lang/examples/uv_oracle.rs": {
+          "sha256": "6254dd779d54ff4778e47ddd0a06c67d8d8b9c18243f7dadff4b791a20a7eaac",
+          "git_blob": "77828e5552f5a2c049ab0d3b12fb091d40cdb4bf"
+        },
+        "crates/sculta-lang/src/bare_expr.rs": {
+          "sha256": "2ca63f29d3e164911bf584033fa460273ddbb2f38359333e37e0694cfd635772",
+          "git_blob": "cb4481d85c9de8fe78877f2b9069b06e2164c2f5"
+        },
+        "crates/sculta-lang/src/compact.rs": {
+          "sha256": "d5c391c85a47757e31a800545ed5826c14a2cfc4c2c5a1b65a5b2f070cc47b82",
+          "git_blob": "7e0408aca621743ae6c49c92b0e2bff9c7343967"
+        },
+        "crates/sculta-lang/src/lib.rs": {
+          "sha256": "82a0775561b1a68a613a6c39fa84d3f783d03a4e0ef16a717c0d5d79c730d726",
+          "git_blob": "a35d2d024c190be04ccaa179c239bd3dc41f6ca5"
+        },
+        "crates/sculta-lang/src/pipe_expr.rs": {
+          "sha256": "fbd031b943409f4ebde168eede437f1dd5c7ff2591108631d31c6452bfe60f68",
+          "git_blob": "efbb5dbb7fa5e3b5846441c2953331d36185353c"
+        },
+        "crates/sculta-lang/src/pipeline.rs": {
+          "sha256": "ed38779895aea8141dd151e9606dd50c8978c97d68a1b8bcbf3ca5580cc52214",
+          "git_blob": "1ccde36b53f7f6d4b6a405f81a59af4eda38fed6"
+        },
+        "crates/sculta-lang/src/repair.rs": {
+          "sha256": "ba5852afe9d20d0f4ea41ff07a98feeb06c25e968a0bb0c9c03d81a768beba0d",
+          "git_blob": "913ad7d93dabecaf58de25f2e163170ba0391962"
+        },
+        "crates/sculta-lang/tests/analytic_clearance.rs": {
+          "sha256": "d9e9427f15d78a3bb6dac9774ffd1be9159b4088f312b9b029d7d54c00cdf562",
+          "git_blob": "a10ebf90e90dc6f30c2075836d5dc5374a3bc122"
+        },
+        "crates/sculta-lang/tests/audit_regressions.rs": {
+          "sha256": "6cb813aecc23a27293c1cf1892cdae3571dbf7314f56afc9062ed63e7f0b3f05",
+          "git_blob": "2b813ffb1d00bff62d9f9e5d2de0d36954b50080"
+        },
+        "crates/sculta-lang/tests/bare_axis_name.rs": {
+          "sha256": "acf9265259c2dfe0c73ece872f41d1da472aeb4cda830a56606a885625a0fa8a",
+          "git_blob": "2681bf3d19a68a93a8a3d98d417dbcb21ef0e52c"
+        },
+        "crates/sculta-lang/tests/bare_mesh_expr.rs": {
+          "sha256": "f48c28808fab6137fa6ce67922d91950e00f52894fe70bad1b9eecc7e002a752",
+          "git_blob": "4c02ab4a0689cb4b1035b6acb82a964677eea1c5"
+        },
+        "crates/sculta-lang/tests/batch5_features.rs": {
+          "sha256": "c583beffcd06c6cc88435244eb5536895a27d150662a0f06acb8eb44915f3376",
+          "git_blob": "9cec9dc0e3a776bad7af4d5779c2b49a76220af9"
+        },
+        "crates/sculta-lang/tests/bevel_materials.rs": {
+          "sha256": "88504414c3a83fa1071511bbf45ed1dd6af4f6bf8e5bce98c674973985410a0b",
+          "git_blob": "93982a0f23fec09e0c83e6f80d55298c52d46263"
+        },
+        "crates/sculta-lang/tests/bevel_open_surface.rs": {
+          "sha256": "34b3b239a8b2e1e3069eec2ad616e3bab6faf73cc65a915cd3ee0c607fc910d4",
+          "git_blob": "6ff009ec2ba15af1099c0ceeb3758063a5043d0c"
+        },
+        "crates/sculta-lang/tests/bevel_self_intersection.rs": {
+          "sha256": "f1a7ce07c27dc9a0ad1c238c3ac344578f7fb6f315a298ab9cf9dda1167e8212",
+          "git_blob": "638383f855b244c716f9df6c21baf62c4341a922"
+        },
+        "crates/sculta-lang/tests/boolean_contacts.rs": {
+          "sha256": "aca1c9a349cd2619dfb029852e619a2b3f26bf48d57f1a3f983ca00e80bef8d0",
+          "git_blob": "0af39ce4ad72412d24875cbc3d0dc2f644e0b4ba"
+        },
+        "crates/sculta-lang/tests/cold_start_ergonomics.rs": {
+          "sha256": "1fdcd8353d6a64390cbcf32c0e5043bb47f5d49c31f716e7defabae868b8196d",
+          "git_blob": "0f3495013cb6cea7a5f5f766d086ce849ace2831"
+        },
+        "crates/sculta-lang/tests/conditionals_and_shear.rs": {
+          "sha256": "04c2a3662162f0f902840e40220ff4f6d804805c04a792c70c487bbb645c227e",
+          "git_blob": "f7419064bb19c3417b319b2525c8c30957e3e822"
+        },
+        "crates/sculta-lang/tests/empty_result_warning.rs": {
+          "sha256": "3ed46518edc6e3cd77c8e29be447dd0e314441de5fc4583cf75a6bafdb9922da",
+          "git_blob": "d839cc1aa195209d164a841cd5a6c48bc6c95ac2"
+        },
+        "crates/sculta-lang/tests/ergonomics_scent.rs": {
+          "sha256": "51bbac71c1dc551b03b17fe06f7e4cb934b39705d767c7e6c8feeab7f79e689e",
+          "git_blob": "13820063543dc79353c27e3f072fd60feb28d7a1"
+        },
+        "crates/sculta-lang/tests/error_fixes.rs": {
+          "sha256": "fe94284c6737948cd6243e07b102fd79543c75ccff69ae00c7a7bdf9b7821445",
+          "git_blob": "db4784a4286ee6b632fe4fd7921a946f0c01b3fc"
+        },
+        "crates/sculta-lang/tests/eval_history.rs": {
+          "sha256": "ed69c8ebd9fac20186d29f775f5c7e4cbe8467a4243c5bd16e7de045fd710cf9",
+          "git_blob": "1bd739197ed00c51bcf72a9ef373ba475ae88f43"
+        },
+        "crates/sculta-lang/tests/export_pivot_smooth.rs": {
+          "sha256": "6f7e292d3c69a2825ff8dc573f0a6aa7c1ba68db3b38e0e1f7897fdbbeace5f5",
+          "git_blob": "e00d9da6885a64f6d6da64f1d29dc7e75c266dc7"
+        },
+        "crates/sculta-lang/tests/expression_maths.rs": {
+          "sha256": "25edd9a0b7d6d803d9c48992d4aaf0cb22bbff9340e5e39863aa06094ce4a6db",
+          "git_blob": "899a87970476815004f3f12df1fa52f7681fde1b"
+        },
+        "crates/sculta-lang/tests/fuzz_expressiveness.rs": {
+          "sha256": "8cd04331789ae90bd1ff422518e73916054df815ac05e76f6b4775a8850a2742",
+          "git_blob": "e54d0edc3faed008277a7d591102724553d3a272"
+        },
+        "crates/sculta-lang/tests/fuzz_new_features.rs": {
+          "sha256": "1330e849dc98756a8de6f333db3bc3598311c4d37c8ea77971d56766e576792f",
+          "git_blob": "2e5b60aa12cd2b758cf86af21f995f3328065d20"
+        },
+        "crates/sculta-lang/tests/gbnf_grammar.rs": {
+          "sha256": "b611b33d46721747ab6bfb691bd32a5f8aed811a2ee0904e75498bd11d455812",
+          "git_blob": "5633229fdb2a815a15fad70e11492528d8056da1"
+        },
+        "crates/sculta-lang/tests/group_pivot.rs": {
+          "sha256": "23a597173fcbadbfa4c68cc5f02b2574ced13c69d40145070fa3fa75417f2d4e",
+          "git_blob": "b511173b83c34ebcbe1a92be12a70e84d6a72bfc"
+        },
+        "crates/sculta-lang/tests/icosphere.rs": {
+          "sha256": "2f0e9f7932aac3e4fcd87f721478793dc4c1a7893a065adb8b062bc978f551dd",
+          "git_blob": "8fadf6908ee3505fe202a921c5048d024f5c33c6"
+        },
+        "crates/sculta-lang/tests/issue_167_and_822.rs": {
+          "sha256": "180f8434298c3e9188815bb06ec1c883ece8e15a16b9eeb7f124cf3be133bbf0",
+          "git_blob": "861761eaec0ad2bac49689a4c7d9d3a482f70080"
+        },
+        "crates/sculta-lang/tests/lane1_core_features.rs": {
+          "sha256": "799c0d8e8e86fcb87c8a808d3c18bb94346c6ced8c6cd62a242a6bc362659ac5",
+          "git_blob": "6c83bb45977a95af62c81ecc203866b5b18ebe4a"
+        },
+        "crates/sculta-lang/tests/lane2_core_modeling.rs": {
+          "sha256": "f3edae576334f88eb3f44899fbcbd07cfdbd13f48b28398ee6421e2722c4577d",
+          "git_blob": "d693f689e59186f8d6a02592dfffc7b270b66546"
+        },
+        "crates/sculta-lang/tests/lane3_geometry_bugs.rs": {
+          "sha256": "905cd9e35be97c68180116fc7b24a452974fb6c87b46e70717a7c0105ac4c255",
+          "git_blob": "2283223cfb99a9df5a93b5a4f7324192233ab26d"
+        },
+        "crates/sculta-lang/tests/lane3_glb_uv_render.rs": {
+          "sha256": "628cbf61aa3d1a70110a982344968409baa450c7362b66a4b8acb3e941e6bf7e",
+          "git_blob": "f6cb53c88b5f817edc0f4cac6d096c8b2a18bb4a"
+        },
+        "crates/sculta-lang/tests/lane3_polish.rs": {
+          "sha256": "b8daca7c617c0f115175d787d5f819dab58f55b72c7257d5e1d47e7f0f052ccc",
+          "git_blob": "191f2f5367d3c142e49a38cc043230df0b349b9f"
+        },
+        "crates/sculta-lang/tests/lang_expressiveness.rs": {
+          "sha256": "210940e7df92550823959a69180ef895756af9867fd8c84e7a6dc3b9e0222332",
+          "git_blob": "6059e3d770e748910ddb11b3529ad0bb4c109225"
+        },
+        "crates/sculta-lang/tests/lint_critique.rs": {
+          "sha256": "90fa5bf73d36c211c58cbc1058d3650696195f4a7707d157ffdd04d48c709621",
+          "git_blob": "3753d8e86ba46de0b8b88e009a154c60f1a13517"
+        },
+        "crates/sculta-lang/tests/merged_normals_and_taper_caps.rs": {
+          "sha256": "b1047ecc3b8d140ae11cf9457a8707c9b7d95d569f5f23893e11a49e76efc08d",
+          "git_blob": "37744dd2c64048bbe633fd341f6046ad1e158b56"
+        },
+        "crates/sculta-lang/tests/modeling_gaps_pipe.rs": {
+          "sha256": "2d08c37ebed978354e20e1a545bb2c561bf6a24fb7188908c59f8bb738c1fbf7",
+          "git_blob": "e18943a2b8e5f6bb6bd442d1185f32ebccefb8df"
+        },
+        "crates/sculta-lang/tests/obj_up_axis.rs": {
+          "sha256": "466627a679d1cdd7acd890871e78ae8f2a511670e61616b66ba70579416a1a0e",
+          "git_blob": "e4016749dd42cb00ab5df29b693c6bf062e61f26"
+        },
+        "crates/sculta-lang/tests/op_cache.rs": {
+          "sha256": "8a8eec237115a0b1eab04d6c1dd0f397e28f849663cc650dbef01b88de7b25ae",
+          "git_blob": "953f7b6f511f4e27fd0652b418ea73a9c6e7bb5d"
+        },
+        "crates/sculta-lang/tests/operation_arguments.rs": {
+          "sha256": "8bb003c6490ef25924207040ae900ff87ce16099fead19e0804088787847d2fe",
+          "git_blob": "eae87b0f44fb8ea16bf7302c9ff8ec5e76867f9e"
+        },
+        "crates/sculta-lang/tests/phase1_quality_pipeline.rs": {
+          "sha256": "270319477f88e97cf53a2da34fa7486426a8d47574d0d62c361658ecef0116ec",
+          "git_blob": "13f76552ce725fa0bbeeb93c53ed9c947c3eefb0"
+        },
+        "crates/sculta-lang/tests/point_tuple_element.rs": {
+          "sha256": "e570e0fe3de5d8b2bc48591d1067bf7d118c53fd9c870607ade9a738c40417c4",
+          "git_blob": "88d411f4c486411f69005ee9d4101b82f46b17ae"
+        },
+        "crates/sculta-lang/tests/revolve_ring_profile.rs": {
+          "sha256": "14457834ac26c5df40e37e35056619c46c98dede78dc19fb4f7e8eddab3f573c",
+          "git_blob": "940d1e1ecc69d3df748a2681054e8990fc071f49"
+        },
+        "crates/sculta-lang/tests/shell_inside_out.rs": {
+          "sha256": "dc63b75a9ca50a1958380122e60f5dbdbbfda64cda129bd34d4c3e68e21303bd",
+          "git_blob": "08c475b274cae7c0ef2e53b417411bd6850b2752"
+        },
+        "crates/sculta-lang/tests/sweep_upright_and_macro_pipe.rs": {
+          "sha256": "1e7d4c8c6c70717d3202c326c3868602809cd8c36a91957ccf0ec8bbe2e6f8d7",
+          "git_blob": "d8a9082d3afa7edc0f4d4aff967a09dd83c35acf"
+        },
+        "crates/sculta-lang/tests/thread_resolution.rs": {
+          "sha256": "9970c906b690cc65e30a1f11bb655585633d632c143e5d05e26e2bb741981f7c",
+          "git_blob": "6ad2debb6214734f4f8644a6b24c0a5b607aaaec"
+        },
+        "crates/sculta-lang/tests/tool_nudge_warning.rs": {
+          "sha256": "5ffc595f9f3b9567f2ea82284e40e41f47b446a6fa7939cd060533402ebef667",
+          "git_blob": "6463e16336eb9b0249a2d15939259f8a50b5f726"
+        },
+        "crates/sculta-lang/tests/track1_fixes.rs": {
+          "sha256": "961355a87cf2fd65ecc1c04ee4850c079c30e93a6f1cadf76029508ac60b819c",
+          "git_blob": "415e74a0ae2e2b18fa1ba0914fae77099614c05b"
+        },
+        "crates/sculta-lang/tests/track2_features.rs": {
+          "sha256": "343d6e7d31d60da5607ffe147197df1f4068808f8e1d936d033e175cb3dc1d4a",
+          "git_blob": "d5ba983f0b31d7faca8c3c3dcb53c935c46a9568"
+        },
+        "crates/sculta-lang/tests/validation.rs": {
+          "sha256": "efac4177cc6e28d7db3ff0241cceb774b49aee58b842aa08c6bd0872935929f8",
+          "git_blob": "ee16a84e7a2fa4eda5a3228e1c0ba0edffc7c5bf"
+        },
+        "crates/sculta-lang/tests/visual_and_agent_loop.rs": {
+          "sha256": "3ab1f350d8767b6f54c2cc80ab1759a7cbea74341ca050395e77985723d5fb27",
+          "git_blob": "2743be0ed8fdb7d1f76089602674ecde00d09ab1"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-core-rust-source",
+      "version": "0.6.0-source",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-core/src",
+      "tree_sha": "bc59903a63c1fa1a25127f5224a4d65220889f1e",
+      "files": {
+        "crates/sculta-core/src/analytic.rs": {
+          "sha256": "dddc8329de4f1059166abe03fa923ca97853210f5a2d60e756ccabf9d1e902c6",
+          "git_blob": "88a7b03e35a418c9b24f1e339bf1e9a234a8def2"
+        },
+        "crates/sculta-core/src/bevel_pro.rs": {
+          "sha256": "ff2738eb1b36fd53dc4421fa8dc795ad65bb207c28915ef5863d97c0b58765b0",
+          "git_blob": "6737dced461b3f06db42f58df6bf1933c1306c21"
+        },
+        "crates/sculta-core/src/boolean.rs": {
+          "sha256": "5c5a007b4be5c1172c011f46ce2997f5861e18f8322b53fdf5b7abf48e4d1677",
+          "git_blob": "c21e21828333b5a9d30ee0fadb044601d978b15c"
+        },
+        "crates/sculta-core/src/boolean/boxes.rs": {
+          "sha256": "76217e237d37203ac119cf7a2971b46d56a7eb2971d92456f13e8b962396dabc",
+          "git_blob": "d6e7e568ca76d02b4a4029ded1d716b441786d7d"
+        },
+        "crates/sculta-core/src/boundary.rs": {
+          "sha256": "6a01ec42149c8c9f47adb4f5b427761969d5955156d6fef98a3842977dd0d524",
+          "git_blob": "5125944e719890ff51a494b940f588a2348d9e1c"
+        },
+        "crates/sculta-core/src/box_grid.rs": {
+          "sha256": "2b596c2a86fb8e6746172737cd666f97ee1430d59fa0ca645628f1e5e9aaabfa",
+          "git_blob": "32a1d9c30088c151bfbc6c38557f78da8394797e"
+        },
+        "crates/sculta-core/src/bridge.rs": {
+          "sha256": "a0adebc1b96d9ee46215929c3b3b77b72a361d966e7d2a21c1bafc37b0736249",
+          "git_blob": "f359f340d4c093fb98836e42afa289dc23d8acc2"
+        },
+        "crates/sculta-core/src/bvh4.rs": {
+          "sha256": "36cafca27c1789241c600ba78391b2a5afb8231ed68769ae4fdbfb5fad6fb107",
+          "git_blob": "d3aad5f29fe18161d39fa36cd7bd0d86b9d6ab9c"
+        },
+        "crates/sculta-core/src/cdt.rs": {
+          "sha256": "51f3350ab8784402571a9ee16895c6588656d802a64f05ef973d9661325b4b94",
+          "git_blob": "c7b81f2090a251d0cd22d1ecaef717ccaa1da090"
+        },
+        "crates/sculta-core/src/codecs.rs": {
+          "sha256": "c266cb2c65b045aa7a6636b7e4c996450535a6fce5c3b04159eb40a563f7be3f",
+          "git_blob": "fec8e18d861f12efc4ea6173a4a0733d6f210a2e"
+        },
+        "crates/sculta-core/src/convert.rs": {
+          "sha256": "d6ce44e147797510ccc96755708ca6be3604ab2529b5170037ae88fdd74ea789",
+          "git_blob": "c6df5ef28bd48451a996b49994932b7a106f2747"
+        },
+        "crates/sculta-core/src/curves.rs": {
+          "sha256": "3f7c1711f1cc4ceaca936baa75b24482b86f0899b676fd59a7b7f17bde3d28e1",
+          "git_blob": "31722c5886c595f5408174182c063adddebd5a0b"
+        },
+        "crates/sculta-core/src/deform.rs": {
+          "sha256": "990450f2c430ac89738fe18aa91e055d5efe189f998fd05e4376b4160142b132",
+          "git_blob": "7fb9ee1495307bbded1e3b7b8ad73ab555cefe2f"
+        },
+        "crates/sculta-core/src/edge_split.rs": {
+          "sha256": "9a3f5c8e0e04bd50c25c03b70818e1a68da6c70df74b38f447e4c250b3251550",
+          "git_blob": "eff4765665d21bd23ac962a5132aeb5e3a29dade"
+        },
+        "crates/sculta-core/src/export.rs": {
+          "sha256": "dac5816f780737ac6b975fdfb970c350c1f787960acf2254201bfcec3edc4baa",
+          "git_blob": "da60ba50d919653bbb42c3ac80c76594c6cfa338"
+        },
+        "crates/sculta-core/src/export_opts.rs": {
+          "sha256": "b3c094da156a2eb7fd3813dbc18e1e99dd05c31f0a63ec15f2fb073fdd9999e5",
+          "git_blob": "905f42e19aea93d7532f487c319bfb66f78ba205"
+        },
+        "crates/sculta-core/src/fasthash.rs": {
+          "sha256": "20e7cb3e87482b22bda3517e39d6e898a4923330fc2004dd4f38f7c840cb495e",
+          "git_blob": "f8e33300cf521dc9b86cb6c0022816b37082efab"
+        },
+        "crates/sculta-core/src/features.rs": {
+          "sha256": "35dbe17627dfa45a20c669ca518bc09f32a2ae841e75a829baa03e667c4cf310",
+          "git_blob": "3988e5fd2bd3abfa3164cc1118ceeda149c12b9a"
+        },
+        "crates/sculta-core/src/formats/cad2d.rs": {
+          "sha256": "5b35e490f6d84ba8ced1416e1e0931a825e211705cdb7ed4806a293bf8aab335",
+          "git_blob": "a53256ba1099a516d0a994feb35de897192f8ca5"
+        },
+        "crates/sculta-core/src/formats/fbx.rs": {
+          "sha256": "8160a078c5bac3e31b2f897dc926f1d7b5c8e0a7ed7441d7e83600ca024ca7e8",
+          "git_blob": "8f5207ead85f898348c8450453f3079e65417f1d"
+        },
+        "crates/sculta-core/src/formats/mod.rs": {
+          "sha256": "cf9705a28df6ee13786ab677e440dcc9e90d709cea64009acd8bbf61c1c1d54d",
+          "git_blob": "1a33122ee6d195c47c575c1d507d7e58999f4844"
+        },
+        "crates/sculta-core/src/formats/usd.rs": {
+          "sha256": "ee6ad6e80574a6c499bcd73951143ce1f90079166d84b68e9d50f46e87995185",
+          "git_blob": "46fcdfd19e2d7d9d201a74e704812c749f7e0358"
+        },
+        "crates/sculta-core/src/formats/vox.rs": {
+          "sha256": "bb3d04d43e0c33e98cd2ac40f89c45cee207b3902f94f65ad0d6cdae90d61772",
+          "git_blob": "a085f81edd74ddc16214626178c58649ac1baf35"
+        },
+        "crates/sculta-core/src/formats/wrl.rs": {
+          "sha256": "99597e74d3bbcaf25664761992462f5e88ec6e6cc2c6ac250fcbbf1c386fbdd9",
+          "git_blob": "211503ab0bd65a86878eb7bd5867aa56cfd9433e"
+        },
+        "crates/sculta-core/src/formats/xml_formats.rs": {
+          "sha256": "eeba37a9e62f46d2f3f35f24d487367fd3c1c61592409e27bf6d2d652ae8e057",
+          "git_blob": "b99962c55f7669ee99675017107a57e0e5e15009"
+        },
+        "crates/sculta-core/src/fs_roots.rs": {
+          "sha256": "0bc72a1dae944684fde0f2041e4c6022193268ab21c13f5dc9d2ae3825743df3",
+          "git_blob": "328eb9d5f0727bb83575f24a0b4bcd3715f5163a"
+        },
+        "crates/sculta-core/src/import.rs": {
+          "sha256": "6437ca55808503d873e6243bcc116af9b6a315d4ae6135d96a449120231be499",
+          "git_blob": "bdeafef9b1b91a35622ce52ce89855655d4eefdb"
+        },
+        "crates/sculta-core/src/influence.rs": {
+          "sha256": "a33757886912dddaea11f477ad597aa8dd04ad435cc0fca287850858382ef104",
+          "git_blob": "feeb3620bb72f5df56e3826ae2a8037225de5104"
+        },
+        "crates/sculta-core/src/instancing.rs": {
+          "sha256": "951b444427582a6f4ca70e36af62b6e435d29ace4a6329ca94033b6186e7ca8e",
+          "git_blob": "0f4ab89931010d89ad34618f59e724720e3c726c"
+        },
+        "crates/sculta-core/src/invariants.rs": {
+          "sha256": "fe3375e5a11331a41f54a8f23c6ccbbb887622bedd801afab00daa39a408d6bf",
+          "git_blob": "606da072d3f4e48ac52350445c3709d95a3d9000"
+        },
+        "crates/sculta-core/src/lib.rs": {
+          "sha256": "bb4def0292048a1ee0491eeff3319af4d57d9f9b72a3d601cf998b16c3585d65",
+          "git_blob": "aaa0f62662190852628927304d5254c816edfc5e"
+        },
+        "crates/sculta-core/src/math.rs": {
+          "sha256": "1b0c55b4afeac9051eb4fd4f89c63f5565b72cbc0cec9cbd58d1d4e850ae1a8e",
+          "git_blob": "6f8f87bba12cf34f6924d588175fd6b5bf311876"
+        },
+        "crates/sculta-core/src/mesh.rs": {
+          "sha256": "d0cd103dc52f42b72f3e7ab9c67e7aa7deefa33d6575425cce459145a1d4f65d",
+          "git_blob": "1b16b3999f2e71c7cbfc404875fb9d33a07a6818"
+        },
+        "crates/sculta-core/src/mesh/weld_tests.rs": {
+          "sha256": "f944667ab1a3db3609a004d2c3003f9d2abe448864268a143745c34ec173704c",
+          "git_blob": "287b1f84215f072fc849b3a86eee953bb5b34d1a"
+        },
+        "crates/sculta-core/src/op_cache.rs": {
+          "sha256": "f4b4666c9b635d9d409f2475982ee5fe2d257d09a1be017e4ecf8906ea5f7c54",
+          "git_blob": "d2ec8d2a7c934ee5f921b3054194fdd451ff67f5"
+        },
+        "crates/sculta-core/src/ops.rs": {
+          "sha256": "7e00dfd6ae424253e8584335eb003cf876c75ae0c7d0c89e6385113c5463643f",
+          "git_blob": "0b4d739a09f1fe0eec9a3732cd4cf66c5caea654"
+        },
+        "crates/sculta-core/src/primitives.rs": {
+          "sha256": "8a99c2b2e92b657d4487b67d2031f131ebacf4688bf5b2881dbff724447552f4",
+          "git_blob": "75556aa2972f219bf5112a36e2b2a8a598818f0b"
+        },
+        "crates/sculta-core/src/print_facets.rs": {
+          "sha256": "5953b09c728e64b980805bab9c3ad9f4ebab37323a0eabd82c0003ec42bcc7dc",
+          "git_blob": "f25d87d0be636cbf60da591a29191c26bb1ce4e8"
+        },
+        "crates/sculta-core/src/quad_ring.rs": {
+          "sha256": "79f16e5c39aa6b35c053d99497b36038249f1c64ddf5f76c32655c6fb215cb4c",
+          "git_blob": "21f0524667220b7180daafff7f3b51afb58b3c8d"
+        },
+        "crates/sculta-core/src/remesh.rs": {
+          "sha256": "3128cd9d844bf0c6cad5aa00dced521618dbd486705a5552e73619472f70f48f",
+          "git_blob": "8a35f25f25853b01124179d014ae0780cab57c1e"
+        },
+        "crates/sculta-core/src/render.rs": {
+          "sha256": "f3b0fac70d5b8dc2badcf39d58c3493eb5868aebf975dd3bc97d643fd4f20ce3",
+          "git_blob": "1654ee2a6e1b12450c5de1f2d0da61ca10303496"
+        },
+        "crates/sculta-core/src/render/blend.rs": {
+          "sha256": "4302ced90430ae2ded11e6335df8b8f8e925e17152bf4cad432e5d455c0b666b",
+          "git_blob": "76b51b0b8bfb7d07461d0f51ed158054510b5143"
+        },
+        "crates/sculta-core/src/render/camera.rs": {
+          "sha256": "ef282a70f89a5c35ca054d578a3d1be0a992239bcd02555bd558a82cf4170437",
+          "git_blob": "b6054c7b5eca99e3542626876dd084ed9c539c74"
+        },
+        "crates/sculta-core/src/render/checksum.rs": {
+          "sha256": "0e3dfcdc8a8968fa7e37657286e4a825dca930eff92fcada9a61d15a31a4e58e",
+          "git_blob": "247490bbd7a4ce1b4515b396c07506d9fe038e14"
+        },
+        "crates/sculta-core/src/render/jpeg.c": {
+          "sha256": "c7865ca15384cac2e781ee10a56afcae4bac2c085583c0758a8ef4e2b45a21a8",
+          "git_blob": "4fd39a0036a1da11c0259fa313638b63db77faa3"
+        },
+        "crates/sculta-core/src/render/jpeg.rs": {
+          "sha256": "63d6fe7c5d4afb3f00a73f88d39ec859065058019dd560a4c5227862a1f2a221",
+          "git_blob": "20e50a373fae59fcbc0f5cac014697269c36bf63"
+        },
+        "crates/sculta-core/src/render/projection.rs": {
+          "sha256": "4687f40bc9a47a0b7f4a0d77b9d6b91774de005869b6f03650bb229be04c85a8",
+          "git_blob": "e2a21349d71f38586cd1d7c76f6c1c5792344baa"
+        },
+        "crates/sculta-core/src/repair.rs": {
+          "sha256": "f9a320c9b8d7876fd1a39b75c4e0a49a2a4ae31c0473d801c4dbd764a6c9e386",
+          "git_blob": "affcebd58be05935687b734c9105904233f1dc6a"
+        },
+        "crates/sculta-core/src/scene.rs": {
+          "sha256": "2c562b0ff056bb39ed9e27d25ff3655ee54589ba77b21136c6535af163de387c",
+          "git_blob": "b7b373e4a3d44a564a8dffafd5f7942c8736feba"
+        },
+        "crates/sculta-core/src/scene/preview.rs": {
+          "sha256": "15febc30e5a44252008aa827fd42e1aa3bd0623d65734199a740a615550bce57",
+          "git_blob": "5e22ea909d82e0e6a67a420d2c0a5834dc449565"
+        },
+        "crates/sculta-core/src/sdf_blend.rs": {
+          "sha256": "1412755ac70bc7cb3422347bda874bf9f6c07c7e5b4300b0a91f5f45dd5ae076",
+          "git_blob": "d1c8401d9d3376fd89837a1a824c02d08cc6b020"
+        },
+        "crates/sculta-core/src/selector.rs": {
+          "sha256": "35f1e230cc6887be1d00d29d2e3a9e6066c648ab93579aa990c95949414954c1",
+          "git_blob": "163b845eaec4fbe013657ebd1fac1f02f3e9cec7"
+        },
+        "crates/sculta-core/src/simd.rs": {
+          "sha256": "ec7c9e6b333efa6df6229822a1194e307dc7d4f6f8e11c252cd4206b4444a5da",
+          "git_blob": "cb100ae2b37a1868257e9252cd8dfcdebe344f2a"
+        },
+        "crates/sculta-core/src/sketch2d.rs": {
+          "sha256": "d0834ce72bfdf30ba2c2b541af6dc8be6e130d70bc4f97c1e85f9fa1b9f61765",
+          "git_blob": "f5103a2afd0dd14547664873181f18fd879ed1bd"
+        },
+        "crates/sculta-core/src/spatial.rs": {
+          "sha256": "4967a61d8be9680f6c0c773cc95bcef9ee10bafe51d9fed5bd31f712c9219008",
+          "git_blob": "1e0e5ff1992c3e9ba9eca4ccaf852714357ba02a"
+        },
+        "crates/sculta-core/src/step_brep.rs": {
+          "sha256": "c5a9dbb94cb27e949584e9724b5711ebbd5a344eaf1d07e6515c178f4c9910a7",
+          "git_blob": "1c794c107e39ac92343341ee3d1c8935e08950ff"
+        },
+        "crates/sculta-core/src/ttf.rs": {
+          "sha256": "da0c9ebce7c73263e15089d8e6f274104bc895b044b3e33b04edc9e17bceae09",
+          "git_blob": "f45c2ec342a766e86974d6829e0b1f7704e6ef09"
+        },
+        "crates/sculta-core/src/units.rs": {
+          "sha256": "516b68f4d6d56614c8a409f04a6098c53f4effd8bb869f38cdf7c1872be60ac3",
+          "git_blob": "868c2035259653a29b6ed314e2fe056e07aa7b3d"
+        },
+        "crates/sculta-core/src/uv.rs": {
+          "sha256": "e216a8401fb98c683dddd0bc50e057c1195b573d9025f5033a17d9f3dd79dcfa",
+          "git_blob": "68be8c37d3223f3e053df5ecd0c1422845319e2e"
+        },
+        "crates/sculta-core/src/uv_policy.rs": {
+          "sha256": "2f8ce4e2f4d71de754ee6bf5508c1d142372cb9c63d731dfee8a96ff8dfb48cb",
+          "git_blob": "0a7769e40629673c77cc3d2469138f4083734ca2"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
     }
   ]
 }
