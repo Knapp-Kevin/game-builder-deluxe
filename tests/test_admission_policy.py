@@ -68,7 +68,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
     def test_gamefactory_scopes_are_inert_and_disjoint(self):
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         entries = [item for item in lock["packages"] if item["name"].startswith("gamefactory-3a-")]
-        self.assertEqual(len(entries), 56)
+        self.assertEqual(len(entries), 58)
         files = set()
         for item in entries:
             self.assertEqual(item["commit"], "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5")
@@ -79,7 +79,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(item["isolation"], "external-process-only")
             self.assertFalse(files.intersection(item["files"]))
             files.update(item["files"])
-        self.assertEqual(len(files), 896)
+        self.assertEqual(len(files), 909)
         forbidden = ("world_mirror_utils/", "/funcs/load/", "/funcs/placement/",
                      "PyRandom.cs", "lut_iridescent.png", "vat_shaders.py",
                      "UeFluidNodes.hlsl", "UeFluid.shader", "UeVat.shader",
@@ -96,6 +96,16 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         for path in entrypoints["files"]:
             parts = path.split("/")
             self.assertTrue(path.endswith(".py") and (len(parts) == 2 or (len(parts) == 3 and parts[1] in ("godot", "ue5", "unity3d"))))
+        dispatchers = next(item for item in entries if item["name"] == "gamefactory-3a-operator-dispatchers-selection")
+        self.assertEqual(set(dispatchers["files"]), {
+            f"operators/{folder}/{file}" for folder in ("gen_3d_object", "gen_3d_scene", "gen_motion")
+            for file in ("__init__.py", "operator.py")
+        })
+        wrappers = next(item for item in entries if item["name"] == "gamefactory-3a-object-model-entrypoints-selection")
+        self.assertEqual(set(wrappers["files"]), {
+            f"models/gen_3d_object/{name}.py" for name in
+            ("__init__", "hi3d_model", "hunyuan3d_model", "meshy_model", "rodin_model", "trellis_2_model", "tripo_model")
+        })
         trellis = next(item for item in entries if item["name"] == "gamefactory-3a-trellis2-code")
         self.assertEqual(len(trellis["upstream_provenance"]), 2)
         self.assertEqual(len(trellis["licenses"]), 3)
@@ -105,7 +115,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 6)
+        self.assertEqual(len(selections), 8)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
