@@ -13923,6 +13923,1194 @@
           "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
         }
       }
+    },
+    {
+      "name": "gamefactory-3a-scene-model-registry-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "models",
+      "tree_sha": "e9b59c5156834c3c723e9493db44e83bb04e6bb5",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "models/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Empty package initializer."
+        },
+        "models/gen_3d_scene/__init__.py": {
+          "sha256": "29eb702cbd38f42f609b79d34e5c9852d8de642704eafb811f22d44555418a33",
+          "git_blob": "4ace454817abd43be96637750656da61a590db2f",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Lazy registry imports only; vendor WorldMirror/WorldPlay backend code, weights and wrappers not admitted."
+        }
+      },
+      "excluded_files": {
+        "models/README.md": {
+          "git_blob": "7821bc3ac931dbc76f223a3ea042fb632a8c0963",
+          "mode": "100644",
+          "reason": "Outside reviewed source scope; no execution, installation, asset or redistribution clearance"
+        },
+        "models/common/__init__.py": {
+          "git_blob": "159186f9c30fe5c3efc057253bc8983c0038dea7",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-common"
+        },
+        "models/common/cloud_api.py": {
+          "git_blob": "ee2cb6aa5695fc865ed9ad79f9d03c399bfaca61",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-common"
+        },
+        "models/common/glb_utils.py": {
+          "git_blob": "9b392b704088ab87db87dbe6209a5c7d39925a67",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-common"
+        },
+        "models/common/glb_writer.py": {
+          "git_blob": "d05d1736bc8325c80ad83010b896acda7cf2e52c",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-common"
+        },
+        "models/common/task_recovery.py": {
+          "git_blob": "fca2a4251d0ce7a1a2f2ad9e665a0540c6f7095b",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-common"
+        },
+        "models/gen_3d_object/__init__.py": {
+          "git_blob": "f3dc0d28e5601ca11444a42535ae6426f192db57",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-object-model-entrypoints-selection"
+        },
+        "models/gen_3d_object/hi3d_model.py": {
+          "git_blob": "ce95bb04569a6aef8e540fa5b41504f492c4432a",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-object-model-entrypoints-selection"
+        },
+        "models/gen_3d_object/hunyuan3d_model.py": {
+          "git_blob": "503c127720e4d5edeb236898a35b7c7fe7016606",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-object-model-entrypoints-selection"
+        },
+        "models/gen_3d_object/meshy_model.py": {
+          "git_blob": "f98e5c51840a07236962b6b33222e881967cea80",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-object-model-entrypoints-selection"
+        },
+        "models/gen_3d_object/rodin_model.py": {
+          "git_blob": "f84127bcbdb569b5c4b2babe70adef909679c475",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-object-model-entrypoints-selection"
+        },
+        "models/gen_3d_object/trellis_2_model.py": {
+          "git_blob": "a3c180e0952fd774146ba298cd0dc9ba74584f8f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-object-model-entrypoints-selection"
+        },
+        "models/gen_3d_object/trellis_utils/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-initializers-selection"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-initializers-selection"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/README.md": {
+          "git_blob": "0dba0bf9e3ff5ac02a9c780338fce1a0d05ecb1b",
+          "mode": "100644",
+          "reason": "Outside the reviewed direct Python dispatcher/model wrapper selection; no authorization for vendor source, assets, models, dependencies, or other files"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/examples/mesh2ovox.py": {
+          "git_blob": "54d0c9b9d94941bd3d6854002264d636f64a1338",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-examples"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/examples/ovox2glb.py": {
+          "git_blob": "230631084997d686e9c66468d3314e8c142571a3",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-examples"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/examples/ovox2mesh.py": {
+          "git_blob": "eb5a6be5a91c6af9b8152051a1badcbd7fb73074",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-examples"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/examples/render_ovox.py": {
+          "git_blob": "a4a27c09c7fda6183dca42099e78b375f29f2515",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-examples"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/examples/utils.py": {
+          "git_blob": "f9a8a6a26271d6fd37d53b039d5e8bedb8548280",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-examples"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/__init__.py": {
+          "git_blob": "263b753ebc61659e08715a9c329c1449a28769f9",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/convert/__init__.py": {
+          "git_blob": "f7b6d8c01e90897af20dbe751527f1854e81ecc1",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/convert/flexible_dual_grid.py": {
+          "git_blob": "7cf1397e58e42b9d66b2230f5b3d55fee708514d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/convert/volumetic_attr.py": {
+          "git_blob": "77c71c1f6ba0176d0286b7906c67279097395511",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/io/__init__.py": {
+          "git_blob": "f29541bbbf8ef8275a31b45f7b0144d366ba1250",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/io/npz.py": {
+          "git_blob": "900904555061aca9fbc8f941c70112d0a663a804",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/io/ply.py": {
+          "git_blob": "c8e7fb82db86760eeb3e524e3f2cce93f9533414",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/io/vxz.py": {
+          "git_blob": "bc34cda8eeee8633ddb107f79edbcdb4947aa430",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/postprocess.py": {
+          "git_blob": "1ce82271bab56dc757b3cd45ceea4f88d1bea551",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/rasterize.py": {
+          "git_blob": "c27134add4ba1935e03308d82a06ee5e77faa5c3",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel/serialize.py": {
+          "git_blob": "452b5dc89e082cacabb7b12ed3bd443233e0bf80",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-python"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/pyproject.toml": {
+          "git_blob": "6b13d4322c69d02cdf32b2bbf5f88d5f49eeff32",
+          "mode": "100644",
+          "reason": "Outside the reviewed direct Python dispatcher/model wrapper selection; no authorization for vendor source, assets, models, dependencies, or other files"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/setup.py": {
+          "git_blob": "91cb5cecd3e230e8e44adb6c9c742b9c47a6740a",
+          "mode": "100644",
+          "reason": "Outside the reviewed direct Python dispatcher/model wrapper selection; no authorization for vendor source, assets, models, dependencies, or other files"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/convert/api.h": {
+          "git_blob": "b70551c896b1eea7de24375a051ecfa38badf0b5",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/convert/flexible_dual_grid.cpp": {
+          "git_blob": "ad89edc01d1efb9d2644f251560c60de243cb1dd",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/convert/volumetic_attr.cpp": {
+          "git_blob": "64c3d0984500128fbd82a68341a47e8acd6fb6cf",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/ext.cpp": {
+          "git_blob": "e2ac946de4ccc50206c104899cb7e9d59c76177b",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/hash/api.h": {
+          "git_blob": "7693667b591c2c3f1fd871ba4a57020530aec755",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/hash/hash.cu": {
+          "git_blob": "c56d2239f71242f200d43f11f30b341e5e43139d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/hash/hash.cuh": {
+          "git_blob": "b7bcf1b57c16fec09374d39f63288a947530403f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/io/api.h": {
+          "git_blob": "116eb177a26a1ce698a25bf047fd419cf05d82b4",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/io/filter_neighbor.cpp": {
+          "git_blob": "3af406eb5f5ae5a54fa7a572c601322a0c72e577",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/io/filter_parent.cpp": {
+          "git_blob": "0beadaf4cb27d398388e6b6e6fde9e8357bacd3d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/io/lut.h": {
+          "git_blob": "d790ae9b29074e52d0c070aa05005e1928474214",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/io/svo.cpp": {
+          "git_blob": "6775284d130ca902ff119e12fdf9198eae504e18",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/rasterize/api.h": {
+          "git_blob": "26212fd9c5bf8e61c2315027edbc6be4eb78428d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/rasterize/auxiliary.h": {
+          "git_blob": "f4abfbc6c4792c21a59a2a637b49066946ae1586",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/rasterize/config.h": {
+          "git_blob": "0bf4bab2805019d65dd1ed203096693bc70cfb60",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/rasterize/rasterize.cu": {
+          "git_blob": "cc7291d0ded215fd94458a27e48a3bc9c787f792",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/serialize/api.cu": {
+          "git_blob": "8a973bc4543ddb5751112006b9349769a0040872",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/serialize/api.h": {
+          "git_blob": "70da702f3776354a7984169798ca9fdbf9d2d1a9",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/serialize/hilbert.cu": {
+          "git_blob": "715b0569d1e0c803cf2742475b47b3ef07de25cd",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/serialize/hilbert.h": {
+          "git_blob": "55f5bc000474361045cdb4a2202b41045d4a0a03",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/serialize/z_order.cu": {
+          "git_blob": "d4ae1181fee2ffed19576ac3b38e6f2d39533d2e",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src/serialize/z_order.h": {
+          "git_blob": "5ae9c22ccac43fb78609795c7cbd54b8e822cd7a",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-ovoxel-native"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/setup_cu124.sh": {
+          "git_blob": "dae8d75ed1c319e17615cc8ccd8c74469e5048f7",
+          "mode": "100644",
+          "reason": "Outside the reviewed direct Python dispatcher/model wrapper selection; no authorization for vendor source, assets, models, dependencies, or other files"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/__init__.py": {
+          "git_blob": "20d240afc9c26a21aee76954628b3d4ef9a1ccbd",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/models/__init__.py": {
+          "git_blob": "d4fed035ed7c1f6352d93e9787f1aaed072876d5",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/models/sc_vaes/fdg_vae.py": {
+          "git_blob": "0209e690ea6f4096dd42a4d137dbc0bee1f51367",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/models/sc_vaes/sparse_unet_vae.py": {
+          "git_blob": "b9902a155a8a85c5c616a4503be92f43f6fdde27",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/models/sparse_elastic_mixin.py": {
+          "git_blob": "66d204c89bedabc2afd1795cdfc6f5d58a6b1ac0",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/models/sparse_structure_flow.py": {
+          "git_blob": "6c976656e389ef31664d1c2327cf159ee6501633",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/models/sparse_structure_vae.py": {
+          "git_blob": "c3e09136cf294c4c1b47b0f09fa6ee57bad2166d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/models/structured_latent_flow.py": {
+          "git_blob": "9378ff777033ae064d4f1fa5265de41c09c560d5",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/attention/__init__.py": {
+          "git_blob": "e90e901f9b942e18aaa5022b3ea167784e52d42a",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/attention/config.py": {
+          "git_blob": "a6d5180cfc92d0121aa9edd8b7f07f72c4f7ad9f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/attention/full_attn.py": {
+          "git_blob": "e2f9b2af8dfb90f43298042f607c16258516df4c",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/attention/modules.py": {
+          "git_blob": "492784c7ba8f572c4820b604f51c924ed564ab00",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/attention/rope.py": {
+          "git_blob": "1cf6c5b321c2417443ffad3804df97ff5fbe6658",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/image_feature_extractor.py": {
+          "git_blob": "392eb9cd43e565e37af4499d42250311ab02a586",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/norm.py": {
+          "git_blob": "78675d0f850d2e34d3c90b5d6bc14db708e5b400",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/__init__.py": {
+          "git_blob": "e73f232abc6f31cafeac4172a96150906ba20b7b",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/attention/__init__.py": {
+          "git_blob": "18ab3cc0a2c96b430009c3b709db3eb28ce7ccc0",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/attention/full_attn.py": {
+          "git_blob": "4eb74d24c37c1951b579ecce5fabe97c4f0d02bf",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/attention/modules.py": {
+          "git_blob": "d762b4b2e01335d26d856b3fe82eca31a2735123",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/attention/rope.py": {
+          "git_blob": "fb877291f3430f2cff4329a67b3592e0e3c3f137",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/attention/windowed_attn.py": {
+          "git_blob": "043078899833e52ebf29d3ba1898cbd90e03f1d4",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/basic.py": {
+          "git_blob": "880973b8dd6bdafcfca4ca7c529308d2ef2ad266",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/config.py": {
+          "git_blob": "a5f4d532316efcf989ab70b9b5218ba962bafe07",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/conv/__init__.py": {
+          "git_blob": "a7f5911f2cb266f93e52cfcdea9f63f39be172c6",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/conv/config.py": {
+          "git_blob": "ac0848906703e7811300235e32d14e50ad5aac51",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/conv/conv.py": {
+          "git_blob": "4c7d40707a24e26ba2a11a90c41dbc9eb11e7ab2",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/conv/conv_flex_gemm.py": {
+          "git_blob": "d25619475e4bf39307f97d47b3828b19c48cd7da",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/conv/conv_spconv.py": {
+          "git_blob": "f709708d4f8ee3bb98930c68b28e7f3b897fc591",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/conv/conv_torchsparse.py": {
+          "git_blob": "5234bd15553aa8d71df280672475a898ffe56af7",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/linear.py": {
+          "git_blob": "44317709ab16b17fa0132fd48e48519ea0ef9ea9",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/nonlinearity.py": {
+          "git_blob": "950e5c03c997905162e39fec701db49a2640700c",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/norm.py": {
+          "git_blob": "95711203f0adbae1c7ea845e2500a3823997d652",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/spatial/__init__.py": {
+          "git_blob": "e27425f165d271fd16a2c6f7b7684d4a81202ebd",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/spatial/basic.py": {
+          "git_blob": "eaeb8afefd889d8a94812c579383e528b8b56699",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/spatial/spatial2channel.py": {
+          "git_blob": "577f36d208726f64422f8774c3556a1d643f1e2d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/transformer/__init__.py": {
+          "git_blob": "b08b0d4e5bc24060a2cdc8df75d06dce122972bd",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/transformer/blocks.py": {
+          "git_blob": "9d1ec600404fba490894872109d44be6b6477186",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/sparse/transformer/modulated.py": {
+          "git_blob": "e616932ef7714f0ec8ae3add655411971978eb54",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/spatial.py": {
+          "git_blob": "79e268d36c2ba49b0275744022a1a1e19983dae3",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/transformer/__init__.py": {
+          "git_blob": "b08b0d4e5bc24060a2cdc8df75d06dce122972bd",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/transformer/blocks.py": {
+          "git_blob": "fb6f5eb5462fec62aa5edc062104f643fca03bfa",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/transformer/modulated.py": {
+          "git_blob": "0d71e584a4e137e88010023981271b2906efa30f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/modules/utils.py": {
+          "git_blob": "5d92d7d5b0ab07972fb6e0397c9c8e525e196211",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/__init__.py": {
+          "git_blob": "9bb68352304f064cf21feb22b2aa9e39b1db396d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/base.py": {
+          "git_blob": "12d53be6ab6554cc11128ab358d856a29d06674f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/rembg/BiRefNet.py": {
+          "git_blob": "c71a99274823aefe6f18ab921a5beb074177de18",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/rembg/__init__.py": {
+          "git_blob": "fc1eed1ba0c962478fc48132432f2e649fe03411",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/samplers/__init__.py": {
+          "git_blob": "4a69b95e5963c6d3a837518ed9c3cf6972235d60",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/samplers/base.py": {
+          "git_blob": "1966ce787009a5ee0c1ed06dce491525ff1dbcbf",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/samplers/classifier_free_guidance_mixin.py": {
+          "git_blob": "8c7a4da4c1324bed5319f89916b532a159471d84",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/samplers/flow_euler.py": {
+          "git_blob": "5ff72b84221f210f6cb06684bdf13aedc6cf20c3",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/samplers/guidance_interval_mixin.py": {
+          "git_blob": "3f57869a17d1626f5b2c58eb3c477127bf464abf",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/trellis2_image_to_3d.py": {
+          "git_blob": "a7b84b988f996875d895432c27848dfa0ad08a6c",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/pipelines/trellis2_texturing.py": {
+          "git_blob": "c184b5e73ab49d5f29256e16ff900abc92be73be",
+          "mode": "100755",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/renderers/__init__.py": {
+          "git_blob": "de3203d1bb16065f912bff039e431f609911782d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/renderers/mesh_renderer.py": {
+          "git_blob": "e20efc59c26fadcbd9c11cbafa2e31b78eec395c",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/renderers/pbr_mesh_renderer.py": {
+          "git_blob": "b3b465532cb15ec69c651a3814cd9b42dfb3171e",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/renderers/voxel_renderer.py": {
+          "git_blob": "dfe28ad8d341ed62c1d7a5ab739fed6cace30a5f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/representations/__init__.py": {
+          "git_blob": "0e7d9299f866c344e81e27f748f837e5ce81ed8b",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/representations/mesh/__init__.py": {
+          "git_blob": "aff4c99a97f764a7c695d87d6a60bd03d61e2106",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/representations/mesh/base.py": {
+          "git_blob": "b70e4cca19d65b47d07f297894b831d3506be5ff",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/representations/voxel/__init__.py": {
+          "git_blob": "b5792ea14b2371a96c4130371eb976f0aff4b5dd",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/representations/voxel/voxel_model.py": {
+          "git_blob": "9317ab22db61c5da96514ca46a780378392f3cc8",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/data_utils.py": {
+          "git_blob": "805b6cc118106857e7ef767ab4bfd133dbd78e6f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/dist_utils.py": {
+          "git_blob": "348799c064804ed3ae1a98144249bd9b6bfb9915",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/elastic_utils.py": {
+          "git_blob": "cba3cf83836e5b58f5bc3333e809ffc932375a04",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/general_utils.py": {
+          "git_blob": "589c103de8a777aea9994a899f97431cbab5447a",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/grad_clip_utils.py": {
+          "git_blob": "990a4352e24fc73bf732d8eb0f8ca9a07365b49e",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/loss_utils.py": {
+          "git_blob": "52049f69543f2700bc5525b09cbf2fb25c08aa9e",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/mesh_utils.py": {
+          "git_blob": "a9f1451ebd8b89879eee79cc61a6f4161136f245",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/random_utils.py": {
+          "git_blob": "5b668c277b51f4930991912a80573adc79364028",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/render_utils.py": {
+          "git_blob": "d6fb3e9c3b0d826f77ff56d65ccf4adbc247cf0d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2/utils/vis_utils.py": {
+          "git_blob": "0e5f58e564aea50e4d80b0265220ee3fb382cd69",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-trellis2-code"
+        },
+        "models/gen_3d_object/tripo_model.py": {
+          "git_blob": "3daa5ea23fef653b24ee8a02bcbd7dfd37f0829b",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-object-model-entrypoints-selection"
+        },
+        "models/gen_3d_scene/world_mirror_model.py": {
+          "git_blob": "5432be2121d1a6fab98af78274e429950d10ec91",
+          "mode": "100644",
+          "reason": "Scene wrapper attribution/preprocessing and underlying model license unresolved; no runtime or source admission."
+        },
+        "models/gen_3d_scene/world_mirror_utils/README.md": {
+          "git_blob": "bd80bac6729b40fdc7073905efe79bee61ed4eb6",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/__init__.py": {
+          "git_blob": "c6197f1ac87200be049149c92d7dcc95175701c3",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/heads/camera_head.py": {
+          "git_blob": "5becbe37ce704fc3a0a49a50d91b191fa737aea0",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/heads/dense_head.py": {
+          "git_blob": "f00858ca8d3aa6f46e5b8de0f9ab6e583e698b5f",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/__init__.py": {
+          "git_blob": "2190558e6a4fd88d71ac8c731d2d0314350d5744",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/attention.py": {
+          "git_blob": "262a64fac3c99d45d6878b90e05b510f30556e1e",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/block.py": {
+          "git_blob": "319bdbad5a092edd7bdb131809231fc20f8a0b14",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/drop_path.py": {
+          "git_blob": "7f3dc1996a8f0d1ec9541d781a967e7f74f838a6",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/layer_scale.py": {
+          "git_blob": "85054796555e16d4db3a47605d94939b7664be2d",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/mlp.py": {
+          "git_blob": "96dd129eca9a582a416e3be35ea3174b6268b174",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/patch_embed.py": {
+          "git_blob": "21e8a5a61d1d8d6bfa81dccf38d4e15b65dcf0c3",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/rope.py": {
+          "git_blob": "aa04dc3e7d31d98164f5d35b0517eb06b3027c85",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/swiglu_ffn.py": {
+          "git_blob": "65adc6cb3bc5b95502971bc939e195cbd5ae7313",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/layers/vision_transformer.py": {
+          "git_blob": "60833f808940283f5cad63c70dc8367b54f895be",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/models/visual_transformer.py": {
+          "git_blob": "37e88e3e53bfef0501b6ee7988eab973fe915f47",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/models/worldmirror.py": {
+          "git_blob": "3dc95a3a32251c646f82a8a3e9068f905abc47e2",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/utils/camera_utils.py": {
+          "git_blob": "f36b2f9606051d61f6c7f1ab777c1d44403fc2b7",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/utils/geometry.py": {
+          "git_blob": "be1f4f19754254c7ed6f3e587eeb9adf924513f9",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/utils/grid.py": {
+          "git_blob": "382d0a149b4151c15f4482df68d5079b2e57cadd",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/utils/priors.py": {
+          "git_blob": "2085e4787dce84501601b34797e6c3f1ec40fa0a",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_mirror_utils/src/models/utils/rotation.py": {
+          "git_blob": "3e52781347729481b96f93b530f691945dace6ae",
+          "mode": "100644",
+          "reason": "Vendored Tencent HunyuanWorld-Mirror community-licensed tree; non-allowlisted controlling license, exact file-specific provenance unresolved."
+        },
+        "models/gen_3d_scene/world_play_model.py": {
+          "git_blob": "319f9a9b4b7b7ad056d901500d2afa6c08f50887",
+          "mode": "100644",
+          "reason": "Scene wrapper attribution/preprocessing and underlying model license unresolved; no runtime or source admission."
+        },
+        "models/gen_audio/__init__.py": {
+          "git_blob": "cf1f1d2ce7cf7e384fa7ad77c609f950b32a27fa",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/eleven_music_model.py": {
+          "git_blob": "cebd5e036870c70eab78e893d444a9dad7654b58",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/elevenlabs_sfx_model.py": {
+          "git_blob": "560133a2a7d09320b7211d3dc70d51c75e0b10fe",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/qwen3_tts_model.py": {
+          "git_blob": "a5f5974fd46a8f64c7be836a8031a4b55df2b218",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/qwen3_tts_utils/__init__.py": {
+          "git_blob": "90dfed42e0ecd647f015b31d7553c2ace629b774",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/qwen3_tts_utils/runtime.py": {
+          "git_blob": "da68b1dab477bfc06a22a8b66b5074e7c3682948",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/seed_audio_15_model.py": {
+          "git_blob": "cd73ad06f05be42ccfe08942c3d8b19f3a884366",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/seed_audio_model.py": {
+          "git_blob": "e9ff57cb4b6f75e907fb0f83d483eae4daaf4173",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/seed_audio_utils/__init__.py": {
+          "git_blob": "e75d83d3cdef6a69af037d5d7ec23c52207b8504",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/seed_audio_utils/api.py": {
+          "git_blob": "d03eab482d7016035decd957b2e31ee7ee2fed0f",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/seed_audio_utils/audio.py": {
+          "git_blob": "e61aabd0817066caf4ac8d5ef12648ecabb948f1",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/woosh_model.py": {
+          "git_blob": "077ac4186780eb87e796afd549c41febb542b2f7",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/woosh_utils/__init__.py": {
+          "git_blob": "9e63499d53449fa148d41fd6831c1cfcf5b7d4d2",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_audio/woosh_utils/checkpoints.py": {
+          "git_blob": "91cb579d74a72d39f449c0c44f70a72acd1b372d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-audio"
+        },
+        "models/gen_cg_video/__init__.py": {
+          "git_blob": "0e6adb219bf3f04bf5aec82cbbe691e72473b26e",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_cg_video/atlascloud_model.py": {
+          "git_blob": "4d4e502a9334c93d8dca3f0934dd77e9e59db068",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_cg_video/happywan_model.py": {
+          "git_blob": "635bad40ade9e1fd534d90cf331d6d05d443f5cc",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_cg_video/haryai_model.py": {
+          "git_blob": "2e28b19f240e41f9342b64c144be45ed612dbf13",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_cg_video/loopling_model.py": {
+          "git_blob": "bf806e5ca698881c135c69b793aebac58c8a7977",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_cg_video/minimax_h3_model.py": {
+          "git_blob": "334e0d969f5429b4edddca80899a174d4ed1a0a5",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_cg_video/seedance_model.py": {
+          "git_blob": "1173f22dfc3ef2dbe73dba22a286ce53c6b3f727",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_cg_video/utils/__init__.py": {
+          "git_blob": "016033f7b10d4bdda13333b1bab63a466a8dd2b7",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-cg-video"
+        },
+        "models/gen_image/__init__.py": {
+          "git_blob": "5076d106e76abbfaecaee0ac003cc0acb3537108",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-image"
+        },
+        "models/gen_image/qwen_edit_model.py": {
+          "git_blob": "f902a480f54f27f7e1745853f0c77dcefea558fb",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-image"
+        },
+        "models/gen_image/sdxl_turbo.py": {
+          "git_blob": "a07ced897504f4a6b6c299969db04b1a6d4b4fc9",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-image"
+        },
+        "models/gen_image/seedream_model.py": {
+          "git_blob": "45a537c84a10ec672dc99febb92411c9fce77000",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-image"
+        },
+        "models/gen_motion/__init__.py": {
+          "git_blob": "50e37f78c5470f67cfdd2e2c9ad542a2981ec59e",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-motion"
+        },
+        "models/gen_motion/momask_model.py": {
+          "git_blob": "a28f6a32a44fc8b1cb40c77a650c7ad5a1ab7ef0",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-motion"
+        },
+        "models/gen_motion/momask_utils/__init__.py": {
+          "git_blob": "df2fc696510b030f415ed04f16370cf567c7ebcf",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-motion"
+        },
+        "models/gen_motion/momask_utils/momask_entrypoint.py": {
+          "git_blob": "49b9572b726d19baf80c5d2b6ea310f3a8adf5c0",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-motion"
+        },
+        "models/gen_motion/puppeteer_model.py": {
+          "git_blob": "e83f1014838e9755e4496f08d5e0e65035307361",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-motion"
+        },
+        "models/gen_motion/tripo_rigging_model.py": {
+          "git_blob": "efa875b27ff3ee4b76b54de3443e3ca24518f0c7",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-motion"
+        },
+        "models/reasoning/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-reasoning"
+        },
+        "models/tools/__init__.py": {
+          "git_blob": "62ee3ec6643f8ee150a6fa7588daf380e41d4f40",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-tools"
+        },
+        "models/tools/base.py": {
+          "git_blob": "a48dfb81c87b0606693cfdd356620c1902ee26ee",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-tools"
+        },
+        "models/tools/image_matting/__init__.py": {
+          "git_blob": "5f2952c5eb4600432f8e1546a522da4484294f4d",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-tools"
+        },
+        "models/tools/image_matting/depth_anything_model.py": {
+          "git_blob": "02fa1be82d31f7ece6b7b22dfa24ef2a6bd8acd7",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-tools"
+        },
+        "models/tools/image_matting/rmbg_model.py": {
+          "git_blob": "4adbbe2829ab293a3e2084d976e886f14b6dd543",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-tools"
+        },
+        "models/tools/segmentation/__init__.py": {
+          "git_blob": "4815a90524c1cc8e31ea262a8fa357fb4d7517d0",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-tools"
+        },
+        "models/tools/segmentation/sky.py": {
+          "git_blob": "14701f1e3dbd22897727a2f4b424c2a0e20a0a98",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-tools"
+        },
+        "models/unified_model/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Independently admitted source scope: gamefactory-3a-model-unified"
+        }
+      }
+    },
+    {
+      "name": "gamefactory-3a-real2sim-geometry-source-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "extensions/real2sim/pipeline",
+      "tree_sha": "9babe724dad602c6e61d6fd6667ba079fc8507a0",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "extensions/real2sim/pipeline/depth_mesh.py": {
+          "sha256": "837fcd206138b78e6b5bfd88d86e4ebebf78721a59d0056b05c66536be56853c",
+          "git_blob": "e438ea77378477615149bb75f71e01ca1ff62030",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        },
+        "extensions/real2sim/pipeline/depth_surface.py": {
+          "sha256": "f3a8730b28fbe37d72952798ba542683af315f77fcecb7110344483f8a2e7a52",
+          "git_blob": "478efa768ea66bf5e7bcecc4ed7955888c82ed48",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        },
+        "extensions/real2sim/pipeline/geometry.py": {
+          "sha256": "e3793583c9993c10425ce8b2c9f211498a76c948878b9224e05df68cacb44754",
+          "git_blob": "0c5cea21507e2bdd9db3345581f95400e783e925",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        },
+        "extensions/real2sim/pipeline/geometry_adapters.py": {
+          "sha256": "51252db9ce9a242c9f5ef4295da98de092f9c1a3c267f2b5d5d0a87697c477f4",
+          "git_blob": "843c1110b62081cfaf37e765ec5e50a9ef617206",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        },
+        "extensions/real2sim/pipeline/index.html": {
+          "sha256": "54631584e5697e484ebae0775fd1853613816870e65c4d8f4ad79c9dc8803f97",
+          "git_blob": "9f6c196bb5c1e45211aef5f04e849c2e04a417bd",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        },
+        "extensions/real2sim/pipeline/main.js": {
+          "sha256": "4c543b9f4d81310271ce4369971cd2d5faa48424f7500b1e4c0ee0b11795cee7",
+          "git_blob": "f8d3959218fc4321bf2d412c3d3adf0d2503d035",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        },
+        "extensions/real2sim/pipeline/render.cjs": {
+          "sha256": "f0e6ee1d961b99f56d31f48243999b1692fdfae13f35314ff3e9298d1715cc55",
+          "git_blob": "de052e274b96b501303c72fd3ecdddef4e941f47",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        },
+        "extensions/real2sim/pipeline/run.py": {
+          "sha256": "5affdbfe02f7b557b92995ea7bae37f157861b92ff38891cb060d9df040f8319",
+          "git_blob": "73b075e44f14f6a7151ad12a245a9f7504de4efa",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Real2Sim source-only geometry/render/evidence helper; model acquisition, input media, dependencies, external scene recreation and runtime not authorized."
+        }
+      },
+      "excluded_files": {
+        "extensions/real2sim/pipeline/predict.py": {
+          "git_blob": "9a4a9d2f28bc89da0c46d1b3421c2da771cec48d",
+          "mode": "100644",
+          "reason": "Model source/checkpoint download pipeline; controlling model/source terms and acquisition not cleared."
+        }
+      }
+    },
+    {
+      "name": "gamefactory-3a-synthetic-humanoid-source-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "scripts/asset_env_setup/gen_motion",
+      "tree_sha": "a0bc868a9920c151d9f10445665608cf4e011eae",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "scripts/asset_env_setup/gen_motion/create_humanoid_glb.py": {
+          "sha256": "4a8f820cd61cb9a97b6e91f12441af7d1427f3c7d0fa27098bffa257e1c3d641",
+          "git_blob": "8de5947cb3db502b8bca094c72536f2abb161bf4",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Exact Apache-2.0 root grant, text source only; no conflicting source declaration or explicit copied-code attribution identified in static review. Procedural numeric synthetic humanoid mesh source, no mesh or model asset shipped and no generation executed; install and download scripts remain excluded."
+        }
+      },
+      "excluded_files": {
+        "scripts/asset_env_setup/gen_motion/constraints_cu128.txt": {
+          "git_blob": "9bc56a455b9b38d76034bf081c4c0cfcdfa53418",
+          "mode": "100755",
+          "reason": "Installer, runtime environment, dependency constraints or weights download; outside isolated synthetic geometry source."
+        },
+        "scripts/asset_env_setup/gen_motion/constraints_momask_cu128.txt": {
+          "git_blob": "f44512de7a46b1d61f0c4326e3e9c081878b2444",
+          "mode": "100644",
+          "reason": "Installer, runtime environment, dependency constraints or weights download; outside isolated synthetic geometry source."
+        },
+        "scripts/asset_env_setup/gen_motion/download_weights.py": {
+          "git_blob": "05339e1b5085e04c405008624167a828234dc19b",
+          "mode": "100644",
+          "reason": "Installer, runtime environment, dependency constraints or weights download; outside isolated synthetic geometry source."
+        },
+        "scripts/asset_env_setup/gen_motion/install.sh": {
+          "git_blob": "f0e9aaa612eb6b6e109ab64e5762d8d5d302908e",
+          "mode": "100755",
+          "reason": "Installer, runtime environment, dependency constraints or weights download; outside isolated synthetic geometry source."
+        },
+        "scripts/asset_env_setup/gen_motion/install_cu128.sh": {
+          "git_blob": "a2b730ad88bffb8da35128686b06b193042d4e0e",
+          "mode": "100755",
+          "reason": "Installer, runtime environment, dependency constraints or weights download; outside isolated synthetic geometry source."
+        },
+        "scripts/asset_env_setup/gen_motion/runtime_env.sh": {
+          "git_blob": "79af758dae1b9a9f6f113708edd0724d7bb7e30e",
+          "mode": "100755",
+          "reason": "Installer, runtime environment, dependency constraints or weights download; outside isolated synthetic geometry source."
+        }
+      }
     }
   ]
 }

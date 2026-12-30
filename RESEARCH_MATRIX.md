@@ -270,3 +270,13 @@ No new stars observation or discovery. See [exact scope and exclusions](docs/COM
 | [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | Existing pin | Owner-selected Apache-2.0 patch prepared, but unpublished: upstream governance identity/preflight/CI/distinct review gates unmet; 49 candidate files still held. |
 
 No new star observations. See [exact evidence](docs/COMPONENT_ADMISSION.md#gamefactory-3a-independent-remaining-source-selections-and-optic-rift-gate-2026-12-30).
+
+## Scene geometry source and Optic publication evidence (2026-12-30)
+
+| Candidate | Exact revision | Disposition |
+|---|---|---|
+| [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing pin | Eleven additional Apache-2.0 source files in three isolated selections; 67 scopes / 984 unique files. No source downloader, runtime, vendor model, installer, input media or generated asset admitted. |
+| [Tencent HunyuanWorld-Mirror](https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror/tree/4bfb7ec08d852c2923ff11ed0ccdea0aaac0dd34) | Exact reviewed upstream pin | Community license and notice inspected; territory and other restrictions outside allowlist, vendor copied revision unresolved. External reference only; not a new component or dependency. |
+| [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | Unchanged upstream pin | Owner-controlled license-only candidate tree verified, publication/CI/review pending. No source admitted. |
+
+No new star observations. See [scope evidence](docs/COMPONENT_ADMISSION.md#independent-scene-helpers-and-exact-optic-publication-candidate-2026-12-30).
