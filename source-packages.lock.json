@@ -1,0 +1,692 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "name": "dcc-mcp-unity-wheel",
+      "version": "0.19.0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "wheel",
+      "repository": "https://github.com/dcc-mcp/dcc-mcp-unity",
+      "commit": "e089a6b1b6ba264554625bfbad1add78c845e5e8",
+      "source_path": "src/dcc_mcp_unity",
+      "tree_sha": "82a92206c51e8204d826c1902bc96fdf6e3ae1fb",
+      "files": {
+        "src/dcc_mcp_unity/__init__.py": {
+          "sha256": "be957d88acc13f63bfb1145d8497d24bf74f9ef4e43cbbbc441e13c7c534d83c",
+          "git_blob": "290e56bb08a6f04690ef76f91aec4bd707a58f91"
+        },
+        "src/dcc_mcp_unity/__version__.py": {
+          "sha256": "f4eb1daa04f3e91ba0a242800eb810a16d983db2a183bb9c65ef13056ed9ca6b",
+          "git_blob": "107dd066b273529722e0fb9ea6c0007680a6bf72"
+        },
+        "src/dcc_mcp_unity/_standalone_entry.py": {
+          "sha256": "641d11d8d4c3f625be2c3321792975e9f3ee1e95f1be62386c497a7dc0f0e272",
+          "git_blob": "55e98332a73b0b1abfd89b6589eec074e26219a9"
+        },
+        "src/dcc_mcp_unity/android_device.py": {
+          "sha256": "8c240641522d513e2fdcdf6a1a17e1d47124b1c2f61106ffce8cdc5f7d775dcb",
+          "git_blob": "7ed1d2c692fe994c613705d45bbddd08e0a0f720"
+        },
+        "src/dcc_mcp_unity/bridge.py": {
+          "sha256": "7b6715518356313201b73bbd1df53451a32c94caf338997531aea7770eff94ba",
+          "git_blob": "4da5b6c11103da0f67da8f669ee5729961bbb4f4"
+        },
+        "src/dcc_mcp_unity/dispatcher.py": {
+          "sha256": "594621041849aafd2f8d4daba6af57dadfe0a6446cb278f861e4e33603803c33",
+          "git_blob": "c65885ed62de16473966037c91dbe67a349c6df5"
+        },
+        "src/dcc_mcp_unity/install.py": {
+          "sha256": "f62a71ee39d2e19ef8f4752f334649e3ab0d1cbaf00b102d1585860edf83db5b",
+          "git_blob": "85f40fadf413b935cc9a5c6aee013c0ed3d00a1b"
+        },
+        "src/dcc_mcp_unity/job_result.py": {
+          "sha256": "405fd84151f05c8fb5214f38f92099c1b714675f0b9a0b963341b85b6cbe4ce7",
+          "git_blob": "b2ab75198b0bd77d575d0905d5e23d0fe97a4500"
+        },
+        "src/dcc_mcp_unity/mobile_input.py": {
+          "sha256": "41ce4228abf722106b7d4d390ac1ddc24310aec5a623922399abc1bfa45fb5c2",
+          "git_blob": "b83d8dd62194835efacda99c5b7ba2d0eabd0309"
+        },
+        "src/dcc_mcp_unity/server.py": {
+          "sha256": "109c5d1d2a1e31daa5f3c912a2b2e35773d132c796f11c34086811304514da57",
+          "git_blob": "4c5ad9b81b855209e8dac11ab4e57229c15c73cb"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/SKILL.md": {
+          "sha256": "6286a4cbe87ea5670e2f3d7a85aafa5a11a0a917f8c8c645251ec97f2e8effb6",
+          "git_blob": "632b56a419840c29c0fc078c91585987886943c9"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/metadata/depends.md": {
+          "sha256": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "git_blob": "d1d6d7160125a475b77c0d73f00408ee536bd069"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/scripts/capture_game_view.py": {
+          "sha256": "86bc1149fe675d115745f8d302aa030422b895211cfc4052bd090440498d498b",
+          "git_blob": "72a4b610a3601a56b0643377ad1aa0a99d290220"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/scripts/inspect_dirty_assets.py": {
+          "sha256": "e3e4f229b4a9c9d934414bbce64f3546ab52c92028abded71333aa707f3ecb3c",
+          "git_blob": "db667e3a59ed02a445cb08fd4ccb94c55175bcc5"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/scripts/inspect_job.py": {
+          "sha256": "fbfdf86eed19f4a22c6a4dbed498f40dea6cddb3ef4a8ba37c4e789893cfefd9",
+          "git_blob": "440ade672a049968da330fc89abbb4730585a4bc"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/scripts/ping.py": {
+          "sha256": "527fa694056f6ed0fc4664027c3239800e6dd6ef7f8b78af7b7bf14658a8c4b1",
+          "git_blob": "b78e2beb7f49acab24a7e5bd677a3dc22fea196b"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/scripts/read_console.py": {
+          "sha256": "4e474d83566a2d5d4da6278210ac2914739ae15dc6d0987da1882aaaa8b68f28",
+          "git_blob": "0358250e74a7847a9573ce0c9912be8ff5e8fe04"
+        },
+        "src/dcc_mcp_unity/skills/unity-diagnostics/tools.yaml": {
+          "sha256": "6e3b2efefc6db9a86c6178ff56933559f1fa750cac2dec2ff2b88bbf4848f0e8",
+          "git_blob": "909db4b4d43ee433b7b0cb871d84d661aac63827"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/SKILL.md": {
+          "sha256": "f9aa0accb36b35aedce1e5588d7d9b6f8469707a0c51412c213b95e27e246252",
+          "git_blob": "c21a9fb1ae943c9504db3ddec491a6002f0d2e86"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/metadata/depends.md": {
+          "sha256": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "git_blob": "d1d6d7160125a475b77c0d73f00408ee536bd069"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/build_android_player.py": {
+          "sha256": "c27fd076125fe0aed0ec0fc5d01015c64efb7cbbfd4870359263eb0363b0b471",
+          "git_blob": "fbdb3faee343578ce31030f289a1f5159e64a852"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/build_windows_player.py": {
+          "sha256": "fc2e76297f2654888785c660dcfe3713ee96c84695128d93e78b723ef6cbea65",
+          "git_blob": "9c96bb8689d77f7bfbc27bb44b441961a84f7ee2"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/capture_android_screenshot.py": {
+          "sha256": "9204461d538b8f94e27860db960d51eff6c2c175d301328a7ef9ba54c0cafcbf",
+          "git_blob": "d9669d59e70a967f896dee3e4e542e0935e83bd5"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/configure_sprite_importer.py": {
+          "sha256": "c4a3f7eaeaa61f0fbf84a0d473a278ec01a931061830bbb9b81f72e771d12ad7",
+          "git_blob": "e1111a61cde22bb2c93c07b2456bb751943b05b2"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/enumerate_android_devices.py": {
+          "sha256": "9c81a0c1945c0fce3c4128c7c2fa51e8e0b321b58c04b4c474b51781190dfe5b",
+          "git_blob": "ce29ad16a143a7cb97f3b8041a3698079bc7fb98"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/grant_android_permission.py": {
+          "sha256": "2441e28abf65f52df2a5cf549a5b8574ec4f20076fa3d856e4cf1336cd9bd4aa",
+          "git_blob": "13cd0861f7f8082cc53e024551ca2998c3851aa7"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/inspect_mobile_input.py": {
+          "sha256": "4b9453f208087bcc854820a8ba638e38717c4c6104008c8d3db345cef0082d5c",
+          "git_blob": "92479ac0763bfba8dd1ed8be52cdb9bed5e8f279"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/inspect_project.py": {
+          "sha256": "776d0028fe2f6df8083673a1fd71e736a5b376745ae5eddda17704ef5ea57283",
+          "git_blob": "8fd06836fa8cdf38893ae98030f3a09b2a6d474b"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/install_android_apk.py": {
+          "sha256": "b9d5ab93dda2e32b680dc3a82b5b8cce3c862f63b449212848641c6894dc4313",
+          "git_blob": "a101d8047f2b46027decfb558628110bf8aee46a"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/launch_android_package.py": {
+          "sha256": "acac9632582080c13e9a33af6e9203a019105cde50cbd93dd2acee8b5858220c",
+          "git_blob": "9159b3848304305042a6a164f6424973080bbc4e"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/read_android_logcat.py": {
+          "sha256": "4b2421c6cb3c70794c11d13dc4ae66211431626d81c3cd9fa36a626dd39521a5",
+          "git_blob": "61b120af2704eda9e0e849ff6ba73896d313c9f9"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/read_text_asset.py": {
+          "sha256": "b60f72c1c8479bb685d2a687b0ae42050ff8723f7854d7247b15ee418c63721b",
+          "git_blob": "faa18207a27c821a762d506c2d0d7f9d5e5571ef"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/refresh_and_compile.py": {
+          "sha256": "71e62f6aa6e85bba7617ab9a06a3516e3dfcc442743182bb3c9e79d0cd5a5293",
+          "git_blob": "9c703216d7ffa7c42562ccb9e59969853de0b653"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/refresh_assets.py": {
+          "sha256": "8fd66429917a75c72d537cb63e99d429e3fc6673e35e51d30539459e2917d893",
+          "git_blob": "f93fc6748cd1fb5cc539a9989ec93cde9bb0dba1"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/run_tests.py": {
+          "sha256": "e13f64e04fbaa8283e9faa507ff253f4ca859d23fe9355b23f15c80757905246",
+          "git_blob": "0a5aedd71b860b26540f3ba868897dd2d514ce06"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/search_assets.py": {
+          "sha256": "c57f07bdf3db027c4226aa0c9d5061bf5a28e5df039880dcb14227422188ed19",
+          "git_blob": "7a6415ce662c712b682c2e9851ca2d495143b444"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/set_play_mode.py": {
+          "sha256": "73c833f9440b0520df2860411c772e96e7314e84ba651682794b625ad6983349",
+          "git_blob": "f76e1cbed67d1f8049e3beb73976001d2199d78c"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/stop_android_package.py": {
+          "sha256": "6e1c2a7cb09e599679cc891b8d139e7fc5318ca802044aa3852e6a366c70ffe4",
+          "git_blob": "7e2e139aab59a874d2f7ea9921cde35962d18fb8"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/scripts/upsert_text_asset.py": {
+          "sha256": "5e006400f22c00168789144dd082699b563f2c87f6772f5c99b1c010b984882b",
+          "git_blob": "926392e7c9e11a475ae01369f59e78fb080adbe5"
+        },
+        "src/dcc_mcp_unity/skills/unity-project/tools.yaml": {
+          "sha256": "8731976b8f167b66f87818ee1a701324a52d0e5207b4c5bd30389ea13cf729e7",
+          "git_blob": "70b6b9539fdc593a6b82e42084da54e30ea7b064"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/SKILL.md": {
+          "sha256": "9bf0f714f55d1711947613d6666ecef945c5990143181b65fbca6594c545caa3",
+          "git_blob": "570467b6796dfcb15b80fd7804449f2a1726989b"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/metadata/depends.md": {
+          "sha256": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "git_blob": "d1d6d7160125a475b77c0d73f00408ee536bd069"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/add_component.py": {
+          "sha256": "ea4d75e2a867596e2c0deb085cf4929472e13ec886eafc0e61b96d9df60d964b",
+          "git_blob": "6f5874e36111e298a3116a8145ccd20321eefdcd"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/apply_prefab_overrides.py": {
+          "sha256": "e086b43ce6d94d3f0cdfe0d22a1e3cbc46208fa977ec5246e66410bebc7a534e",
+          "git_blob": "66734701917f8b07728f03768dc5a46faf6186b7"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/create_game_object.py": {
+          "sha256": "540c19ab1384b7c3d6425364c8ebbb1ef724710b87d48d8311a36f88e2144adf",
+          "git_blob": "fc64248a9a75bc0117b5a86e739d874b3fc3c43d"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/create_isolated_scene.py": {
+          "sha256": "98aa414db68982bfdfd37a006a1941f3afb903abb5d25e773c1f377353ab67b6",
+          "git_blob": "be38dedc4e7c7773bdda023a8e206012b2c56cfc"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/delete_game_object.py": {
+          "sha256": "353e9ac781142b02623821b77a4a2af86771a30e5716e04334b8cc58ab9adf34",
+          "git_blob": "fcf410b8ba04fa23f5d8d7d42c0d267fb1aa42ee"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/find_assets.py": {
+          "sha256": "2861c92fdc2f52da572ecc4b54166afc8ef69ae59418778b850aca28d9fee3ad",
+          "git_blob": "5eaa9df8f679d66f263fa9eff2d8a5d4594b4ebb"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/inspect_asset.py": {
+          "sha256": "2a240e82b2f8408db865f67a527df963646987f0c5cc0714f5ddf6a65b83db5a",
+          "git_blob": "608aae9ae203e2ba3ba2623a86e8fc46af8efd42"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/inspect_component.py": {
+          "sha256": "b735602a546e2b0dc35e3ce57a8ccbf44bab1789c4d193942368371f3aae97fb",
+          "git_blob": "dc73ec197ab0903ac93f7afaf36c474c9da89c34"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/inspect_game_object.py": {
+          "sha256": "8057f83691c79cdfe63d495827649f903d5b92956e294d3d120c62234242677f",
+          "git_blob": "456caa6f491919c9edae00666cfbb72c75c89aaa"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/inspect_prefab_instance.py": {
+          "sha256": "e9aad28d1ae012efc75679fc411830fcf9d6f3b973ab5c07b0d42cdcb407a2e5",
+          "git_blob": "2adb0c5bd210c792792e577dbc63dd36182f7b38"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/inspect_scene.py": {
+          "sha256": "d7b1375a15f6216cf7815e1f063d36453996b0a96c2392e8d7a77d9a16f1c281",
+          "git_blob": "a9310bb7690d4160582ce4e9f80f8728439c58fb"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/instantiate_prefab.py": {
+          "sha256": "fa57ca16ffb82c570e6f9c392b8dd0b18a1cf83ca54889e714b8ddc2f2b19df7",
+          "git_blob": "f2a402b62d634c91daccbd12bb798cb31160f406"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/list_components.py": {
+          "sha256": "6d7966360538529a820d35f0bcb64317ea002023089c19c9fe67ce2fc013feed",
+          "git_blob": "e8395da2c51c598fef86064295f18231bbdaa6db"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/remove_component.py": {
+          "sha256": "236ddcbf5407d2818d3735181ea46788ec2d810e6a1b7edc92e71b10073a567d",
+          "git_blob": "1e32e3ddc66133fd824fe114ecbdb80c007c0ec6"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/reopen_exact_scene.py": {
+          "sha256": "45021df720aec1752b2c65e929db7c7347c21f9c408c1b54a84d01bf7afb06c1",
+          "git_blob": "590620da98db1b200341a3c583f86599988f6fdb"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/revert_prefab_overrides.py": {
+          "sha256": "d16eb1cb3baa5d42e8ee79845ba9fc513c58b3af1b0901c2b77d631946cfc601",
+          "git_blob": "9bf9effb0450e315a89f1dcdc00599e281402e3a"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/save_exact_scene.py": {
+          "sha256": "d345d8d89c5d7185ad2b0a54fd186b383c70f07b15504cb3250331ee4a5a0110",
+          "git_blob": "090e329d4442f2c668ba70822f43bb6f82e33558"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/save_prefab.py": {
+          "sha256": "84b9cf91f8a94e830eb694e5d8a673ba10da893cba9ac6e4e3d78784e727699b",
+          "git_blob": "28966f38a181671d1e5eed5cad03b506577d936a"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/save_scene.py": {
+          "sha256": "50b802290d50d2155cbda06149ab8d9f842dc029247749419f73efb5e101bfd2",
+          "git_blob": "be93579210af6cb299c14d586ab9a6151c23f1aa"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/set_component_properties.py": {
+          "sha256": "5887a39d42978c7cdb3412f9c614edef59c9c51025724668e322e73133102d96",
+          "git_blob": "5c5eb24faeec8ae62305a94ce25f0337a4e2b282"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/scripts/set_transform.py": {
+          "sha256": "c16a287e3fad2998dcce93b532206d47b0180e3aa472da13d060a68def1bddcc",
+          "git_blob": "be137211d72ccd59aa170a283947874cfcd55815"
+        },
+        "src/dcc_mcp_unity/skills/unity-scene/tools.yaml": {
+          "sha256": "9c0fb0b0876171558a1fac7184ac042a7fbbca0d66c49e930951cfe4417b87d2",
+          "git_blob": "d97054777c56e679f223a5c8d3a7d7a4764f5a9f"
+        },
+        "src/dcc_mcp_unity/skills/unity-tuanjie-ai/SKILL.md": {
+          "sha256": "be03134442becf952fc3c312241a6bca14967234666606801e6aa901cd9b94d4",
+          "git_blob": "eac9c4b092c6499b6e5064e369070c15830d6d0a"
+        },
+        "src/dcc_mcp_unity/skills/unity-tuanjie-ai/metadata/depends.md": {
+          "sha256": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "git_blob": "d1d6d7160125a475b77c0d73f00408ee536bd069"
+        },
+        "src/dcc_mcp_unity/skills/unity-tuanjie-ai/scripts/execute_tuanjie_ai.py": {
+          "sha256": "4ff8c4abf19319e2b6f776d0a4d39de4ecd6b074ef05d2a03f6170eba1beb706",
+          "git_blob": "69d31ffc1ecf751a228c959f999672ca8f310c8a"
+        },
+        "src/dcc_mcp_unity/skills/unity-tuanjie-ai/scripts/inspect_tuanjie_ai.py": {
+          "sha256": "177b6bb62a68d6d682704499307328c575e0f2eb1e8c78e61ddcd0721f550c90",
+          "git_blob": "810d883eb96f0bde17debc7727c378c4a2b4ed7b"
+        },
+        "src/dcc_mcp_unity/skills/unity-tuanjie-ai/tools.yaml": {
+          "sha256": "0554d0e7e71c41d91a391562aa2d2f79c06b6e0ac1f30dbd5f9e6ef460f7035e",
+          "git_blob": "fa7d5c632d19daac8f838ef1f8d6ca3ed089e5d7"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/AssemblyInfo.cs": {
+          "sha256": "9a11803dbff5848a8327f8f48331b2b25fef55ea1f9125a618ff8ccb7ec9f53b",
+          "git_blob": "0886b73114d81665a4eb7001cb1bd74eff596343"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcp.Unity.Editor.asmdef": {
+          "sha256": "37e74572507f8adad535d8fc2c6561a71b95317171ed4a21b5589824e146ec15",
+          "git_blob": "9c22f017e1e61513dcf2944a1c1ae8bed01ce0f6"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpAssetReuse.cs": {
+          "sha256": "277189f2bd2071c51fbcefef3a43237fdb94edf1caf13d0cd182979b0a742161",
+          "git_blob": "2a08d24734767360683b7d1525ef5457e1bf5bbc"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpBootstrapErrors.cs": {
+          "sha256": "cc25cf531d47a4154c07c0cd69e6960bf544264997beca5e158f787fdc321e2a",
+          "git_blob": "a28cf48dcb2c1a83e240c8cb1523c233048f8dfc"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpBridge.cs": {
+          "sha256": "c7df830ec451943189d096d191e3971dd6f1a55190e5e21d2fb8f415c38a29cf",
+          "git_blob": "ead5e55b49ab9f366e1271d728f0cf55392a465a"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpCommands.cs": {
+          "sha256": "0597c8a1395deebd8fe0dceecc3b825cfb753fc691d1ec7bb9d38bd2055c7631",
+          "git_blob": "8615a166ffeb81b20f195596125f840aae9a2fb8"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpComponents.cs": {
+          "sha256": "a443089c7918bf080a8fae22bb5492566240658d56c165d49c9133d6c2bb9cf0",
+          "git_blob": "eb1c9c5d6997b885056ef7f869f971741a4b3e47"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpConsole.cs": {
+          "sha256": "2cc06f070493e1a028dfa7331404abccf4b0bf745012df298f880e4997b30d84",
+          "git_blob": "4ff6a740762da61f396f9d2d410113bf054a0e97"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpDirtyAssets.cs": {
+          "sha256": "b9af77aa4064932d42d12834e2720f1bd8a2d5e0f55b831736d1618e21e50faa",
+          "git_blob": "81a337421a6d6f2a0e697899722e17d8901f975f"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpJobs.cs": {
+          "sha256": "2c974bb4e6075b5b06344885a056d81877cac84ab631ff6cfaec7771dea48eb1",
+          "git_blob": "557116a2c0991db8edc2a19c428be98adbff0370"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpMenu.cs": {
+          "sha256": "a8ec85a8d3b902391c2a675f2d506ae36cf1e514c1a6604fb2fbfc1baf65b53b",
+          "git_blob": "b6dea674582d1e9a9c65529332f02eda7e59cf78"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpObjectIdentity.cs": {
+          "sha256": "123c3d36ddb64a153ee64c80b275a209ce076aafc526ea49ce2cc37631392526",
+          "git_blob": "64ff42a98347c7476a5495efeba404188e776773"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpPrefabs.cs": {
+          "sha256": "bc2cc9b67e0335ea4fc15d46a5cdb30e9bd9cef9bb67a32ff075aaa9995fd1a9",
+          "git_blob": "5c0324768faee21bb53cb5a82f16cc3aec2fec43"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpSceneIdentity.cs": {
+          "sha256": "e02a25b61cf1f773e0c975edaf17b127848226e82974fc848c64bfc8260a9208",
+          "git_blob": "dc7b14244a621d8523cbf82f5ecdb8dfdce47231"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpSidecarLauncher.cs": {
+          "sha256": "47e8c5f9222fb98e841d7aba1b61bde3e6a84d4d58646166996beca7e9beb2e4",
+          "git_blob": "51b22596ac3463c09b0c62895641ea8c9e87e2a9"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpTestFrameworkBridge.cs": {
+          "sha256": "d2a5abe0778f702d85a688663aeb045c6c07a40122f4ff367e40bdb9545ddda8",
+          "git_blob": "2aabb60d78ef18c3c981743c1f336b2bff94d9a9"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpTestRunner.cs": {
+          "sha256": "d1e4f95ae40b2dd862912551a2819ed3c709cd7e293024a2312c5fbe9e101093",
+          "git_blob": "d774f2906c0362dc6b67d8bf2e5815a01a7b1114"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpTuanjieAi.cs": {
+          "sha256": "9ba0324ae314885750ad06c309007fe411e548bc8404789d81c65fc5e725df47",
+          "git_blob": "0da452b93c32225a1490599a0258f29f19284241"
+        },
+        "src/dcc_mcp_unity/unity_package/Editor/DccMcpWindowsToolchain.cs": {
+          "sha256": "9bfc4fe04dc1bf9fb53d11d5219948edba47c1652fc95cfd477da66759a2f118",
+          "git_blob": "392eaf9342d9003fa39a1c7f44236b037abed7d1"
+        },
+        "src/dcc_mcp_unity/unity_package/LICENSE.md": {
+          "sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228",
+          "git_blob": "f6ae922f0bdd4a56bb4fdf47debea75ff5f1dbbc"
+        },
+        "src/dcc_mcp_unity/unity_package/README.md": {
+          "sha256": "a8d9eca3da186fd51238d4c9c70cefb4fb24d66d9f1cb6f5d3ba125e0a80af19",
+          "git_blob": "ce8b13798a098312248f499931afac16894e19dd"
+        },
+        "src/dcc_mcp_unity/unity_package/Tests/Editor/DccMcp.Unity.Editor.Tests.asmdef": {
+          "sha256": "5cdde13b8dbf716d5d9061a0a6bf5dc8483c2da4a4ef1eeebac8e04ded381fff",
+          "git_blob": "754c2f421ec8b75a0a94dcabc33e597908191e4c"
+        },
+        "src/dcc_mcp_unity/unity_package/Tests/Editor/DccMcpAssetReuseTests.cs": {
+          "sha256": "f91a78331bc930fdfd4934aa001d629b232cd16035d97f4ba2daf39507449794",
+          "git_blob": "e884558b50d823717527c33f5aac4ddffb132ec1"
+        },
+        "src/dcc_mcp_unity/unity_package/Tests/Editor/DccMcpCommandsTests.cs": {
+          "sha256": "8e00d5f97d3b91330081d723f514edcccb0aae59330d6f8e7c9c71069e6ed279",
+          "git_blob": "41011dd5044e93be8f9a9b843689beaa4a93bbd7"
+        },
+        "src/dcc_mcp_unity/unity_package/Tests/Editor/DccMcpComponentsTests.cs": {
+          "sha256": "ffbfc64d92227098e3c46e7aa0c87fda712001649aefd4bd868d43a91bfe13f4",
+          "git_blob": "5c556370ff800d35dcfcd999550e5a69f2eb5802"
+        },
+        "src/dcc_mcp_unity/unity_package/Tests/Editor/DccMcpDirtyAssetsTests.cs": {
+          "sha256": "fa46959008efb46efe83ec20f4e3c1d79cb5210130eb95e98504229fea9eae1a",
+          "git_blob": "693023dcbfe929e564b6a3e2212761d020099189"
+        },
+        "src/dcc_mcp_unity/unity_package/Tests/Editor/DccMcpPrefabsTests.cs": {
+          "sha256": "01d5fa950ab6a31c89293de099903c4e6f28c79f8a6823a76ed9c900b2de09fa",
+          "git_blob": "7c7c9cd3240459c95ffb03a472fe462138dffff2"
+        },
+        "src/dcc_mcp_unity/unity_package/Tests/Editor/DccMcpWindowsToolchainTests.cs": {
+          "sha256": "1d72421639bd326b6a6cb6c3f7f260fe0f209c4d3909c043b63c763079523851",
+          "git_blob": "8db012fba17d8889925b6c22dcaec1afd4a0364c"
+        },
+        "src/dcc_mcp_unity/unity_package/package.json": {
+          "sha256": "5ce6027a141033283dfd0afa2249a9297c7f7c9ecf36e973aac20bede0bd2de0",
+          "git_blob": "375d2c1c97d17d6b7b2f2a47daad2443d767206b"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+        },
+        {
+          "path": "src/dcc_mcp_unity/unity_package/LICENSE.md",
+          "sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+        }
+      ],
+      "artifact": {
+        "filename": "dcc_mcp_unity-0.19.0-py3-none-any.whl",
+        "url": "https://files.pythonhosted.org/packages/3f/e5/6167269bd93f46a33546104e4c019c718b7ede61d1d9b561b7116ee8df68/dcc_mcp_unity-0.19.0-py3-none-any.whl",
+        "sha256": "0afd81a7940fef29db8db43961efc38ac13c8c80d338564b7bebb15ef2606454",
+        "files": {
+          "dcc_mcp_unity-0.19.0.dist-info/METADATA": "1d11ea557d31696ecdf8c97bc119d1a7ef35191fd73d22a2f24616e54918c2d1",
+          "dcc_mcp_unity-0.19.0.dist-info/RECORD": "b2aea461bd9e4765677d1d1339955eb4219f156a09557c707e7910899ef2ff77",
+          "dcc_mcp_unity-0.19.0.dist-info/WHEEL": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+          "dcc_mcp_unity-0.19.0.dist-info/entry_points.txt": "7fc6bd5f6ad890529468fa1fea1ba211dffc710101afa3cc1c1f8c8372f96b22",
+          "dcc_mcp_unity-0.19.0.dist-info/licenses/LICENSE": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228",
+          "dcc_mcp_unity/__init__.py": "be957d88acc13f63bfb1145d8497d24bf74f9ef4e43cbbbc441e13c7c534d83c",
+          "dcc_mcp_unity/__version__.py": "f4eb1daa04f3e91ba0a242800eb810a16d983db2a183bb9c65ef13056ed9ca6b",
+          "dcc_mcp_unity/_standalone_entry.py": "641d11d8d4c3f625be2c3321792975e9f3ee1e95f1be62386c497a7dc0f0e272",
+          "dcc_mcp_unity/android_device.py": "8c240641522d513e2fdcdf6a1a17e1d47124b1c2f61106ffce8cdc5f7d775dcb",
+          "dcc_mcp_unity/bridge.py": "7b6715518356313201b73bbd1df53451a32c94caf338997531aea7770eff94ba",
+          "dcc_mcp_unity/dispatcher.py": "594621041849aafd2f8d4daba6af57dadfe0a6446cb278f861e4e33603803c33",
+          "dcc_mcp_unity/install.py": "f62a71ee39d2e19ef8f4752f334649e3ab0d1cbaf00b102d1585860edf83db5b",
+          "dcc_mcp_unity/job_result.py": "405fd84151f05c8fb5214f38f92099c1b714675f0b9a0b963341b85b6cbe4ce7",
+          "dcc_mcp_unity/mobile_input.py": "41ce4228abf722106b7d4d390ac1ddc24310aec5a623922399abc1bfa45fb5c2",
+          "dcc_mcp_unity/server.py": "109c5d1d2a1e31daa5f3c912a2b2e35773d132c796f11c34086811304514da57",
+          "dcc_mcp_unity/skills/unity-diagnostics/SKILL.md": "6286a4cbe87ea5670e2f3d7a85aafa5a11a0a917f8c8c645251ec97f2e8effb6",
+          "dcc_mcp_unity/skills/unity-diagnostics/metadata/depends.md": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "dcc_mcp_unity/skills/unity-diagnostics/scripts/capture_game_view.py": "86bc1149fe675d115745f8d302aa030422b895211cfc4052bd090440498d498b",
+          "dcc_mcp_unity/skills/unity-diagnostics/scripts/inspect_dirty_assets.py": "e3e4f229b4a9c9d934414bbce64f3546ab52c92028abded71333aa707f3ecb3c",
+          "dcc_mcp_unity/skills/unity-diagnostics/scripts/inspect_job.py": "fbfdf86eed19f4a22c6a4dbed498f40dea6cddb3ef4a8ba37c4e789893cfefd9",
+          "dcc_mcp_unity/skills/unity-diagnostics/scripts/ping.py": "527fa694056f6ed0fc4664027c3239800e6dd6ef7f8b78af7b7bf14658a8c4b1",
+          "dcc_mcp_unity/skills/unity-diagnostics/scripts/read_console.py": "4e474d83566a2d5d4da6278210ac2914739ae15dc6d0987da1882aaaa8b68f28",
+          "dcc_mcp_unity/skills/unity-diagnostics/tools.yaml": "6e3b2efefc6db9a86c6178ff56933559f1fa750cac2dec2ff2b88bbf4848f0e8",
+          "dcc_mcp_unity/skills/unity-project/SKILL.md": "f9aa0accb36b35aedce1e5588d7d9b6f8469707a0c51412c213b95e27e246252",
+          "dcc_mcp_unity/skills/unity-project/metadata/depends.md": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "dcc_mcp_unity/skills/unity-project/scripts/build_android_player.py": "c27fd076125fe0aed0ec0fc5d01015c64efb7cbbfd4870359263eb0363b0b471",
+          "dcc_mcp_unity/skills/unity-project/scripts/build_windows_player.py": "fc2e76297f2654888785c660dcfe3713ee96c84695128d93e78b723ef6cbea65",
+          "dcc_mcp_unity/skills/unity-project/scripts/capture_android_screenshot.py": "9204461d538b8f94e27860db960d51eff6c2c175d301328a7ef9ba54c0cafcbf",
+          "dcc_mcp_unity/skills/unity-project/scripts/configure_sprite_importer.py": "c4a3f7eaeaa61f0fbf84a0d473a278ec01a931061830bbb9b81f72e771d12ad7",
+          "dcc_mcp_unity/skills/unity-project/scripts/enumerate_android_devices.py": "9c81a0c1945c0fce3c4128c7c2fa51e8e0b321b58c04b4c474b51781190dfe5b",
+          "dcc_mcp_unity/skills/unity-project/scripts/grant_android_permission.py": "2441e28abf65f52df2a5cf549a5b8574ec4f20076fa3d856e4cf1336cd9bd4aa",
+          "dcc_mcp_unity/skills/unity-project/scripts/inspect_mobile_input.py": "4b9453f208087bcc854820a8ba638e38717c4c6104008c8d3db345cef0082d5c",
+          "dcc_mcp_unity/skills/unity-project/scripts/inspect_project.py": "776d0028fe2f6df8083673a1fd71e736a5b376745ae5eddda17704ef5ea57283",
+          "dcc_mcp_unity/skills/unity-project/scripts/install_android_apk.py": "b9d5ab93dda2e32b680dc3a82b5b8cce3c862f63b449212848641c6894dc4313",
+          "dcc_mcp_unity/skills/unity-project/scripts/launch_android_package.py": "acac9632582080c13e9a33af6e9203a019105cde50cbd93dd2acee8b5858220c",
+          "dcc_mcp_unity/skills/unity-project/scripts/read_android_logcat.py": "4b2421c6cb3c70794c11d13dc4ae66211431626d81c3cd9fa36a626dd39521a5",
+          "dcc_mcp_unity/skills/unity-project/scripts/read_text_asset.py": "b60f72c1c8479bb685d2a687b0ae42050ff8723f7854d7247b15ee418c63721b",
+          "dcc_mcp_unity/skills/unity-project/scripts/refresh_and_compile.py": "71e62f6aa6e85bba7617ab9a06a3516e3dfcc442743182bb3c9e79d0cd5a5293",
+          "dcc_mcp_unity/skills/unity-project/scripts/refresh_assets.py": "8fd66429917a75c72d537cb63e99d429e3fc6673e35e51d30539459e2917d893",
+          "dcc_mcp_unity/skills/unity-project/scripts/run_tests.py": "e13f64e04fbaa8283e9faa507ff253f4ca859d23fe9355b23f15c80757905246",
+          "dcc_mcp_unity/skills/unity-project/scripts/search_assets.py": "c57f07bdf3db027c4226aa0c9d5061bf5a28e5df039880dcb14227422188ed19",
+          "dcc_mcp_unity/skills/unity-project/scripts/set_play_mode.py": "73c833f9440b0520df2860411c772e96e7314e84ba651682794b625ad6983349",
+          "dcc_mcp_unity/skills/unity-project/scripts/stop_android_package.py": "6e1c2a7cb09e599679cc891b8d139e7fc5318ca802044aa3852e6a366c70ffe4",
+          "dcc_mcp_unity/skills/unity-project/scripts/upsert_text_asset.py": "5e006400f22c00168789144dd082699b563f2c87f6772f5c99b1c010b984882b",
+          "dcc_mcp_unity/skills/unity-project/tools.yaml": "8731976b8f167b66f87818ee1a701324a52d0e5207b4c5bd30389ea13cf729e7",
+          "dcc_mcp_unity/skills/unity-scene/SKILL.md": "9bf0f714f55d1711947613d6666ecef945c5990143181b65fbca6594c545caa3",
+          "dcc_mcp_unity/skills/unity-scene/metadata/depends.md": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "dcc_mcp_unity/skills/unity-scene/scripts/add_component.py": "ea4d75e2a867596e2c0deb085cf4929472e13ec886eafc0e61b96d9df60d964b",
+          "dcc_mcp_unity/skills/unity-scene/scripts/apply_prefab_overrides.py": "e086b43ce6d94d3f0cdfe0d22a1e3cbc46208fa977ec5246e66410bebc7a534e",
+          "dcc_mcp_unity/skills/unity-scene/scripts/create_game_object.py": "540c19ab1384b7c3d6425364c8ebbb1ef724710b87d48d8311a36f88e2144adf",
+          "dcc_mcp_unity/skills/unity-scene/scripts/create_isolated_scene.py": "98aa414db68982bfdfd37a006a1941f3afb903abb5d25e773c1f377353ab67b6",
+          "dcc_mcp_unity/skills/unity-scene/scripts/delete_game_object.py": "353e9ac781142b02623821b77a4a2af86771a30e5716e04334b8cc58ab9adf34",
+          "dcc_mcp_unity/skills/unity-scene/scripts/find_assets.py": "2861c92fdc2f52da572ecc4b54166afc8ef69ae59418778b850aca28d9fee3ad",
+          "dcc_mcp_unity/skills/unity-scene/scripts/inspect_asset.py": "2a240e82b2f8408db865f67a527df963646987f0c5cc0714f5ddf6a65b83db5a",
+          "dcc_mcp_unity/skills/unity-scene/scripts/inspect_component.py": "b735602a546e2b0dc35e3ce57a8ccbf44bab1789c4d193942368371f3aae97fb",
+          "dcc_mcp_unity/skills/unity-scene/scripts/inspect_game_object.py": "8057f83691c79cdfe63d495827649f903d5b92956e294d3d120c62234242677f",
+          "dcc_mcp_unity/skills/unity-scene/scripts/inspect_prefab_instance.py": "e9aad28d1ae012efc75679fc411830fcf9d6f3b973ab5c07b0d42cdcb407a2e5",
+          "dcc_mcp_unity/skills/unity-scene/scripts/inspect_scene.py": "d7b1375a15f6216cf7815e1f063d36453996b0a96c2392e8d7a77d9a16f1c281",
+          "dcc_mcp_unity/skills/unity-scene/scripts/instantiate_prefab.py": "fa57ca16ffb82c570e6f9c392b8dd0b18a1cf83ca54889e714b8ddc2f2b19df7",
+          "dcc_mcp_unity/skills/unity-scene/scripts/list_components.py": "6d7966360538529a820d35f0bcb64317ea002023089c19c9fe67ce2fc013feed",
+          "dcc_mcp_unity/skills/unity-scene/scripts/remove_component.py": "236ddcbf5407d2818d3735181ea46788ec2d810e6a1b7edc92e71b10073a567d",
+          "dcc_mcp_unity/skills/unity-scene/scripts/reopen_exact_scene.py": "45021df720aec1752b2c65e929db7c7347c21f9c408c1b54a84d01bf7afb06c1",
+          "dcc_mcp_unity/skills/unity-scene/scripts/revert_prefab_overrides.py": "d16eb1cb3baa5d42e8ee79845ba9fc513c58b3af1b0901c2b77d631946cfc601",
+          "dcc_mcp_unity/skills/unity-scene/scripts/save_exact_scene.py": "d345d8d89c5d7185ad2b0a54fd186b383c70f07b15504cb3250331ee4a5a0110",
+          "dcc_mcp_unity/skills/unity-scene/scripts/save_prefab.py": "84b9cf91f8a94e830eb694e5d8a673ba10da893cba9ac6e4e3d78784e727699b",
+          "dcc_mcp_unity/skills/unity-scene/scripts/save_scene.py": "50b802290d50d2155cbda06149ab8d9f842dc029247749419f73efb5e101bfd2",
+          "dcc_mcp_unity/skills/unity-scene/scripts/set_component_properties.py": "5887a39d42978c7cdb3412f9c614edef59c9c51025724668e322e73133102d96",
+          "dcc_mcp_unity/skills/unity-scene/scripts/set_transform.py": "c16a287e3fad2998dcce93b532206d47b0180e3aa472da13d060a68def1bddcc",
+          "dcc_mcp_unity/skills/unity-scene/tools.yaml": "9c0fb0b0876171558a1fac7184ac042a7fbbca0d66c49e930951cfe4417b87d2",
+          "dcc_mcp_unity/skills/unity-tuanjie-ai/SKILL.md": "be03134442becf952fc3c312241a6bca14967234666606801e6aa901cd9b94d4",
+          "dcc_mcp_unity/skills/unity-tuanjie-ai/metadata/depends.md": "fc2dc260c019f3529ba439800dc4c3fc81e1b419f40315186e458845b41c3840",
+          "dcc_mcp_unity/skills/unity-tuanjie-ai/scripts/execute_tuanjie_ai.py": "4ff8c4abf19319e2b6f776d0a4d39de4ecd6b074ef05d2a03f6170eba1beb706",
+          "dcc_mcp_unity/skills/unity-tuanjie-ai/scripts/inspect_tuanjie_ai.py": "177b6bb62a68d6d682704499307328c575e0f2eb1e8c78e61ddcd0721f550c90",
+          "dcc_mcp_unity/skills/unity-tuanjie-ai/tools.yaml": "0554d0e7e71c41d91a391562aa2d2f79c06b6e0ac1f30dbd5f9e6ef460f7035e",
+          "dcc_mcp_unity/unity_package/Editor/AssemblyInfo.cs": "9a11803dbff5848a8327f8f48331b2b25fef55ea1f9125a618ff8ccb7ec9f53b",
+          "dcc_mcp_unity/unity_package/Editor/DccMcp.Unity.Editor.asmdef": "37e74572507f8adad535d8fc2c6561a71b95317171ed4a21b5589824e146ec15",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpAssetReuse.cs": "277189f2bd2071c51fbcefef3a43237fdb94edf1caf13d0cd182979b0a742161",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpBootstrapErrors.cs": "cc25cf531d47a4154c07c0cd69e6960bf544264997beca5e158f787fdc321e2a",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpBridge.cs": "c7df830ec451943189d096d191e3971dd6f1a55190e5e21d2fb8f415c38a29cf",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpCommands.cs": "0597c8a1395deebd8fe0dceecc3b825cfb753fc691d1ec7bb9d38bd2055c7631",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpComponents.cs": "a443089c7918bf080a8fae22bb5492566240658d56c165d49c9133d6c2bb9cf0",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpConsole.cs": "2cc06f070493e1a028dfa7331404abccf4b0bf745012df298f880e4997b30d84",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpDirtyAssets.cs": "b9af77aa4064932d42d12834e2720f1bd8a2d5e0f55b831736d1618e21e50faa",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpJobs.cs": "2c974bb4e6075b5b06344885a056d81877cac84ab631ff6cfaec7771dea48eb1",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpMenu.cs": "a8ec85a8d3b902391c2a675f2d506ae36cf1e514c1a6604fb2fbfc1baf65b53b",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpObjectIdentity.cs": "123c3d36ddb64a153ee64c80b275a209ce076aafc526ea49ce2cc37631392526",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpPrefabs.cs": "bc2cc9b67e0335ea4fc15d46a5cdb30e9bd9cef9bb67a32ff075aaa9995fd1a9",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpSceneIdentity.cs": "e02a25b61cf1f773e0c975edaf17b127848226e82974fc848c64bfc8260a9208",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpSidecarLauncher.cs": "47e8c5f9222fb98e841d7aba1b61bde3e6a84d4d58646166996beca7e9beb2e4",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpTestFrameworkBridge.cs": "d2a5abe0778f702d85a688663aeb045c6c07a40122f4ff367e40bdb9545ddda8",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpTestRunner.cs": "d1e4f95ae40b2dd862912551a2819ed3c709cd7e293024a2312c5fbe9e101093",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpTuanjieAi.cs": "9ba0324ae314885750ad06c309007fe411e548bc8404789d81c65fc5e725df47",
+          "dcc_mcp_unity/unity_package/Editor/DccMcpWindowsToolchain.cs": "9bfc4fe04dc1bf9fb53d11d5219948edba47c1652fc95cfd477da66759a2f118",
+          "dcc_mcp_unity/unity_package/LICENSE.md": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228",
+          "dcc_mcp_unity/unity_package/README.md": "a8d9eca3da186fd51238d4c9c70cefb4fb24d66d9f1cb6f5d3ba125e0a80af19",
+          "dcc_mcp_unity/unity_package/Tests/Editor/DccMcp.Unity.Editor.Tests.asmdef": "5cdde13b8dbf716d5d9061a0a6bf5dc8483c2da4a4ef1eeebac8e04ded381fff",
+          "dcc_mcp_unity/unity_package/Tests/Editor/DccMcpAssetReuseTests.cs": "f91a78331bc930fdfd4934aa001d629b232cd16035d97f4ba2daf39507449794",
+          "dcc_mcp_unity/unity_package/Tests/Editor/DccMcpCommandsTests.cs": "8e00d5f97d3b91330081d723f514edcccb0aae59330d6f8e7c9c71069e6ed279",
+          "dcc_mcp_unity/unity_package/Tests/Editor/DccMcpComponentsTests.cs": "ffbfc64d92227098e3c46e7aa0c87fda712001649aefd4bd868d43a91bfe13f4",
+          "dcc_mcp_unity/unity_package/Tests/Editor/DccMcpDirtyAssetsTests.cs": "fa46959008efb46efe83ec20f4e3c1d79cb5210130eb95e98504229fea9eae1a",
+          "dcc_mcp_unity/unity_package/Tests/Editor/DccMcpPrefabsTests.cs": "01d5fa950ab6a31c89293de099903c4e6f28c79f8a6823a76ed9c900b2de09fa",
+          "dcc_mcp_unity/unity_package/Tests/Editor/DccMcpWindowsToolchainTests.cs": "1d72421639bd326b6a6cb6c3f7f260fe0f209c4d3909c043b63c763079523851",
+          "dcc_mcp_unity/unity_package/package.json": "5ce6027a141033283dfd0afa2249a9297c7f7c9ecf36e973aac20bede0bd2de0"
+        },
+        "licences": {
+          "dcc_mcp_unity/unity_package/LICENSE.md": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228",
+          "dcc_mcp_unity-0.19.0.dist-info/licenses/LICENSE": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+        }
+      }
+    },
+    {
+      "name": "sculta-api",
+      "version": "0.6.0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subdirectory",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "python",
+      "tree_sha": "a0883549f4586d021bf640e1383fdafd1ca08650",
+      "files": {
+        "python/pyproject.toml": {
+          "sha256": "ffcb8d47a8cefb86b3defa7a3d8a9c1b880edfe738cfff92cc2cc9bc3e8cd13d",
+          "git_blob": "b8715258cb26fd561606e515e917fb8f6cb3949a"
+        },
+        "python/sculta_api/__init__.py": {
+          "sha256": "d2eb609f7101d4acbc52700c7cdfedc5a4bdaaf920f61b00b3587297638b9699",
+          "git_blob": "a9894ca95762f001a3006d3438549736252d00f3"
+        },
+        "python/tests/test_sculta_api.py": {
+          "sha256": "8ecdd180e6a6fc282f9600cc343b68039aa6529f33611606db1398e754dcb273",
+          "git_blob": "67f83cb983aff87d9680c09860b21885df0443ff"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ],
+      "dependency_reference": "sculta-api @ git+https://github.com/wrong-nebula/sculta.git@36d0cfe89252ebdfd3bd8918f3783af2e897d275#subdirectory=python"
+    },
+    {
+      "name": "pixelorama-gdgifexporter",
+      "version": "commit-pinned",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "addons/gdgifexporter",
+      "tree_sha": "ab90a5b28fca91848ba9432b0a64aa802555128f",
+      "files": {
+        "addons/gdgifexporter/LICENSE": {
+          "sha256": "49ecf320710dc35d89303862daa206941074971c2780efd0b393ba2044835803",
+          "git_blob": "ca5b2ad5ecfd286f1d4cb796c45612f33ff5311a"
+        },
+        "addons/gdgifexporter/converter.gd": {
+          "sha256": "ccb91b4f66fba504b48b8a07ed1eb4b251932fa51780327487cd075dc9e3f636",
+          "git_blob": "635ac2f84aa395d79f324007a7f3e5826df1f45a"
+        },
+        "addons/gdgifexporter/converter.gd.uid": {
+          "sha256": "a0f065ba088c0645d40cd80d2c829904d9bf39f517c037dca6d16a88a1593275",
+          "git_blob": "90533738d6c706c0899c6c19921e47270a9dba40"
+        },
+        "addons/gdgifexporter/exporter.gd": {
+          "sha256": "8c13bb5ab6b3c2fbd9c14e7490dc5af187fda9276886e312eda378de4c6eb8c8",
+          "git_blob": "57a62c88459a482dcde84fe40191100e9b4a71bd"
+        },
+        "addons/gdgifexporter/exporter.gd.uid": {
+          "sha256": "12a50d9c2bad07a66e9d5393821e501131cae1815fd0384986a5baf060c2195d",
+          "git_blob": "7b2c215a1c01a6084284e0ed769175e7c9223b50"
+        },
+        "addons/gdgifexporter/gif-lzw/LICENSE": {
+          "sha256": "49ecf320710dc35d89303862daa206941074971c2780efd0b393ba2044835803",
+          "git_blob": "ca5b2ad5ecfd286f1d4cb796c45612f33ff5311a"
+        },
+        "addons/gdgifexporter/gif-lzw/lsbbitpacker.gd": {
+          "sha256": "eb4e000480989ad0f1bfb13a3c46c3f0e2c888c822c81397c396fc8095a65492",
+          "git_blob": "d6cc3f9cffde815870b4278c5ec5bf748ef2d626"
+        },
+        "addons/gdgifexporter/gif-lzw/lsbbitpacker.gd.uid": {
+          "sha256": "87377767ad4bbd4206337e0080fc1bb3678cdf7342bcf4c3cf0909bd5172b165",
+          "git_blob": "83fa165f0b8fe9d625b36e14150a05bc9ed29f8c"
+        },
+        "addons/gdgifexporter/gif-lzw/lzw.gd": {
+          "sha256": "11354928e2a90905a189e676158a845b612035d51d92f11fbf6bdfc9cc67ce68",
+          "git_blob": "f559bca1cd0c5471617f75ea4e2fa0d5289816f8"
+        },
+        "addons/gdgifexporter/gif-lzw/lzw.gd.uid": {
+          "sha256": "8eb1bd051eea93894f49cd9fa0052eb99fa09b3d77b9bc6de3665186bac0a0ac",
+          "git_blob": "1798696ce33f823682ea6d83876d894b333577f1"
+        },
+        "addons/gdgifexporter/gifdatatypes.gd": {
+          "sha256": "7c87e52cdc89398595e1a2dc3457d042c69a1cb43ce198d15091b967899fe02d",
+          "git_blob": "373c1949c80b3938ab8ac09932a214d5f3b01790"
+        },
+        "addons/gdgifexporter/gifdatatypes.gd.uid": {
+          "sha256": "c7e516f7cca062e0d6c87cd25c6866182b4b83a2803cb478e628a537b07e3d02",
+          "git_blob": "292bbeb4c03408fc1c4f8eee09b4eb3be610caa2"
+        },
+        "addons/gdgifexporter/importer.gd": {
+          "sha256": "d781480716a5bd575143f23009c741eebd903713e6f07eb7d206b2f83da1ad41",
+          "git_blob": "92b29f746be3075a22e92ed16beed87079cfc97c"
+        },
+        "addons/gdgifexporter/importer.gd.uid": {
+          "sha256": "eea1734e82143d9ee8a71a87f958fc36bd4f5e56e7fc1c3f318221486194a790",
+          "git_blob": "ffb3a0e9b3c4b94fc606fdd1de9de67a1db6b591"
+        },
+        "addons/gdgifexporter/little_endian.gd": {
+          "sha256": "f640792b66ed8582377243fd955574758d8ab706e4321f2714475b395dff87da",
+          "git_blob": "09175d7fad0ef7dcbe22259805ec14204879a8ad"
+        },
+        "addons/gdgifexporter/little_endian.gd.uid": {
+          "sha256": "f1fce8569d4b08f516ae88c8f446a33125a98a5d485cd0b90f37e7a08c126469",
+          "git_blob": "cd9dd899472e542e1b0e0422125d64236f59359e"
+        },
+        "addons/gdgifexporter/lookup_color.gdshader": {
+          "sha256": "cf7f0e1dccac257632d9e3451ccaf3630e801d9b53caa91769c20e00413fc294",
+          "git_blob": "83791086848d73033fd80b835f2e0f2be942b280"
+        },
+        "addons/gdgifexporter/lookup_color.gdshader.uid": {
+          "sha256": "8d5c5fe6928c009acbb4a4fd2e2cee718d6ccb542d89ce99bca54cb97adf677f",
+          "git_blob": "4c29781902e27332bb1297a0552ce72dd861a8a8"
+        },
+        "addons/gdgifexporter/lookup_similar.gdshader": {
+          "sha256": "0bfe0e5d3d7ed6c96b47a5de08a03b71a9f2ba95b2b83c6d17a451fd10d12bb2",
+          "git_blob": "061466192e92d4ccaa4a60d59aba4272b289bbf0"
+        },
+        "addons/gdgifexporter/lookup_similar.gdshader.uid": {
+          "sha256": "ac4e2ca1bc88c6861a5620accf7de589aac5540665d1b149418e26ea5755dccb",
+          "git_blob": "c4d2622daffb90e1a65589c03a5c254fbbc6ac99"
+        },
+        "addons/gdgifexporter/quantization/median_cut.gd": {
+          "sha256": "a5d7fe73b5bbf5fcaa91ae8670a0f0e9014a229b137a2877fdb8c700d7bc34ea",
+          "git_blob": "9e79d01a0fd73999104df12498a20db111ea202b"
+        },
+        "addons/gdgifexporter/quantization/median_cut.gd.uid": {
+          "sha256": "fccbb92e719b48545cc53a53ac6756c223fcad98d7f3a3aba63d3c57f5efeda0",
+          "git_blob": "8e5ea3dd5166b266d99d50e20eec3b51a065961f"
+        },
+        "addons/gdgifexporter/quantization/uniform.gd": {
+          "sha256": "c396d71e3b4a66fc08bdd26cded47add86fe151361c3e169d79b0864d91c7726",
+          "git_blob": "b4d9d2d54c904cd93472f7cdd856a0040552eb1a"
+        },
+        "addons/gdgifexporter/quantization/uniform.gd.uid": {
+          "sha256": "6e05ab9a67692a73a42660a22ba5c0b23052d9e6897e298a7108739329afb270",
+          "git_blob": "119f3d9a5e6bd046905dc17fbb7930cbc8d0bf5c"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        },
+        {
+          "path": "addons/gdgifexporter/LICENSE",
+          "sha256": "49ecf320710dc35d89303862daa206941074971c2780efd0b393ba2044835803"
+        },
+        {
+          "path": "addons/gdgifexporter/gif-lzw/LICENSE",
+          "sha256": "49ecf320710dc35d89303862daa206941074971c2780efd0b393ba2044835803"
+        }
+      ]
+    }
+  ]
+}
