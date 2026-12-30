@@ -53,3 +53,22 @@ Additional confirmed hold evidence:
 - Chatterbox: Apache-2.0 headers and a third-party MIT adaptation referencing an absent included license directory; no complete derivative notice clearance.
 
 These are source admission decisions only. No new capabilities, models, assets, engine controls or package installs were introduced.
+
+## Focused licensing blocker resolution (2026-12-29)
+
+No additional feature work, runtime installation or new MCP routes. The two admitted historical releases are independent source references; newer candidate pins and their separate runtime/security hold remain in the manifest.
+
+| Source | Exact release pin | Source admission evidence |
+|---|---|---|
+| [DCC Buddy Blender v0.1.25](https://github.com/dcc-mcp/dcc-mcp-blender/tree/11c2e462f31ad8b4a9ec5aaaba5e3aa05f4e5ef9) | `11c2e462f31ad8b4a9ec5aaaba5e3aa05f4e5ef9` | 451 tracked files, exact MIT LICENSE, no media or binary packages, nested controlling licenses, symlinks, or Gitlinks; source/declaration scan found no denylisted license. Real Blender tool and skill source, not a placeholder. |
+| [DCC Buddy Core v0.10.0](https://github.com/dcc-mcp/dcc-mcp-core/tree/adabad4fb64d983d52b4f148147497351354633d) | `adabad4fb64d983d52b4f148147497351354633d` | 114 tracked files, exact MIT LICENSE, no media or binary packages, nested controlling licenses, symlinks, or Gitlinks; source/declaration scan found no denylisted license. Foundational action and protocol source. |
+
+These are the latest **media-free release tags** found in each upstream history, not current runtime releases. Blender v0.1.25 declares core >=0.19.17,<1.0.0, so the admitted Core v0.10.0 is **not** a compatible dependency. Neither source reference may be executed or loaded as an editor addon. No source admission is a claim about any published wheel, transitive dependency, or the previously failed peer-authentication test.
+
+Remaining exact boundaries:
+
+- **Sculta:** current source root and fastlibjpeg licenses are MIT. `bench/README.md` identifies `bench/tasks.py` as the reference-mesh generator; `bench/build_launch_assets.py` is the launch-asset generator. This improves provenance, but does not verify every distributed asset. The earliest public source already tracks launch and reference meshes; no media-free release tag was found. The current npm `package.json` explicitly distributes `wasm/sculta.wasm` and builds it via Cargo, so the npm route is not a verified source-only substitute. Keep the previously qualified external native CLI/MCP route; no Gitlink until a clean upstream source boundary and applicable compiled dependency/asset rights are verified.
+- **Pixelorama:** current tree still includes GPL installer code and other licenses outside the owner's strict allowlist. Its README directly credits [godot-gdgifexporter](https://github.com/jegor377/godot-gdgifexporter/tree/76bd1f8b3f47ffe977a20673c13a0e16de7c5e61), whose root and two nested LICENSE files were read and are MIT. At that pin, 23 of 24 addon blobs match Pixelorama's nested addon; `converter.gd` differs. The standalone repository also tracks example pictures and GIFs (including `images/for_import/giphy.gif`), with individual rights not verified. Neither full-tree Gitlink is admitted. External Pixelorama binary route remains unchanged.
+- **DCC Buddy Unity:** every released tag inspected retains media; current `docs/assets/SOURCES.md` documents historical raster compositions containing Unity identity artwork. Keep external-only pending independently licensed source boundary and security qualification.
+- **DCC Buddy Unreal:** the media-free v0.2.0 release lacks a controlling LICENSE. v0.2.10 also lacks one and contains branding SVG. Current MIT root and packaging LICENSE do not resolve retained third-party media rights. Keep external-only.
+- **Newer DCC Buddy Blender/Core:** current Blender fixtures include PNGSuite with an explicit permissive permission notice, but that notice is not MIT/Apache-2.0/BSD-3-Clause; current media otherwise remains uncleared. The newer core's product icons and peer-authentication hold remain. Do not upgrade either Gitlink without repeating the exact-tree gate.

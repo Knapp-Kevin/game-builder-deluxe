@@ -18,3 +18,7 @@ The probe requires already available Python/websockets dependencies, a trusted c
 ## Admission verdict: held
 
 Require authentication of both peer and exact approved project identity, explicit origin policy, rejection of unauthorized/replayed handshakes, constrained method and write scope, then editor integration tests in a disposable project. The shared dependency cannot be promoted on MIT root status alone. Neither DCC Buddy Unity nor Unreal nor the published core/server binary is admitted or enabled. Existing pinned references and other upstream holds unchanged. The original cross-engine scene contract provides a separate bounded implementation that does not depend on DCC Buddy.
+
+## Historical source admission is not runtime acceptance
+
+The [component register](COMPONENT_ADMISSION.md#focused-licensing-blocker-resolution-2026-12-29) records media-free MIT source pins for Blender v0.1.25 and Core v0.10.0. They are reference-only, not compatible runtime partners (Blender requires Core >=0.19.17). The newer candidates, Unity/Unreal bridge holds, dependency audits and negative authentication result above remain unchanged.

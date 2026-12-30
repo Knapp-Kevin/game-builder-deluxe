@@ -82,7 +82,7 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 
 ## Component inventory
 
-The [component admission register](docs/COMPONENT_ADMISSION.md) distinguishes pinned MIT source references, separately isolated Apache-2.0 source references, and external-only, held or rejected candidates. Source admission does not enable an upstream runtime. Current scope is incorporating already-discovered components; new scene features and engine controls are paused.
+The [component admission register](docs/COMPONENT_ADMISSION.md) distinguishes pinned MIT source references, separately isolated Apache-2.0 source references, and external-only, held or rejected candidates. The inventory includes historical MIT [DCC Buddy Blender](external/dcc-mcp-blender) and [DCC Buddy Core](external/dcc-mcp-core) source references; neither is enabled, and they are not compatible runtime partners. Source admission does not enable an upstream runtime. Current scope is incorporating already-discovered components; new scene features and engine controls are paused.
 
 ## Choose a workflow
 
