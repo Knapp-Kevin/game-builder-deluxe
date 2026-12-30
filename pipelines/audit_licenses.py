@@ -23,6 +23,44 @@ def admission_allowed(entry):
 
 
 
+def selection_matches_tree(entry):
+    """Reconstruct the pinned Git tree from the complete selected/excluded partition."""
+    prefix = entry["source_path"] + "/"
+    selected, excluded = entry["files"], entry["excluded_files"]
+    if not selected or not excluded or set(selected) & set(excluded):
+        return False
+    if any(not item.get("reason", "").strip() for item in excluded.values()):
+        return False
+    tree = {}
+    for path, item in {**selected, **excluded}.items():
+        if not path.startswith(prefix):
+            return False
+        parts = path[len(prefix):].split("/")
+        if any(part in ("", ".", "..") or "\0" in part for part in parts):
+            return False
+        mode, blob = item["mode"], item["git_blob"]
+        if mode not in ("100644", "100755") or not re.fullmatch(r"[a-f0-9]{40}", blob):
+            return False
+        node = tree
+        for part in parts[:-1]:
+            node = node.setdefault(part, {})
+            if not isinstance(node, dict):
+                return False
+        if parts[-1] in node:
+            return False
+        node[parts[-1]] = (mode, blob)
+
+    def git_tree_sha(node):
+        body = b""
+        for name, item in sorted(node.items(), key=lambda v:
+                                 (v[0] + ("/" if isinstance(v[1], dict) else "")).encode()):
+            mode, sha = ("40000", git_tree_sha(item)) if isinstance(item, dict) else item
+            body += mode.encode() + b" " + name.encode() + b"\0" + bytes.fromhex(sha)
+        return hashlib.sha1(b"tree " + str(len(body)).encode() + b"\0" + body).hexdigest()
+
+    return git_tree_sha(tree) == entry["tree_sha"]
+
+
 def audit_source_package_lock(root, manifest, notices, *, isolated=False):
     """Validate the inert package lock and exact notices without fetching or installing."""
     failures = []
@@ -50,9 +88,10 @@ def audit_source_package_lock(root, manifest, notices, *, isolated=False):
             summary.append({k: entry[k] for k in ("name", "license", "source_only", "kind", "version", "commit")})
             allowed_licenses = {"Apache-2.0", "BSD-3-Clause"} if isolated else {"MIT"}
             if (entry["license"] not in allowed_licenses or entry["source_only"] is not True
-                    or (isolated and (entry.get("isolation") != "external-process-only" or entry["kind"] != "git-subtree"))
+                    or (isolated and (entry.get("isolation") != "external-process-only" or entry["kind"] not in {"git-subtree", "git-file-selection"}))
+                    or (not isolated and entry["kind"] == "git-file-selection")
                     or entry["runtime_enabled"] is not False
-                    or entry["kind"] not in {"wheel", "git-subdirectory", "git-subtree"}):
+                    or entry["kind"] not in {"wheel", "git-subdirectory", "git-subtree", "git-file-selection"}):
                 failures.append("disallowed source package: " + name)
             if any(item.get("source") == name for item in manifest.get("mcp_entries", [])):
                 failures.append("source package must not be an MCP binding: " + name)
@@ -65,6 +104,11 @@ def audit_source_package_lock(root, manifest, notices, *, isolated=False):
                     or not re.fullmatch(r"[a-f0-9]{40}", item["git_blob"])
                     for path, item in entry["files"].items()):
                 failures.append("invalid source package file inventory: " + name)
+            if entry["kind"] == "git-file-selection":
+                if not selection_matches_tree(entry):
+                    failures.append("invalid source selection partition: " + name)
+            elif "excluded_files" in entry:
+                failures.append("unexpected source selection exclusions: " + name)
             if not entry["licenses"]:
                 failures.append("missing source package license inventory: " + name)
             for item in entry["licenses"]:

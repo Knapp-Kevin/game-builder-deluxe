@@ -437,7 +437,7 @@
       "license": "Apache-2.0 root; mixed third-party materials excluded",
       "license_file": "LICENSE",
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
-      "integration": "50 isolated inert scoped source references (769 files); no full Gitlink, runtime, models, vendor code, assets or installer execution. See component admission.",
+      "integration": "55 isolated inert scoped source references (868 files); 5 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
       "last_commit_date": "2026-12-29"
     }
   ],
@@ -842,7 +842,7 @@
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "c6a06c4f5ab6bc264566aadf34047bc747dcfe43dfeae942df6cc7b799902b02",
+    "sha256": "2b1fe662316d4e4bfc0b016be65edb8491ed1d738f386ff7a74f0e6fae0a6521",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1257,6 +1257,46 @@
         "license": "Apache-2.0",
         "source_only": true,
         "kind": "git-subtree",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-godot-vfx-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unreal-vfx-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-unity-vfx-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-geometry-code-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-motion-utils-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
         "version": "commit-b185ac5bc627",
         "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
       }
