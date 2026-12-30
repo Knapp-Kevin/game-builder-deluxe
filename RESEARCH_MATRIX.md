@@ -96,3 +96,14 @@ See [scoped admission evidence](docs/COMPONENT_ADMISSION.md#scoped-package-admis
 | [DCC Buddy Core 0.22.7](https://pypi.org/project/dcc-mcp-core/0.22.7/) | Pure Python wheel | MIT root; generated 710-package inventory not cleared | Held |
 
 [Evidence and applicable limits](docs/COMPONENT_ADMISSION.md#native-unreal-and-release-wheel-follow-up-2026-12-30). New source package locks are dependency references, not Gitlinks or installed runtimes; no engine/control features added.
+
+## Core, Unreal skill and Sculta scoped follow-up (2026-12-30)
+
+| Source | Exact pin | License / integration |
+|---|---|---|
+| [DCC Buddy Core Python source](https://github.com/dcc-mcp/dcc-mcp-core/tree/5e4466b6043b48a3f61ebb24681da6574445ec80/python/dcc_mcp_core) | 5e4466b6043b48a3f61ebb24681da6574445ec80 | MIT exact LICENSE and NOTICE; inert subtree, full release/runtime held |
+| [DCC Buddy Unreal domain skills](https://github.com/dcc-mcp/dcc-mcp-unreal/tree/313058415cd82a65e6dc459b306e7efcf1fe99ae/src/dcc_mcp_unreal/skills) | 313058415cd82a65e6dc459b306e7efcf1fe99ae | MIT root/NOTICE and explicit skill metadata; actors/assets/level/PIE/playtest-agent source locks only |
+| [Sculta Rust source boundaries](https://github.com/wrong-nebula/sculta/tree/36d0cfe89252ebdfd3bd8918f3783af2e897d275/crates) | 36d0cfe89252ebdfd3bd8918f3783af2e897d275 | Exact MIT root; CLI/MCP/lang crates and core src/ locked inert; runtime and whole repository external |
+| [Ludo CLI](https://github.com/Ludo-AI/ludo-cli/tree/1746cf5f53dc32cdd4a7dd27fa43e617135bbe83/src) | 1746cf5f53dc32cdd4a7dd27fa43e617135bbe83 | MIT root, CC0-derived minimp3 and separately attributed codecs; whole source subtree held |
+
+[Detailed evidence](docs/COMPONENT_ADMISSION.md#core-unreal-skill-and-sculta-source-boundary-follow-up-2026-12-30). Scoped source lock entries do not grant runtime or installation authority.

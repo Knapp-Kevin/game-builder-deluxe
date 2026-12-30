@@ -250,7 +250,7 @@
       "url": "https://github.com/wrong-nebula/sculta",
       "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
       "license": "MIT (root); binary and asset provenance pending",
-      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json. Upstream benchmark and launch generators identified; prebuilt WASM is also included in the upstream npm files list, not a clean source-only package. No media-free release tag found. Separately locked MIT Python package sculta-api at the exact python/ subtree; native CLI and entire tree remain external-only.",
+      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json. Upstream benchmark and launch generators identified; prebuilt WASM is also included in the upstream npm files list, not a clean source-only package. No media-free release tag found. Separately locked MIT Python package sculta-api at the exact python/ subtree; native CLI and entire tree remain external-only. Exact MIT source boundaries for CLI, MCP, language crates and core Rust src/ separately locked; unverified assets, compiled WASM and runtime dependencies remain external.",
       "license_file": "LICENSE",
       "license_sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
     },
@@ -262,7 +262,7 @@
       "license": "MIT",
       "license_file": "LICENSE",
       "capability": "Asset/audio/BYOK CLI",
-      "integration": "External-only candidate; CC0 fixtures outside allowlist and ambiguous third-party WebP corpus",
+      "integration": "External-only candidate; CC0 fixtures outside allowlist and ambiguous third-party WebP corpus The src/ subtree also contains minimp3 CC0-derived code and third-party codec notices; no whole source package admitted.",
       "prerequisites": "Node/npm; optional hosted account",
       "stars_observed_2026_12_29": 21,
       "last_commit_date": "2026-12-29"
@@ -299,7 +299,7 @@
       "url": "https://github.com/dcc-mcp/dcc-mcp-unreal",
       "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
       "license": "MIT root and packaging license",
-      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification PyPI 0.3.19 wheel lacks exact LICENSE and contains native plugin icon; scoped Python source has an unpinned Blueprint pattern attribution. Held. The exact 12-file native C++ source subtree is now separately MIT source-locked, with root LICENSE, NOTICE and Fab license preserved. The Python package, full plugin and wheel remain held.",
+      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification PyPI 0.3.19 wheel lacks exact LICENSE and contains native plugin icon; scoped Python source has an unpinned Blueprint pattern attribution. Held. The exact 12-file native C++ source subtree is now separately MIT source-locked, with root LICENSE, NOTICE and Fab license preserved. The Python package, full plugin and wheel remain held. Five MIT domain skill source directories separately locked (actors, assets, level, PIE, playtest-agent); Blueprint skill and full Python distribution remain held.",
       "license_file": "LICENSE",
       "license_sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
     },
@@ -402,7 +402,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
-      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged. Tracked vendor DCC application icons not cleared. Historical clean source is separately pinned at external/dcc-mcp-core; this newer candidate remains held and is not the admitted pin. Core 0.22.7 pure wheel contains generated 710-package third-party release notices and depends on dcc-mcp-server; full release inventory remains unqualified."
+      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged. Tracked vendor DCC application icons not cleared. Historical clean source is separately pinned at external/dcc-mcp-core; this newer candidate remains held and is not the admitted pin. Core 0.22.7 pure wheel contains generated 710-package third-party release notices and depends on dcc-mcp-server; full release inventory remains unqualified. Exact 288-file Python source subtree at release-recorded commit 5e4466b6043b48a3f61ebb24681da6574445ec80 separately locked; neither wheel nor Rust runtime cleared."
     },
     {
       "name": "bevy-engine",
@@ -610,7 +610,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "8e573e6afbdbef936d1c61cdc4d3d20713efc6cbe71e3f5619ec2c9461a1272d",
+    "sha256": "f30ca4ca6814680f7b0e66ed675464a67cfc78b74e0d1ff5a3cdad8b3f84b5da",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -659,6 +659,86 @@
         "kind": "wheel",
         "version": "10.4.0",
         "commit": "a2918e7255010d5dfa7ce0dfc149f4411635f228"
+      },
+      {
+        "name": "dcc-mcp-core-python-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.22.7-source",
+        "commit": "5e4466b6043b48a3f61ebb24681da6574445ec80"
+      },
+      {
+        "name": "dcc-mcp-unreal-actors-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.3.20-source",
+        "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae"
+      },
+      {
+        "name": "dcc-mcp-unreal-assets-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.3.20-source",
+        "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae"
+      },
+      {
+        "name": "dcc-mcp-unreal-level-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.3.20-source",
+        "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae"
+      },
+      {
+        "name": "dcc-mcp-unreal-pie-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.3.20-source",
+        "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae"
+      },
+      {
+        "name": "dcc-mcp-unreal-playtest-agent-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.3.20-source",
+        "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae"
+      },
+      {
+        "name": "sculta-mcp",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.6.0-source",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "sculta-cli",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.6.0-source",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "sculta-lang",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.6.0-source",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "sculta-core-rust-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.6.0-source",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
       }
     ]
   }
