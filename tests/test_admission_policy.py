@@ -79,14 +79,18 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(item["isolation"], "external-process-only")
             self.assertFalse(files.intersection(item["files"]))
             files.update(item["files"])
-        self.assertEqual(len(files), 868)
+        self.assertEqual(len(files), 869)
         forbidden = ("world_mirror_utils/", "/funcs/load/", "/funcs/placement/",
                      "PyRandom.cs", "lut_iridescent.png", "vat_shaders.py",
                      "UeFluidNodes.hlsl", "UeFluid.shader", "UeVat.shader",
                      "UePost.shader", "ParityTonemap.hlsl", "ParityScreen.shader",
-                     "UeParityLighting.hlsl", "rig_io.py", "fetch_motion.py")
+                     "rig_io.py", "fetch_motion.py")
         self.assertFalse([path for path in files if any(s in path for s in forbidden)])
         self.assertFalse([path for path in files if path.startswith(("scripts/", "extensions/", "test_data/"))])
+        unity = next(item for item in entries if item["name"] == "gamefactory-3a-unity-vfx-source-selection")
+        self.assertIn("engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityLighting.hlsl", unity["files"])
+        self.assertEqual(unity["upstream_provenance"][0]["commit"], "89f1751925f2d8dc4a4f084b688a77f406ff4470")
+        self.assertEqual(unity["licenses"][-1]["sha256"], "3aa3a0f7edf62c01a23d6ba51335a23b5e7b3e367ad600c9a26421f99e02f569")
         trellis = next(item for item in entries if item["name"] == "gamefactory-3a-trellis2-code")
         self.assertEqual(len(trellis["upstream_provenance"]), 2)
         self.assertEqual(len(trellis["licenses"]), 3)

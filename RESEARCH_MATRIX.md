@@ -137,3 +137,7 @@ See [admission and exclusions](docs/COMPONENT_ADMISSION.md#gamefactory-3a-isolat
 ## GameFactory-3A VFX and utility follow-up (2026-12-30)
 
 Five additional inert Apache-2.0 selections (99 files) at the existing pin: Godot, Unreal and Unity VFX, geometry code, and motion utilities. img2threejs geometry provenance verified against the 2026-08-25 Apache-2.0 snapshot `1df8b89281bb2f2d940ee82bad64d48a870690da`; Puppeteer Apache-2.0 root verified but credited export_glb.py unresolved. See [admission and explicit exclusions](docs/COMPONENT_ADMISSION.md#gamefactory-3a-vfx-geometry-and-motion-follow-up-2026-12-30). These upstreams are attribution evidence, not new runtime components.
+
+### GameFactory-3A shader provenance follow-up (2026-12-30)
+
+[Inverse-VFX](https://huggingface.co/datasets/dongyu2005/Inverse-VFX/tree/89f1751925f2d8dc4a4f084b688a77f406ff4470) | immutable revision 89f1751925f2d8dc4a4f084b688a77f406ff4470 | MIT executor code, CC-BY-4.0 dataset/author assets and other separately licensed assets | VFX provenance only, no new runtime | Actual three executor MIT LICENSE files retrieved with identical SHA-256; one Unity lighting helper admitted at existing GameFactory pin. Fluid-master and Unreal post-processing source chains remain held; Seed3D/Puppeteer export_glb.py still unresolved. See [exact dispositions](docs/COMPONENT_ADMISSION.md#gamefactory-3a-shader-and-puppeteer-provenance-follow-up-2026-12-30).

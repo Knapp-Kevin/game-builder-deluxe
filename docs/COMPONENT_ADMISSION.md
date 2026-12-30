@@ -183,3 +183,15 @@ Same exact source pin `b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5`. Five isolated 
 The selected VFX sources reference authored shader blocks and executor functions at this same GameFactory commit. Unverified external source bodies, exported engine content, dataset, LUT, SDKs and model weights are not admitted. Source-only selections are incomplete runtime packages; no shader compilation, editor playtest, dependency installation or runtime promotion is claimed.
 
 Updated GameFactory count: 55 isolated boundaries / 868 unique files. Prior admission evidence is retained; this follow-up supersedes the earlier blanket holds only for the explicitly selected files.
+
+## GameFactory-3A shader and Puppeteer provenance follow-up (2026-12-30)
+
+The Inverse-VFX dataset at [89f1751925f2d8dc4a4f084b688a77f406ff4470](https://huggingface.co/datasets/dongyu2005/Inverse-VFX/tree/89f1751925f2d8dc4a4f084b688a77f406ff4470) separates MIT executor code from CC-BY-4.0 dataset and author-made assets. Retrieved actual `executor_unity/LICENSE`, `executor_godot/LICENSE` and `executor_ue/LICENSE` at that immutable revision; each is MIT, Copyright (c) 2026 Dongge Yu, SHA-256 `3aa3a0f7edf62c01a23d6ba51335a23b5e7b3e367ad600c9a26421f99e02f569`. No assets or full dataset were downloaded.
+
+- **Admitted:** Unity `UeParityLighting.hlsl` at the existing GameFactory pin. Exact upstream source equals the GameFactory blob after CRLF-to-LF normalization; it implements lighting via Unity APIs without copying Epic shader bodies. The actual MIT notice and upstream raw file digest are recorded in the isolated lock. GameFactory remains Apache-2.0 isolated, now 55 boundaries / 869 unique files.
+- **Held:** `UeFluid.shader`, `UeFluidNodes.hlsl`, `UeVat.shader` and Godot `vat_shaders.py`. The dataset releases executor code under MIT but the fluid-master generation scripts are explicitly absent; the master material assets have separate terms. The derived HLSL needs exact permissive provenance for those master bodies; matching a published port does not resolve that chain.
+- **Held:** `UePost.shader`, `ParityTonemap.hlsl`, `ParityScreen.shader`. The upstream copies confirm corresponding source, but the code explicitly references Unreal FilmToneMap/CombineLUT and engine post-processing sources. No permissive grant for any copied engine shader bodies is established.
+- **Held:** both binary LUT references; CPython-derived `PyRandom.cs`; the noncommercial motion-fetching route. No policy exception.
+- **Held:** `rig_io.py`. Official Seed3D/Puppeteer Apache-2.0 pin `1c0f9fc6ad209667a0ec5ceac9b59964938a8b51` contains `export.py`, but the separately credited `export_glb.py` is absent from the inspected history. A public search did not establish its source. Require exact upstream file/revision and controlling notice or upstream clarification.
+
+No runtime promotion, shader compilation, native editor testing, dependency installation or feature expansion.
