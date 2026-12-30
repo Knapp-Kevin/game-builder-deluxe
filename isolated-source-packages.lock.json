@@ -5837,6 +5837,2394 @@
         }
       ],
       "isolation": "external-process-only"
+    },
+    {
+      "name": "gamefactory-3a-engine-entrypoints-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "engine_adapters",
+      "tree_sha": "24a6e241e0c04eeb6853b04b16eba5c59e6f74a1",
+      "files": {
+        "engine_adapters/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        "engine_adapters/__main__.py": {
+          "sha256": "00e3a5ecc0a9b01d5c3e98b3b9d0fdd6b77f2f776f208ddf158261d38c450d3d",
+          "git_blob": "2bdb04ffdff9757c7a19f80bf6af8b4fce167fcd",
+          "mode": "100644"
+        },
+        "engine_adapters/cli.py": {
+          "sha256": "e5de8d88d2f32523ac1dc5b391aa17402e3f7e790c4c750869ab13a7766be476",
+          "git_blob": "ebda888e08180854a64b735bec04b195adb99d73",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/__init__.py": {
+          "sha256": "8e0051ad73dccc501fad23ae772c04721f418f7be567477226636e2d104e2ddf",
+          "git_blob": "de3e00ee42050eedd8b9c7a056de94005abb4ea0",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/__main__.py": {
+          "sha256": "ea15912ffcd6546eba421810c818cd7fe02adfc7180724c9b189cc12fb9e998e",
+          "git_blob": "616d932c3bd9bf60d4d292a1ba10dfa0c6c1c27b",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/assembly.py": {
+          "sha256": "13fb2cd0031e737fa568deb0d0b0766592c8331a27a5dfb3aa2c67cd05dc4f34",
+          "git_blob": "716fec43dd70d7f37e4078ce30d0007d83ca4699",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/build.py": {
+          "sha256": "6f79132ea9967227990f43f7ea61f421885d8a4545064255f12c3a2c56a23b1d",
+          "git_blob": "2a6e4d4327c2cb87f54c2bb6083f0cf395f4336d",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/godot_client.py": {
+          "sha256": "7efaf90fd04c0bd2345b8b5e22ee9d85c9d2335cc885a268b2eedf68f30bcac0",
+          "git_blob": "5bfdf68c556b48a273aa33ebae86a38661476d9c",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/native.py": {
+          "sha256": "b3d8452c6cca0059fd186549d5398a84c5d1bf5dd8e8ce561dd70f754f7654da",
+          "git_blob": "62bc1a652656ad46b9a463c2466706d13b8abee2",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/project.py": {
+          "sha256": "9b0c63c6d160ec6b46bc6630453f0c38a0724990389767ffd940221c234b747a",
+          "git_blob": "16b6593bad9636cdd6bccfda26ac79f00aac2315",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/runtime.py": {
+          "sha256": "41e4fe7730c18da38af197a431c75cd22f7467e0b2c9791fa9dbda47ac9354fe",
+          "git_blob": "40390c44341f1f9138554c7b18e8de3024832d44",
+          "mode": "100644"
+        },
+        "engine_adapters/godot/web.py": {
+          "sha256": "0a763a5f301891aecaf96dbbbc3a351e22c935f4b9cad1157716a3da7a105c14",
+          "git_blob": "3c3212be3176ca308c7ee0df18c0d44a84d221ad",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/__init__.py": {
+          "sha256": "69c159c82bda6de5ef1a67dc8043495e14203477c9b0dedadd8653195ac782f0",
+          "git_blob": "7aa5bf5777a5227ac325443dd5763058c4a73aa6",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/build.py": {
+          "sha256": "f8e726425d2d642d8b2513e94a3dcb3c659ed1c28933fb4cb5f3af15923880c4",
+          "git_blob": "602f3b34a68d832ef7135d09742a57912303c5d5",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/native.py": {
+          "sha256": "c84724fdb2b5d6593ec9870fdbda0c883b80905e916e341e590d262cc1ecc63e",
+          "git_blob": "5c2a6f0dbcbc30cd74b345a98bd1efaab19b12c8",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/project.py": {
+          "sha256": "ac04c9e60dfc0a14f6a77a0718827910d8c402ae20d9c18809d2d07590663c94",
+          "git_blob": "70e94409927179721ebf44d886f6b34f3ee366ee",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/runtime.py": {
+          "sha256": "e47340f27c49fdec497521424917a3780ede91485268cca4953b0fa74cd4720b",
+          "git_blob": "1bb70d2ccd02f923c0cf2bdd6db63a16c003a5b2",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/ue_client.py": {
+          "sha256": "469a7a7645261834acef635b6f173d81db881621fd950cb2211382ff4ff2bce4",
+          "git_blob": "9f3e4ed4bda1eb42e554551d2c854ccaa429d265",
+          "mode": "100644"
+        },
+        "engine_adapters/ue5/v2_editor.py": {
+          "sha256": "7265013a518565e18b52a59c8769efad6293e7f8e1210f9b5cd0aa1ec072d102",
+          "git_blob": "3b716474e256c55d262ab3b2b7411ac2255deb63",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/__init__.py": {
+          "sha256": "6896e2e05a8730f080cc8926bf50c49aa5d9821c4b7ec65efe6f1cda1c656758",
+          "git_blob": "3b1e0abf45705da8117380777718a2a61c7d392d",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/build.py": {
+          "sha256": "a9e312625ee6a37254471883ee502d8b0ae5e988ae67ccaf878237a05c3f9653",
+          "git_blob": "c51a78e0e81b84046894a10c5a5c18d54b34e569",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/editor_sources.py": {
+          "sha256": "eb891090cb3bbf45922384e22e3c5842008567bbbb961be0436d4c2c07cdeef9",
+          "git_blob": "c193ecd4c2a85bd75a1512e756938d34606ab483",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/native.py": {
+          "sha256": "5c5c634bd4689554a4fe648419774ac6e32724310eb52d7e4a51cd72ee1e4c3c",
+          "git_blob": "25f381623cd079b584e49b764b6fc8cd31411e90",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/project.py": {
+          "sha256": "3920ec74fe23c1c716630478f3807162d1117de4ca645d18de900a881390b57e",
+          "git_blob": "870dc827ac4c5aefd712b6130ab158768dc9e7c1",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/runtime.py": {
+          "sha256": "3d2169bdd8d607c8961b5dbc992868baffb2a378e22f552097152b91017e0a81",
+          "git_blob": "260d891cf00eb192176358a4f3014711154c075b",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/unity_client.py": {
+          "sha256": "6f80813a65dec845f62f50ed2b68203c9ee0cf7029dc71168d01a5f522e894b3",
+          "git_blob": "e47b2d6d7e4eafd4c6b8d1da66d6cd83102703a5",
+          "mode": "100644"
+        },
+        "engine_adapters/unity3d/v2_editor.py": {
+          "sha256": "30d6799547237b40e22794c5730f1720893f652c45b69296602e5fe7f297183d",
+          "git_blob": "95938cc37838ba762de9cb43fe617514347f89d4",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "excluded_files": {
+        "engine_adapters/README.md": {
+          "git_blob": "875c384b565da034ba9fb4d4b5ddcc93ece049c4",
+          "mode": "100644",
+          "reason": "Non-entrypoint documentation or dependency inventory; outside this source-only selection"
+        },
+        "engine_adapters/blender/__init__.py": {
+          "git_blob": "9f710d91ed30f07ddab2d656f955a51323d56b3e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/assets/__init__.py": {
+          "git_blob": "cd1f5501144b067281190ed30b79e2b715c7ee9b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/assets/bind_asset.py": {
+          "git_blob": "b7cd47f52182f524d07eb35ad90ae7441d096476",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/assets/client.py": {
+          "git_blob": "27d4777adbae2e9f0af9349d19fcc8019f0200a6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/assets/import_asset.py": {
+          "git_blob": "f519a52240e3ad5af499455a3d6e55cbee90b8b5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/blender_client.py": {
+          "git_blob": "21ae1efe118a0eb9e00df7fed83a90e3309c65e6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/build.py": {
+          "git_blob": "c620e4bc77ebbd6863588b0b462b9a792e485232",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/__init__.py": {
+          "git_blob": "caf939947c4dc0bece48976b1d3111952d4de08a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/assets.py": {
+          "git_blob": "32c389e3dbd8b9fdbb0126abdd91aa03999fafb9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/camera_rigs.py": {
+          "git_blob": "6d35cc180198f9f2de60875be2e0013b8edc6447",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/clips.py": {
+          "git_blob": "c60d1f7b9db18546c4f3fae07313153f071146c4",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/controls.py": {
+          "git_blob": "c31eec7a715ef9c0692fa68e81948dc0af1099ff",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/figures.py": {
+          "git_blob": "0f16ef674e76d7029f6ae341145822f0de05e921",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/hud.py": {
+          "git_blob": "66e8a8a8655638a15a42ab0b481c0347eac606e7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/interactive.py": {
+          "git_blob": "a37c40717dc40a2819413f3b54970c122bdc201b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/kernel.py": {
+          "git_blob": "382cee6eb38a85ad6442d5c872957bbe2e4c67c3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/materials.py": {
+          "git_blob": "28418076db6fa5edb6f2a626c1b60c7ef7794986",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/prims.py": {
+          "git_blob": "52511ca1c59a012f9d97bae79a8c8efc9b6d66e8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game/recorder.py": {
+          "git_blob": "67bb23a6d6bd3393adf4e60f1974c03ba472d2ec",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/game_entry.py": {
+          "git_blob": "98e22a4c06c364a69d27696252fdfdd4ab6b6f21",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/launch.py": {
+          "git_blob": "f2ed3da44d0b1a7f61ca3a05e64bfe2ee04cdfeb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/native.py": {
+          "git_blob": "bb96dd3cbd8ce2f0ac7a64c168213d0564ba57d9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/native_game.py": {
+          "git_blob": "47ad30698a63522bddab5dd3b60f66de21da0254",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/playtest/__init__.py": {
+          "git_blob": "e13a24b603ea5cdb470092466bd1c9ccd5d53888",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/playtest/client.py": {
+          "git_blob": "1042f35cbab4d89732740e429e14aca6a28b7b86",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/playtest/record.py": {
+          "git_blob": "98d69463d33d743734c5f27156d853cb83578d26",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/project.py": {
+          "git_blob": "4b14b7a07844a83db2c1a70ad01152a0f397d7d2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/runtime.py": {
+          "git_blob": "ba47423d786c6cc286cc2321008018d507973522",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/saves/a3game_save.py": {
+          "git_blob": "6edc20da4b314a5aee353e9cf1a7957c92a68ecf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/vfx/a3game_vfx.py": {
+          "git_blob": "bc0075d39069a58eb4bec869ceaf6cc097aa8bfd",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/vfx/presets/__init__.py": {
+          "git_blob": "b1e8314a156b6bef6d831118530461df2563e061",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/vfx/presets/geometry_nodes.py": {
+          "git_blob": "89e791e1a7489880c595595bf3b5ac338de818c4",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/vfx/presets/grease_pencil.py": {
+          "git_blob": "bdd27b3077a0b218fd2768303d41d52a0acd9ab7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/vfx/presets/manager.py": {
+          "git_blob": "d5fed52b05de0435b4b503a07e431d33d5c97276",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/vfx/presets/particles.py": {
+          "git_blob": "0e1b4da7a27b165368e149af2a725bc4335b4a9c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/blender/vfx/presets/smoke_fire.py": {
+          "git_blob": "39b3037b856b0473e2f25c90d93d737a2ff38cfc",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/.gitkeep": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/__init__.py": {
+          "git_blob": "a3590cbd50485ae3103a6ddfafc3644cd108a209",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/__main__.py": {
+          "git_blob": "26e35ee0c327dda4c260d05c52faf835743f5765",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/__init__.py": {
+          "git_blob": "d5bbdc982c90ef0a39c7f79de45db2b9e398e468",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/_common.py": {
+          "git_blob": "089f61a2cc1510effffb331b7f222a6638e4a88c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/_pixel_streaming.py": {
+          "git_blob": "3f46a0fcadec9b1d94500b38e59c6ab1566da8bd",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/_webgl_server.py": {
+          "git_blob": "90a1e30cd46ccae6957acfaea9e9adb27fd95e94",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/godot_example.py": {
+          "git_blob": "80ebed3e3b40d5fcb6bc8673bd818db17472b179",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/three_js.py": {
+          "git_blob": "ec8e7e263e2be101d4f1c90e80088bf513bbdd47",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/ue5_example.py": {
+          "git_blob": "4323c19003ca2f71f463b9a7c62d02ae8ca345ec",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/backends/unity3d_example.py": {
+          "git_blob": "7a98cd61193b9cb61c6516fe5fa99c3477a982db",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/cg_video.py": {
+          "git_blob": "220f8fd8fc720208db5ce26a79bb612fd44b9973",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/client/__init__.py": {
+          "git_blob": "da9a1e09fb29bf8c27b7d75db3311282e29437a1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/client/client.py": {
+          "git_blob": "fbde53e09ab01f111d4bd1ce7aac05b923e9ac6b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/client/exceptions.py": {
+          "git_blob": "692169e4f35711400fed0f51813d0d692f2772e1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/client/http.py": {
+          "git_blob": "8bfdf5e873a82ff7c38e5c734fc71dabf58b0750",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/config.py": {
+          "git_blob": "d4f4e01944bd2f84cfd49b69ebc11793835a2fb0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/contracts.py": {
+          "git_blob": "029f45e902d928d0ad3c4187a501310d47a6c7a9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/README.md": {
+          "git_blob": "86e81d01a13b38ef77db58b35d98ca4286969f4e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/app.js": {
+          "git_blob": "a796b82230562edadb10e6e1163780bc81048d7e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/browser_play_manifest.json": {
+          "git_blob": "bc77a5bed040fab022780c4fd2cdbe441bfad013",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/index.html": {
+          "git_blob": "40dfb93b68ebadcc1737338f55511ef801f7cc21",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/launch.cmd": {
+          "git_blob": "01b2b5653659a53b5ed06e40d6b8694f3bb22f79",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/launch.sh": {
+          "git_blob": "6a5700cd5e9ebebc699dd980b76ccc87e530f98d",
+          "mode": "100755",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/styles.css": {
+          "git_blob": "233ac8ab7c28987887be8c92b0a3010e1904203b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/BrowserPlayExample/tests/browser_play.test.js": {
+          "git_blob": "8954e04d520bb868006bca62ee5cacf5b48f06b1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/examples/README.md": {
+          "git_blob": "63aad325ef8de70ed23de7b947d95fcfd3b0d4d0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/frontend/__init__.py": {
+          "git_blob": "6174920ae92a97eb02d56bf733331119127caba7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/frontend/admin.py": {
+          "git_blob": "31e6be5293cfe895b728afe15684c1488642fe3c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/frontend/player/viewer.css": {
+          "git_blob": "95e91217224aab48f5383250ab91542e5d60b9b2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/frontend/player/viewer.html": {
+          "git_blob": "b2848b920e9e444899d59bff4597673f5838174b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/frontend/player/viewer.js": {
+          "git_blob": "40a9ead8b32d44a016356a388d80f3abf207f2e6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/gateway/__init__.py": {
+          "git_blob": "a5bd830e3388abafec7cb66607e555e8c4bfd384",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/gateway/app.py": {
+          "git_blob": "f7dbf077d00050ca50a9353d1895434da63f0d4c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/launcher.py": {
+          "git_blob": "a637bc435e64e6d85df0a4975b72020433324397",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/registry.py": {
+          "git_blob": "0539159b0a04c6bc0851f6abe5d1290469dfafac",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/requirements.txt": {
+          "git_blob": "63574f3edfc305273326fad3cf83e495a7bc68c9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/service.py": {
+          "git_blob": "0647b5bff4eeeb72422df1540ae18d8fc907b873",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/browser_serving/storage.py": {
+          "git_blob": "39891014ad67f9455286cc128ebde55b8e70a5bf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/common/__init__.py": {
+          "git_blob": "c6e77ea7e1641b028c760824ab04f6eaf9d4ee40",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/common/assets.py": {
+          "git_blob": "cdf19c1f3392a469e851c1f82f532bf21c31083d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/common/client.py": {
+          "git_blob": "f698e5f424f8ec1e4cf87832d234b06fdc273de8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/common/macos_input.py": {
+          "git_blob": "ee262e5ff543d308f7070b659a98c9edd53835e1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/common/playtest.py": {
+          "git_blob": "558a44615dc05d3daf0ce76647a7df302c40630f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/common/shared.py": {
+          "git_blob": "a36158314886f9dac507fb032faecb493a4d38e1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/assets/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/assets/batch.py": {
+          "git_blob": "80f655f858f408b473ff7089035a40fbd47aada0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/assets/bind_resource.gd": {
+          "git_blob": "d00c3105b3458200f3474ef9892457b8c44ce5ba",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/assets/client.py": {
+          "git_blob": "69182bf8b3f5445a820b9d73c30e25c83e7db8a5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/assets/inspect_resource.gd": {
+          "git_blob": "9135b9b389ba383eefe60a0d08caefb21b351505",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/assets/scene_bundle.py": {
+          "git_blob": "1bf688afe1996931b22f593f96d1965162f03bb5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/README.md": {
+          "git_blob": "410946358bc5dabb55130c63e86814a5f6dcf9d8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/mechanic_artifact/mechanic_contract.json": {
+          "git_blob": "a41b41ec1d8b71492f6d8723c5cbddc6347bcdd3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/mechanic_artifact/project/mechanic/main.gd": {
+          "git_blob": "ea596f94b8bd761900a64f94304c4bda32540d88",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/mechanic_artifact/project/mechanic/runtime_adapter.gd": {
+          "git_blob": "3884a35150fed37f733892d7597e612f2833c09b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/mechanic_artifact/project/project.godot": {
+          "git_blob": "a3a7eb8c80158eaa86e8604d68f564e69f9c5d7c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/mechanic_artifact/project/scenes/Mechanic.tscn": {
+          "git_blob": "b4577d5e3a3d9366e996ec26aac813b9e61cfc19",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/smoke.gd": {
+          "git_blob": "4b6b335de439566be8f2712b2e16cdee588fc1c0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/ui_artifact/generated_ui/CombatUI.tscn": {
+          "git_blob": "028ed90227533925b09d1d308530ef6e69492739",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/ui_artifact/generated_ui/combat_ui.gd": {
+          "git_blob": "e17261b4ff7cacf96246c82b7b86447f60a4c087",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/examples/ArenaDuel3D/ui_artifact/generated_ui/ui_binding_manifest.json": {
+          "git_blob": "bf1ad97842bcb1ddd48549ca560eac56ac5f34c1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/playtest/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/playtest/client.py": {
+          "git_blob": "7674d2c5e385c03964060765de7d90b0c42def68",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/playtest/recorder.gd": {
+          "git_blob": "4479a2b11b26fbf25be6ce917e1785de373a979c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/plugin/A3GamePlayable/media_director.gd": {
+          "git_blob": "0bd18b857d59f7bf0bc61749172c292966c15100",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/plugin/A3GamePlayable/plugin.cfg": {
+          "git_blob": "ce346be36fe9d54df012850def1eefaced6f2fac",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/plugin/A3GamePlayable/plugin.gd": {
+          "git_blob": "c4c51755426494754ba293ee19713a9c5d2676a5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/saves/save_slots.gd": {
+          "git_blob": "77987918af18b4be1bd7f3b4773dd9e57a656a84",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/README.md": {
+          "git_blob": "2fb824f0c44d899c7af3cb0d3d0445d9865a5516",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/__init__.py": {
+          "git_blob": "f4774dc9a009048801e5cdb9063e0204d2e87916",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/agent_ext.py": {
+          "git_blob": "9f05c742f350236c23527cc08181dd5baf159b71",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/common.py": {
+          "git_blob": "267b9843425d39332db565eece0e995774faca3b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/core.py": {
+          "git_blob": "5679922207f60a5a54b4e925c8cdb3d50080c04b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/custom_mat.py": {
+          "git_blob": "5856583d31de53785aadf01276c586c491d6f214",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/decal.py": {
+          "git_blob": "4279c7784bd092f7358c4e55fb5cc855148bc1a0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/draw.py": {
+          "git_blob": "88179efdda17aa9b76db4725d5d82d30eadc7a48",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission.py": {
+          "git_blob": "b005568d38fbd4b69b676bbb1a0da4ca8e7b535c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission_gd.py": {
+          "git_blob": "3cd8db37138301dd39935114bd5357bca2238f01",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission_niagara.py": {
+          "git_blob": "a50a4b461ae77f4cc400e3920adc2d82757e689f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/emission_ue.py": {
+          "git_blob": "c140b5c59a6c5fb92bdd1edf71f913f9675ab694",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/ext.py": {
+          "git_blob": "9eb5143f9e762cda7b1f1a9e8c2008d87692042e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/gen.py": {
+          "git_blob": "778269b169093a9a7fb5de0f8b03d60baf7d2f77",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/gen_cards.py": {
+          "git_blob": "a154531f43590f9955f2001a967dc6b15e04094b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry.py": {
+          "git_blob": "ff5845ab906441c58f7a5c7958f01d6ea9a6b8a1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_convert.py": {
+          "git_blob": "3e7a7b19433b130022274461b6e926e86a34cd96",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_plan.py": {
+          "git_blob": "914e316e5ea5ecf4bb158fb96285837b601f0eb1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_prims.py": {
+          "git_blob": "f5f3bfc781a466001e00753fbb01a61c89f452c9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_runtime.py": {
+          "git_blob": "eaa44598628233a6583681223700b821fc12f399",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/geometry_xform.py": {
+          "git_blob": "b4c4a937c61173f82c8deed6ac9a637b05ca542a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/hlsl.py": {
+          "git_blob": "5ddceadea8e9d5986d910930a30b2dd77ba7821e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/luts/lut_iridescent.png": {
+          "git_blob": "5dc727985dbe5a48193a34d513ded94ce89ddbb4",
+          "mode": "100644",
+          "reason": "Unverified binary LUT asset provenance"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/materials.py": {
+          "git_blob": "f62e420e43971029092a7400c338498d6d7ff0c2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/materials_ue.py": {
+          "git_blob": "2d6b29437ee1d8b17d59cc877b2d132f1d89d5d3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/preset.py": {
+          "git_blob": "6c0b44a686e134047ef1ba2c2ba1ed27bfd4b6c1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/relations.py": {
+          "git_blob": "0835685a6b1196c622dff677f6094d1b8387c100",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/screen.py": {
+          "git_blob": "d7014c6daa2dfd5c7e9f98f91f7c077728d6dd6f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/screen_shader.py": {
+          "git_blob": "88e06c332eba0dbf213df2c9025732cfee640036",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/sixway.py": {
+          "git_blob": "4b60d25d540d685129824ba36172c7b80bfc3d0d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/stage_props.py": {
+          "git_blob": "ebc31f7037338ea44b186670c9159b04d568819d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/strips.py": {
+          "git_blob": "a81821fbde9c26b09687c63bbf851183d39862bb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/strips_geom.py": {
+          "git_blob": "8250ce72f047d28aa607dfbf9d97dd1f7d769c27",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/strips_mat.py": {
+          "git_blob": "aae1da39acf3afd24249b3a45122b212272d38b4",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/vat.py": {
+          "git_blob": "3cabe9f5a95edfad138879362795f7e5f0c4a410",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/godot_exec/vat_shaders.py": {
+          "git_blob": "bd6ff43516f00dd7923f1e300ec82d1bb50259d1",
+          "mode": "100644",
+          "reason": "Fluid master HLSL originates from separately shipped Unreal project; exact permissive source not established"
+        },
+        "engine_adapters/godot/vfx/effect_tree/render.py": {
+          "git_blob": "bdfb1779c7fb3f8c3d5056aabb37e6b35b9dc888",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/run_trees.py": {
+          "git_blob": "185a1608819a4d72a91a7b60c0b648e28a0b87d9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/stage/effect_ctx.gd": {
+          "git_blob": "9a977f2b2de96683841098faefe09627aa87a063",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/stage/runner.gd": {
+          "git_blob": "fcc6e8e49143a9fb01f2384e6835b757f7780f55",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/godot/vfx/effect_tree/stage/stage.gd": {
+          "git_blob": "1f365d680e8f149dcefecbd2ff2f86e5992c6ee9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/requirements.txt": {
+          "git_blob": "c2bd62fb8e00ef32764d35e46276536648b8aea5",
+          "mode": "100644",
+          "reason": "Non-entrypoint documentation or dependency inventory; outside this source-only selection"
+        },
+        "engine_adapters/three_js/__init__.py": {
+          "git_blob": "7c981b10fc38ab5f49a1ea4909fe0bab4716e66b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/assets/__init__.py": {
+          "git_blob": "a5954e6d8116d02098c89aa7f489d61837c80f96",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/assets/client.py": {
+          "git_blob": "87479c013bdc1ff6ff8ab5c39e68a38e992daf29",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/assets/runtime.js": {
+          "git_blob": "337b985dac229d20d47c8276d5502e857099919a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/build.py": {
+          "git_blob": "82562db32b88c5dd996f41db484ff73f12839e7d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/README.md": {
+          "git_blob": "528ec80cd1b15cd4c9bcfb8e133a62a72cc7876b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/arena-fighter-example/package.json": {
+          "git_blob": "c5c06c91a5f8bfe9d39b9000ef29ed2ef03a08df",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/arena-fighter-example/src/camera-profile.js": {
+          "git_blob": "6b22278470c75e5071662fb1ab9236704dc0ea14",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/arena-fighter-example/src/entity.js": {
+          "git_blob": "8f66d833db79f034861b929781b34679ae866513",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/arena-fighter-example/src/factory.js": {
+          "git_blob": "bea9d127b5f17ec68975fe009c5a3c28147ee339",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/arena-fighter-example/src/index.js": {
+          "git_blob": "8c9da945db5d634b231efaba406be35dcd9c0c08",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/arena-fighter-example/tests/arena-fighter.spec.js": {
+          "git_blob": "37edea1f792154428fda0c0608d17b6bb48ceb7e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/arena-fighter-example/tests/presentation.spec.js": {
+          "git_blob": "c2da4012ed0bcb1bfdea0b846dbca601027571ee",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/.gitignore": {
+          "git_blob": "fb59aeab1983cb11e6625829a27a3c67104a1833",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/README.md": {
+          "git_blob": "06eda0d593e998c9fe73439d6a2d004825cdc5f5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/encounter.js": {
+          "git_blob": "7819cb22e48e311d2009ddf0caffc710e7e9bb5f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/impact-audio.js": {
+          "git_blob": "4c30aedb72dbc15d8b56066ac42f1fb0d512c848",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/index.html": {
+          "git_blob": "355bd575957fa9accf32a604c7d59989d0f3ab73",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/preview.js": {
+          "git_blob": "1bba7416524ad3e8cab1ce9afa90fa86ab9f2364",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/scene.js": {
+          "git_blob": "06095413b5a339320978348bac6cadc749261f0a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/tests/encounter.spec.js": {
+          "git_blob": "465a1bb3ec7d59b2248fca72c11db7145db1b460",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/boss-action-demo/vite.config.mjs": {
+          "git_blob": "754d88912236d137c4314ad86051cb5824a33ece",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/.gitignore": {
+          "git_blob": "a62965873792c95800fe3e177cebe12329aa3d00",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/README.md": {
+          "git_blob": "85ec0a0957f45887f77389178f97d113977c6c58",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/control.js": {
+          "git_blob": "97c3effa7499549acd05624f7a6de910a8a78a5e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/evaluate.js": {
+          "git_blob": "69422343bd874468ba0029e906357f2d2ab10e33",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/index.html": {
+          "git_blob": "433efbe784a51dd45acd9273eacd71f1f90618b6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/measure.js": {
+          "git_blob": "ebc485be8594d24a5a2a07b57451aed31d0e31c9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/preview.js": {
+          "git_blob": "6c853ca05c1fbf0a9961d65562dfb20363a37781",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/tests/study.spec.js": {
+          "git_blob": "0b5ce57db86255e513e9797427b884e77f604e4b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/treatment.js": {
+          "git_blob": "4f8e771ed9b6ea19841b70f1d2c8a8ab72733ece",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/camera-comparison/vite.config.mjs": {
+          "git_blob": "9fe7f01f01e27a7b77a37131503dc3e5e9871166",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/package.json": {
+          "git_blob": "83208b2f390c0fa24ec99659708f4601a3bfbe7e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/src/arrow.js": {
+          "git_blob": "4304a9090b139870922d44ba86d08600858de69c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/src/entity.js": {
+          "git_blob": "50c0f4206eaaed7df83535ddf67932168b226e38",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/src/explorer.js": {
+          "git_blob": "7e2629966eae2c05d1db3f0f1ddc497634362736",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/src/factory.js": {
+          "git_blob": "81425889c48d01aac408d1367897dabbf2765a10",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/src/index.js": {
+          "git_blob": "27b4abdf44645e5ffe0d9277a5f1b19c8c8b0927",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/src/terrain.js": {
+          "git_blob": "5a314231e095b3702de3342d6adcbe2fb46c4d04",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/src/world.js": {
+          "git_blob": "89e348fc6038cf213821996246ecc6627d4187e8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/explorer-example/tests/explorer-example.spec.js": {
+          "git_blob": "b69379ecee2a2e6f4f122d72954fbd7fb3b4be59",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/fps-example/package.json": {
+          "git_blob": "f202e0c11bcd80d0baab400f9f2166d62202e07a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/fps-example/src/index.js": {
+          "git_blob": "f8155af28525afdd8576c35a460358bef2baaf3c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/motion-vfx-example/README.md": {
+          "git_blob": "743a7e0d26386f916bfe8c6ab9ef1cec760831e3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/motion-vfx-example/package.json": {
+          "git_blob": "ac81a449c53596f84431eea6cc9157a86042dadb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/motion-vfx-example/src/effects.js": {
+          "git_blob": "5f65464b9bdcdb3e081dfd65795cfd4c6ae14475",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/motion-vfx-example/src/index.js": {
+          "git_blob": "82ab44a361ea00f64baa2f4cd24dfcdee5deea5f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/motion-vfx-example/src/motion.js": {
+          "git_blob": "30d3156db46e7f9c2f5cd8c90d06db2e46fe45a2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/racing-example/package.json": {
+          "git_blob": "07505952944dc3b5926e95d623a5d778e4bd856c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/racing-example/src/index.js": {
+          "git_blob": "3867cc7c074d63e2628ee9f02397151a624ad5c5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/package.json": {
+          "git_blob": "55299b21fbb3f5bcf8167c3b133124541b545cf2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/src/battlefield.js": {
+          "git_blob": "c7c06916ee92217835b523b599a46a1ead2ec6b5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/src/camera-rig.js": {
+          "git_blob": "16d18c90127e3f59ea1553909c00a63654352311",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/src/commands.js": {
+          "git_blob": "bcd52609ca12137f0f1aa91c6e43a9e8d580cde2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/src/index.js": {
+          "git_blob": "efdb0eade3226e37f2779fbcb99ccfa4450da29e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/src/selection.js": {
+          "git_blob": "87e468de99ee6cb2dfd5a68976a1d1c1329cfb23",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/src/unit.js": {
+          "git_blob": "6432548359bbbed4daaa7214db64f6c47d1dc0de",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/examples/rts-example/tests/rts-example.spec.js": {
+          "git_blob": "f0303f294f293ebae2f9cbcc418089a7a9c27375",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/playtest/__init__.py": {
+          "git_blob": "26f10ddfbd8d3cfe383c09b3f658de347002e2b9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/playtest/client.py": {
+          "git_blob": "73416b74e7d2e2e946a0101b211c2bc20f8a1acf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/playtest/record.mjs": {
+          "git_blob": "1364a6badc8ba5f81f05ce3bbc1b8a88b737b875",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/README.md": {
+          "git_blob": "b70d819c9a0bb9b5df927028605f724562870732",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/package-lock.json": {
+          "git_blob": "c78c272a18b526934924ad08d58111eb39ebd357",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/package.json": {
+          "git_blob": "2135a58d1984fdf308d4b327535c2be861fbb09f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/components/identity-component.js": {
+          "git_blob": "b2cf8eae9440e0ba60a7710d79d52ce18abe84b4",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/components/index.js": {
+          "git_blob": "2b600c88ead151f195560a36d0b8d9dc1e96fcd5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/components/runtime-entity-component.js": {
+          "git_blob": "b753a3db9565577fd2f1b1306f93c4720920da0f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/data-types/runtime-types.js": {
+          "git_blob": "4b2406cb6ec241ed8ba2cd97c653b6322c9a9378",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/action-camera.js": {
+          "git_blob": "1e3081e7add1e0ed79770f8cec34840c94439989",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/animation-director.js": {
+          "git_blob": "0c5a11896bd3b14ede739ebd5d07a8e057b32b46",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/asset-library.js": {
+          "git_blob": "bc34c0d5317f5b64f68687fdc7e9e622947f6ee2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/camera-framing.js": {
+          "git_blob": "1aa14ba3fb3a9bd1d28dec208646e384a80048da",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/camera-view.js": {
+          "git_blob": "4655c28235005a6b1aba3ecc16049c0ba715b1a9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/cinematic-player.js": {
+          "git_blob": "3352337b50b3b66ffd6c8d9ef44344fbee38364b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/collision-probe.js": {
+          "git_blob": "ed176f586f77d1656f58b332b41601b40d61c9ce",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/game-feel.js": {
+          "git_blob": "338ecde1bbb22e188216a990ce437abe8d63b6d4",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/hud-layer.js": {
+          "git_blob": "0134dc0148d7f577ee8db4c7f6e69e0a62b9a1da",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/index.js": {
+          "git_blob": "91e4044ad711497721b12c857d281593bffa9c20",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/input-router.js": {
+          "git_blob": "c9062d95d1a9e73cc3eae6cb4b0807756dc4c6db",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/lightning-effect.js": {
+          "git_blob": "a4037bd1464a076cb967db1235fa1d83f6e5a616",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/motion-kit.js": {
+          "git_blob": "b5f2cf106327df0274d592ef013fea6033e13808",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/runtime-channel.js": {
+          "git_blob": "08fc71b9d7eb92c7e9625bfe86fba518f843487a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/runtime-host.js": {
+          "git_blob": "241cf4627062bba61a50ab889dd4de8653ee90e9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/scene-kit.js": {
+          "git_blob": "2fe9f004ebced2cb6f36d2abef1f9f07b70525af",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/scene-loader.js": {
+          "git_blob": "e732d6a83d6afee1e28a43da3ab2ebca9ea8330a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/surface-flow.js": {
+          "git_blob": "b3606004ac76574b9e386a65754612d6d18096f6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/vfx-kit.js": {
+          "git_blob": "295e259a9390b9cd0a3ac4384b014bd1bec40a9f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/visual-kit.js": {
+          "git_blob": "fff5d460e7813980cd9a874977b1b9ca0c317f4e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/water-body.js": {
+          "git_blob": "8431c53075b39507a5d59468579157433ea5e50d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/engine/wind-field.js": {
+          "git_blob": "49071f49d3aa3f278cf77e7adb582471fbff1afc",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/index.js": {
+          "git_blob": "1776f2315d54c548dec3b13524dfd03f261276a9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/interfaces/contracts.js": {
+          "git_blob": "7864cd7ec0cc32e91b37281130d5fc402dfd3d20",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/subsystems/index.js": {
+          "git_blob": "c5275d3c2aaf1e2a1bc72cb90ca3521fc3812ef9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/subsystems/runtime-subsystem.js": {
+          "git_blob": "76162986615d161563b0389ad4ce6f4579b239c5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/src/subsystems/world-session-subsystem.js": {
+          "git_blob": "3bdf93dce0db186c67439719becc2fb10d2aab80",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/asset-base-url.spec.js": {
+          "git_blob": "e6b1c302ac5883ef447d3b5c61ca9343f096acff",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/camera-view.spec.js": {
+          "git_blob": "a3d64720aceda5f880a9d88f0d12214be3498c27",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/cinematic-player.spec.js": {
+          "git_blob": "4365964a420103924033e7fa1d2d1ec7b8536420",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/game-feel.spec.js": {
+          "git_blob": "1d0ce19e033ba9703ef7d6ccef16fee384b1d431",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/hud-timing.spec.js": {
+          "git_blob": "faf3c34399766baaa70bab12aa0e929c6b87d4cb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/orientation.spec.js": {
+          "git_blob": "49109707b5e7f6dd0a731c278382d031ee7b0430",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/realism-contracts.spec.js": {
+          "git_blob": "f11e547be84cd2badb80625a0540dd3d348c452e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/realism.html": {
+          "git_blob": "bfb1932141aa7b8389e83c5b3ccfa8dcb0f1ede9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/runtime-realism.spec.js": {
+          "git_blob": "8b375b7110bd9283ea1405390659fbdf29dbe7c2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/scene-kit.spec.js": {
+          "git_blob": "bf5db99ffd79512df236a10b6e2b94e9a0c567f5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/surface-flow.spec.js": {
+          "git_blob": "a503317e1a798507f65a36d60224f93d9e43a54e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/water-interaction.spec.js": {
+          "git_blob": "4ac53085a976343fd3e3dff353f1ee623dd8bde8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/wind-field.spec.js": {
+          "git_blob": "076563af25043664aa43da67d0cb2448f01bd717",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/wind-fluid-demo.js": {
+          "git_blob": "c4de90e2b88f822bcb648177bbe5a717cd71b3f0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/wind-fluid.html": {
+          "git_blob": "62570bea3a19c67a136cd6ab61df3b2ec62a51d0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/tests/world-realism.spec.js": {
+          "git_blob": "4dc8f113f598d5334fa67c698ae21aa83322a557",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/plugin/A3GamePlayable/vitest.config.js": {
+          "git_blob": "2427446830f5e74d187f68a2b1e0b7be4d482612",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/project.py": {
+          "git_blob": "d9767060a83f458d504178aacd8d0e719477b448",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/runtime.py": {
+          "git_blob": "14ad978c8d734db51972da9c19dbe2160b2231a1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/saves/save_slots.js": {
+          "git_blob": "3f469cf8df0a4adaef2a9dc2ffe01cbad6d949b9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/three_client.py": {
+          "git_blob": "2dc7db2992466451ca10ec732498df88a731477d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/vfx/vfx-kit.js": {
+          "git_blob": "b35d8be66e0c9f448ee28ec71796a009ae3e4d88",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/three_js/vfx/vfx.js": {
+          "git_blob": "c46efe92716facc6ebdf92bfee64e5e56d5d3886",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/__init__.py": {
+          "git_blob": "e229cff67e4d2b475e9686b63402e64aeceb93bd",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/bind_asset.py": {
+          "git_blob": "922ee9021dca649341af8deba29f72925f90ad98",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/client.py": {
+          "git_blob": "7da572c9a11c185695cff8af33328a640557c330",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/gaussian_splat.py": {
+          "git_blob": "edc29e63c9c801b72e07596cd7aaf1d640796e39",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/import_asset.py": {
+          "git_blob": "159999686d8180be96767ac97d292e12d99bdae8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/native_package.py": {
+          "git_blob": "69d743a2c21ac292df0dfece37598568c4ca43df",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/scene_map.py": {
+          "git_blob": "7d461d3cf9061e8e107c90aee891c7eb4629ecce",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/scene_package.py": {
+          "git_blob": "ffcecdfef0ee374e44d8f91b332b382e5f359c2a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/v2_native.py": {
+          "git_blob": "88e1f9b80cae66ae7930f5e4cde78eefa94f67f3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/assets/verify_native_package.py": {
+          "git_blob": "8e7e617231d12af52d38f5eb1a266d3f0e6744ce",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterExample/ArenaFighterExample.uplugin": {
+          "git_blob": "a78a5e6bdc7525ee22594d50063c23dd70de24d2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterExample/Source/ArenaFighterExample/ArenaFighterExample.Build.cs": {
+          "git_blob": "0dc81960adb5730bcb311f55321f9d072e4092d3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterExample/Source/ArenaFighterExample/Private/ArenaFighterExample.cpp": {
+          "git_blob": "2446f6ba74a08d2e070c5a7394cc00aa6566a542",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterExample/Source/ArenaFighterExample/Private/Tests/ArenaFighterMechanicAutomationTests.cpp": {
+          "git_blob": "882cdb0661728bef875cb54aa2ec7449962ec97c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterExample/Source/ArenaFighterExample/Public/ArenaFighterExample.h": {
+          "git_blob": "95449b275c06f188dccb8a23b1deae31879f6d78",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterExample/Source/ArenaFighterExample/Public/ArenaFighterMechanicContract.h": {
+          "git_blob": "449129e2e29c29253cf83174b9c4e9134abe3425",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterExample/mechanic_contract.json": {
+          "git_blob": "7732d7436f7f675bd456daa0d06b89c474d11fbf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterUIExample/ArenaFighterUIExample.uplugin": {
+          "git_blob": "f7f4c1dad9ced264fe34fae2b054caf26f86ec7e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterUIExample/Source/ArenaFighterUIExample/ArenaFighterUIExample.Build.cs": {
+          "git_blob": "f86dd80899e437e00dd0bb7e8623508fff76b241",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterUIExample/Source/ArenaFighterUIExample/Private/ArenaFighterUIExample.cpp": {
+          "git_blob": "3e805b75be73420dc814f7d7e8a3f42f4b540b35",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/ArenaFighterUIExample/Source/ArenaFighterUIExample/Public/ArenaFighterUIExample.h": {
+          "git_blob": "6c360088e353be2d3180a64e32d05b3818d62eaa",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSExample/FPSExample.uplugin": {
+          "git_blob": "9398140a35bad4a5ce8a97bf7a683a55ba7569f0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSExample/Source/FPSExample/FPSExample.Build.cs": {
+          "git_blob": "e42af939a49abe6d0b6ecad29f616c1ab522b50f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSExample/Source/FPSExample/Private/FPSExample.cpp": {
+          "git_blob": "93a31d1cd9c28521e452102b0c06ef64a4e6263f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSExample/Source/FPSExample/Private/Tests/FPSMechanicAutomationTests.cpp": {
+          "git_blob": "6c3b75e75fc07d38751ea63977591a3a0ad576be",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSExample/Source/FPSExample/Public/FPSExample.h": {
+          "git_blob": "043a148675bf4770bbd646eb173db67e82fa0062",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSExample/Source/FPSExample/Public/FPSMechanicContract.h": {
+          "git_blob": "7f3674eaf51e70691d60ce2d55fad5e8ed968798",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSExample/mechanic_contract.json": {
+          "git_blob": "1ac669a38ed94af1e093fee80cdf2a00da010b1a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSUIExample/FPSUIExample.uplugin": {
+          "git_blob": "8018bec3ac5c9d7a13a619636419bbfc79f7562d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSUIExample/Source/FPSUIExample/FPSUIExample.Build.cs": {
+          "git_blob": "75775dd2e4f39d1962730016c7cb5ed454eb4b0d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSUIExample/Source/FPSUIExample/Private/FPSUIExample.cpp": {
+          "git_blob": "3ad4f9231a380c974ce9112ac5aa07a174aa5e6d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/FPSUIExample/Source/FPSUIExample/Public/FPSUIExample.h": {
+          "git_blob": "021891fd62a670c30ef61863d9f193b7ab8a6eca",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/README.md": {
+          "git_blob": "30074cafa39b5da13511703185c65bb5aa81346e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingExample/RacingExample.uplugin": {
+          "git_blob": "a6b97fb733f11edcc08ec764f773aa6ac4af908f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingExample/Source/RacingExample/Private/RacingExample.cpp": {
+          "git_blob": "187251eaa85472a25a46a26455fc8f04e64d9a6d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingExample/Source/RacingExample/Private/Tests/RacingMechanicAutomationTests.cpp": {
+          "git_blob": "f2a304b6766ae47c000e1f986b39aa6f2da745b8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingExample/Source/RacingExample/Public/RacingExample.h": {
+          "git_blob": "1e726e61b47013155bfdf6e0dccd06c1a69510a1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingExample/Source/RacingExample/Public/RacingMechanicContract.h": {
+          "git_blob": "8c9335733cf7ba6d466f139349a627f03fcb99e1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingExample/Source/RacingExample/RacingExample.Build.cs": {
+          "git_blob": "fd816e6e3b37304579d2e6b2be4b6f8128706fe7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingExample/mechanic_contract.json": {
+          "git_blob": "7e11e07e7ae1811c12703814ede5c211ae6244be",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingUIExample/RacingUIExample.uplugin": {
+          "git_blob": "bf85f64c3629b9795151dec9a29f385fce86e5c8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingUIExample/Source/RacingUIExample/Private/RacingUIExample.cpp": {
+          "git_blob": "187e96bdf05fa6e936eaf59fd20b5790245eb76a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingUIExample/Source/RacingUIExample/Public/RacingUIExample.h": {
+          "git_blob": "85fcc857497a0fe47c6884b4b924bd8f624e9dba",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/examples/RacingUIExample/Source/RacingUIExample/RacingUIExample.Build.cs": {
+          "git_blob": "d0e141a8bacd2581b0bd6d0837af35b6d9a3097d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/playtest/__init__.py": {
+          "git_blob": "0662d9661cd331949859fa5db1a565d238c5907e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/playtest/client.py": {
+          "git_blob": "5de7ec065585bf2d30770f95f2a02bf6f8bd0350",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3CompositeFont/A3CompositeFont.uplugin": {
+          "git_blob": "b2165d55afe5ebbe03fc1d4667a4f30959fe98a5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3CompositeFont/Source/A3CompositeFont/A3CompositeFont.Build.cs": {
+          "git_blob": "78ab9cf25f29072ea714c7dc0f07063906b3b405",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3CompositeFont/Source/A3CompositeFont/Private/A3CompositeFontLibrary.cpp": {
+          "git_blob": "71facc56d1aa31b7ff1d608fbbe9481995b6fe73",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3CompositeFont/Source/A3CompositeFont/Private/A3CompositeFontLibrary.h": {
+          "git_blob": "15d0cb8375a6dc18e66aed7243585164ded31177",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3GamePlaytest/A3GamePlaytest.uplugin": {
+          "git_blob": "aef4f44ad86dc12f3b000e0df6ff226cc08d64c6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3GamePlaytest/Source/A3GamePlaytest/A3GamePlaytest.Build.cs": {
+          "git_blob": "3e093ed8d0df8921cb2820cb53e26d6fec7f541e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3GamePlaytest/Source/A3GamePlaytest/Private/A3PlaytestSubsystem.cpp": {
+          "git_blob": "98c94f29df17fa9f8f469f5659a4a9f067aaffaf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/plugin/A3GamePlaytest/Source/A3GamePlaytest/Private/A3PlaytestSubsystem.h": {
+          "git_blob": "4ce3d60a11ec384112d732185e2db5c879754103",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/saves/A3GameSave/A3GameSave.uplugin": {
+          "git_blob": "487a517e77c3db67e0d48c6eef68be7ac6060124",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/saves/A3GameSave/Source/A3GameSave/A3GameSave.Build.cs": {
+          "git_blob": "e1edd61024a37474da184890c2fc918503e2ef6e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/saves/A3GameSave/Source/A3GameSave/Private/A3PlayerSave.cpp": {
+          "git_blob": "1d44c3c7a34a69d089efe93b9f4b469761426022",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/saves/A3GameSave/Source/A3GameSave/Public/A3PlayerSave.h": {
+          "git_blob": "76cbe32cb021039ffbf6d02284a2c5fb1feb58eb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/A3GameVFX/A3GameVFX.uplugin": {
+          "git_blob": "b86f8d179e12a20ab26bf0173cfc86cd751d981e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/A3GameVFX/Source/A3GameVFX/A3GameVFX.Build.cs": {
+          "git_blob": "47afb7f7eae8e9eaeacab6b9698e434dd3953948",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/A3GameVFX/Source/A3GameVFX/Private/A3GameVFXLibrary.cpp": {
+          "git_blob": "f92863e8f28612ab420723065b2ae07770bc1c62",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/A3GameVFX/Source/A3GameVFX/Public/A3GameVFXLibrary.h": {
+          "git_blob": "3e89e3886dd6b03d5714ce7f3f3d2a9f36241b87",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/__init__.py": {
+          "git_blob": "eb0abad650df71ba87d9e678c26254f71c1febf7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/__init__.py": {
+          "git_blob": "b8a6ab57ced4bc2be2e2461dac1db2774659fa20",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/action_binding.py": {
+          "git_blob": "00919158d1b01d4f6f165e0707e7ef0df60f3e1e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/style_presets.py": {
+          "git_blob": "a5e305363c8af3caffdee99c4bcf5686116f777e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/editor/vfx_functions.py": {
+          "git_blob": "b3e528a83f6203041508a1f33a798c7070a726b9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/README.md": {
+          "git_blob": "acc355a43bdce43be28bd74ace557bced06af545",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/apply_report.py": {
+          "git_blob": "e01353f1a550a7c6b20a90e01127521600a55cc2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/build_mrq_queue.py": {
+          "git_blob": "f98c5927a1d56531b3c476e7c48ebc26a6d60cf1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/compile_many.py": {
+          "git_blob": "9566aefe8973c72c99314d644472d212d1c1e768",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/tex_import.py": {
+          "git_blob": "a9d86de9157f0604526b87312b8b916852c0c917",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/tree_compile_b.py": {
+          "git_blob": "479cf85253748f64fb8cfdfe055abf649fbe73b0",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render/tree_compile_points.py": {
+          "git_blob": "4603511a29dcb3b202a4eb93bbb1291658c6b05a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/agent_draw.py": {
+          "git_blob": "b9b1e94267a81108611fdacbf2ef8280b638975b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/agent_ext.py": {
+          "git_blob": "9f05c742f350236c23527cc08181dd5baf159b71",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/agent_gen.py": {
+          "git_blob": "1c27491599360653e777b22d6a73f532cc5fc7bf",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/hold_frames.py": {
+          "git_blob": "4f07be48385e41f15673d0061eb3ccbecaf78bfd",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/luts/lut_iridescent.png": {
+          "git_blob": "5dc727985dbe5a48193a34d513ded94ce89ddbb4",
+          "mode": "100644",
+          "reason": "Unverified binary LUT asset provenance"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/engine/ue_render_agent/tree_compile_agent.py": {
+          "git_blob": "80fb9b722a1b066ac141dd7f2bb0d49fa728accd",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/effect_tree/run_trees.py": {
+          "git_blob": "187652f26dc3e491fc089ed663f7588a029e9c69",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/ue5/vfx/presets.json": {
+          "git_blob": "9c179d2766eb7c50fb17c896b153379a74a123cd",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/assets/A3GameV2Editor.cs": {
+          "git_blob": "e118390040589a033a3b8ad83f7289a6d28ad588",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/assets/__init__.py": {
+          "git_blob": "3a37fabf80543bf3b25455672b7b44a7f7dc3059",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/assets/client.py": {
+          "git_blob": "0198523447d9586b6b1e698a435dc788928350ae",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/ArenaFighterExample.asmdef": {
+          "git_blob": "f696efa8d1dc27c4c4d1e0c5869ac91efced1e75",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/Scripts/ArenaFighterAI.cs": {
+          "git_blob": "8c01889b14b379da8a0bef7f69ab233ff0cb44f6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/Scripts/ArenaFighterCombat.cs": {
+          "git_blob": "34f33e5d1c9b41f913b650147f0d467bd8049bcb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/Scripts/ArenaFighterController.cs": {
+          "git_blob": "67102bb534ad86f8afaf683b36ba8a3947941eec",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/Scripts/ArenaFighterGameMode.cs": {
+          "git_blob": "9a676b5ee43dfe1f9cea49cb5101afc7a9f309fe",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/Tests/ArenaFighterExample.Tests.asmdef": {
+          "git_blob": "73c78e0a3e0c81d9c0a6de9213c4a65a23beca7f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/Tests/ArenaFighterTests.cs": {
+          "git_blob": "201b48fcd7c04f0a66ab29641279665ff61f966f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/mechanic_contract.json": {
+          "git_blob": "0b09080eea428a8cf1353e1e3cce31792fc3629c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterExample/package.json": {
+          "git_blob": "6cf5d95bbb58fe91ff3c3319f1616eb72eb4d7b3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterUIExample/ArenaFighterUIExample.asmdef": {
+          "git_blob": "6a48339609d41a777d53f2569bf3193cb2cc1f3b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterUIExample/Scripts/FightHUD.cs": {
+          "git_blob": "32f757d59583ae3e87cfe558c9e3c9913003e11a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterUIExample/Scripts/FighterHealthBar.cs": {
+          "git_blob": "3b5c802d32015a54feb1815529757e3931c14e93",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterUIExample/package.json": {
+          "git_blob": "221620d75a657f92e9ab2454ed60117216138804",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/ArenaFighterUIExample/ui_binding_manifest.json": {
+          "git_blob": "ff928f85004cae37224920ff29ed8fcd348d5b78",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/FPSExample.asmdef": {
+          "git_blob": "fe1589cbf39412430d8b676d65057a203495bce5",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSDoor.cs": {
+          "git_blob": "ab469514f187b447c990da84af9651fca92971f1",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSEnemy.cs": {
+          "git_blob": "dcf9f6f0da2520f00e4f72e26771d667e538b813",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSEnemySpawner.cs": {
+          "git_blob": "69f92d9c2415f735fecc9e81b1bcafcb7ad9ea0d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSGameRuntimeAdapter.cs": {
+          "git_blob": "60d9de4d87501d0c2166905ecdcc53dcf196774d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSGameState.cs": {
+          "git_blob": "498fb6aca806bfb02f296e42332dfd6a850e350b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSPhysicsOrder.cs": {
+          "git_blob": "2f14e4dc7f48a5a33b1fff8fa8fe57eb0c43e785",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSPlayerController.cs": {
+          "git_blob": "0eba11d0d5b934bc17c94e47f5af3ad3d251fad2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Scripts/FPSWeapon.cs": {
+          "git_blob": "26559a3fbaa9eb3dc8286164092c46b73757259e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Tests/FPSExample.Tests.asmdef": {
+          "git_blob": "b6ae7e7c90f5a5b8137fbaa9b6d15456c94149d8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/Tests/FPSTests.cs": {
+          "git_blob": "de81a02062e3226e1f164f9e4b6df144d2a072d7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/mechanic_contract.json": {
+          "git_blob": "1181650d56f27a99da20d86d55e47d24a5f67d18",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSExample/package.json": {
+          "git_blob": "62a4d7b7c7bf80d0723129361f089997a4fd6d16",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSUIExample/FPSUIExample.asmdef": {
+          "git_blob": "4c0b7b04c15c8ac062a2fb0ac013907f63330c6a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSUIExample/Scripts/FPSArenaHUD.cs": {
+          "git_blob": "a6cf913338d6926b5d5223c6901e734e1f654d03",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSUIExample/Tests/FPSArenaHUDTests.cs": {
+          "git_blob": "0ec23ff9bf60c934efd61712ce1f184f48a51e6b",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSUIExample/Tests/FPSUIExample.Tests.asmdef": {
+          "git_blob": "33c0bb2557e494195c30a2986c1a8281e7fc2b9f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSUIExample/Tests/fixtures/mechanic_contract_fixture.json": {
+          "git_blob": "98a29364d9961c12a0651d62d444e1814df57549",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSUIExample/package.json": {
+          "git_blob": "16d50463cccf5e99d78e352c864de11f3fff0e7f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/FPSUIExample/ui_binding_manifest.json": {
+          "git_blob": "e144515c5fee05de738a566700c229b14a06d766",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/README.md": {
+          "git_blob": "31ae73e2ebb173bec6c2e457ea2e962c41095358",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/RacingExample.asmdef": {
+          "git_blob": "b885fadf6cca95e0cbfd347a897fcee5f607c050",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/Scripts/RacingCheckpoint.cs": {
+          "git_blob": "ae17e231296691384a7aa038fa82ce469a4bc7da",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/Scripts/RacingGameMode.cs": {
+          "git_blob": "3afcd8c531765c2e8594b15d792f212cef23a4d2",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/Scripts/RacingLapCounter.cs": {
+          "git_blob": "35c6d30e4269d018374fc12a3373bff16497d495",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/Scripts/RacingVehicleController.cs": {
+          "git_blob": "4fec0e773e67aedf462c8bd2e9f8f957c5315312",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/Tests/RacingExample.Tests.asmdef": {
+          "git_blob": "1255e73d715c325279d91e7d0f66318e1bbf44ef",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/Tests/RacingTests.cs": {
+          "git_blob": "87bbe75b5c7b72838a72fa33a87e0b63e0980127",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/mechanic_contract.json": {
+          "git_blob": "f8ef2b135fec3418e74b8f0e8658b8461d80d95c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingExample/package.json": {
+          "git_blob": "d3334f0232c7412de75b06e36e669c3fc2855a18",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingUIExample/RacingUIExample.asmdef": {
+          "git_blob": "154bb07faf4988c70f6dfdcb68aa329320b6be0e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingUIExample/Scripts/RacingHUD.cs": {
+          "git_blob": "e483fe26eb0b0de93e0c2a3203c09afde2f4934a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingUIExample/Tests/RacingHUDTests.cs": {
+          "git_blob": "5cf5bf2005cd9a18882726c0282e173e99afc60d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingUIExample/Tests/RacingUIExample.Tests.asmdef": {
+          "git_blob": "64a4ee16eeff90854b1e9190f8255f5d44f64a39",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingUIExample/package.json": {
+          "git_blob": "dd23330e53242f0f3abc8bf34397696a7bbed301",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/examples/RacingUIExample/ui_binding_manifest.json": {
+          "git_blob": "adcd34f98f1a28833ab70851ba317e0700f2a014",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/playtest/A3GamePlayTestInput.cs": {
+          "git_blob": "ec6ccd0640c2306771508f86f4fd9890e5b32197",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/playtest/A3GamePlayTestRecorder.cs": {
+          "git_blob": "b473b6b656702b947a9e68c18eaa369438414d76",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/playtest/__init__.py": {
+          "git_blob": "fe7969122ec8c9cfddc2b2a4bb2f341798b28e70",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/playtest/client.py": {
+          "git_blob": "95cf2deae9f4a377b4df822f77f8f3bce2a428a9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/saves/PlayerSaveSlots.cs": {
+          "git_blob": "9fbaf5777d56eb4434fa392e24a57129e6bce8a9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/A3GameParticlePresets.cs": {
+          "git_blob": "f64f3251e6795c5719c7ec3aa2d7033be8ca23d7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/A3GameSoftParticle.shader": {
+          "git_blob": "3562be951064bf9a115a5e94c15b73b427c3c962",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/A3GameVFX.cs": {
+          "git_blob": "a5f9714a9148e5eef8a779baa06d09ca31d59ec4",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/A3GameVFXGraph.cs": {
+          "git_blob": "4d50eb81220f94e31b1a997370f12947692bc540",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/Runtime/A3Game.VFX.Runtime.asmdef": {
+          "git_blob": "acf7244a6e016b646a785f6c4a27259d4010d07c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/Runtime/A3Game_VFX.cs": {
+          "git_blob": "1d541b656d40305afd378855c1a43e40146e6b6f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/README.md": {
+          "git_blob": "a17bac8b51153ec3c11a92e3c72eacedde789974",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/run_trees.py": {
+          "git_blob": "60191ad3dfcd7d24ea894ec754b40aec60faf0c6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Editor/UeParityRenderer.cs": {
+          "git_blob": "c174ecc264213e35b348245d84a5878e8f76b0f8",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/Modules/TreeJson.cs": {
+          "git_blob": "2f7f737c678379b50641502d8d01ad6da72ec912",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/ParityStage.cs": {
+          "git_blob": "8d3be338c4e5bd9d7d9f3ee0fa5c184d66744721",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/PyRandom.cs": {
+          "git_blob": "b7bdb7a88f4092a90b3574156a19f1e53b014193",
+          "mode": "100644",
+          "reason": "Express CPython 3.11 random port; PSF terms outside allowlist"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeAssets.cs": {
+          "git_blob": "6d3d87d6323350a033bcf7a86efd7c7113b52239",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCompiler.cs": {
+          "git_blob": "984a525a01cb8dc029ff561f8e3931ecf366ba3c",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCompilerPlace.cs": {
+          "git_blob": "1728d0659aeab24cc365b98094c6814e7b4da141",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCore.cs": {
+          "git_blob": "df8f7adc2466de11a386ae2b4631baa2113274d7",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeCustomMaterial.cs": {
+          "git_blob": "3c0cb7a41e78cca09940ec7aae34023254d897b6",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeFluid.cs": {
+          "git_blob": "e27db82801ac4f43eb841ac134ea5982ad4b15a3",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeGenCards.cs": {
+          "git_blob": "d34a56d7e152df9371a16c0dae5bac2275339254",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeGeometry.cs": {
+          "git_blob": "75f53e74fa4ca6b36faa0872788fc14777787df9",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UePostChain.cs": {
+          "git_blob": "bd05d670ec26df666e7133057662d66f66c0c17f",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeScene.cs": {
+          "git_blob": "ff66dad24f5b8510234b08afedea96115e37a3ce",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeSpecs.cs": {
+          "git_blob": "7a2004bee6998dcc87792a22fb3537b56707c77d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeStage.cs": {
+          "git_blob": "8fa8963feb86d1515830c31b4534d2847a5032cb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeUnityAssets.cs": {
+          "git_blob": "f7b51ff7d748ae38ad3fd13360aaa68bdb68dd64",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Scripts/Runtime/UEParity/UeVat.cs": {
+          "git_blob": "75c8989406735d73a8dd0d3796cbc2c42db560cc",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/ParityDepth.shader": {
+          "git_blob": "1a2b68e60267e8d85d77d98cd6981d1720739600",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/ParityScreen.shader": {
+          "git_blob": "e29fdec21d2928b064c0d1925e7ae97e29ee720f",
+          "mode": "100644",
+          "reason": "Includes held UE post/tonemap code; exact separable provenance unresolved"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/ParityTonemap.hlsl": {
+          "git_blob": "c7c3f512f086e3a38204e4efd980d8e968f10f86",
+          "mode": "100644",
+          "reason": "Derived from held UePost shader"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeDecal.shader": {
+          "git_blob": "371f067a192d852387ce8c36a6bb19fe7b06f7cb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeFluid.shader": {
+          "git_blob": "b0de4649274b743003decf0a49b54d585b6e5bc0",
+          "mode": "100644",
+          "reason": "External UE fluid master port, exact source not cleared"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeFluidNodes.hlsl": {
+          "git_blob": "8c23a7f69aef53085d10d3c76cbd064725acfdf0",
+          "mode": "100644",
+          "reason": "Verbatim fluid custom nodes from external UE project; provenance unresolved"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityCommon.hlsl": {
+          "git_blob": "63caacde5ac25340a06655fd58ab863ddf17725d",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityLighting.hlsl": {
+          "git_blob": "e211d4ea63a80641f751f465baaebb2db483842a",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UePoints.shader": {
+          "git_blob": "436f2f55fb7748a94210a674d163952480681e67",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UePost.shader": {
+          "git_blob": "c1c91cfca96046de90a9a0191c4f109632db4a6d",
+          "mode": "100644",
+          "reason": "UE FilmToneMap/CombineLUT, upstream source provenance unresolved"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeSixWay.shader": {
+          "git_blob": "f5900307cd6afd6d8788417ec5e0206d8e7d0604",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeSky.shader": {
+          "git_blob": "bcf7856303240b57866dc212e40b42233b9f48ea",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeTreeMaster.shader": {
+          "git_blob": "fa220f3c95bc169f649c9237bbc008626e566ceb",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        },
+        "engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeVat.shader": {
+          "git_blob": "25715e21b136a9c9a98f361d6a912fefac653b87",
+          "mode": "100644",
+          "reason": "External UE VAT master material port, exact source not cleared"
+        },
+        "engine_adapters/unity3d/vfx/presets.json": {
+          "git_blob": "e1382eacc996ed1a3a0ffac8dd0400d5a27a0f5e",
+          "mode": "100644",
+          "reason": "Already admitted in prior disjoint source scope"
+        }
+      },
+      "isolation": "external-process-only"
     }
   ]
 }

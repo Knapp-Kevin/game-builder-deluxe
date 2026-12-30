@@ -10169,6 +10169,105 @@
           "trailing_newline": false
         }
       ]
+    },
+    {
+      "name": "pixelorama-palette-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/Palette",
+      "tree_sha": "0fac6020b1178c40f95a86021bbb2b0bab039879",
+      "files": {
+        "src/Palette/CreatePaletteDialog.gd": {
+          "sha256": "b9bca703268c2f596c220578586120b6d7f9bcf2cc7273404de22e2475ddfedc",
+          "git_blob": "0727a657a40dc13ad28c379ff5cf687c377f5a27"
+        },
+        "src/Palette/CreatePaletteDialog.gd.uid": {
+          "sha256": "75b81a27bf43131beec1d9456ab952be9c6aaeeb056fdd12b194bbaf3f2dba7c",
+          "git_blob": "22ffa51b5e009cd80b52c49889bf0dbe4f5e3a45"
+        },
+        "src/Palette/CreatePaletteDialog.tscn": {
+          "sha256": "0ded70f0b1be21c2cd2faf9122ff8d91ed2a4f0178215fb83b56c1314275990e",
+          "git_blob": "20a7bd8de4ede1dbc60bb0397144b7c82745baaf"
+        },
+        "src/Palette/EditPaletteDialog.gd": {
+          "sha256": "c3a8b943a90fb0c28c3cf1223d007e1f26aded7e31f3bf013f4fb4aebd1d9104",
+          "git_blob": "05fb3301d61af4a74e76ebecb2b76803b15d5025"
+        },
+        "src/Palette/EditPaletteDialog.gd.uid": {
+          "sha256": "3460c6dc322e2df9b3d2d3da8d516fe21c3420f3cbe5e37cdf5c9857c5bb430d",
+          "git_blob": "78eb3823bb3ede779fdb5e45e0213f95f5d9d518"
+        },
+        "src/Palette/EditPaletteDialog.tscn": {
+          "sha256": "87e7e37a0760a71acd25da53221d2d24f2e066d0b4cfa56cc104203f54b3d75b",
+          "git_blob": "93f8e90afe75fb144914b11dda2f4c0f964ae0a9"
+        },
+        "src/Palette/Palette.gd": {
+          "sha256": "55ba46eec7775670151d114d550bf4a100cb78a652964c0d35b412a1366f929f",
+          "git_blob": "acf11dc1370688c2b156b04e31daacb3473d6f78"
+        },
+        "src/Palette/Palette.gd.uid": {
+          "sha256": "96e9db01a97d0df4bedbfdab88b34d6d084070c8080a83adfee07f8c9b1bd25f",
+          "git_blob": "97b63f02e69fe4f962c5275fa317dee65ea64999"
+        },
+        "src/Palette/PaletteGrid.gd": {
+          "sha256": "18a25a387f5b574c1c317a042cdba9047c2ebbc020be7999aac0802275547835",
+          "git_blob": "a7e339b109f7f0edab77339421ab699d01d271f7"
+        },
+        "src/Palette/PaletteGrid.gd.uid": {
+          "sha256": "b2915816d220a379f8806fb8d9f6b822d3ce6bd0f12c08549f1fda155e83d90a",
+          "git_blob": "3e20f0b1f988e30d6440ee6e8e14dc35c2588bf9"
+        },
+        "src/Palette/PalettePanel.gd": {
+          "sha256": "fa84a3164a2cc7ab0bf94e9683a1d9287d6f659a07a0c2c22600ee5692960332",
+          "git_blob": "c5e61388a2d149ba30ee5efd8608cef51c3f49d8"
+        },
+        "src/Palette/PalettePanel.gd.uid": {
+          "sha256": "0b448f392a8d9bdaa807f8c8e20e50ca3e488bc265c224532fbda8d665995301",
+          "git_blob": "1a75b259d1def65f8827a8f081223e548a559fe4"
+        },
+        "src/Palette/PalettePanel.tscn": {
+          "sha256": "318d8f23987f1b596562d7b4d796beaaca97ebb72454574aa26ebf50eaf290e9",
+          "git_blob": "8c588624c53f83bd91248778074ba7716b6a826f"
+        },
+        "src/Palette/PaletteSwatch.gd": {
+          "sha256": "4e57fd899d1026c6fe8f842d0c5e46b51952e08373d79da06ee97542023c5f67",
+          "git_blob": "27539750e967e22d4c487539486cbb5204f53f84"
+        },
+        "src/Palette/PaletteSwatch.gd.uid": {
+          "sha256": "2fd68e7f04b72e0c117745c4b41be8d3ecc028b5f399db29bc58e4ca7f55e42e",
+          "git_blob": "478d36ddfee3f7398be934e89e603a9ceb68368b"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        },
+        {
+          "path": "upstream/bottosson/misc/colorpicker/License.txt",
+          "sha256": "747577518e3859883e961f45d4099febda9f46ec0c664b844346a8327e577a1b",
+          "trailing_newline": false,
+          "repository": "https://github.com/bottosson/bottosson.github.io",
+          "commit": "d69831edb90ffdcd08b7e64da3c5405acd48ad2c"
+        }
+      ],
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/bottosson/bottosson.github.io",
+          "commit": "d69831edb90ffdcd08b7e64da3c5405acd48ad2c",
+          "files": {
+            "misc/colorpicker/colorconversion.js": {
+              "sha256": "1fde80e8f431044445d78069e106694af84b7e18f6539b674c8b89fcf1723cf1",
+              "git_blob": "98d0cba1dd03343364f91da51ed987440330190e"
+            }
+          }
+        }
+      ]
     }
   ]
 }
