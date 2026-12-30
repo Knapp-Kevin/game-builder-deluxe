@@ -1,0 +1,24 @@
+[submodule "external/agent-sprite-forge"]
+	path = external/agent-sprite-forge
+	url = https://github.com/0x0funky/agent-sprite-forge.git
+[submodule "external/aseprite-mcp"]
+	path = external/aseprite-mcp
+	url = https://github.com/diivi/aseprite-mcp.git
+[submodule "external/godot-mcp"]
+	path = external/godot-mcp
+	url = https://github.com/Coding-Solo/godot-mcp.git
+[submodule "external/scenario-skills"]
+	path = external/scenario-skills
+	url = https://github.com/scenario-labs/skills.git
+[submodule "external/blender-skills"]
+	path = external/blender-skills
+	url = https://github.com/arjun988/blender-skills.git
+[submodule "external/blender-open-mcp"]
+	path = external/blender-open-mcp
+	url = https://github.com/dhakalnirajan/blender-open-mcp.git
+[submodule "external/bevy-buddy"]
+	path = external/bevy-buddy
+	url = https://github.com/Blackjack200/mcp-bevy-buddy.git
+[submodule "external/threejs-devtools-mcp"]
+	path = external/threejs-devtools-mcp
+	url = https://github.com/DmitriyGolub/threejs-devtools-mcp.git

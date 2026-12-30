@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Check pinned Gitlinks, license notices and denylisted license types."""
+import configparser
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+def audit():
+    manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    config = configparser.ConfigParser()
+    config.read(ROOT / ".gitmodules", encoding="utf-8")
+    notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
+    failures = []
+    gitlinks = {}
+    proc = subprocess.run(["git", "ls-tree", "-r", "HEAD", "external"], cwd=ROOT, text=True, capture_output=True)
+    if proc.returncode:
+        failures.append("cannot inspect Gitlinks: " + proc.stderr.strip())
+    else:
+        for line in proc.stdout.splitlines():
+            prefix, path = line.split("\t", 1)
+            mode, kind, sha = prefix.split()
+            gitlinks[path] = (mode, kind, sha)
+    paths = {entry["path"] for entry in manifest["submodules"]}
+    if set(gitlinks) != paths:
+        failures.append("Gitlink paths do not match manifest")
+    for entry in manifest["submodules"]:
+        path, sha = entry["path"], entry["commit"]
+        if entry["license"] != "MIT":
+            failures.append("disallowed submodule license: " + path)
+        if gitlinks.get(path) != ("160000", "commit", sha):
+            failures.append("incorrect Gitlink: " + path)
+        section = 'submodule "' + path + '"'
+        if section not in config or config[section].get("path") != path or config[section].get("url") != entry["url"]:
+            failures.append("incorrect .gitmodules: " + path)
+        name = entry["name"]
+        match = re.search(r"(?m)^## " + re.escape(name) + r"\s*\n.*?\x60\x60\x60text\n(.*?)\n\x60\x60\x60", notices, re.DOTALL)
+        if not match:
+            failures.append("missing exact upstream license in notices: " + name)
+        else:
+            local = ROOT / path / "LICENSE"
+            if not local.is_file():
+                failures.append("missing initialized upstream LICENSE: " + name)
+            elif local.read_text(encoding="utf-8").strip() != match.group(1).strip():
+                failures.append("license drift vs pinned submodule: " + name)
+    # Detect named nested license files and common copyleft declarations in tracked files.
+    nested = {e["path"]: e["license"] for e in manifest.get("nested_licenses", [])}
+    seen = set()
+    for entry in manifest["submodules"]:
+        folder = ROOT / entry["path"]
+        if not (folder / ".git").exists():
+            continue
+        files = subprocess.run(["git", "-C", str(folder), "ls-files"], capture_output=True, text=True, check=True).stdout.splitlines()
+        for name in files:
+            path = entry["path"] + "/" + name
+            base = Path(name).name.lower()
+            if name == entry["license_file"] or not base.startswith(("license", "copying")) or base.endswith(".meta"):
+                continue
+            seen.add(path)
+            if nested.get(path) not in {"MIT", "Apache-2.0", "BSD-3-Clause"}:
+                failures.append("unclassified nested license: " + path)
+            elif (ROOT / path).read_text(encoding="utf-8").strip() not in notices:
+                failures.append("missing nested notice: " + path)
+        grep = subprocess.run(["git", "-C", str(folder), "grep", "-Il", "-i", "-e", "GNU GENERAL PUBLIC LICENSE", "-e", "GNU AFFERO GENERAL PUBLIC LICENSE", "-e", "CC-BY-NC"], capture_output=True, text=True)
+        if grep.returncode == 0:
+            failures.extend("copyleft declaration needs review: " + entry["path"] + "/" + line for line in grep.stdout.splitlines())
+        elif grep.returncode != 1:
+            failures.append("license content scan failed: " + entry["path"])
+    if seen != set(nested):
+        failures.append("nested license inventory mismatch")
+    # Scope: authored code and tracked upstream files; dependency/model rights need separate audit.
+    for path in (ROOT / "pipelines").glob("*.py"):
+        if re.search(r"(?i)\b(?:GPL-\d|AGPL-\d)\b", path.read_text(encoding="utf-8")):
+            failures.append("prohibited license reference in authored pipeline: " + str(path))
+    return failures
+
+if __name__ == "__main__":
+    errors = audit()
+    print(json.dumps({"status": "pass" if not errors else "fail", "errors": errors}, indent=2))
+    sys.exit(bool(errors))

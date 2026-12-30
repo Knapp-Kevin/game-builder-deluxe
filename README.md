@@ -1,0 +1,118 @@
+# Game Builder Deluxe
+
+![Game Builder Deluxe: a tile grid, a 3D cube and connected pipeline nodes](docs/assets/banner.svg)
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-2d947f)](LICENSE)
+[![Prototype engine: Godot 4](https://img.shields.io/badge/prototype-Godot%204-478cbf)](templates/2d-top-down/README.md)
+
+Building a game with AI often means juggling disconnected art tools, 3D editors, game engines and agent instructions. Each handoff creates another opportunity for incompatible assets, broken builds or unclear licensing.
+
+Game Builder Deluxe brings those steps into a single open-source workflow. It connects independently pinned creative tools, provides agent routing rules, validates local assets, generates Model Context Protocol (MCP) client configurations and ships runnable 2D, HD-2D and 3D starter projects. Start with a working Godot prototype, then choose the tools that fit your game.
+
+**Status:** early development. The Godot starter smoke tests, Godot MCP handshake and temporary-scene wiring have been exercised locally. This is not yet an autonomous, end-to-end game generator or a qualified multi-engine release.
+
+## Contents
+
+- [Quick start](#quick-start)
+- [Choose a workflow](#choose-a-workflow)
+- [Connect your agent](#connect-your-agent)
+- [Validate assets](#validate-assets)
+- [Architecture and verification](#architecture-and-verification)
+- [Licensing and contribution](#licensing-and-contribution)
+
+## Quick start
+
+Install Git, Python 3.10 or newer and Godot 4. Node.js/npm are needed only for Node MCP servers. Optional tools include FFmpeg, Blender, Aseprite, uv, Rust/Cargo, Unity and Unreal, depending on the selected route.
+
+Clone the current development baseline from main:
+
+```sh
+git clone --recurse-submodules https://github.com/Knapp-Kevin/game-builder-deluxe.git
+cd game-builder-deluxe
+python pipelines/bootstrap.py --strict
+python pipelines/audit_licenses.py
+godot --path templates/2d-top-down
+```
+
+A successful first launch opens a small playable prototype. Use the arrow keys to move the green player to the gold goal. No API key or generated art is required.
+
+For a deterministic local smoke check:
+
+```sh
+godot --headless --path templates/2d-top-down -- --smoke
+```
+
+Expected output contains `PLAYTEST PASS` and the process exits zero. This checks movement and goal detection without claiming visual or human playability validation. If Git submodules were omitted, initialize them with `git submodule update --init --recursive` before bootstrapping.
+
+## Choose a workflow
+
+| Goal | Start here | Implementation boundary |
+|---|---|---|
+| 2D top-down | [2D Godot template](templates/2d-top-down/README.md) | Runnable primitive-art prototype |
+| HD-2D | [HD-2D Godot template](templates/hd-2d/README.md) | Billboard character in a 3D scene |
+| 3D | [3D Godot template](templates/3d-prototype/README.md) | Runnable primitive geometry prototype |
+| Sprite art and maps | [Agent Sprite Forge](external/agent-sprite-forge), [Aseprite MCP](external/aseprite-mcp) | Upstream setup and applicable editor required |
+| Model cleanup and export | [Blender Skills](external/blender-skills), [Blender Open MCP](external/blender-open-mcp) | Separate Blender installation |
+| Other engine routes | [Three.js DevTools](external/threejs-devtools-mcp), [Bevy Buddy](external/bevy-buddy) | Upstream build required; Bevy is source/example assistance |
+| Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
+| Additional candidates | [Research extension](docs/ADDITIONAL_RESEARCH.md) | Sculta, local TTS, asset utilities and Skillz methods await qualification |
+
+## Connect your agent
+
+First build the Godot MCP server from its audited Gitlink. The commands below install dependencies in the upstream checkout and build its local server; review the dependency lock before running them.
+
+```sh
+cd external/godot-mcp
+npm ci --ignore-scripts --no-audit --no-fund
+npm run build
+cd ../..
+python pipelines/configure_mcp.py --client claude --output .local/claude.mcp.json --enable godot
+python pipelines/configure_mcp.py --client cursor --output .local/cursor.mcp.json --enable godot
+python pipelines/configure_mcp.py --client codex --output .local/codex-mcp.toml --enable godot
+python pipelines/smoke_mcp.py .local/claude.mcp.json
+```
+
+The smoke check initializes the server over stdio, enumerates tools and invokes the read-only Godot version tool. Review the generated snippets before incorporating them into your client's settings. The generator never installs a package, changes a client configuration or reads credentials. Server executables are resolved from the pinned checkout's local build outputs, not floating npm packages.
+
+Three.js and Bevy bindings are available after their separately reviewed upstream builds; their runtime handshake has not been qualified here. Other tools need upstream-specific setup. [BYOK connector templates](connectors/) are disabled placeholders and do not assert that a provider has an official MCP endpoint.
+
+## Validate assets
+
+```sh
+python pipelines/validate_assets.py assets/2d --require-alpha
+python pipelines/validate_assets.py assets/3d --max-triangles 100000
+```
+
+Use your own asset paths. PNG validation checks chunk integrity, decoded scanline size, dimensions and explicit alpha-channel presence for supported non-interlaced 8-bit images. GLB validation checks its structure, buffer bounds and triangle-list counts. These are bounded structural checks, not complete glTF conformance tests, mesh topology, alpha-content or visual quality analysis.
+
+Generated art and model weights are not automatically MIT-licensed. Preserve provenance, attribution and usage rights for each output.
+
+## Architecture and verification
+
+```mermaid
+flowchart LR
+    A[Concept and game plan] --> B[Asset generation and cleanup]
+    B --> C[Asset validation]
+    C --> D[Chosen engine]
+    D --> E[Playtest and evidence]
+    E -->|Defects| A
+```
+
+The diagram describes the intended workflow, not an automatically executing scheduler. An agent coordinates stages using [AGENTS.md](AGENTS.md), mirrored in [CLAUDE.md](CLAUDE.md). The machine-readable [manifest](manifest.json) records pinned upstream sources and available bindings; [bootstrap](pipelines/bootstrap.py) checks sources and tool availability; [license audit](pipelines/audit_licenses.py) checks source pins and notices.
+
+```sh
+git submodule status
+python pipelines/bootstrap.py --strict
+python pipelines/audit_licenses.py
+python -m unittest discover -s tests -v
+```
+
+See [qualification evidence](docs/QUALIFICATION.md) for observed results, limitations and remaining acceptance gates. Root-source and nested-license screening does not establish complete transitive dependency or asset rights.
+
+## Licensing and contribution
+
+Original orchestration code and starter projects are released under the [MIT License](LICENSE). The pinned upstream sources retain their own terms; see [third-party notices](THIRD_PARTY_NOTICES.md) and the [research matrix](RESEARCH_MATRIX.md).
+
+GPL/AGPL code, incompatible Unity package source, and Ludo CLI’s out-of-allowlist/unclear test assets are excluded from the bundled Gitlinks. External engines, locally installed dependencies, hosted services and generated assets remain independently licensed. Review and opt into any provider costs before use.
+
+To propose a tool, open an [issue](https://github.com/Knapp-Kevin/game-builder-deluxe/issues) with its exact source revision, license evidence, differentiated capability, runtime prerequisites and a reproducible acceptance test. Prefer a small proven integration over a large collection of unqualified repositories.
