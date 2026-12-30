@@ -261,3 +261,12 @@ No new star observations, dependencies or runtime activation. See [per-file evid
 | [Chatterbox](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a) | Existing pin, version metadata 0.1.7 | MIT root exact notice, existing S3Gen mixed MIT/Apache-2.0 provenance retained; all 61 Python paths covered. 18 newly qualified, including training, TTS/VC orchestration, examples and regression test. | Five MIT subtree references plus one isolated mixed 44-file selection. No runtime, packaging, CI, weights, voices, demo media or dependency qualification. Python 3.10+ and exact dependency/model rights require separate review before execution. |
 
 No new stars observation or discovery. See [exact scope and exclusions](docs/COMPONENT_ADMISSION.md#chatterbox-remaining-python-source-boundary-2026-12-30).
+
+## GameFactory-3A and Optic Rift qualification follow-up (2026-12-30)
+
+| Candidate | Exact pin | Result |
+|---|---|---|
+| [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing pin | Three new Apache-2.0 file selections, 44 unique previously excluded sources. 64 scopes / 973 unique files. Exact root grant, no runtime or asset promotion; disputed shaders, rig_io.py and download wrappers remain held. |
+| [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | Existing pin | Owner-selected Apache-2.0 patch prepared, but unpublished: upstream governance identity/preflight/CI/distinct review gates unmet; 49 candidate files still held. |
+
+No new star observations. See [exact evidence](docs/COMPONENT_ADMISSION.md#gamefactory-3a-independent-remaining-source-selections-and-optic-rift-gate-2026-12-30).
