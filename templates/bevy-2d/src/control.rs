@@ -3,6 +3,7 @@ use bevy::prelude::*;
 use gbd_bevy_starter::ecs::{Game, step};
 use std::io::{self, BufRead, Write};
 use std::time::Duration;
+mod scene;
 
 fn tick(app: &mut App) {
     app.world_mut().resource_mut::<Time>().advance_by(Duration::from_millis(50));
@@ -17,6 +18,14 @@ fn main() -> io::Result<()> {
     for line in io::stdin().lock().lines() {
         let line = line?;
         let parts: Vec<_> = line.split_ascii_whitespace().collect();
+        if parts.first().is_some_and(|p| p.starts_with("scene_")) {
+            match scene::apply(app.world_mut(), &parts) {
+                Ok(state) => writeln!(output, "{}", state)?,
+                Err(err) => writeln!(output, "{{\"error\":\"{}\"}}", err)?,
+            }
+            output.flush()?;
+            continue;
+        }
         let valid = match parts.as_slice() {
             ["state"] => true,
             ["reset"] => {

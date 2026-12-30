@@ -11,8 +11,12 @@ from pathlib import Path
 
 if __package__:
     from .qualify_engine import explicit_tool, qualify, ROOT
+    from .scene_contract import command, snapshot, Plan
+    from .scene_project import materialize
 else:
     from qualify_engine import explicit_tool, qualify, ROOT
+    from scene_contract import command, snapshot, Plan
+    from scene_project import materialize
 
 MAX_FRAME = 65536
 DIRECTIONS = ("left", "right", "up", "down")
@@ -25,13 +29,24 @@ def tool(name, description, properties=None):
         "additionalProperties": False}}
 
 
+ID = {"type":"string","pattern":"^[a-z][a-z0-9_]{0,31}$"}
+POSITION = {"type":"array","minItems":3,"maxItems":3,"items":{"type":"integer","minimum":-100000,"maximum":100000}}
+SCALE = {"type":"array","minItems":3,"maxItems":3,"items":{"type":"integer","minimum":1,"maximum":10000}}
+SCENE_TOOLS = [
+    tool("scene_list","Return the portable scene snapshot."),
+    tool("scene_spawn","Add a named primitive to the scene.",{"id":ID,"kind":{"type":"string","enum":["cube","sphere"]},"position_mm":POSITION,"scale_milli":SCALE}),
+    tool("scene_transform","Replace a primitive position and scale.",{"id":ID,"position_mm":POSITION,"scale_milli":SCALE}),
+    tool("scene_delete","Remove a named primitive.",{"id":ID}),
+]
+SCENE_NAMES = {t["name"] for t in SCENE_TOOLS}
+
 BEVY_TOOLS = [
     tool("bevy_state", "Read the state of this isolated headless Bevy ECS session."),
     tool("bevy_move", "Inject a directional key for 1–120 fixed 50 ms ECS ticks.", {
         "direction": {"type": "string", "enum": list(DIRECTIONS)},
         "ticks": {"type": "integer", "minimum": 1, "maximum": 120}}),
     tool("bevy_reset", "Reset the gameplay state in this isolated headless session.")
-]
+] + SCENE_TOOLS
 NATIVE_TOOLS = [
     tool("qualification_status", "Read target and one-shot qualification status."),
     tool("run_qualification", "Run the pre-authorized fixed native build and smoke in a new project; may take minutes.")
@@ -52,13 +67,13 @@ class Bevy:
 
     def _read(self):
         while not self.stop.is_set():
-            line = self.proc.stdout.readline(1025)
+            line = self.proc.stdout.readline(8193)
             try:
                 self.responses.put_nowait(line)
             except queue.Full:
                 self.stop.set()
                 return
-            if not line or len(line) > 1024:
+            if not line or len(line) > 8192:
                 return
 
     def close(self):
@@ -71,7 +86,10 @@ class Bevy:
         self.proc.stdout.close()
 
     def call(self, name, args):
-        if name == "bevy_state" and args == {}:
+        scene_call = isinstance(name,str) and name in SCENE_NAMES
+        if scene_call:
+            cmd = " ".join(command(name,args))
+        elif name == "bevy_state" and args == {}:
             cmd = "state"
         elif name == "bevy_reset" and args == {}:
             cmd = "reset"
@@ -89,7 +107,13 @@ class Bevy:
             self.proc.stdin.flush()
             line = self.responses.get(timeout=self.timeout)
             state = json.loads(line)
-            if len(line) > 1024 or not isinstance(state, dict) or set(state) != {"x", "y", "won"}:
+            if len(line) > 8192 or not isinstance(state,dict):
+                raise ValueError("Invalid worker response")
+            if scene_call:
+                if set(state) == {"error"} and state["error"] in ("invalid entity","duplicate or capacity","invalid transform","entity not found","invalid scene command"):
+                    return {"status":"fail","error":state["error"]}
+                return snapshot(state)
+            if set(state) != {"x", "y", "won"}:
                 raise ValueError("Invalid worker state")
             for key, limit in (("x", 4), ("y", 2.5)):
                 if type(state[key]) not in (int, float) or not math.isfinite(state[key]) or abs(state[key]) > limit:
@@ -101,6 +125,28 @@ class Bevy:
             self.close()
             raise ValueError("Bevy worker failed; no automatic replay or restart") from exc
 
+
+class NativeScene:
+    tools = SCENE_TOOLS + [tool("scene_materialize","Write the staged plan into the preselected fresh native project; no editor invocation.")]
+
+    def __init__(self,engine,output):
+        self.engine=engine
+        self.output=Path(output).absolute()
+        if engine not in ("unity","unreal") or self.output.exists() or self.output.is_symlink() or self.output.resolve().is_relative_to(ROOT) or not self.output.parent.is_dir():
+            raise ValueError("Select a new external native project directory")
+        self.plan=Plan()
+        self.attempted=False
+
+    def close(self):
+        pass
+
+    def call(self,name,args):
+        if name == "scene_materialize" and args == {} and not self.attempted:
+            self.attempted=True
+            return materialize(self.engine,self.output,self.plan.call("scene_list",{}))
+        if self.attempted and name != "scene_list":
+            raise ValueError("Scene materialization already attempted; create a new session")
+        return self.plan.call(name,args)
 
 class Native:
     tools = NATIVE_TOOLS
@@ -161,7 +207,7 @@ def dispatch(request, backend):
     elif method == "tools/call":
         try:
             params = request.get("params", {})
-            if not isinstance(params, dict) or not isinstance(params.get("arguments", {}), dict):
+            if not isinstance(params, dict) or not isinstance(params.get("name"),str) or not isinstance(params.get("arguments", {}), dict):
                 raise ValueError("Invalid tool arguments")
             value = backend.call(params.get("name"), params.get("arguments", {}))
             error = value.get("status") in ("fail", "failed")
@@ -176,13 +222,20 @@ def dispatch(request, backend):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--engine", choices=["bevy", "unity", "unreal"], required=True)
-    p.add_argument("--tool", required=True, type=Path)
+    p.add_argument("--tool", type=Path)
+    p.add_argument("--scene-plan", action="store_true")
     p.add_argument("--build-tool", type=Path)
     p.add_argument("--output", type=Path)
     p.add_argument("--timeout", type=int, default=900)
     a = p.parse_args()
     try:
-        if a.engine == "bevy":
+        if a.scene_plan:
+            if a.tool or a.build_tool or not a.output:
+                raise ValueError("Scene planning requires only a fresh output")
+            backend = NativeScene(a.engine,a.output)
+        elif not a.tool:
+            raise ValueError("Explicit trusted executable required")
+        elif a.engine == "bevy":
             if a.output or a.build_tool:
                 raise ValueError("Bevy control takes only a trusted worker executable")
             backend = Bevy(a.tool)

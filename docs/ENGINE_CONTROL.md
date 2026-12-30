@@ -67,3 +67,7 @@ python pipelines/bootstrap.py --strict
 ```
 
 38 tests passed in the qualification environment (including the real Bevy worker and native fixture executable tests); the ordinary Python-only suite skips the real-worker test unless the environment variable is supplied. Native executable fixture orchestration is Linux-only. No live Unity or Unreal engine operation or full editor security acceptance is claimed.
+
+## Scene contract extension
+
+See [portable scene control](SCENE_CONTROL.md) for the verified Bevy ECS primitive controls and staged native scene planners, and [DCC Buddy shared-core screening](DCC_BUDDY_QUALIFICATION.md) for the observed unauthenticated-peer admission blocker.

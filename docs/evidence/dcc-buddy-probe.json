@@ -1,0 +1,8 @@
+{
+  "commit": "696e96494ecb779b6052f0dd4bf5e90dd6bf324b",
+  "license_sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
+  "websockets": "16.0",
+  "unauthenticated_unrelated_origin_acknowledged": true,
+  "admission": "held",
+  "reason": "Peer authentication and origin gate not established; no live editor or binary package tested"
+}

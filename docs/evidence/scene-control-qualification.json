@@ -1,0 +1,23 @@
+{
+  "tests": {
+    "passed": 42,
+    "failed": 0
+  },
+  "bevy": "real headless ECS parity",
+  "unity": "staged plan only",
+  "unreal": "staged plan and mocked editor API",
+  "source_sha256": {
+    "pipelines/scene_contract.py": "f37adfbd9bd0724f3f40128216df386e33d00b9d54aaa8b827e01bfc68a6ed27",
+    "pipelines/scene_project.py": "e64f57af9a0a6266fefbe917d5c9c7da5c8dc3747db196224b5a44c4b02868b5",
+    "pipelines/engine_control_mcp.py": "112d13d4645910dabb0be40b650d02e73b0786f505ea0ff9a10307f5a0939773",
+    "pipelines/configure_mcp.py": "1d07d949b6818823a15f5a10bfad54179b15c41a4b8190cf95e1a70f94e026cd",
+    "templates/bevy-2d/src/control.rs": "ab4857e92a9a8eb3c22827bec6d535a7d2a1ccef89c08ab2585f93fbc47f7d4f",
+    "templates/bevy-2d/src/scene.rs": "4abd9dc34793872e153055e236246e2d0b12583c517ff5084fa9bf7988201973",
+    "templates/bevy-2d/Cargo.lock": "cfcef36eb7bcf228b1798818fdf79c1b06d96f79318713ce9142021932c3ed7d",
+    "templates/unity-3d/Assets/GBD/Editor/GBDSceneImport.cs": "75f32f5cd5614311b0197469e9c9818f00bb94cf39228f7d7be050ce7b8ae4f0",
+    "templates/unreal-3d/Scripts/import_portable_scene.py": "961eaf7ae866ae089f7c222cdd1d214b1a9308b81c123646259a0616ac0b7e9a",
+    "tests/test_scene_contract.py": "5cff020134b98667de2c3ff64d8e2fa100c7456ab3621b2c48664797473afb58",
+    "schemas/scene-v1.schema.json": "c652f890bbc8512462878f6dbe971d56f2b64388d46635ecebc69e52cbafb8eb"
+  },
+  "worker_sha256": "b7ce216dce0c55fb5bb1391ff9a0d0d531f4a71ff8bc841f92ecce91c20eea21"
+}

@@ -12,9 +12,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def bindings(manifest, names, root=ROOT, bevy_examples=None, engine_options=None):
     if __package__:
-        from .engine_control_mcp import Native, explicit_tool
+        from .engine_control_mcp import Native, NativeScene, explicit_tool
     else:
-        from engine_control_mcp import Native, explicit_tool
+        from engine_control_mcp import Native, NativeScene, explicit_tool
     engine_options = engine_options or {}
     entries = {}
     sources = {s["name"]: s for s in manifest["submodules"]}
@@ -23,6 +23,14 @@ def bindings(manifest, names, root=ROOT, bevy_examples=None, engine_options=None
             continue
         if item.get("status") == "held":
             raise ValueError(f"Engine route held: {item['name']}. See docs/ENGINE_QUALIFICATION.md")
+        if item["name"] in ("unity-scene","unreal-scene"):
+            engine=item["name"].split("-")[0]
+            output=engine_options.get(engine,{}).get("scene_output")
+            if not output:
+                raise ValueError("Explicit external scene output required")
+            native=NativeScene(engine,output)
+            entries[item["name"]]={"command":sys.executable,"args":[str(root/"pipelines/engine_control_mcp.py"),"--engine",engine,"--scene-plan","--output",str(native.output)]}
+            continue
         if item["name"] in ("bevy-control", "unity-qualification", "unreal-qualification"):
             engine = item["name"].split("-")[0]
             options = engine_options.get(engine, {})
@@ -79,9 +87,11 @@ def main():
     p.add_argument("--bevy-worker", type=Path)
     p.add_argument("--unity-editor", type=Path)
     p.add_argument("--unity-output", type=Path)
+    p.add_argument("--unity-scene-output", type=Path)
     p.add_argument("--unreal-editor", type=Path)
     p.add_argument("--unreal-build-tool", type=Path)
     p.add_argument("--unreal-output", type=Path)
+    p.add_argument("--unreal-scene-output", type=Path)
     p.add_argument("--force", action="store_true")
     args = p.parse_args()
     if args.output.exists() and not args.force:
@@ -89,8 +99,8 @@ def main():
     try:
         entries = bindings(manifest, set(args.enable), bevy_examples=args.bevy_examples, engine_options={
             "bevy": {"tool": args.bevy_worker},
-            "unity": {"tool": args.unity_editor, "output": args.unity_output},
-            "unreal": {"tool": args.unreal_editor, "output": args.unreal_output, "build_tool": args.unreal_build_tool},
+            "unity": {"tool": args.unity_editor, "output": args.unity_output, "scene_output":args.unity_scene_output},
+            "unreal": {"tool": args.unreal_editor, "output": args.unreal_output, "build_tool": args.unreal_build_tool, "scene_output":args.unreal_scene_output},
         })
     except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         p.error(str(exc))
