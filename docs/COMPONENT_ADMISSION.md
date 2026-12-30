@@ -325,3 +325,20 @@ All eight remaining S3Gen exclusions are cleared **for inert source references o
 | `transformer/positionwise_feed_forward.py` | Byte-identical historical [CosyVoice source](https://github.com/FunAudioLLM/CosyVoice/blob/b6c5f9dfd2253c591969c8b13d72a6586e18de72/cosyvoice/transformer/positionwise_feed_forward.py) with Karita/Mobvoi notices; WeNet/ESPnet predecessors; [LitGPT PR #823 exact merge](https://github.com/Lightning-AI/litgpt/commit/74b8df0c3f07fc31d9d1a49e870a1f7955329ad8) and [Mistral exact historical source](https://github.com/mistralai/mistral-src/blob/b46d6de2ee5ba5a9dc6f8ecac2a8a38251377929/moe_one_file_ref.py), matching MoE top-k routing and weighted expert accumulation. Exact Apache-2.0 licenses retained. |
 
 The lock retains 32 exact license notices and 17 historical provenance repository/pin entries for S3Gen. No S3Gen file exclusion remains; the **whole Chatterbox distribution, models, voice data, dependencies, deployment and runtime remain outside admission**. Inventory totals remain 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 55 scoped MIT references, 67 isolated references. No feature expansion, upstream communications or license exception.
+
+## Chatterbox remaining Python source boundary (2026-12-30)
+
+All 18 previously unadmitted Python files at unchanged Chatterbox pin [cc812d31d4a9b05452a1b906b086f5417a4cbd4a](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a) have been static-reviewed under the exact Resemble AI root MIT grant. Actual Git blobs, SHA-256 digests, file modes and Python AST parsing verified; no conflicting license header or explicit external copied-code attribution identified. No upstream Python code executed.
+
+| New source group | Paths | Boundary |
+|---|---|---|
+| Package helpers | `src/chatterbox/__init__.py`, `models/__init__.py`, `models/utils.py` (relative to package) | MIT initializers and AttrDict helper; no import. |
+| Speech orchestration | `tts.py`, `mtl_tts.py`, `tts_turbo.py`, `vc.py` (relative to package) | MIT source; model downloads, tokenizer files, watermark dependency, checkpoint and voice rights not cleared. |
+| Training | `src/chatterbox/finetune.py` | MIT source; dataset, training, checkpoint and preview execution not cleared. |
+| Standalone regression test | `tests/test_finetune.py` | MIT complete one-file test subtree; not executed. |
+| CLI examples | `example_for_mac.py`, `example_tts.py`, `example_tts_nano.py`, `example_tts_turbo.py`, `example_vc.py` | MIT source reference, not a registered runnable tool. |
+| UI examples | `gradio_tts_app.py`, `gradio_tts_turbo_app.py`, `gradio_vc_app.py`, `multilingual_app.py` | MIT source only; remote demo audio URL literals are not licensed audio, no media accessed or copied, no app started. |
+
+To avoid creating a disallowed MIT partial-file lock or misclassifying the mixed package, the existing isolated S3Gen reference is superseded by `chatterbox-python-source-selection`, using the existing root-relative Git selection format (`source_path: "."`). It comprises the 27 already-cleared S3Gen source files (unchanged hashes, original grant metadata, 32 exact notices and 17 upstream provenance entries) plus 17 MIT original-source files. The one standalone test is its own MIT subtree; the four prior MIT model scopes remain unchanged. The 44 selected plus 24 excluded entries reconstruct the exact Git root tree `7b6013834d352fbb2b16ec1978e51398914b8fa7`. The 24 exclusions consist of 17 Python files already referenced in the separate MIT scopes and seven non-Python entries. The latter are CI, ignore metadata, two artwork files, root license (preserved in notices), README and packaging metadata. No duplicated Python paths; all 61 Python files are now covered by six inert locks. No admission of artwork, notices beyond the exact grants, dependencies (including floating Perth master), demo audio, models, voices, distribution, CI or runtime. Existing allowlist and source-only rules unchanged.
+
+Inventory: 15 MIT Gitlinks, 2 isolated Apache-2.0 Gitlinks, 56 scoped MIT references, 67 isolated references. Feature expansion remains paused.

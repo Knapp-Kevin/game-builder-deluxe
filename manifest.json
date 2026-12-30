@@ -382,7 +382,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
-      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Complete 27-file S3Gen subtree source-locked at the existing pin with mixed original MIT/Apache-2.0 grants and exact pinned derivative notices, including Matcha, CosyVoice, HiFi-GAN, LitGPT and Mistral. No code copied or runtime enabled; whole distribution, models, voices and dependencies remain held.",
+      "integration": "All 61 Python source files at the existing pin are covered by five standalone MIT scopes (T3, S3 tokenizer, tokenizers, voice encoder, fine-tuning regression test) and one isolated 44-file mixed MIT/Apache-2.0 root selection (complete 27-file S3Gen, eight package files, nine examples/interfaces). Exact prior 32 mixed-scope notices and 17 provenance pins retained. No copied code, model/voice assets, dependencies, packaging, CI or runtime activation.",
       "last_commit_date": "2026-12-25"
     },
     {
@@ -669,7 +669,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "cedc38b2b3ac0ba3d5b3903e734a39d2d995f85a33b75e2b09ff4a9c0170cc39",
+    "sha256": "340a67cc48699977476dac0a01477f8498b571248ffdaecfc497b7553a3d81e7",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1110,12 +1110,20 @@
         "kind": "git-subtree",
         "version": "commit-f6ea1d2ec4a8",
         "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "chatterbox-finetune-test-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cc812d31d4a9",
+        "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "26a283e22c871480eeb56ebe9daead4631f46d5d9225b8dbe7ed7c5f1d91a5d4",
+    "sha256": "56d88203737911871f4f4a46b1ebd6a9a31fd3d0dd9374a6937f111a21d5460f",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1622,10 +1630,10 @@
         "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
       },
       {
-        "name": "chatterbox-s3gen-flow-source-selection",
+        "name": "chatterbox-python-source-selection",
         "license": "Apache-2.0",
         "source_only": true,
-        "kind": "git-subtree",
+        "kind": "git-file-selection",
         "version": "commit-cc812d31d4a9",
         "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
       },

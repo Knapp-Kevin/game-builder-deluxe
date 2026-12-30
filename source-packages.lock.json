@@ -12402,6 +12402,36 @@
           "sha256": "a1378a51d17de5738a20f0dab3a2f328fdef34a81a87a7129c1ecf62697c480b"
         }
       }
+    },
+    {
+      "name": "chatterbox-finetune-test-source",
+      "version": "commit-cc812d31d4a9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "source_path": "tests",
+      "tree_sha": "8b6214e841a0efcaa83a0284cf749771237c5aa4",
+      "files": {
+        "tests/test_finetune.py": {
+          "git_blob": "fdc67d5650ffc1899e33af390777dc526de04197",
+          "sha256": "3debda0cdbb766b340a71efffead15556d18e88fdbebb91c78b7341f417866ad",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Training regression test source only; fixtures generated only if separately authorized. No execution."
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
+          "trailing_newline": false
+        }
+      ]
     }
   ]
 }

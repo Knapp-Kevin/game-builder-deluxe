@@ -129,7 +129,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 12)
+        self.assertEqual(len(selections), 13)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -226,8 +226,9 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         manifest = json.loads((ROOT / "manifest.json").read_text())
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
-        ch = next(e for e in lock["packages"] if e["name"] == "chatterbox-s3gen-flow-source-selection")
-        self.assertEqual(set(ch["files"]), {ch["source_path"] + "/" + path for path in (
+        ch = next(e for e in lock["packages"] if e["name"] == "chatterbox-python-source-selection")
+        s3gen = "./src/chatterbox/models/s3gen/"
+        self.assertEqual({p for p in ch["files"] if p.startswith(s3gen)}, {s3gen + path for path in (
             "decoder.py", "f0_predictor.py", "flow.py", "flow_matching.py",
             "utils/class_utils.py", "utils/mask.py", "transformer/attention.py",
             "transformer/convolution.py", "transformer/encoder_layer.py",
@@ -237,14 +238,44 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             "matcha/text_encoder.py", "matcha/transformer.py",
             "__init__.py", "configs.py", "const.py", "s3gen.py", "transformer/__init__.py",
             "transformer/positionwise_feed_forward.py", "utils/intmeanflow.py", "utils/mel.py")})
-        self.assertEqual(ch["kind"], "git-subtree")
-        self.assertNotIn("excluded_files", ch)
+        self.assertEqual(ch["kind"], "git-file-selection")
+        self.assertEqual(ch["source_path"], ".")
+        self.assertEqual(ch["tree_sha"], "7b6013834d352fbb2b16ec1978e51398914b8fa7")
+        self.assertEqual(len(ch["files"]), 44)
+        self.assertEqual(len(ch["excluded_files"]), 24)
+        self.assertTrue(selection_matches_tree(ch))
         partition = copy.deepcopy(ch)
-        key = ch["source_path"] + "/__init__.py"
-        partition["excluded_files"] = {key: {**partition["files"].pop(key), "reason": "test-only reconstruction"}}
-        self.assertTrue(selection_matches_tree(partition))
-        partition["files"][ch["source_path"] + "/const.py"]["git_blob"] = "0" * 40
+        partition["files"][s3gen + "const.py"]["git_blob"] = "0" * 40
         self.assertFalse(selection_matches_tree(partition))
+        newcomers = {
+            "./src/chatterbox/" + path for path in (
+                "__init__.py", "finetune.py", "models/__init__.py", "models/utils.py",
+                "mtl_tts.py", "tts.py", "tts_turbo.py", "vc.py")
+        } | {"./" + path for path in (
+            "example_for_mac.py", "example_tts.py", "example_tts_nano.py", "example_tts_turbo.py",
+            "example_vc.py", "gradio_tts_app.py", "gradio_tts_turbo_app.py", "gradio_vc_app.py",
+            "multilingual_app.py")}
+        self.assertEqual({p for p in ch["files"] if not p.startswith(s3gen)}, newcomers)
+        for path in newcomers:
+            self.assertEqual(ch["files"][path]["license_components"], ["MIT"])
+        mit = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
+        cm = [e for e in mit if e["name"].startswith("chatterbox-")]
+        self.assertEqual(len(cm), 5)
+        test = next(e for e in cm if e["name"] == "chatterbox-finetune-test-source")
+        self.assertEqual(set(test["files"]), {"tests/test_finetune.py"})
+        self.assertEqual(test["tree_sha"], "8b6214e841a0efcaa83a0284cf749771237c5aa4")
+        self.assertTrue(all(e["source_only"] and not e["runtime_enabled"] and e["license"] == "MIT" for e in cm))
+        other = {"./" + p for e in cm for p in e["files"]}
+        self.assertEqual(len(other), 17)
+        self.assertFalse(other & set(ch["files"]))
+        self.assertEqual({p for p in ch["excluded_files"] if p.endswith(".py")}, other)
+        for e in cm:
+            for path, item in e["files"].items():
+                self.assertEqual(ch["excluded_files"]["./" + path]["git_blob"], item["git_blob"])
+        self.assertEqual(len(other | set(ch["files"])), 61)
+        self.assertEqual(set(ch["excluded_files"]) - other, {
+            "./.github/workflows/install_check.yml", "./.gitignore", "./Chatterbox-Multilingual.png",
+            "./Chatterbox-Turbo.jpg", "./LICENSE", "./README.md", "./pyproject.toml"})
         self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 18)
         self.assertEqual({(p["repository"], p["commit"]): len(p["files"]) for p in ch["upstream_provenance"]},
                          {("https://github.com/FunAudioLLM/CosyVoice", "b6c5f9dfd2253c591969c8b13d72a6586e18de72"): 18,
@@ -266,11 +297,11 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
                           ("https://github.com/mistralai/mistral-src", "b46d6de2ee5ba5a9dc6f8ecac2a8a38251377929"): 1})
         self.assertEqual(len(ch["licenses"]), 32)
         for path in ("hifigan.py", "xvector.py", "matcha/transformer.py", "configs.py", "utils/mel.py"):
-            self.assertEqual(set(ch["files"][ch["source_path"] + "/" + path]["license_components"]), {"MIT", "Apache-2.0"})
+            self.assertEqual(set(ch["files"][s3gen + path]["license_components"]), {"MIT", "Apache-2.0"})
         for path in ("matcha/decoder.py", "matcha/flow_matching.py", "matcha/text_encoder.py", "__init__.py", "const.py", "transformer/__init__.py", "utils/intmeanflow.py"):
-            self.assertEqual(ch["files"][ch["source_path"] + "/" + path]["license_components"], ["MIT"])
+            self.assertEqual(ch["files"][s3gen + path]["license_components"], ["MIT"])
         for path in ("s3gen.py", "transformer/positionwise_feed_forward.py"):
-            self.assertEqual(ch["files"][ch["source_path"] + "/" + path]["license_components"], ["Apache-2.0"])
+            self.assertEqual(ch["files"][s3gen + path]["license_components"], ["Apache-2.0"])
         self.assertEqual(ch["upstream_provenance"][0]["commit"], "b6c5f9dfd2253c591969c8b13d72a6586e18de72")
         sonic = [e for e in lock["packages"] if e["name"].startswith("sonic-rift-")]
         self.assertEqual({e["source_path"]: len(e["files"]) for e in sonic},

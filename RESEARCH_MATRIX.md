@@ -253,3 +253,11 @@ Existing CosyVoice, ESPnet, BigVGAN and Snake evidence extended or retained; ful
 | CosyVoice, Matcha-TTS, HiFi-GAN, WeNet, ESPnet | Existing verified pins | Additional exact source hashes and original MIT/Apache-2.0 notices used to support the final exclusions. |
 
 No new star observations, dependencies or runtime activation. See [per-file evidence](docs/COMPONENT_ADMISSION.md#chatterbox-s3gen-full-source-boundary-2026-12-30). Whole Chatterbox distribution, model weights and voice/runtime rights remain held.
+
+## Chatterbox final Python source qualification (2026-12-30)
+
+| Repository | Exact revision | License and scope | Integration and prerequisites |
+|---|---|---|---|
+| [Chatterbox](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a) | Existing pin, version metadata 0.1.7 | MIT root exact notice, existing S3Gen mixed MIT/Apache-2.0 provenance retained; all 61 Python paths covered. 18 newly qualified, including training, TTS/VC orchestration, examples and regression test. | Five MIT subtree references plus one isolated mixed 44-file selection. No runtime, packaging, CI, weights, voices, demo media or dependency qualification. Python 3.10+ and exact dependency/model rights require separate review before execution. |
+
+No new stars observation or discovery. See [exact scope and exclusions](docs/COMPONENT_ADMISSION.md#chatterbox-remaining-python-source-boundary-2026-12-30).
