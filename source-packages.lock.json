@@ -12584,6 +12584,222 @@
           "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
         }
       ]
+    },
+    {
+      "name": "sculta-fem-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-fem",
+      "tree_sha": "701bd8e1e4024ae4d62301e3d77886806222f17a",
+      "files": {
+        "crates/sculta-fem/Cargo.toml": {
+          "sha256": "de48b1c947f3053be0683243eaf23298817d603b4b31b91e64f558b71170e590",
+          "git_blob": "e6ff3ce834af28c1d0be725a47008f22576391ac"
+        },
+        "crates/sculta-fem/src/lib.rs": {
+          "sha256": "a5656068d23edf8a51da31956223f2cf463f42f64112de6be5b7036f08b054c8",
+          "git_blob": "53c2b560942bee2b7e5feed9653ac810abfd15b7"
+        },
+        "crates/sculta-fem/src/main.rs": {
+          "sha256": "dfb2b6e93a64897906477823c114542cc5365e5311c33c73651fd8dba7161f11",
+          "git_blob": "e6c9d1693d349a237b7d5e24adcef094b5a81d16"
+        },
+        "crates/sculta-fem/tests/fem_tests.rs": {
+          "sha256": "b02f61b4dbe7ebd81cbe83d7faccd95bc8d30583bf44fffd9e2f43a0fdbf945b",
+          "git_blob": "34a4280d12d2e4fcefca9564af928b12c77d54d7"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-sheet-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-sheet",
+      "tree_sha": "0dc788a310763f102e79a807a5f446ef46f316ee",
+      "files": {
+        "crates/sculta-sheet/Cargo.toml": {
+          "sha256": "6792cabbd5cd551cc4ad1886acd830cf202c6c65e77df6ceea3570fac80b18ce",
+          "git_blob": "56744646aeaa9546546342d11f5cf94772dae47d"
+        },
+        "crates/sculta-sheet/src/lib.rs": {
+          "sha256": "b598f8ab6430625850f664ebba216d4952f063923dffa19d850e5ba977ce204f",
+          "git_blob": "b877205393ed2ea78f9e60abbfff3afb865acc02"
+        },
+        "crates/sculta-sheet/src/main.rs": {
+          "sha256": "c157b767db8ef2acb55223d1ba4a3ad1ca0fd4641186031957b22f9ce3691501",
+          "git_blob": "041fa8da66572004bb149c900ab47dbd42990ff4"
+        },
+        "crates/sculta-sheet/tests/sheet_tests.rs": {
+          "sha256": "35ee9c63988cba553fbb2c8b3953e55bfb4a3febcc6c9f230f1943a11247cbd8",
+          "git_blob": "8178b5fd1f6eafb5151889d9ddf4a9aae7dcd6d4"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-server-rust-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-server/src",
+      "tree_sha": "d0b011c73ddd8063d73d7a83582718cc2f0ec014",
+      "files": {
+        "crates/sculta-server/src/main.rs": {
+          "sha256": "3a7b2fc4e60cf64b29f87f4e9ba7e39489d1d10643292da9cd93fe547ad1d6cf",
+          "git_blob": "5f2ea85ceedacd371236b0a0bea3cf01c528bbf8"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-goal-planner-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "examples/goal-planner",
+      "tree_sha": "755991c9f87a8ce1354447a088ff6678b3830264",
+      "files": {
+        "examples/goal-planner/README.md": {
+          "sha256": "fd5e0b320d298687d3dc639f307971b50614d8d72824938ed1b76030b4277886",
+          "git_blob": "f3264f75b91e2b7ebabf58ae021529b0d7d4d667"
+        },
+        "examples/goal-planner/gateway.py": {
+          "sha256": "58cf4e8e38a24eab9a25600e9215ac09feef315c26cba9e09022ea6e1c13e067",
+          "git_blob": "b4745cfc0cd8d3238addaae9cb56466bc0755d1c"
+        },
+        "examples/goal-planner/product_plan.py": {
+          "sha256": "45e834b3f7907fc802935a0d921620c644a9e0e9f49bc68e4d5072df2f56eba7",
+          "git_blob": "9866c53abfce94a1ff0138d3a8f64cb4c1e8f4bf"
+        },
+        "examples/goal-planner/test_products.py": {
+          "sha256": "8bc5776ece180c3efdaac6bc84dc8024235700acf5b87ba89f15e3a0e685dc98",
+          "git_blob": "794def0612817418103c48c753f5ea1e07600b7d"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-rigid-stack-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "examples/rigid-stack",
+      "tree_sha": "5882f801f85d43310230a9836630945c834fda6b",
+      "files": {
+        "examples/rigid-stack/README.md": {
+          "sha256": "88ab7b774ee5470ca5bc31c942f2f7e9af2a0393d847be1cf41723613cd00934",
+          "git_blob": "e184952985448fa4c2e740baa4798ec9919a80aa"
+        },
+        "examples/rigid-stack/check_hinge.py": {
+          "sha256": "97d69fb90d554bfdefb03e3ed0224a943f3ab3d45fc5b3876436d0066b672e00",
+          "git_blob": "edbfec1cd1abdfa5e9b6a8c7c487e596f5cc3a36"
+        },
+        "examples/rigid-stack/coordination.py": {
+          "sha256": "505fb6f1f0881fec3798b870f6e2f9aa77c60d564740c9f4d661d1308f57110a",
+          "git_blob": "52c5afde535ca1254ae4e37851c810e850e78ec3"
+        },
+        "examples/rigid-stack/hinge.bd": {
+          "sha256": "74c4bd33c957fa606ea8748d2deda2e3024d06c520d1061c6a37e3aec102a776",
+          "git_blob": "85284bee8818ad3c99ae2abb2f3b7d189525cec4"
+        },
+        "examples/rigid-stack/hinge.sculta": {
+          "sha256": "706e521a2950a5b3ad9a020ace68f77895234198a0d713373352e18b3c2529fd",
+          "git_blob": "5b12133abf6d895dd338a350b1bbdaff54a8a06b"
+        },
+        "examples/rigid-stack/rigid_glb.py": {
+          "sha256": "93fb03668c50b0b5662f69e8051dd8ba2f216d14fc3384111ea41124abfa6a12",
+          "git_blob": "4d3d003c5bb762b52fbd19dbbdd5b41572572986"
+        },
+        "examples/rigid-stack/stack.py": {
+          "sha256": "2bc8d62b8e7b82d934b8b0a8a7fb39bfd514b3331714b0707578d47bcb92c7a4",
+          "git_blob": "89e94770e1a4eb400bd52969466e896e622c18b0"
+        },
+        "examples/rigid-stack/test_condition.py": {
+          "sha256": "a11e5498459a3702912be05bbd913ba4bc5a4a3119f156e69b964f40450f93a8",
+          "git_blob": "1efffb1e9e3701f35f0d4ecc3454fb250b733023"
+        },
+        "examples/rigid-stack/test_gateway.py": {
+          "sha256": "2e7db29610f562f0ad5964d5a1c6bf63dcd60680392a0b6625a34e16912962e6",
+          "git_blob": "4403dfa8a95392d208f3d9ac6bdc5dd5d949ce27"
+        },
+        "examples/rigid-stack/verification.py": {
+          "sha256": "c65a71a8b5217426b164fe7b3874cfe34293b51cea20835f8c180daae0d112ed",
+          "git_blob": "c776af2a7b05cf574824b7db5cffafff3b5150ec"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "vecto3d-recording-modal-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "components/modals",
+      "tree_sha": "384df61b48eeaf70c46a82e4f1a24ac7118d769a",
+      "files": {
+        "components/modals/video-result-modal.tsx": {
+          "sha256": "b8b506c09eef3577bfb0aac39ca764699dad74870a6f75d42f9f31823e57cb58",
+          "git_blob": "f6c93bb5c52a1e0fbebaa8c7a77a8c4f96c5f083"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ]
     }
   ]
 }

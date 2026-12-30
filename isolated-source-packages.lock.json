@@ -15369,6 +15369,82 @@
           "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
         }
       }
+    },
+    {
+      "name": "gamefactory-3a-godot-vertical-jump-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "extensions/exe2code/engine_examples",
+      "tree_sha": "e7edf835177a30e2061be80367b2f797e0621f58",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "extensions/exe2code/engine_examples/godot/README.md": {
+          "sha256": "eeac7894c6ea47794a5dc0bb4fc93ca3e4fb83b45ca4d2ba5c28f4630f52d503",
+          "git_blob": "6b2e7e2847dfd8d2887fa6b0570462d54957d181",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Companion upstream README identifies internal generalized Godot jump example as original Apache-2.0 with no third-party code or assets; source and documentation only; no game, external assets, runtime or playtest."
+        },
+        "extensions/exe2code/engine_examples/godot/vertical_jump.gd": {
+          "sha256": "c9b54dc2b0c5f7d5dda76367a424bdae5689f726759fa4e55cb4895d0c280584",
+          "git_blob": "7779fd2a304da57f9bdbc0c93e9535049d712724",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Companion upstream README identifies internal generalized Godot jump example as original Apache-2.0 with no third-party code or assets; source and documentation only; no game, external assets, runtime or playtest."
+        }
+      },
+      "excluded_files": {
+        "extensions/exe2code/engine_examples/README.md": {
+          "git_blob": "2692e32fd056625830e214c9058d2b54c50ecb4a",
+          "mode": "100644",
+          "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
+        },
+        "extensions/exe2code/engine_examples/browser/README.md": {
+          "git_blob": "558e632c4c668fabaccf02d34b63d10686ed4cb3",
+          "mode": "100644",
+          "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
+        },
+        "extensions/exe2code/engine_examples/browser/frame_rate_speed_lab.html": {
+          "git_blob": "fe35cc98dac45531facf99361aa143134fae98a5",
+          "mode": "100644",
+          "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
+        },
+        "extensions/exe2code/engine_examples/browser/probe_speed.mjs": {
+          "git_blob": "6959be4d02b42ce8703da756606e58566c6b49be",
+          "mode": "100755",
+          "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
+        },
+        "extensions/exe2code/engine_examples/native_cpp/README.md": {
+          "git_blob": "bb001aefd965e31099528836f636cece8e50fde1",
+          "mode": "100644",
+          "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
+        },
+        "extensions/exe2code/engine_examples/native_cpp/demo.cpp": {
+          "git_blob": "ba30ecd880b7215bd8c2e5274edb3710df7489ff",
+          "mode": "100644",
+          "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
+        },
+        "extensions/exe2code/engine_examples/native_cpp/ring_danmaku.hpp": {
+          "git_blob": "141b4c18a0fa43479487adcd58f9c556aa188559",
+          "mode": "100644",
+          "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
+        }
+      }
     }
   ]
 }
