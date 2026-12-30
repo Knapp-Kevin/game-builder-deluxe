@@ -10357,6 +10357,364 @@
           "reason": "Outside reviewed scene/audio/web regression selection; runtime, assets, other examples and tests excluded"
         }
       }
+    },
+    {
+      "name": "gamefactory-3a-asset-catalog-installer-regression-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "test",
+      "tree_sha": "ea7a9a427f952346bec17586655fdab8ed1e97bd",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "test/test_3d_object_compose.py": {
+          "sha256": "c000c35831a8998910965e380f7bf0458b831ca879f55cf4b777e1b0bea2e97d",
+          "git_blob": "31e53da8d07517f7798434fd1892eba4812f042b",
+          "mode": "100644"
+        },
+        "test/test_asset_catalog.py": {
+          "sha256": "ecc139ab3b544765ceae7dfb851c1860acec53b4f7745e550b993f76b8bc5a16",
+          "git_blob": "5fd14f77fad20fae6e33184267372f49a4e61b8c",
+          "mode": "100644"
+        },
+        "test/test_godot_installer.py": {
+          "sha256": "0d02d5f2cd7c010a4cc212363141e2dbb80259c360c709266fee2c1a173477be",
+          "git_blob": "e46ea9d50bf834c8007791e13322907a529d9307",
+          "mode": "100644"
+        },
+        "test/test_hf_scene_catalogue.py": {
+          "sha256": "0b2efe8b2b89d7a1ca7c6554a72a4240aef8457a0c788955d522432ba6a842ea",
+          "git_blob": "f7261c7c7a6e9497c587279173d8f1b195b5c20d",
+          "mode": "100644"
+        }
+      },
+      "excluded_files": {
+        "test/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/harness/smoke.py": {
+          "git_blob": "65a163eecfbcb5230bd0c4ae4c1ade76d1e8fce9",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/harness/stubs.py": {
+          "git_blob": "00d364630cc798040e4fd524281578f584c39836",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/terrain_code_test/__init__.py": {
+          "git_blob": "8408ffdda783c14d824496c0b6c7fa8ac841929e",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/terrain_code_test/render_terrain_whitebox.py": {
+          "git_blob": "a6bf4705edf8cabbf5d2de316cfa230bdba2eb81",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/terrain_code_test/terrain_whitebox_demo.py": {
+          "git_blob": "dc3056c045b24d73611de05a3d48f7a423ffb8b9",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/terrain_code_test/terrain_whitebox_viewer.html": {
+          "git_blob": "2d85f3a11ad06060c9be9de9cc33f792e08320bb",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/terrain_code_test/terrain_whitebox_viewer.js": {
+          "git_blob": "200d7508c64c5c40d35c797919fa4be82a6519b1",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_3D_scene_gen.py": {
+          "git_blob": "f03652e39927fb3ddd3e2935dfbd70db3ae2d340",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_3d_object_gen.py": {
+          "git_blob": "3d7871d448ba9b3f1c8469e76ca7c54f9c292292",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_3d_object_spec.py": {
+          "git_blob": "9852c2730115140c6b59f33ad1076e6b3f1a38d1",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_3d_scene_code.py": {
+          "git_blob": "85dae22392fd3f981261f9eb0bfa41b8639b7a11",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_api_3d_object.py": {
+          "git_blob": "e5e09e16dd2670b8d25a2d4d78374cca77ca4bbd",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_api_audio.py": {
+          "git_blob": "1f541f5c8b30e7d484703f7ae9f18f66d787f75d",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_api_gen_tpose_image.py": {
+          "git_blob": "ccd8cd01194df2e1e1e0b6b879ff62c07a0d11e3",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_audio_gen.py": {
+          "git_blob": "a426921ec7ef4622d642aa3bcd4d43c74b71b428",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_browser_serving_adapters.py": {
+          "git_blob": "25e4836ac41f0b680d89519de912b0659c5e1cf1",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_browser_serving_cg_video.py": {
+          "git_blob": "2719dbcc8bf76336c4c68ce758beb2b4459440b9",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_cg_video_gen.py": {
+          "git_blob": "bd6ce0ef10c2958edecdbcc661a8b18f4d82436d",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_engine_adapter_native.py": {
+          "git_blob": "99483e6c8db965985ba4143924a34700c5ea335b",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_engine_entrypoints.py": {
+          "git_blob": "71fb40dafac9ce83c401e80afddaf1e0246f95bd",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_gen_motion.py": {
+          "git_blob": "9849b410b27c5c2687194b68a00d8d944e224304",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_gen_tpose_image.py": {
+          "git_blob": "6e14e02e3257d44493d54732276c92e3cfbaf2a2",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_gen_vfx.py": {
+          "git_blob": "dc9418484c162ad79e0cf822a6b939afcae21e10",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_godot_adapter.py": {
+          "git_blob": "6b30eae37ff88e8645c8d01cd40d348c25ad4067",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_hi3d.py": {
+          "git_blob": "888529bf8bea7208cc9326ea37b46950c84b9cde",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_hy3d.py": {
+          "git_blob": "e8f86ad7c97154d4b4a7174a260c1e4fa97accfe",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_mesh_cleanup.py": {
+          "git_blob": "4b541903b05cfab3da31bf467e8510e930302649",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_meshy_recovery.py": {
+          "git_blob": "df5b224e795f0f03b90e16634732653e85196846",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_motion_cloud.py": {
+          "git_blob": "2aaf3f2d0ce8ae1ef2b57be6ecc2e1739138e1b1",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_recon_3d.py": {
+          "git_blob": "4c4d9440e65e36de6948db47e3d3e6bb792ee324",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_rigging_retarget.py": {
+          "git_blob": "c9bd37134400ec8f9fc51a823a8bac5d0f04808f",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_rodin.py": {
+          "git_blob": "c661bbfb8bb9b6dc32bede5593f39d3b6738a30a",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_three_realism_world.py": {
+          "git_blob": "48dadd53530b50978f01ff353b690d1a92a480f1",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_tripo_recovery.py": {
+          "git_blob": "0bb86a027cabffc403301e853c4cec9c13964b4b",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_ue5_playtest_input.py": {
+          "git_blob": "21584722dfb23a78c31aae337cbcbf193e3c912a",
+          "mode": "100644",
+          "reason": "Previously admitted separately; not duplicated"
+        },
+        "test/test_vibe_motion.py": {
+          "git_blob": "1b66782a94cb7c9acd28937deebc8d490cac92e4",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/test_vibe_rigging.py": {
+          "git_blob": "313d0d3df0968b4b2e5b5f7b48a3bf0b155a32fa",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/A3Game_VFXPlayerBuilder.cs": {
+          "git_blob": "608fe184c7dce2dc17c105d2414a13cc926805d2",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/A3Game_VFXReviewRenderer.cs": {
+          "git_blob": "ae44531647de14d61cdb9aee0585c7486c2bb1e4",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/A3Game_VFXRuntimeCapture.cs": {
+          "git_blob": "4ec66f44b921b1f9654d850c56e37356f5e30069",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/A3Game_VFXSmoke.cs": {
+          "git_blob": "ec409628b1608d9ee748ed9153039ccb9e66021a",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/README.md": {
+          "git_blob": "173c09f1bc8846f7de0dfeba928b6662b27d9d95",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/__init__.py": {
+          "git_blob": "05b8a36434ac177b403afe772a9328b3150eafe9",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/encode_vfx_review.py": {
+          "git_blob": "e83485b631c012445655a82d71112c1aa79e8f29",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/test_vfx_adapters.py": {
+          "git_blob": "3fd68394b62107a2635e80350b6fcd3f918be977",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/ue5_open_vfx_review.py": {
+          "git_blob": "f3361717cfc714c1b71d5d19bf67771ebe504dda",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/ue5_probe_review_cameras.py": {
+          "git_blob": "8c29287d173cf46a7ae0f81c42f82185bdb141e3",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/ue5_punch_fire_render_setup.py": {
+          "git_blob": "4e52f00d10eaab203b6187b89859f657db6bb299",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/ue5_test_paths.py": {
+          "git_blob": "4b70a6fc8700391e14c5e556544003988a20ad32",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/ue5_tighten_review_cameras.py": {
+          "git_blob": "014636434077b9e3f70c60e9e91e0ef6b8a40a2a",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/ue5_vfx_review_setup.py": {
+          "git_blob": "a663843671dcaae81d6cb6f3600df8cd6d44afb6",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_test/ue5_vfx_smoke.py": {
+          "git_blob": "3d245556156a991c65771e6d51bff269d3c4e757",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_tree_examples/syn_accept_06.json": {
+          "git_blob": "e5cf6b29cf03ab1c6986f306e1a2cadf64b8f002",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_tree_examples/syn_cross_12c114ad_1_00421.json": {
+          "git_blob": "121ee95769394dd860413a55aea0c02fbfac2259",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_tree_examples/syn_cross_a693048c_1_00881.json": {
+          "git_blob": "1684ab7c553fe03e3a062deadfb827f719dccf44",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vfx_tree_examples/syn_second_0f523355_0_00865.json": {
+          "git_blob": "261dd80f455fe5a8ac4e7df506dce93d60cd63b3",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vibe_motion_examples/fox_crouch_tail_spring.json": {
+          "git_blob": "ae55e5d6bb379aaf40a6a635d5eadd7a896df475",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vibe_motion_examples/horse_gallop_stop_kick.json": {
+          "git_blob": "c832207d1c66ea82928712b5f65468b27dde106e",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vibe_motion_examples/male02_landing.json": {
+          "git_blob": "24110e0f101616ae225951c593ded133692e1573",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vibe_motion_examples/rigging_example.json": {
+          "git_blob": "aded08928c1a66a91b7bb395b6f162bbae874076",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vibe_motion_examples/synthetic_chain.json": {
+          "git_blob": "b1aa96d386f3f64c49294f9fa9c835eea14fd1af",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        },
+        "test/vibe_motion_examples/turn_jump_chop.json": {
+          "git_blob": "a7e3e09d2e63ee8e9c06c96eee899a3e82ee0d6f",
+          "mode": "100644",
+          "reason": "Outside reviewed asset composition/catalog/installer regression selection; runtime, assets, other examples and tests excluded"
+        }
+      }
     }
   ]
 }
