@@ -288,7 +288,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted.",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -437,7 +437,7 @@
       "license": "Apache-2.0 root; mixed third-party materials excluded",
       "license_file": "LICENSE",
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
-      "integration": "55 isolated inert scoped source references (869 files); 5 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
+      "integration": "56 isolated inert scoped source references (896 files); 6 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
       "last_commit_date": "2026-12-29"
     }
   ],
@@ -636,7 +636,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "b19d490a6523ed2d25ed5bbf3a7c43d92f62d59ece9a6a121cc88e21b1d00e31",
+    "sha256": "dde7bdf24d45152aa3f5443690242067135dad3f25441c7fff435b4875df720d",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -853,12 +853,20 @@
         "kind": "git-subtree",
         "version": "commit-75fbf0183001",
         "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd"
+      },
+      {
+        "name": "pixelorama-palette-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "349c12af2c4a2519e0e4720c853e8bd919587109907883a9679b4d7dc677b7e4",
+    "sha256": "0a87110350cf63f4404a23a7137ec7a8a1a08de721c6e86997a1ef2d1f7d8a6e",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1310,6 +1318,14 @@
       },
       {
         "name": "gamefactory-3a-motion-utils-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-engine-entrypoints-selection",
         "license": "Apache-2.0",
         "source_only": true,
         "kind": "git-file-selection",
