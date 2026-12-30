@@ -280,7 +280,7 @@
       "url": "https://github.com/wrong-nebula/sculta",
       "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
       "license": "MIT (root); binary and asset provenance pending",
-      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json. Upstream benchmark and launch generators identified; prebuilt WASM is also included in the upstream npm files list, not a clean source-only package. No media-free release tag found. Separately locked MIT Python package sculta-api at the exact python/ subtree; native CLI and entire tree remain external-only. Exact MIT source boundaries for CLI, MCP, language crates and core Rust src/ separately locked; unverified assets, compiled WASM and runtime dependencies remain external.",
+      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json. Upstream benchmark and launch generators identified; prebuilt WASM is also included in the upstream npm files list, not a clean source-only package. No media-free release tag found. Separately locked MIT Python package sculta-api at the exact python/ subtree; native CLI and entire tree remain external-only. Exact MIT source boundaries for CLI, MCP, language crates and core Rust src/ separately locked; unverified assets, compiled WASM and runtime dependencies remain external. Additional complete MIT source scopes: Rust WASM bindings (no binaries), benchmark, grammar and skill. CAD subtree held for specific ISO table provenance.",
       "license_file": "LICENSE",
       "license_sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
     },
@@ -372,7 +372,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4",
-      "integration": "External-only: tracked soundtrack, font and texture corpus with no verified exact individual asset licenses. Exact 13-file lib/ source scope separately locked; no media, font or texture corpus. Five inert MIT control, edit, preview, form and hook scopes, 23 files, no media or runtime.",
+      "integration": "External-only: tracked soundtrack, font and texture corpus with no verified exact individual asset licenses. Exact 13-file lib/ source scope separately locked; no media, font or texture corpus. Five inert MIT control, edit, preview, form and hook scopes, 23 files, no media or runtime. Two further complete MIT editor-page and layout source scopes (4 files); stylesheet/UI provenance unresolved; no asset, dependency or runtime admitted.",
       "last_commit_date": "2026-12-10"
     },
     {
@@ -451,7 +451,7 @@
       "license": "Apache-2.0 root; mixed third-party materials excluded",
       "license_file": "LICENSE",
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
-      "integration": "67 isolated inert scoped source references (984 unique files); 17 partial-tree selections with excluded-file inventory and reconstructed tree SHA. Independent scene registry, Real2Sim numeric geometry/render helpers and synthetic humanoid fixture generator source; no full Gitlink, runtime, third-party asset/model acquisition, vendored WorldMirror, scene wrappers, disputed shaders, motion exporters or installers.",
+      "integration": "68 isolated inert scoped source references (1004 unique files); 18 partial-tree selections with complete excluded-file inventory and reconstructed tree SHA. Includes 20 thin engine CLI forwarding scripts; no installer admission or execution. Runtime, model/media acquisition, vendor code and unresolved shader/motion sources excluded.",
       "last_commit_date": "2026-12-29"
     },
     {
@@ -669,7 +669,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "340a67cc48699977476dac0a01477f8498b571248ffdaecfc497b7553a3d81e7",
+    "sha256": "4bbfed8caf18d48595acbefb97a7414bb5dab8cb6c4c9d235b164137634dc44f",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1118,12 +1118,60 @@
         "kind": "git-subtree",
         "version": "commit-cc812d31d4a9",
         "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
+      },
+      {
+        "name": "sculta-wasm-rust-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-36d0cfe89252",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "sculta-core-benchmark-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-36d0cfe89252",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "sculta-grammar-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-36d0cfe89252",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "sculta-skill-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-36d0cfe89252",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "vecto3d-editor-page-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d8078ffb7df9",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "vecto3d-layouts-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d8078ffb7df9",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "de3ab7b14f1ece2ad79dccdbc25b650864da0f5822f368e5b16d105bb32d8f14",
+    "sha256": "1f72b0411ebca96331960f79eab79173553e3bfa968839fad37b9ddf207cd423",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1703,6 +1751,14 @@
       },
       {
         "name": "gamefactory-3a-synthetic-humanoid-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-engine-cli-wrapper-selection",
         "license": "Apache-2.0",
         "source_only": true,
         "kind": "git-file-selection",

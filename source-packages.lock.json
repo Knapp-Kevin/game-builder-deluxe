@@ -12432,6 +12432,158 @@
           "trailing_newline": false
         }
       ]
+    },
+    {
+      "name": "sculta-wasm-rust-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-wasm/src",
+      "tree_sha": "49bbccd17914110a4d9d4147fc4f3c5f8f14bbbe",
+      "files": {
+        "crates/sculta-wasm/src/lib.rs": {
+          "sha256": "235409cf51713c0d32f1e657319c9b54be726f55fa856926a4052853e62c3220",
+          "git_blob": "59b381bf8328eb79e5b7b309cabbfd8af82ef1e1"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-core-benchmark-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-core/examples",
+      "tree_sha": "000c14dbd285a6b674d66f7bc417dacff098ae1a",
+      "files": {
+        "crates/sculta-core/examples/perf_bench.rs": {
+          "sha256": "520c14bda05326d8feb7d2bdf8f6f971d513e5741f0208458f5d81619a424af6",
+          "git_blob": "8cae9c4c397cc3c48e9db6533e9439d5b9020fdc"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-grammar-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "grammar",
+      "tree_sha": "c2c233ee12f4a49e409ccaf890116d9f222f1ded",
+      "files": {
+        "grammar/sculta_pipe.gbnf": {
+          "sha256": "07895b2f2f5b9567dc73db0aadc7f62da6ec1d32f485b9c79bd22aa3f0bcde9a",
+          "git_blob": "fc67ce151f838f93aa3a7673737abed6e635cb3f"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "sculta-skill-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "skills/sculta",
+      "tree_sha": "23108a83ad6b5c03092bd6103e098c4fb9126b77",
+      "files": {
+        "skills/sculta/SKILL.md": {
+          "sha256": "2063f8955e9e70e32dd86896fc57639b3b6a244029c624b238439fce297987ed",
+          "git_blob": "e80c35f5956b8422f3ac6cb2cfc8831137e42b43"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "vecto3d-editor-page-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "app/edit",
+      "tree_sha": "be4de84d5d2009ff4670d52e0e8a2ee0a107b44e",
+      "files": {
+        "app/edit/page.tsx": {
+          "sha256": "eddeb989f75979176e468b9ac580f142aec7775a2974b277468429c97f5a5c0b",
+          "git_blob": "5c0e2bba845423129a78941ec71ccc33cbb605f1"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ]
+    },
+    {
+      "name": "vecto3d-layouts-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "components/layouts",
+      "tree_sha": "fbe38c7543e9f382057bfdb4daacc1ce18875291",
+      "files": {
+        "components/layouts/footer.tsx": {
+          "sha256": "5c2cc8f58183050b7ef73221d6c4c7154e9f49412b65bfe9bef53534f6c831bd",
+          "git_blob": "b4ca95dcc8009ec3829da96c10e40f3aa5adf4e1"
+        },
+        "components/layouts/nav.tsx": {
+          "sha256": "2f87562df504fdd4dda356fb3233e85734e8160716528c27c7523fca87ece4d8",
+          "git_blob": "0117c912734197bbaaf1819dd84ca91df890472a"
+        },
+        "components/layouts/theme-provider.tsx": {
+          "sha256": "5d1d3f96597fa876430e3e98684d67844b91bad206fd47c94046691df3213380",
+          "git_blob": "1a44ac3a13f8c7115951978325059e92e2c16910"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ]
     }
   ]
 }

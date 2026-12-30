@@ -376,3 +376,15 @@ Existing source-only gate unchanged; all three complete Git partitions reconstru
 **Optic Rift:** upstream main remains `23ac7e4553ddc49a8d813c4af155238f036a0de3`. Owner-selected license-only patch verified byte-for-byte (SHA-256 `4a247cb0a7f711af27ffb558c84a574f0869a9fe7b6c70f35896f80aeae0f036`), staged candidate Git tree `9eb57b8ce5848284bd6c35b587bb73bc0462b27b`. Exactly LICENSE, NOTICE and README changed. Owner-controlled publication route authorized; no upstream write performed under an unregistered actor. Required distinct human review, applicable native preflight and CI/deterministic gate must be satisfied under upstream manifest; existing tracked .github tree contains only a PR template. Hosted Qortara reports native aggregate checks local-only, not equivalent. 49 candidate source files remain unadmitted until publication and recheck.
 
 Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 56 scoped MIT references, 73 isolated references (67 GameFactory / 984 unique files, 2 Kokoro, 1 Chatterbox, 3 Sonic Rift).
+
+## Engine CLI wrappers and complete MIT source boundaries (2026-12-30)
+
+| Candidate | Exact pin | Source admission | Held |
+|---|---|---|---|
+| GameFactory-3A | `b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5` | 20 original shell/CMD CLI forwarding scripts for Three.js, Unreal and Unity, in one Apache-2.0 selection; 11 other paths excluded from complete tree partition. Bash syntax checked without execution. | Installers, dependencies, model/media acquisition, vendor code, disputed VFX shaders and motion provenance. Upstream #121 still unanswered at review. |
+| Sculta | `36d0cfe89252ebdfd3bd8918f3783af2e897d275` | Four complete MIT subtrees: WASM Rust bindings, core benchmark, grammar and skill (four files). | Whole CAD source subtree held: `fits.rs` explicitly identifies tabulated ISO 286-1 standard values; exact source rights not established. Compiled WASM, assets and dependencies held. |
+| Vecto3d | `d8078ffb7df9e03c32bad0c58f6dad743b0bafd7` | Complete MIT editor page and layout subtrees (four files). | Shared stylesheet and UI components held for generated/template source provenance, plus media, fonts and dependencies. |
+
+Root license bytes verified against existing SHA-256 pins; source text verified against each Git blob and recorded SHA-256. No source copied, built or executed, and no runtime or feature routes enabled. This admission records exact independently scoped source references; not operational qualification or distribution clearance. Optic Rift publication remains owner-controlled and unchanged.
+
+Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 62 scoped MIT references, 74 isolated references (68 GameFactory / 1004 unique files, 2 Kokoro, 1 Chatterbox, 3 Sonic Rift).

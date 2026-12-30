@@ -15111,6 +15111,264 @@
           "reason": "Installer, runtime environment, dependency constraints or weights download; outside isolated synthetic geometry source."
         }
       }
+    },
+    {
+      "name": "gamefactory-3a-engine-cli-wrapper-selection",
+      "version": "commit-b185ac5bc627",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/OpenDCAI/GameFactory-3A",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "source_path": "scripts/engine_install",
+      "tree_sha": "27bbbc2374587589f67a761078a3d38256904a22",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3"
+        }
+      ],
+      "isolation": "external-process-only",
+      "files": {
+        "scripts/engine_install/three_js/create_project.cmd": {
+          "sha256": "b8bae336ecb565b1238f8ffb4af693cbf39d65a39bea015184a1379d33212036",
+          "git_blob": "80b47ea57a5a190f8bc53c6b6ca16222f3b402a4",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/three_js/create_project.sh": {
+          "sha256": "e898762fb29eeb927dd903ded7356c4ca97c8d9106c4619d1ee8805f80a353a1",
+          "git_blob": "8f0e2d5c4daf17e38811220d2f7e7d7af02baadb",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/three_js/import_asset.cmd": {
+          "sha256": "0db21fd6df1ddf5b7bada51a98c0fd3ad56b7871a8249fc67bde21ac00491ad0",
+          "git_blob": "3ef829db74c9651990d97641b9fc73ef507d4499",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/three_js/import_asset.sh": {
+          "sha256": "c06ecf27ffee878d4566960e600ed208711bb0c7a0f0519461bb1bccabaf2db0",
+          "git_blob": "d7a18ddbd7f898dea1b40cc30c044def1a659cb4",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/three_js/run.cmd": {
+          "sha256": "ddd1b2a948f5e868d39e52369d347a9d0e6e837696ba45f4e41a9120fe5b1d98",
+          "git_blob": "64b9a9d380b605ce80993b7a402135292af4808d",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/three_js/run.sh": {
+          "sha256": "4b2bc249d8fa11e379f912105a7f804af2a7aae9156470b08a4fce5682b2c121",
+          "git_blob": "68d8cefdbde4d9622a29a4e245edcfa1eb6645d5",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/ue5/create_project.cmd": {
+          "sha256": "af5e360e18bfa5a1792f971599b93fda79cfb6fd480099ed68fdbd25c4b9114d",
+          "git_blob": "4c77c7c56c9e7ff3e0b17b1e32bc28d3e303127e",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/ue5/create_project.sh": {
+          "sha256": "6aa9477b1c99b734716529aea2266223309adacd2640c9f7f512049ac00c7af4",
+          "git_blob": "3c336106df47205d07add4b8f9a9a7ea64d2bdeb",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/ue5/import_asset.cmd": {
+          "sha256": "d3843cc8675023ade615236a9ce176def3003538ea67cbe4f3903d3b20545913",
+          "git_blob": "99c7cafb8f28829b8ded6f3f71240663c3a68562",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/ue5/import_asset.sh": {
+          "sha256": "d5d573aa217f0487644b07da09c4b1b9b704ba5b70b19e5e0172150ab6afa2e6",
+          "git_blob": "a73a1292cc154bcfe371119a1dee316c03cf991e",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/ue5/run.cmd": {
+          "sha256": "9a55e3cdf768dc578fcd00ef8e7710b172dcba5f0351e91676d95813b80c6744",
+          "git_blob": "5d4adffa841055c6483289a716ef0af4a7e1fb98",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/ue5/run.sh": {
+          "sha256": "009a772f94faf64df374183dfa899f6f1f2fc6aafd7d2105dcdfaa0f22418667",
+          "git_blob": "4c812a0923ef1145bdb7f69aa490eb0c91a508ec",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/create_project.cmd": {
+          "sha256": "8842e0a83f2811f306fc47f7410d02a3e81f50c332c44c18eb3b81c210b17f2b",
+          "git_blob": "6442b31d43fbc00a402d09777beafb251afb4f01",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/create_project.sh": {
+          "sha256": "98f964993ce7299fc6e153b544a857aabf8f52c6b2ac5436c9897d16e2d7d0a1",
+          "git_blob": "24e11d082a11bfc2447b4120edf5388be8c7b358",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/generate_game.cmd": {
+          "sha256": "203cd12164f001ee1446eac884b5dbf5c7e3c673d889f142d8eb799efaa87e61",
+          "git_blob": "c449034c924b98f163dd81790caf526f2e957203",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/generate_game.sh": {
+          "sha256": "eff013f58e487e25d420e3093c0e081b243abea369b80fd26f9fe40221edcb50",
+          "git_blob": "69d29d65da17a2336a231bd702ded537558ed1e0",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/import_asset.cmd": {
+          "sha256": "1f786d164421e287409ac1b3727a559b69e160a31cf3a1db521c845b94a29d27",
+          "git_blob": "46edb2107c2d686b523de1b9e5a18e4b848528a1",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/import_asset.sh": {
+          "sha256": "c9bfa88d366b6989c6fbf4b2f8b6db6491accf5c9a80cadb12b653428570b269",
+          "git_blob": "e5b3d6421ba3f9090c041197f81423829e68a21e",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/run.cmd": {
+          "sha256": "a977aa0377eab005e1732b793abf7aa7bacf0f988e17332512c1b2bd4bb9f676",
+          "git_blob": "df87625358da77e95a5de7113c459f819d8e3b76",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        },
+        "scripts/engine_install/unity/run.sh": {
+          "sha256": "54205f92c60513287940946b60d6ab715b31c25ac2ad844e4b5ce0229049a038",
+          "git_blob": "f8d4817530766a9efa2e998f29875b3ddfd69a48",
+          "mode": "100755",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Thin original engine CLI forwarding script; no installation or acquisition code; source only, not run."
+        }
+      },
+      "excluded_files": {
+        "scripts/engine_install/README.md": {
+          "git_blob": "2bfc5d11991c73836e7be0cbb20f9c75adc16a09",
+          "mode": "100644",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/blender/README.md": {
+          "git_blob": "bfcce18c32cfa85007807f783211d9124907a7e8",
+          "mode": "100644",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/blender/install.sh": {
+          "git_blob": "7c4fac4f1c4ba9e405fed95bd11dab050630c563",
+          "mode": "100755",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/godot/README.md": {
+          "git_blob": "a8d450266f9acf5d2e86ae5f8c91d71f850c80c0",
+          "mode": "100644",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/godot/install.cmd": {
+          "git_blob": "190d291eaa13b042b5e27cee6f98a154077606ce",
+          "mode": "100644",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/godot/install.py": {
+          "git_blob": "2533d38d13ecbcdbd2d37b8aa99b7976a6260b47",
+          "mode": "100755",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/godot/install.sh": {
+          "git_blob": "cdc91e52ee7ae40b2aae22a5a4e7bea159a25587",
+          "mode": "100755",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/three_js/README.md": {
+          "git_blob": "87bba7adbc68d80161908bd9949c611acb422368",
+          "mode": "100644",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/three_js/setup_env.sh": {
+          "git_blob": "7953c22eeed7f11ea43b3f42e27f14192dc4d6ab",
+          "mode": "100755",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/ue5/README.md": {
+          "git_blob": "f4972bcedbafaa1ac8b4a537394aecc45b16584c",
+          "mode": "100644",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        },
+        "scripts/engine_install/unity/README.md": {
+          "git_blob": "dc4820df4c39270bdeb8e5e1b002572cfdc850a7",
+          "mode": "100644",
+          "reason": "Installer, setup, environment or unreviewed engine support script outside this forwarding-only source scope."
+        }
+      }
     }
   ]
 }

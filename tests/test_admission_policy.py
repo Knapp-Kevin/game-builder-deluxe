@@ -68,7 +68,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
     def test_gamefactory_scopes_are_inert_and_disjoint(self):
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         entries = [item for item in lock["packages"] if item["name"].startswith("gamefactory-3a-")]
-        self.assertEqual(len(entries), 67)
+        self.assertEqual(len(entries), 68)
         files = set()
         for item in entries:
             self.assertEqual(item["commit"], "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5")
@@ -79,14 +79,24 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(item["isolation"], "external-process-only")
             self.assertFalse(files.intersection(item["files"]))
             files.update(item["files"])
-        self.assertEqual(len(files), 984)
+        self.assertEqual(len(files), 1004)
         forbidden = ("world_mirror_utils/", "world_mirror_model.py", "world_play_model.py", "asset_pack.py", "scene_assets.py", "object_catalog.json", "scene_catalog.json",
                      "PyRandom.cs", "lut_iridescent.png", "vat_shaders.py",
                      "UeFluidNodes.hlsl", "UeFluid.shader", "UeVat.shader",
                      "UePost.shader", "ParityTonemap.hlsl", "ParityScreen.shader",
                      "rig_io.py", "fetch_motion.py")
         self.assertFalse([path for path in files if any(s in path for s in forbidden)])
+        forwarding = {
+            f"scripts/engine_install/{engine}/{action}.{ext}"
+            for engine in ("three_js", "ue5", "unity")
+            for action in (("create_project", "import_asset", "run", "generate_game") if engine == "unity" else ("create_project", "import_asset", "run"))
+            for ext in ("cmd", "sh")
+        }
+        wrapper = next(item for item in entries if item["name"] == "gamefactory-3a-engine-cli-wrapper-selection")
+        self.assertEqual(set(wrapper["files"]), forwarding)
+        self.assertEqual(len(wrapper["excluded_files"]), 11)
         self.assertEqual({p for p in files if p.startswith(("scripts/", "extensions/", "test_data/"))}, {
+            *forwarding,
             "scripts/asset_env_setup/gen_motion/create_humanoid_glb.py",
             *{"extensions/real2sim/pipeline/" + name for name in (
                 "depth_mesh.py", "depth_surface.py", "geometry.py", "geometry_adapters.py",
@@ -168,7 +178,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 19)
+        self.assertEqual(len(selections), 20)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -245,7 +255,8 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         for prefix, expected in (
             ("ludo-cli-", {"skills/ludo": 1, "spec": 1}),
             ("vecto3d-", {"lib": 13, "components/controls": 5, "components/edit": 7,
-                         "components/previews": 6, "components/forms": 2, "hooks": 3}),
+                         "components/previews": 6, "components/forms": 2, "hooks": 3,
+                         "app/edit": 1, "components/layouts": 3}),
         ):
             entries = [e for e in packages if e["name"].startswith(prefix)]
             self.assertEqual({e["source_path"]: len(e["files"]) for e in entries}, expected)
