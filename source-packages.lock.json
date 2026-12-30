@@ -11260,6 +11260,370 @@
           "git_blob": "82b643a78099bd32b996e8bebf74b2c7b8a68291"
         }
       }
+    },
+    {
+      "name": "pixelorama-editor-controls-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/UI/Nodes",
+      "tree_sha": "2038bea4f904ef23474d71b925590880d5ce366c",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        },
+        {
+          "path": "upstream/material-maker-0.99/LICENSE.md",
+          "sha256": "d7d038704c498e2e9fb93ad11235e3fb2e801f6b47cf081b8a3eff57f9af78e7",
+          "repository": "https://github.com/RodZill4/material-maker",
+          "commit": "7f3b8f0e6c63dc924ee6a2923574c01c0c3437d0",
+          "upstream_path": "LICENSE.md"
+        },
+        {
+          "path": "upstream/material-maker-1.4a1/LICENSE.md",
+          "sha256": "d7d038704c498e2e9fb93ad11235e3fb2e801f6b47cf081b8a3eff57f9af78e7",
+          "repository": "https://github.com/RodZill4/material-maker",
+          "commit": "5dbd41da982dec4a165fc7da36a6977a3d917f42",
+          "upstream_path": "LICENSE.md"
+        }
+      ],
+      "files": {
+        "src/UI/Nodes/AnimatePanel.gd": {
+          "sha256": "e9d4a9d9c86542290eb3166d8fd70352228bc8596093d838613aabefad166fa3",
+          "git_blob": "b7a7619a7d92c9c0c44e914fb6820361d952cd08"
+        },
+        "src/UI/Nodes/AnimatePanel.gd.uid": {
+          "sha256": "0a2a58ebeec877b879253c0596f9c233fcc2a58e4d16f5451236f82e5906e587",
+          "git_blob": "b40a202b8984fe203ef37cedc40afcb9e462977e"
+        },
+        "src/UI/Nodes/AnimatePanel.tscn": {
+          "sha256": "052dc13879d58060a18ef2df4843489528955c78eacabe0438b5d7e921b197c3",
+          "git_blob": "fa3cb2bac795e9537d38294e46c732e72ae29a24"
+        },
+        "src/UI/Nodes/CurveEditor/CurveControlPoint.gd": {
+          "sha256": "11d368e765223a1defca9cc8bffcbb67958bba954829459904b84acafa0d156d",
+          "git_blob": "af97a9abdbb9bba6746e79d7526a83b2506ae91f"
+        },
+        "src/UI/Nodes/CurveEditor/CurveControlPoint.gd.uid": {
+          "sha256": "8ad1c614c84753a4b52ebddc90cbdaa83ffbe9d1b78b052b26e6002e4bfc11e2",
+          "git_blob": "92e239f324ab9d602509d8824fed6de9a3020694"
+        },
+        "src/UI/Nodes/CurveEditor/CurveEdit.gd": {
+          "sha256": "b505131aee36d7451a2e344fad60a201f602d4fce60b4c4dc09f74ec8072774e",
+          "git_blob": "1d546aefa3bae358257aca259abb63604b46bb25"
+        },
+        "src/UI/Nodes/CurveEditor/CurveEdit.gd.uid": {
+          "sha256": "f269324405a9561b68efe7d33767fa256a614a4465034ebebaf6f74688dc923b",
+          "git_blob": "5884c34dfae2e6cf68f4dde224396f4528d0d4d2"
+        },
+        "src/UI/Nodes/CurveEditor/CurveTangentPoint.gd": {
+          "sha256": "c1db313b8a6ad5293806844f3f21076f9870cc5ecaeaa78006e5e3541ea8ceff",
+          "git_blob": "9cdb51a209ae43688f3a3b0b9d80a4478e997d71"
+        },
+        "src/UI/Nodes/CurveEditor/CurveTangentPoint.gd.uid": {
+          "sha256": "2d8f65af0780a67521cabdc7f8431630e6025ba73ae1a108716fb210e2053e34",
+          "git_blob": "45ba8f70ca9e1450fbb5452737f9f5567856507d"
+        },
+        "src/UI/Nodes/GradientEdit.gd": {
+          "sha256": "5a0a1b2d0d163988277a4bcc2952bc4c799e93d77551812225e4d5d7132a2469",
+          "git_blob": "bfbf6c8827d108874e2f2986e071019134ccf7e1"
+        },
+        "src/UI/Nodes/GradientEdit.gd.uid": {
+          "sha256": "f3c35490af38638381e0a857d70e85cd781d002c4931b4899ddb7b263d0c2505",
+          "git_blob": "b15f3fca00900ffaa44d7c3e5f758d9f7368af86"
+        },
+        "src/UI/Nodes/GradientEdit.tscn": {
+          "sha256": "c4166f051074b7765486d62b450ff03b7af29635869ce0833d3cfb66e0b5ab54",
+          "git_blob": "7d5fd567cca76a72fb58b52fb2c91bb7df2a4308"
+        },
+        "src/UI/Nodes/MaxMinEdit.gd": {
+          "sha256": "8064bc40536bd914c70e975b0b1967646222909f6b7e3dd343dda6e7ce9a5ccb",
+          "git_blob": "e7b527ff53e19ae3651381c70c61b542a7f563c6"
+        },
+        "src/UI/Nodes/MaxMinEdit.gd.uid": {
+          "sha256": "907048f25f8270969daa94f94d507aa5a254e53fcc746f5fc8337df84bf45f0f",
+          "git_blob": "ee0a53fe3acb9b3d20fbd8ed985791021beb631a"
+        },
+        "src/UI/Nodes/MaxMinEdit.tscn": {
+          "sha256": "f3803046b09918c4bba5b507e1afcb02007f6a4159bdc14356611a1fa6a6cd60",
+          "git_blob": "4ea903f5461f31b22c09759d284b7c21c63e433a"
+        },
+        "src/UI/Nodes/NoiseGenerator.gd": {
+          "sha256": "91f35a2cbcbab4fba2093f5cfc796beb0de3a29ab738d54fc1f5e03906c0edc4",
+          "git_blob": "f6f224788aeb074c040f2d0a81ee9404975e9107"
+        },
+        "src/UI/Nodes/NoiseGenerator.gd.uid": {
+          "sha256": "cd8b78b8606ea2dc3618d87b1e3157eea2a6c23d7dca11f4975345fbe6d78e8a",
+          "git_blob": "571ed17e80b8a51b5aacbd9dd9407b674378ecd4"
+        },
+        "src/UI/Nodes/NoiseGenerator.tscn": {
+          "sha256": "a0c09984de3de0ddf02507ab6cb39753a26b6584ce2271002e06b4ece921e7a5",
+          "git_blob": "211e9c67442373107d5cf510e8141280b4237ab7"
+        },
+        "src/UI/Nodes/NoiseGeneratorDialog.tscn": {
+          "sha256": "10c2f49651b49f3cf57a79e823ae9b1dea473390a23443afb35134e7334acfdd",
+          "git_blob": "6a9861a0b87ddde8b4682694328ab38325b3173a"
+        },
+        "src/UI/Nodes/NotificationLabel.gd": {
+          "sha256": "593f2348cfa59eb7499aecf5caa845c65ba1da6b70afeb6234e403ca2b4c572b",
+          "git_blob": "49b0ef463aade70f570a52e25a0005d7ab2bd6af"
+        },
+        "src/UI/Nodes/NotificationLabel.gd.uid": {
+          "sha256": "0df75ca0c8e1c7711a6999e6a6948863fe21c76f738f4ba063f0547fd716e2d5",
+          "git_blob": "90ee9c6bd65405fb0f1f9d3c8ac82ad9b42a1389"
+        },
+        "src/UI/Nodes/Sliders/BasisSliders.gd": {
+          "sha256": "56d26faf7b63fb220b949c0fc08802ee12acc02f5cf0d2fd0a2257f0abfdfe3b",
+          "git_blob": "c20c62827076eeff1edd141fe2b625834518608e"
+        },
+        "src/UI/Nodes/Sliders/BasisSliders.gd.uid": {
+          "sha256": "ab2f1b2d45ad94d2dfad6818dd5537c91a46d422740a423ccd5372497b78a0bc",
+          "git_blob": "3d33f4206f15027f737f56201db9375338f64d54"
+        },
+        "src/UI/Nodes/Sliders/BasisSliders.tscn": {
+          "sha256": "d4245c15f86579de880f111d7f86cde4f4bae3fdfc347776af3a446fb492614e",
+          "git_blob": "01aa8ee4e531f249a95f4ffb42696a1ce86de036"
+        },
+        "src/UI/Nodes/Sliders/ValueSlider.gd": {
+          "sha256": "affec5c84c33914373a777bf3cfb9c4e6cfb2b47495272b1fc2fffe598b5e7f5",
+          "git_blob": "d33546a941ad0d076c54262f9bebe707575e0eb6"
+        },
+        "src/UI/Nodes/Sliders/ValueSlider.gd.uid": {
+          "sha256": "f5b5e62704191e9d682ab4996b7175f918b44e4bb41c5ba4893ac4c0425b64a9",
+          "git_blob": "4ca4f4b4b083b0016b5017faf2192ddbcee70716"
+        },
+        "src/UI/Nodes/Sliders/ValueSlider.tscn": {
+          "sha256": "489226562cdaa2377a32ad6a87d8fd49190757758977e3e0aed10ac1f130ca4c",
+          "git_blob": "95cd77327a50eed6cbce14628fcca42024bff9ae"
+        },
+        "src/UI/Nodes/Sliders/ValueSliderV2.gd": {
+          "sha256": "93cfceaa051be0bf1f4750301b35953fce3e0da8e2ba7597c632b3a51984069d",
+          "git_blob": "72f8c4827cb404b4a48191720f0208db54782fe2"
+        },
+        "src/UI/Nodes/Sliders/ValueSliderV2.gd.uid": {
+          "sha256": "75514046ba442376a6bcccf5ba71cded00a4977290c64f14a99e3b3820481e64",
+          "git_blob": "466fc6b4ee4de9e6e75f4b4870e7c377b8f280a4"
+        },
+        "src/UI/Nodes/Sliders/ValueSliderV2.tscn": {
+          "sha256": "9ef397e9c1d70fcf418187e290fafb5de92c59c7a99f9ede095ca6a01d5486d9",
+          "git_blob": "1c01256e7854a130eb37b311f2fb8ca9899b1ba5"
+        },
+        "src/UI/Nodes/Sliders/ValueSliderV3.gd": {
+          "sha256": "4bdc52af704eaef3a1ec61be7d87327e99997feec982920fa9f730ea3f492b28",
+          "git_blob": "717f7ddc3562659022d69f358eb207cbe9e4f14b"
+        },
+        "src/UI/Nodes/Sliders/ValueSliderV3.gd.uid": {
+          "sha256": "9e71d96793515f9479e7313423df5e8f27179ad9ee9910dcd907e153f334d51f",
+          "git_blob": "320a9cb188845c8bea7c2948209c53bb3dc16caf"
+        },
+        "src/UI/Nodes/Sliders/ValueSliderV3.tscn": {
+          "sha256": "bc6d4bd81f4d3efd494d378a8fd4bc45ab3bc3b001291d2ab51ece899d9ba56a",
+          "git_blob": "7980a8591196f43c9d3170eb9a2cc34ebc6f0bdb"
+        },
+        "src/UI/Nodes/TextToolEdit.gd": {
+          "sha256": "b7351b844d25e7ed4b11a9b304fcf064a822b3f75c4036cca4fc05141ce9e04a",
+          "git_blob": "c502f173fc9d87dfd460742d9d71f6dbf590d700"
+        },
+        "src/UI/Nodes/TextToolEdit.gd.uid": {
+          "sha256": "621f555422d6cda20a5dc6289363ff8db7d5514b4181a19c6a7febd44802a359",
+          "git_blob": "1f68e34480545e247130b132e9c7c7883a68e6a7"
+        },
+        "src/UI/Nodes/TransparentChecker.gd": {
+          "sha256": "d8d28944c285f46fe12904661371f25ec758d5b50d12a9e0305e8041039a8398",
+          "git_blob": "0ccb1ae8dd961a38ade959b2866496e6e8ccf15b"
+        },
+        "src/UI/Nodes/TransparentChecker.gd.uid": {
+          "sha256": "51b3eaad7f0d5373e50dda834bda221e7291c5d5a490849bbee1b72be6c311df",
+          "git_blob": "cff0025d19bd22f50a12aaf4f893800d49cdeafb"
+        },
+        "src/UI/Nodes/TransparentChecker.tscn": {
+          "sha256": "11e3676cce378c817436ead51a54c9bfefcfbe697583cb5e83348733160eb73a",
+          "git_blob": "5954d63dc526bc1322ed94301606c3a53bc7d0dc"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/RodZill4/material-maker",
+          "commit": "7f3b8f0e6c63dc924ee6a2923574c01c0c3437d0",
+          "files": {
+            "material_maker/widgets/gradient_editor/gradient_editor.gd": {
+              "git_blob": "75843aa255fe6244f82edba0a4836e676a5d0b24",
+              "sha256": "4194af7026f856d3d1f49df5d3db0b13d439cf62919cbca7c6b0c3011816c665"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/RodZill4/material-maker",
+          "commit": "5dbd41da982dec4a165fc7da36a6977a3d917f42",
+          "files": {
+            "material_maker/widgets/curve_edit/control_point.gd": {
+              "git_blob": "e1b1297533055c5a8142a509ce16ff30a08c267d",
+              "sha256": "9e6113208bf368a6c7dc1db326dbc0af7986ee7ac705c8dd663ce6b36015e9de"
+            },
+            "material_maker/widgets/curve_edit/curve_view.gd": {
+              "git_blob": "cbc30a8ce916a15aa88abfb1c72f4da5a4bb149d",
+              "sha256": "1e8ecba6b508cbdb015d949b531a5d6b2fda40bc17061e3fb254204e6d60975e"
+            },
+            "material_maker/widgets/curve_edit/curve_editor.gd": {
+              "git_blob": "85e814a01e815f57779ed3567c1f1f1a0fcd3e2b",
+              "sha256": "ddc5344cb290f8db8928e0b14df735a42f7b52894ed43dbcec212951b931d9b7"
+            },
+            "material_maker/widgets/curve_edit/slope_point.gd": {
+              "git_blob": "c05e20e7f7f820e9a4b9a7684725eadfc8d6d416",
+              "sha256": "9cdf430a80c39092392ee5306dee2005e2f350a4adedca8970a44d273aa72899"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "pixelorama-brush-pattern-buttons-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/UI/Buttons",
+      "tree_sha": "49a9228ee1fda3f88643385effe8f113720fba5b",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        }
+      ],
+      "files": {
+        "src/UI/Buttons/BrushButton.gd": {
+          "sha256": "dd198629ef093a28cb947eb86bceb36ac8f281120f64cb9d585a6636964df4bd",
+          "git_blob": "0ef6087f3efd03508d95ca69d8eb168722f27c78"
+        },
+        "src/UI/Buttons/BrushButton.gd.uid": {
+          "sha256": "f9552fc90da1951941272e1526b83010cf4e9b5002d54b3ba442ad2dee83faa6",
+          "git_blob": "70191a876f4a4420a19120fc526846e7a96be85b"
+        },
+        "src/UI/Buttons/BrushButton.tscn": {
+          "sha256": "fbe8fcd2be10ba24882b67a3d7e17574f59c07e6a661894eed690921cbad6046",
+          "git_blob": "5a83784ad2384e94598732bece9e94c441f0f1ff"
+        },
+        "src/UI/Buttons/BrushesPopup.gd": {
+          "sha256": "4da0caa6c75cb9be18c0d1c0db6c2cf7d28d3ce5a16bc513b71da783f1606ded",
+          "git_blob": "7e79c74cf3dc3e976007761f54b96790f96344b0"
+        },
+        "src/UI/Buttons/BrushesPopup.gd.uid": {
+          "sha256": "86810c1498b8c5390e88a2bb50dc9d811d69682ed9288a27e184d06a72104ee5",
+          "git_blob": "1405c3cc922464966aa0ee746ca940c4975715ef"
+        },
+        "src/UI/Buttons/BrushesPopup.tscn": {
+          "sha256": "761416bd458bcce84f3ddeafc4fc9cbe814bfffcb60f1adfd6120c31efb3fd98",
+          "git_blob": "a4df72d0360347ff5e0025ba87180f76e18f1128"
+        },
+        "src/UI/Buttons/PatternButton.gd": {
+          "sha256": "0da3863eaf9a628ed774b51b7a9845669e9e8aaed411471dc9dd3f0d16936593",
+          "git_blob": "098a652583e817c8a9ad14b52e3171263ff8c1c2"
+        },
+        "src/UI/Buttons/PatternButton.gd.uid": {
+          "sha256": "0e2de1e6e27a9f8974405457ade3e157686a7005958669b9c9c79821005cdac3",
+          "git_blob": "6c786585048e894e33fe47e1040059b31e790cb5"
+        },
+        "src/UI/Buttons/PatternButton.tscn": {
+          "sha256": "99a7b8efbfc9a9a17a7011c8ef59b52612248900c46f6cd734d7535efb015150",
+          "git_blob": "2fae8e01e1f47a24805a1dc488b1ab45f54b8cbf"
+        },
+        "src/UI/Buttons/PatternsPopup.gd": {
+          "sha256": "4f56010dfbc7a8f0a8ccc1a9c17c04e673f1756864c37a16bc2c68ff572e218f",
+          "git_blob": "d2dffbeff79b274ff71e0eade029f58d83cc6e3c"
+        },
+        "src/UI/Buttons/PatternsPopup.gd.uid": {
+          "sha256": "4679b902c18e13cd26693159030ab69b77b2f7cce29a55affa762533f5c3d176",
+          "git_blob": "0d3d7f8b665ea1864cde1ca9d9e459ed24c81903"
+        },
+        "src/UI/Buttons/PatternsPopup.tscn": {
+          "sha256": "2610e10b294479b1f3741783c185fabe1fddf85132ca081e8bfaf2313e3c3628",
+          "git_blob": "c490ac249d954fda947e66137a894c10efe6fd60"
+        }
+      }
+    },
+    {
+      "name": "pixelorama-global-tool-options-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/UI/GlobalToolOptions",
+      "tree_sha": "410ff5d6e18726a4b6c4e6946549c15ebbf4a0b1",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        }
+      ],
+      "files": {
+        "src/UI/GlobalToolOptions/DynamicsPanel.gd": {
+          "sha256": "557fa6961eac3142fc3b5550a974fdfe81bf70c34d90224cbffa9a3550a2042a",
+          "git_blob": "2e71ddb4fcdefe908dd30e43ce457fe7c15463b6"
+        },
+        "src/UI/GlobalToolOptions/DynamicsPanel.gd.uid": {
+          "sha256": "968f6fc22941a7b29e48b808f165038f911e9309d7cb5d59c69a4733dbac3e00",
+          "git_blob": "6ae4dbe87ca7ea25b686b15de2d9cbf2d9ead765"
+        },
+        "src/UI/GlobalToolOptions/GlobalToolOptions.gd": {
+          "sha256": "f90aded95c2d37ba002324418d658869a1cc04ffd6d01b5b7df354832e4913ba",
+          "git_blob": "71ff487507cf78251584cba7645f16f722ebcdf0"
+        },
+        "src/UI/GlobalToolOptions/GlobalToolOptions.gd.uid": {
+          "sha256": "54459c5b8ecb3a2d6bab0365439e59995ebf3262b5e592b905c548e265d1e4ce",
+          "git_blob": "6c0b07f0273290f5f565f3f10f51308694be04ba"
+        },
+        "src/UI/GlobalToolOptions/GlobalToolOptions.tscn": {
+          "sha256": "b28a2a6fdfeea72363a79091b71eeaee4a20de84666fe141bcb91cd14c8af369",
+          "git_blob": "ba2c4eede7d6e1a000d4f1e952831c967d929c8e"
+        }
+      }
+    },
+    {
+      "name": "pixelorama-tools-panel-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/UI/ToolsPanel",
+      "tree_sha": "0cb8694ef247562da4f973aa41278ae99020cd95",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        }
+      ],
+      "files": {
+        "src/UI/ToolsPanel/ToolButton.tscn": {
+          "sha256": "5d7ee084482434ddc60dbeabb3e61ce155512bcf5d3f5e6151a3c89ec62b515a",
+          "git_blob": "269ecdcd83f8b8992a7ae9569a5b7a83ac851810"
+        },
+        "src/UI/ToolsPanel/ToolButtons.gd": {
+          "sha256": "928d747f8335f4d3bbcd03abf623f969169c8289ba3e8decd07f33062e3d5198",
+          "git_blob": "6ef44b35037659869a50a6a79e587d0ea5e7bc72"
+        },
+        "src/UI/ToolsPanel/ToolButtons.gd.uid": {
+          "sha256": "5ff5e479b10247676984daed607f7533fe7ed52f2629fe4c2718d7910dd537b7",
+          "git_blob": "854366f55942fd9514130aca7fbb1465212e948f"
+        },
+        "src/UI/ToolsPanel/Tools.tscn": {
+          "sha256": "54d29bc7d64eb8c7c6b76cf3ad52ba169e5d702e0458192fed8f742de3ab18aa",
+          "git_blob": "b98b8527d7db6b4e345539c6d7ccbccbd7339ce8"
+        }
+      }
     }
   ]
 }

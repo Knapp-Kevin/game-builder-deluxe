@@ -168,3 +168,12 @@ Five additional inert Apache-2.0 selections (99 files) at the existing pin: Godo
 
 - Pixelorama: seven [MIT timeline and canvas-related UI source subtrees](https://github.com/Orama-Interactive/Pixelorama/tree/f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa/src/UI), 136 text files. Timeline scroll attribution verified against [Godot 3.5](https://github.com/godotengine/godot/blob/991bb6ac74ac8c09d7683041b50a8ced3a2defb1/scene/gui/scroll_container.cpp) and [Godot 4.5](https://github.com/godotengine/godot/blob/876b290332ec6f2e6d173d08162a02aa7e6ca46d/scene/gui/scroll_bar.h); exact MIT notices and hashes preserved.
 - GameFactory-3A: four additional [scene/audio/web regression source files](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5/test), isolated Apache-2.0 source-only. Existing provenance holds unchanged. See [admission evidence](docs/COMPONENT_ADMISSION.md#existing-animation-canvas-and-regression-qualification-2026-12-30).
+
+### Editor controls and external referral follow-up (2026-12-30)
+
+- Pixelorama: four additional [MIT UI subtrees](https://github.com/Orama-Interactive/Pixelorama/tree/f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa/src/UI), 59 files; root MIT and exact historical Material Maker notices retained.
+- Material Maker (derivative provenance only, not a new component): [0.99](https://github.com/RodZill4/material-maker/tree/7f3b8f0e6c63dc924ee6a2923574c01c0c3437d0) (2022-04-10) and [1.4a1](https://github.com/RodZill4/material-maker/tree/5dbd41da982dec4a165fc7da36a6977a3d917f42) (2024-11-02); exact MIT LICENSE.md, gradient/curve source matches and source digests. No runtime or star observation; provenance evidence only.
+- GameFactory-3A: four additional asset-composition/catalogue/installer contract source references (Apache-2.0 isolated), no execution. Existing holds unchanged.
+- [External referral guide](docs/EXTERNAL_REFERRALS.md) specifies the appropriate official routes for already evaluated tools when project requirements exceed the qualified routes, without weakening admission or runtime gates.
+
+See [detailed evidence](docs/COMPONENT_ADMISSION.md#editor-control-provenance-and-external-referrals-2026-12-30).

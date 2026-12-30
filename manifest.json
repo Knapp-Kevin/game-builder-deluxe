@@ -288,7 +288,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only. Four additional MIT source subtrees (cels, layers, utility tools and 3D shape editor) source-locked; full drawing-tool and editor distribution remain excluded. Seven MIT animation/canvas and related UI source subtrees source-locked; original Godot MIT derivative notices preserved. Mixed drawing tool and shader holds remain.",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only. Four additional MIT source subtrees (cels, layers, utility tools and 3D shape editor) source-locked; full drawing-tool and editor distribution remain excluded. Seven MIT animation/canvas and related UI source subtrees source-locked; original Godot MIT derivative notices preserved. Mixed drawing tool and shader holds remain. Four further MIT editor-control, brush/pattern, global-options and tool-panel subtrees source-locked; exact historical Material Maker MIT notices preserved for curve and gradient derivatives.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -437,7 +437,7 @@
       "license": "Apache-2.0 root; mixed third-party materials excluded",
       "license_file": "LICENSE",
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
-      "integration": "60 isolated inert scoped source references (925 files); 10 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
+      "integration": "61 isolated inert scoped source references (929 files); 11 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
       "last_commit_date": "2026-12-29"
     }
   ],
@@ -636,7 +636,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "c38188b44dd837db576a279e4a1e5092d45a6b458d78e44308fc202189e12ea0",
+    "sha256": "0bfaa2173b8a79408c4eeb2b9a7599ea787b1c1efe18040b6d25fa384b3f2a9d",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -949,12 +949,44 @@
         "kind": "git-subtree",
         "version": "commit-f6ea1d2ec4a8",
         "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-editor-controls-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-brush-pattern-buttons-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-global-tool-options-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-tools-panel-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "a3b3be1595f3928d3d970d4d11b0a9f3940f84a8de124e5fe72e8c73cdd44184",
+    "sha256": "396ce9057218dc73cb4682a0f3f256d8e060069bbb0f6c7c370475a4266d6ed2",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1446,6 +1478,14 @@
       },
       {
         "name": "gamefactory-3a-scene-audio-web-regression-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-asset-catalog-installer-regression-selection",
         "license": "Apache-2.0",
         "source_only": true,
         "kind": "git-file-selection",
