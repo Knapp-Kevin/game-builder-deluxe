@@ -22,6 +22,3 @@
 [submodule "external/threejs-devtools-mcp"]
 	path = external/threejs-devtools-mcp
 	url = https://github.com/DmitriyGolub/threejs-devtools-mcp.git
-[submodule "external/ludo-cli"]
-	path = external/ludo-cli
-	url = https://github.com/Ludo-AI/ludo-cli.git

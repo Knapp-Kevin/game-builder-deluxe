@@ -5,8 +5,8 @@ Local environment: Linux, Python 3.12.16, Node 24.24.0, Godot 4.8 stable. No API
 | Gate | Result / observed evidence |
 |---|---|
 | Fresh recursive clone of original PR | PASS: all eleven original Gitlinks checked out at exact pins; subsequent scan found two incompatible nested license sets, removed from candidate |
-| Root and nested source notices | PASS: nine remaining Gitlinks, exact source pins/notices, isolated nested licenses, no tracked GPL/AGPL declarations detected; full dependency coverage remains open |
-| Incompatible sources | Unity vendor Asset Store Tools license is Unity Companion/Package Distribution; Unreal bridge includes ReSID GPL source. Both excluded from external/ |
+| Root and nested source notices | PASS: eight remaining Gitlinks, exact source pins/notices, isolated nested licenses, no tracked GPL/AGPL declarations detected; full dependency coverage remains open |
+| Incompatible sources | Unity vendor Asset Store Tools license is Unity Companion/Package Distribution; Unreal bridge includes ReSID GPL source. Both excluded from external/. Follow-up audit also removed Ludo CLI: CC0 fixtures outside the explicit allowlist and WebP test data with no upstream LICENSE |
 | Godot MCP build | npm ci with lifecycle scripts disabled; explicit build succeeded from checked-out 1209744fad78f3998f98c7394fd0f6ef50da5281 |
 | MCP clients | Claude, Codex and Cursor snippets generated; direct stdio handshake returned protocol 2024-11-05, 14 tools and actual Godot version 4.8.stable.official.6b1d9928d |
 | Dependency rights | Godot lockfile declares MIT, ISC and Apache-2.0 packages. Installed separately for testing, not shipped in the Git tree. Full artifact-license and all other dependency audits NOT_RUN |
@@ -16,7 +16,7 @@ Local environment: Linux, Python 3.12.16, Node 24.24.0, Godot 4.8 stable. No API
 | Human playability and full visual QA | NOT_RUN; headless tests are not interactive player acceptance |
 | Other MCP engines, external SaaS/API and local voice/3D generation | NOT_RUN; no service credentials, Unity or native Sculta runtime qualified |
 | README | Repository README Architect 1.0.0, Skillz source 994c1d3ca0a1d207b29026a148b175ae70f14434. Gold selected; original banner authorized and rendered. Skillz checker: zero local blockers, six anchors and 14 local files resolved; nine directory and three external link destinations not covered by checker. git diff --check passed. Independent reader success and rendered GitHub page remain NOT_RUN. |
-| Final release / merge | Draft PR until full source, dependency and reader acceptance; do not claim fully qualified. |
+| Final release / merge | Maintainer authorized progressive development baseline on main; full product, transitive dependency and independent reader qualification remain separate acceptance gates. No release claim. |
 
 ## Reproduction
 

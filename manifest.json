@@ -106,19 +106,6 @@
       "prerequisites": "Node/npm and Three.js project",
       "stars_observed_2026_12_29": 162,
       "last_commit_date": "2026-10-14"
-    },
-    {
-      "name": "ludo-cli",
-      "path": "external/ludo-cli",
-      "url": "https://github.com/Ludo-AI/ludo-cli.git",
-      "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83",
-      "license": "MIT",
-      "license_file": "LICENSE",
-      "capability": "Asset/audio/BYOK CLI",
-      "integration": "pinned Git submodule, see upstream setup",
-      "prerequisites": "Node/npm; optional hosted account",
-      "stars_observed_2026_12_29": 21,
-      "last_commit_date": "2026-12-29"
     }
   ],
   "external_optional": [
@@ -167,6 +154,19 @@
       "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
       "license": "MIT (root); binary and asset provenance pending",
       "integration": "candidate external-only until prebuilt WASM and all asset/dependency rights are cleared"
+    },
+    {
+      "name": "ludo-cli",
+      "path": "external/ludo-cli",
+      "url": "https://github.com/Ludo-AI/ludo-cli.git",
+      "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "capability": "Asset/audio/BYOK CLI",
+      "integration": "External-only candidate; CC0 fixtures outside allowlist and ambiguous third-party WebP corpus",
+      "prerequisites": "Node/npm; optional hosted account",
+      "stars_observed_2026_12_29": 21,
+      "last_commit_date": "2026-12-29"
     }
   ],
   "mcp_entries": [
@@ -207,14 +207,6 @@
     {
       "path": "external/scenario-skills/.agents/skills/skill-creator/LICENSE.txt",
       "license": "Apache-2.0"
-    },
-    {
-      "path": "external/ludo-cli/test/corpus/webp/LICENSE-BSD",
-      "license": "BSD-3-Clause"
-    },
-    {
-      "path": "external/ludo-cli/test/corpus/gif/LICENSE-MIT",
-      "license": "MIT"
     }
   ]
 }

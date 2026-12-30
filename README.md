@@ -24,10 +24,10 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It co
 
 Install Git, Python 3.10 or newer and Godot 4. Node.js/npm are needed only for Node MCP servers. Optional tools include FFmpeg, Blender, Aseprite, uv, Rust/Cargo, Unity and Unreal, depending on the selected route.
 
-While the initial integration remains in review, use the feature branch:
+Clone the current development baseline from main:
 
 ```sh
-git clone --branch feat/unified-game-orchestrator --recurse-submodules https://github.com/Knapp-Kevin/game-builder-deluxe.git
+git clone --recurse-submodules https://github.com/Knapp-Kevin/game-builder-deluxe.git
 cd game-builder-deluxe
 python pipelines/bootstrap.py --strict
 python pipelines/audit_licenses.py
@@ -54,7 +54,7 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 | Sprite art and maps | [Agent Sprite Forge](external/agent-sprite-forge), [Aseprite MCP](external/aseprite-mcp) | Upstream setup and applicable editor required |
 | Model cleanup and export | [Blender Skills](external/blender-skills), [Blender Open MCP](external/blender-open-mcp) | Separate Blender installation |
 | Other engine routes | [Three.js DevTools](external/threejs-devtools-mcp), [Bevy Buddy](external/bevy-buddy) | Upstream build required; Bevy is source/example assistance |
-| Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI](external/ludo-cli) | Service features require user-owned credentials |
+| Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
 | Additional candidates | [Research extension](docs/ADDITIONAL_RESEARCH.md) | Sculta, local TTS, asset utilities and Skillz methods await qualification |
 
 ## Connect your agent
@@ -113,6 +113,6 @@ See [qualification evidence](docs/QUALIFICATION.md) for observed results, limita
 
 Original orchestration code and starter projects are released under the [MIT License](LICENSE). The pinned upstream sources retain their own terms; see [third-party notices](THIRD_PARTY_NOTICES.md) and the [research matrix](RESEARCH_MATRIX.md).
 
-GPL/AGPL code and incompatible Unity package source are excluded from the bundled Gitlinks. External engines, locally installed dependencies, hosted services and generated assets remain independently licensed. Review and opt into any provider costs before use.
+GPL/AGPL code, incompatible Unity package source, and Ludo CLI’s out-of-allowlist/unclear test assets are excluded from the bundled Gitlinks. External engines, locally installed dependencies, hosted services and generated assets remain independently licensed. Review and opt into any provider costs before use.
 
 To propose a tool, open an [issue](https://github.com/Knapp-Kevin/game-builder-deluxe/issues) with its exact source revision, license evidence, differentiated capability, runtime prerequisites and a reproducible acceptance test. Prefer a small proven integration over a large collection of unqualified repositories.
