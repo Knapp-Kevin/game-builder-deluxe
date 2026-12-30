@@ -31,3 +31,7 @@ Prior README was a manually authored scaffold, no generated markers or formatter
 ## Progressive qualification follow-up
 
 See [external adapter evidence](EXTERNAL_ADAPTERS.md) for Linux Pixelorama, Sculta and Kokoro runtime tests and Godot asset import, plus the original narrative validator. These routes remain external-only and are not a release signoff.
+
+## Engine qualification follow-up
+
+See [engine qualification](ENGINE_QUALIFICATION.md) for the admitted read-only Bevy MCP, the contained Three.js build/handshake, Unity static audit and held runtime gates.

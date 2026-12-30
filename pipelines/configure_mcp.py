@@ -4,16 +4,27 @@ import argparse
 import json
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def bindings(manifest, names, root=ROOT):
+def bindings(manifest, names, root=ROOT, bevy_examples=None):
     entries = {}
     sources = {s["name"]: s for s in manifest["submodules"]}
     for item in manifest["mcp_entries"]:
         if item["name"] not in names:
+            continue
+        if item.get("status") == "held":
+            raise ValueError(f"Engine route held: {item['name']}. See docs/ENGINE_QUALIFICATION.md")
+        if item["name"] == "bevy-reference":
+            if bevy_examples is None:
+                raise ValueError("--bevy-examples is required for the reference route")
+            folder = bevy_examples.resolve(strict=True)
+            if folder.name != "examples" or not folder.is_dir():
+                raise ValueError("Select a specific Bevy examples directory")
+            entries[item["name"]] = {"command": sys.executable, "args": [str(root / "pipelines/bevy_reference_mcp.py"), "--examples", str(folder)]}
             continue
         source = sources[item["source"]]
         folder = root / source["path"]
@@ -43,12 +54,13 @@ def main():
     p.add_argument("--client", required=True, choices=["claude", "cursor", "codex"])
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--enable", action="append", choices=[e["name"] for e in manifest["mcp_entries"]], default=[])
+    p.add_argument("--bevy-examples", type=Path)
     p.add_argument("--force", action="store_true")
     args = p.parse_args()
     if args.output.exists() and not args.force:
         p.error("Output exists; supply --force to replace")
     try:
-        entries = bindings(manifest, set(args.enable))
+        entries = bindings(manifest, set(args.enable), bevy_examples=args.bevy_examples)
     except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         p.error(str(exc))
     if args.client == "codex":
