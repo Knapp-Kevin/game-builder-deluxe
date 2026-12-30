@@ -1,0 +1,23 @@
+{
+  "bevy": "0.18.1",
+  "platform": "Linux x86_64",
+  "worker_test": "actual headless ECS via generated stdio binding",
+  "native_editor_tests": "not run; fixture executables only",
+  "tests": {
+    "passed": 38,
+    "failed": 0
+  },
+  "source_sha256": {
+    "templates/bevy-2d/src/control.rs": "373c700d9eaf4177821b6912a119f2bb9abf06267ddd562aee3e0ec7818074ec",
+    "templates/bevy-2d/src/ecs.rs": "29ec75a322c826ab0d533637d0825801cda96402c0bc2795e5f97245f860cc8e",
+    "templates/bevy-2d/src/lib.rs": "88a65b2ffb553ceee5befbc7f69e9e5d2e9add04a34b4f7c040f1b4bbf73376f",
+    "templates/bevy-2d/Cargo.toml": "5723951bb3015a1e399927803e7d87336783a35acf92c0fba2003b7e4aea1973",
+    "templates/bevy-2d/Cargo.lock": "cfcef36eb7bcf228b1798818fdf79c1b06d96f79318713ce9142021932c3ed7d",
+    "pipelines/engine_control_mcp.py": "48c9f6f1efd37aaa009e7cb897b08f64d0fb9a6f66df5cce47603f76c06598bd",
+    "pipelines/configure_mcp.py": "c1e39b9b8449879202f49847e8ecea48b91561f61eecdde820c016f3723ce901",
+    "pipelines/probe_unreal_mcp.py": "bbc617ca067411ff841bcfe6e00de950c9fa5373bf141da9d0ce7e0eb26c9e9d",
+    "tests/test_engine_control_mcp.py": "c6713fe97eafc827296081f13db890c809729b2a4db6e34e28e3f234edf808c8",
+    "tests/test_unreal_mcp_probe.py": "a6334606e6c9258e46aa6492c8c49ce728e09bec1c18b5530a72ada9e0afe894"
+  },
+  "worker_sha256": "6ecb41ece28205adefce412512cc3c32e1bae70a17dacc34512222b6db4b3fa0"
+}

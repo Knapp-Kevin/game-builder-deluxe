@@ -28,9 +28,9 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It co
 | Engine | Starter projects | Verification | Agent control |
 |---|---|---|---|
 | **Godot 4** | [2D](templates/2d-top-down), [HD-2D](templates/hd-2d), [3D](templates/3d-prototype) | 3/3 headless playtests | Pinned Godot MCP qualified |
-| **Unity 6** | [3D C# project](templates/unity-3d) | Batch build/player harness; editor acceptance pending | External Unity MCP/ACP candidates |
-| **Unreal Engine 5** | [3D C++ project](templates/unreal-3d) | UBT/map/game harness; native execution pending | [Epic MIT agent skills](external/unreal-engine-skills); official editor MCP external |
-| **Bevy 0.18.1** | [2D Rust project](templates/bevy-2d) | ECS gameplay and graphical compile passed; visual run pending | Original read-only reference MCP qualified |
+| **Unity 6** | [3D C# project](templates/unity-3d) | Batch build/player harness; editor acceptance pending | Original qualification MCP; live Unity MCP/ACP held |
+| **Unreal Engine 5** | [3D C++ project](templates/unreal-3d) | UBT/map/game harness; native execution pending | Original qualification MCP; [Epic MIT skills](external/unreal-engine-skills); live editor MCP held |
+| **Bevy 0.18.1** | [2D Rust project](templates/bevy-2d) | ECS gameplay and graphical compile passed; visual run pending | Original reference and headless ECS control MCPs qualified |
 | **Phaser 3** | [2D browser project](templates/phaser-2d) | Headless browser playtest passed | Source-first agent workflow |
 | **Three.js** | [3D browser project](templates/threejs-3d) | Headless browser playtest passed | Source-first workflow; raw DevTools MCP held |
 
@@ -83,8 +83,8 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 | 3D | [3D Godot template](templates/3d-prototype/README.md) | Runnable primitive geometry prototype |
 | Sprite art and maps | [Agent Sprite Forge](external/agent-sprite-forge), [Aseprite MCP](external/aseprite-mcp) | Upstream setup and applicable editor required |
 | Model cleanup and export | [Blender Skills](external/blender-skills), [Blender Open MCP](external/blender-open-mcp) | Separate Blender installation |
-| Bevy | [Read-only Bevy reference MCP](docs/ENGINE_QUALIFICATION.md#bevy-admitted-read-only-reference-route) | Actual Bevy 0.18.1 source lookup; not engine controls |
-| Unity / Unreal / web | [Engine starters](docs/ENGINE_STARTERS.md) | Native editor or browser workflow; see explicit status |
+| Bevy | [Read-only Bevy reference MCP](docs/ENGINE_QUALIFICATION.md#bevy-admitted-read-only-reference-route) | Source lookup; see [headless ECS controls](docs/ENGINE_CONTROL.md) for state, movement and reset |
+| Unity / Unreal / web | [Engine starters](docs/ENGINE_STARTERS.md) | Native editor or browser workflow; [native qualification MCPs](docs/ENGINE_CONTROL.md) for Unity/Unreal |
 | Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
 | Local sprite export, procedural 3D and NPC speech | [External adapters](docs/EXTERNAL_ADAPTERS.md) | Pixelorama, Sculta and Kokoro; bounded Linux/Godot handoff passed, external only |
 | Branching narrative | [Narrative fixture](templates/narrative/harbor.json) | Structural validation with `pipelines/validate_narrative.py` |
@@ -107,7 +107,7 @@ python pipelines/smoke_mcp.py .local/claude.mcp.json
 
 The smoke check initializes the server over stdio, enumerates tools and invokes the read-only Godot version tool. Review the generated snippets before incorporating them into your client's settings. The generator never installs a package, changes a client configuration or reads credentials. Server executables are resolved from the pinned checkout's local build outputs, not floating npm packages.
 
-The original dependency-free Bevy reference MCP is available with an explicit examples directory. Raw Bevy Buddy and Three.js DevTools bindings are held pending security remediation; Unity remains external-only. See [engine qualification](docs/ENGINE_QUALIFICATION.md) for evidence and binding commands. Other tools need upstream-specific setup. [BYOK connector templates](connectors/) are disabled placeholders and do not assert that a provider has an official MCP endpoint.
+The original dependency-free Bevy reference MCP is available with an explicit examples directory. The [engine-control guide](docs/ENGINE_CONTROL.md) adds verified Bevy headless ECS state/movement/reset and one-shot Unity/Unreal qualification MCPs. Raw Bevy Buddy, Three.js DevTools and live Unity/Unreal editor bridges remain held pending security and native acceptance. See [engine qualification](docs/ENGINE_QUALIFICATION.md) for evidence and binding commands. Other tools need upstream-specific setup. [BYOK connector templates](connectors/) are disabled placeholders and do not assert that a provider has an official MCP endpoint.
 
 ## Validate assets
 

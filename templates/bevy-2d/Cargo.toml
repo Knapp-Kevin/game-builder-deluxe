@@ -19,3 +19,8 @@ required-features = ["engine"]
 name = "gbd-bevy-smoke"
 path = "src/smoke.rs"
 required-features = ["headless"]
+
+[[bin]]
+name = "gbd-bevy-control"
+path = "src/control.rs"
+required-features = ["headless"]

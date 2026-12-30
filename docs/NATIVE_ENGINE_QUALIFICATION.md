@@ -37,3 +37,5 @@ Unity and Unreal binaries and proprietary editor functionality remain external. 
 ## Recorded Bevy evidence
 
 The exact tested template content is identified by the source hashes in the sanitized [qualification receipt](evidence/bevy-native-qualification.json). The source commit recorded there was a local qualification commit; the source hashes are independently reproducible in the merged tree. ECS output: `PLAYTEST PASS: BEVY ECS`; process exit 0. Graphical check: `Finished dev profile [unoptimized]`; process exit 0. Rust independent rules: 2 passed, 0 failed. Raw local logs contain disposable paths and are not distributed.
+
+The same fixed native qualification routes are now exposed through the [original one-shot MCP adapters](ENGINE_CONTROL.md). Fixture-executable orchestration tests passed; actual editors are still required.

@@ -33,3 +33,7 @@ Source inspection of `src/bridge/server.ts` found a listener without explicit lo
 The pinned `Assets/UnityAgentClient/Editor/BuiltinMcpServer.cs` starts an HTTP listener on editor load at localhost:57123, adds wildcard CORS and exposes a console-log tool without authentication. That endpoint is a custom HTTP tool interface, not demonstrated standards-compliant stdio or Streamable HTTP MCP, and offers no general scene mutation API. The editor extension's ACP functionality is separate. This is not a substitute for full Unity engine control. Do not auto-install or enable. Original CoplayDev Unity MCP remains external-only per its nested Unity-specific terms.
 
 Unity Editor is absent on this host. Next qualify a separately installed, operator-approved Unity editor/controller with authenticated local access, a clean disposable project, non-sensitive console logs, actual scene write/readback, playmode test and shutdown. No Unity editor connection or license acceptance claimed.
+
+## Follow-up: bounded engine controls
+
+See [engine-control qualification](ENGINE_CONTROL.md) for the original Bevy ECS control MCP, Unity/Unreal disposable qualification MCPs, and Unreal official protocol inventory probe. The previous upstream holds remain in force.
