@@ -10862,6 +10862,96 @@
           "repository": "https://github.com/openai/whisper",
           "commit": "e58f28804528831904c3b6f2c0e473f346223433",
           "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/hifigan/LICENSE",
+          "sha256": "5eec017ce442989e01a46cd9cd6aeb13cd0aa3b3943f681577bda00475afaa23",
+          "repository": "https://github.com/jik876/hifi-gan",
+          "commit": "4769534d45265d52a904b850da5a622601885777",
+          "upstream_path": "LICENSE",
+          "trailing_newline": false
+        },
+        {
+          "path": "upstream/parallelwavegan/LICENSE",
+          "sha256": "57760517a3a895ff36d4feb6a7c133b90a07e0b39ac064dd99fa21b003a9040d",
+          "repository": "https://github.com/kan-bayashi/ParallelWaveGAN",
+          "commit": "22f097e14d02be8fc77bad1ac1cf9943424a08ae",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/bigvgan/incl_licenses/LICENSE_1",
+          "sha256": "5eec017ce442989e01a46cd9cd6aeb13cd0aa3b3943f681577bda00475afaa23",
+          "repository": "https://github.com/NVIDIA/BigVGAN",
+          "commit": "c79aa203b409e1fd52842552f09672189aaaa839",
+          "upstream_path": "incl_licenses/LICENSE_1",
+          "trailing_newline": false
+        },
+        {
+          "path": "upstream/funasr/LICENSE",
+          "sha256": "f382b62dcc61fc566b9215b1e3b604b539bfd96ed52ae1eeff5090f6dc176057",
+          "repository": "https://github.com/alibaba-damo-academy/FunASR",
+          "commit": "ab2148ec182db2b5d18d38f2dd690922d2cf56b8",
+          "upstream_path": "LICENSE",
+          "trailing_newline": false
+        },
+        {
+          "path": "upstream/3dspeaker/speakerlab/models/campplus/DTDNN.py.copyright-header",
+          "sha256": "a7dbda23e6138a52ea42aca28fdfc1ca78d290fd163cfdddd730d2ae7e35c59b",
+          "repository": "https://github.com/alibaba-damo-academy/3D-Speaker",
+          "commit": "776734858f8d338fbcde7909df32f384e37b3a1a",
+          "upstream_path": "speakerlab/models/campplus/DTDNN.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines"
+        },
+        {
+          "path": "upstream/3dspeaker/speakerlab/models/campplus/layers.py.copyright-header",
+          "sha256": "a7dbda23e6138a52ea42aca28fdfc1ca78d290fd163cfdddd730d2ae7e35c59b",
+          "repository": "https://github.com/alibaba-damo-academy/3D-Speaker",
+          "commit": "776734858f8d338fbcde7909df32f384e37b3a1a",
+          "upstream_path": "speakerlab/models/campplus/layers.py",
+          "extraction": "Original copyright and Apache-2.0 declaration lines"
+        },
+        {
+          "path": "upstream/3dspeaker/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "repository": "https://github.com/alibaba-damo-academy/3D-Speaker",
+          "commit": "776734858f8d338fbcde7909df32f384e37b3a1a",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/matcha/LICENSE",
+          "sha256": "874d84104bdc7b301f369b2f2e66b31f07826a67495af909655f3699c857620d",
+          "repository": "https://github.com/shivammehta25/Matcha-TTS",
+          "commit": "256adc55d3219053d2d086db3f9bd9a4bde96fb1",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/glowtts/LICENSE",
+          "sha256": "ba8a9e0e2608dfaa68bc9bb58a421493ce93917307242f27bf18ce3fb4e947bb",
+          "repository": "https://github.com/jaywalnut310/glow-tts",
+          "commit": "13e997689d643410f5d9f1f9a73877ae85e19bc2",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/labml/license",
+          "sha256": "22c7cae23a2b00cbcef45e6ffa64e9341f549ca48c24b31522e7962fecf71c51",
+          "repository": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
+          "commit": "a0679ecd90b41b8e012995a6bdf095edae590b17",
+          "upstream_path": "license"
+        },
+        {
+          "path": "upstream/diffusers/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "repository": "https://github.com/huggingface/diffusers",
+          "commit": "7f551e29ff4ad05615cb38530a8940811f9e5936",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/diffusers/attention.py.copyright-header",
+          "sha256": "0f1b03d7942a494c8a9252d5506d7ebe2bdd2d730581f2124e937c714f01a343",
+          "repository": "https://github.com/huggingface/diffusers",
+          "commit": "7f551e29ff4ad05615cb38530a8940811f9e5936",
+          "upstream_path": "src/diffusers/models/attention.py",
+          "extraction": "Original copyright and Apache-2.0 declaration header"
         }
       ],
       "isolation": "external-process-only",
@@ -10930,6 +11020,62 @@
           "git_blob": "766a5e4e77070ff5579b1a567607c2879391bf8a",
           "sha256": "1794ff01b678791ad665d7b0c0999448e760fc1dcb3bc8208de5f58510c1f68c",
           "mode": "100644"
+        },
+        "src/chatterbox/models/s3gen/hifigan.py": {
+          "git_blob": "33f9387e8018169d175fba777a9d70d89035348a",
+          "sha256": "e49f4723323937493ecf5f6c7f1934f57766ef46c74eaf7c60bf456a1c6fe897",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0",
+            "MIT"
+          ]
+        },
+        "src/chatterbox/models/s3gen/xvector.py": {
+          "git_blob": "6eb99af4aad25b33698211aa033d182d2f753379",
+          "sha256": "c7c759920cbf1aac9f12e0a15c1bf3d38da51ca9d3ea7a7b53cf740c86fe17fa",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0",
+            "MIT"
+          ],
+          "license_note": "MIT file declaration; Apache-2.0 3D-Speaker and ESPnet underlying source attribution retained. Mixed permissive source reference in existing isolated selection; not relicensed or redistributed."
+        },
+        "src/chatterbox/models/s3gen/matcha/decoder.py": {
+          "git_blob": "6919f32d9d0a04a0c734190d8b815abb40ad69db",
+          "sha256": "a9f35df7b3eb1c7defb8744626b32ef0504a519a066f3240fde90393a39b3488",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
+        },
+        "src/chatterbox/models/s3gen/matcha/flow_matching.py": {
+          "git_blob": "add7b08c4661ae7b56a19898cab3e088414a1b40",
+          "sha256": "56614b92aad52f713c198ae089d47e6a7df13450f3cf5d1144f65fb34c35107d",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
+        },
+        "src/chatterbox/models/s3gen/matcha/text_encoder.py": {
+          "git_blob": "276eee7350b884cd37fd313f1e44db487a77f577",
+          "sha256": "a1e993ad219d95dee864e010d8415e7057abb6131a21550093d83db0279b01cb",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
+        },
+        "src/chatterbox/models/s3gen/matcha/transformer.py": {
+          "git_blob": "dd1afa3aff5383912209e508676c6885e13ef4ee",
+          "sha256": "66ff2092d974a99b251b9d8e5c08bbcecceaedfaf41e2bd8af2b4bc7a56dcbea",
+          "mode": "100644",
+          "license_components": [
+            "MIT",
+            "Apache-2.0"
+          ],
+          "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
         }
       },
       "excluded_files": {
@@ -10945,31 +11091,6 @@
         },
         "src/chatterbox/models/s3gen/const.py": {
           "git_blob": "ef86d13e752a9571646c2a78f8fffa106ac1ce58",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/hifigan.py": {
-          "git_blob": "33f9387e8018169d175fba777a9d70d89035348a",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/matcha/decoder.py": {
-          "git_blob": "6919f32d9d0a04a0c734190d8b815abb40ad69db",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/matcha/flow_matching.py": {
-          "git_blob": "add7b08c4661ae7b56a19898cab3e088414a1b40",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/matcha/text_encoder.py": {
-          "git_blob": "276eee7350b884cd37fd313f1e44db487a77f577",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/matcha/transformer.py": {
-          "git_blob": "dd1afa3aff5383912209e508676c6885e13ef4ee",
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         },
@@ -10995,11 +11116,6 @@
         },
         "src/chatterbox/models/s3gen/utils/mel.py": {
           "git_blob": "907d2b5770d2690b3e53a05e1952e3848b96ee41",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/xvector.py": {
-          "git_blob": "6eb99af4aad25b33698211aa033d182d2f753379",
           "mode": "100644",
           "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
         }
@@ -11060,6 +11176,10 @@
             "cosyvoice/transformer/upsample_encoder.py": {
               "git_blob": "6ffda6acad25cc0cfcf1bc07b9211c326ca8d49f",
               "sha256": "a8003c212ce64697ce43001f776902ee60696a3b7e373935479029dccaf7d569"
+            },
+            "cosyvoice/hifigan/generator.py": {
+              "git_blob": "326a1a70ae7707662939c20493b3a8e4b0906216",
+              "sha256": "f74601e6febeb410a961e8ed8931b44074d385ded7f6f77ee918a029b3d42626"
             }
           }
         },
@@ -11124,6 +11244,10 @@
             "espnet/nets/pytorch_backend/transformer/encoder.py": {
               "git_blob": "6ae0cc33149951f5292bc7f0261d1f143f420a17",
               "sha256": "0af26af8dbe5caefd80414b89bc289b0065e26b40cfc84bc32186700bb96b1a7"
+            },
+            "espnet/nets/pytorch_backend/nets_utils.py": {
+              "git_blob": "497a3282b91c30899992101bb0123a6791529494",
+              "sha256": "feef0f8e1e0e18493ae158227f5295226c0bd4aa089c04e9ff8e8a0cffe051f6"
             }
           }
         },
@@ -11158,6 +11282,14 @@
             "activations.py": {
               "git_blob": "61f2808a5466b3cf4d041059700993af5527dd29",
               "sha256": "3ba94028aebabfc994bcd746bf9cbe92ecace528434c922c480be6ada182cad6"
+            },
+            "models.py": {
+              "git_blob": "f5022f18ad8a30605dace2448c166a643032cd1a",
+              "sha256": "98ac20ce1b3eb278ef97cbecb72ae83381716fa7af1fa575626f64388229ebda"
+            },
+            "utils.py": {
+              "git_blob": "edf3d4e4fef2dff646a29ce49f20cc794ab81ecb",
+              "sha256": "998720dc3896903451107f55d7378f5832825704ce3be55740ef61f65c488fba"
             }
           }
         },
@@ -11168,6 +11300,134 @@
             "whisper/model.py": {
               "git_blob": "a6782839749a18b1f07b7bcd8677da60590fb590",
               "sha256": "17ffd2a7b8cdce2868550bb4144eb97a7ca93bbb56408192a21892bafc64480a"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/jik876/hifi-gan",
+          "commit": "4769534d45265d52a904b850da5a622601885777",
+          "files": {
+            "models.py": {
+              "git_blob": "da233d02d4df993c101277506f7ac6e1286fb8bd",
+              "sha256": "6b2c446e551fa3f0855cf02d4c4dc178d7046aa6f3cda2b42321658b281673b2"
+            },
+            "utils.py": {
+              "git_blob": "aa2a536e6205ba4252b41bdfe05b491908b500be",
+              "sha256": "bd93329bf20c16d5226bd9e57d26b1a4afc453fb267081d810a8e0d4ddc73bed"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/kan-bayashi/ParallelWaveGAN",
+          "commit": "22f097e14d02be8fc77bad1ac1cf9943424a08ae",
+          "files": {
+            "parallel_wavegan/layers/sine.py": {
+              "git_blob": "2a76534d23882501f9befdce83ec0e09643c6309",
+              "sha256": "f3b048c6b40ac85a582880021ab298139e682097b79b6411acfe63503c7a795e"
+            },
+            "parallel_wavegan/models/hifigan.py": {
+              "git_blob": "6dde0458eb59232c3e6e340b5cb4fe7561f240e8",
+              "sha256": "57bdaf414ed098be5e86d1b9801dcb53bfd16a11969a83cb25c130d9045e63a3"
+            },
+            "parallel_wavegan/models/uhifigan.py": {
+              "git_blob": "3edc815868fd233cd8858d1203dcc5397aca9f65",
+              "sha256": "f7b9f15619b99f5678c5bcd9f24affd26099b6e64e1536d06672a7eb82937b01"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/alibaba-damo-academy/FunASR",
+          "commit": "ab2148ec182db2b5d18d38f2dd690922d2cf56b8",
+          "files": {
+            "funasr/models/campplus/model.py": {
+              "git_blob": "e3a829b1f73078701f75e06605633dbcf637ed64",
+              "sha256": "f9192d9e33e3ad1ef28bc678f4ef6405b829c74c1bdc10a4d2ab21f3f808e1f1"
+            },
+            "funasr/models/campplus/components.py": {
+              "git_blob": "263b94334fa7184fec9246a1f872b05925a2965f",
+              "sha256": "6d0504a291f40a88d426310cadb6c827354c7b984288a964d1f520bb6b1e9813"
+            },
+            "funasr/models/campplus/utils.py": {
+              "git_blob": "4addd0a8a561c538fa5f73cb0edfce359769bfb3",
+              "sha256": "b4c1626862fb78b46dafa3df5c4e261f2f7b85e8618275cc2a87a467ed133c43"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/alibaba-damo-academy/3D-Speaker",
+          "commit": "776734858f8d338fbcde7909df32f384e37b3a1a",
+          "files": {
+            "speakerlab/models/campplus/DTDNN.py": {
+              "git_blob": "1a41b296ffc78263e02c97f3ce57d640f64d8c5f",
+              "sha256": "52272359361ef9f03a8b4198f50139301ce712833e777396940a5b437177cd34"
+            },
+            "speakerlab/models/campplus/layers.py": {
+              "git_blob": "9104f80cca624931322d4a85c4e507b9061a50ec",
+              "sha256": "b3d28ad94d14b30fcd20c96d1d83516d4e44de733959460b358e90d97476adb8"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/shivammehta25/Matcha-TTS",
+          "commit": "256adc55d3219053d2d086db3f9bd9a4bde96fb1",
+          "files": {
+            "matcha/models/components/decoder.py": {
+              "git_blob": "1137cd7008e9d07b4f306926a82e44c2b2cddbdf",
+              "sha256": "7ea94a61cd3c96703aa107fdcd1b82de2f2f6ade20a3c5f434b6005318176a6b"
+            },
+            "matcha/models/components/flow_matching.py": {
+              "git_blob": "5cad7431ef66a8d11da32a77c1af7f6e31d6b774",
+              "sha256": "a6f2b2eeca2600749d575dda8624d864d904227e2a9f764a6cb2b89290445e6c"
+            },
+            "matcha/models/components/text_encoder.py": {
+              "git_blob": "a388d05d6351fa2c9d9632fed0942d51fbec067b",
+              "sha256": "4044329d407b3da06c76527e7b54d40407bdacbd8b0679a4e5b024affbc24de9"
+            },
+            "matcha/models/components/transformer.py": {
+              "git_blob": "dd1afa3aff5383912209e508676c6885e13ef4ee",
+              "sha256": "66ff2092d974a99b251b9d8e5c08bbcecceaedfaf41e2bd8af2b4bc7a56dcbea"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/jaywalnut310/glow-tts",
+          "commit": "13e997689d643410f5d9f1f9a73877ae85e19bc2",
+          "files": {
+            "attentions.py": {
+              "git_blob": "7cae202894ad42e5ec3edd3629ebd2d18b34e388",
+              "sha256": "2aab27c7455d4e74920df8c0dcd7e59f594f5e2af380c33842c797bb4911754c"
+            },
+            "commons.py": {
+              "git_blob": "8f1064d8b7309c3adbab29864cf23c437cd61658",
+              "sha256": "70106b3d5b65e940ea5a51393bffba329eee1278e512b4f5e46efefec1fca3fe"
+            },
+            "modules.py": {
+              "git_blob": "614ade965f1cb47342b409523b3993decfedddc6",
+              "sha256": "5e3cc9781acc347d13fbce13cf8754bb4be86332a91e3f821d93222f8fd350aa"
+            },
+            "models.py": {
+              "git_blob": "dd9257fb02a809306f64d294e14d6bfef0a9f84b",
+              "sha256": "746801dbb80c06a3f436be9b31adea4573091a50ac9f3a5565321a065ae4174d"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
+          "commit": "a0679ecd90b41b8e012995a6bdf095edae590b17",
+          "files": {
+            "labml_nn/transformers/rope/__init__.py": {
+              "git_blob": "4061260922e4815560fd92c2a2dbba51bcf7d6a4",
+              "sha256": "5b5a5057ea976a3be222b43463464e06e77032ca5b297fd0149f6186e898e93e"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/huggingface/diffusers",
+          "commit": "7f551e29ff4ad05615cb38530a8940811f9e5936",
+          "files": {
+            "src/diffusers/models/attention.py": {
+              "git_blob": "804c34d617d3ad00a88ef1be926a578270f0a2e8",
+              "sha256": "86078058e7f1732f0f07e250a8583b51b2ff7f7898f6e2bc6bd2bfbcd41ebc0c"
             }
           }
         }
