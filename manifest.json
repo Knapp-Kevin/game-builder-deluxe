@@ -200,15 +200,31 @@
       "integration": "Pinned inert historical source reference (v0.1.25); no dependency installation, upstream code execution, editor loading, skills or MCP activation.",
       "prerequisites": "External Blender and core >=0.19.17,<1.0.0 only if separately qualified; not installed",
       "last_commit_date": "2026-07-12"
+    },
+    {
+      "name": "awesome-gamedev-agent-skills",
+      "path": "isolated/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git",
+      "commit": "68622882bc0f969b304558928321a5f8c09c86a3",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "license_sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+      "notice_file": "NOTICE",
+      "notice_sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+      "capability": "Historical cross-engine game development agent skills and router source reference",
+      "source_only": true,
+      "integration": "Pinned inert v1.0.0 source reference; no automatic install, router activation, skills, upstream scripts or MCP bindings. Isolated Apache-2.0 source, no runtime approval.",
+      "prerequisites": "Independent agent skill host only if separately approved",
+      "last_commit_date": "2026-06-25"
     }
   ],
   "external_optional": [
     {
-      "name": "awesome-gamedev-agent-skills",
+      "name": "awesome-gamedev-agent-skills-current",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "commit": "07bce98d05ba2a91b191a1e5fc543d9ea53dc6d1",
       "license": "Apache-2.0",
-      "integration": "External-only; exact Apache-2.0 LICENSE and NOTICE inspected, tracked website fonts and sponsor artwork have unresolved individual rights.",
+      "integration": "External-only; exact Apache-2.0 LICENSE and NOTICE inspected, tracked website fonts and sponsor artwork have unresolved individual rights. Clean historical v1.0.0 is separately admitted as isolated inert source; this newer media-bearing pin remains held.",
       "license_file": "LICENSE",
       "license_sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
       "notice_sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
@@ -290,7 +306,7 @@
       "url": "https://github.com/nuskey8/UnityAgentClient",
       "commit": "e1ae59b57256c40958811a6e03e6c5cd6bac0f07",
       "license": "MIT root; DLL provenance and Unity package terms not cleared",
-      "integration": "External-only held; editor acceptance and local endpoint security review required",
+      "integration": "External-only held; editor acceptance and local endpoint security review required The exact 23-file embedded Unity editor package source is separately locked; no project DLLs or Unity activation.",
       "license_file": "LICENSE",
       "license_sha256": "3811d4cdbd6a638d3039f6be8c20ba40fe5b387edc1069e3f085b7d44124aaf9"
     },
@@ -332,7 +348,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "a2e1a9795671794be3a25bd921a16f0fa9819ede1ead54a13da6edb34bfc0ee1",
-      "integration": "External-only: tracked OFL-1.1 Noto Sans and JetBrains Mono fonts outside the allowlist; Apache Droid Sans requires independent terms.",
+      "integration": "External-only: tracked OFL-1.1 Noto Sans and JetBrains Mono fonts outside the allowlist; Apache Droid Sans requires independent terms. Exact text-only src/ subtree is separately source-locked; font files and other assets remain external. License UI references to fonts are informational, not included fonts.",
       "last_commit_date": "2026-12-29"
     },
     {
@@ -342,7 +358,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4",
-      "integration": "External-only: tracked soundtrack, font and texture corpus with no verified exact individual asset licenses.",
+      "integration": "External-only: tracked soundtrack, font and texture corpus with no verified exact individual asset licenses. Exact 13-file lib/ source scope separately locked; no media, font or texture corpus.",
       "last_commit_date": "2026-12-10"
     },
     {
@@ -362,7 +378,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb",
-      "integration": "External-only: assets/hdri/license.txt declares CC0; model and native dependencies not cleared.",
+      "integration": "External-only: assets/hdri/license.txt declares CC0; model and native dependencies not cleared. Exact O-Voxel Python and native source paths separately locked; excluded Eigen Gitlink, assets, model weights and all runtime/native dependencies. Broader trellis2 module has an unpinned GLIDE reference and remains held.",
       "last_commit_date": "2026-06-05"
     },
     {
@@ -610,7 +626,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "f30ca4ca6814680f7b0e66ed675464a67cfc78b74e0d1ff5a3cdad8b3f84b5da",
+    "sha256": "da91f28a5576724e0f246db035a40c2ab251c7b4fbb33c00d48e233bb012bc87",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -739,6 +755,46 @@
         "kind": "git-subtree",
         "version": "0.6.0-source",
         "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "unity-agent-client-editor-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.1.0-source",
+        "commit": "e1ae59b57256c40958811a6e03e6c5cd6bac0f07"
+      },
+      {
+        "name": "godsvg-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-pinned",
+        "commit": "53bda45eceead3cd810c869e7f1df030441173cc"
+      },
+      {
+        "name": "vecto3d-library-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "1.3.0-source",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "trellis2-ovoxel-python-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.0.1-source",
+        "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd"
+      },
+      {
+        "name": "trellis2-ovoxel-native-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.0.1-source",
+        "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd"
       }
     ]
   }
