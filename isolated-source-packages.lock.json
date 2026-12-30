@@ -10717,16 +10717,16 @@
       }
     },
     {
-      "name": "chatterbox-s3gen-flow-source-selection",
+      "name": "chatterbox-python-source-selection",
       "version": "commit-cc812d31d4a9",
       "license": "Apache-2.0",
       "source_only": true,
       "runtime_enabled": false,
-      "kind": "git-subtree",
+      "kind": "git-file-selection",
       "repository": "https://github.com/resemble-ai/chatterbox",
       "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
-      "source_path": "src/chatterbox/models/s3gen",
-      "tree_sha": "953849ef6f71e638a0b8449e9ce1ca3503cc161d",
+      "source_path": ".",
+      "tree_sha": "7b6013834d352fbb2b16ec1978e51398914b8fa7",
       "licenses": [
         {
           "path": "LICENSE",
@@ -10970,72 +10970,72 @@
       ],
       "isolation": "external-process-only",
       "files": {
-        "src/chatterbox/models/s3gen/decoder.py": {
+        "./src/chatterbox/models/s3gen/decoder.py": {
           "git_blob": "ccd913a1488cde2a37343e36c72b2473f3d1a9c6",
           "sha256": "40d093fd61549a09f5f71d74081585df1e3871b3a8e6b6fafde12bb447701810",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/f0_predictor.py": {
+        "./src/chatterbox/models/s3gen/f0_predictor.py": {
           "git_blob": "172c5f50bdece3d4ac2b3874b0a32deb9f957b93",
           "sha256": "917825eec353b9601b9f7af0c0e3603eb1061d8b641539225e78c910d7bc2255",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/flow.py": {
+        "./src/chatterbox/models/s3gen/flow.py": {
           "git_blob": "12f6715ecfc27f2114cdb66894ec78d448b97c75",
           "sha256": "1e9bc8219eb0832b6db2b86bf7e4085dc9d0c0de47e5c496eb94bbd38b01511d",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/flow_matching.py": {
+        "./src/chatterbox/models/s3gen/flow_matching.py": {
           "git_blob": "6a9635bb0c12ad19f4511632333a4b4856bff031",
           "sha256": "63fc979521e1b758f0e8f3bee00a496a53184a714ef1a7a723b319a58158d612",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/utils/class_utils.py": {
+        "./src/chatterbox/models/s3gen/utils/class_utils.py": {
           "git_blob": "cd31e48029ce1ee11728a2edbffec479cc0a1bd6",
           "sha256": "02f3cb3a55ee124c279777245b09061fa15a8182e6e7d7762f8fa45c0a631948",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/utils/mask.py": {
+        "./src/chatterbox/models/s3gen/utils/mask.py": {
           "git_blob": "12e7e4ba299500f9839cf5ee11bf912dfff22b4f",
           "sha256": "902c85fbbd1e30a0cb9792cdcf1b9acd97804bd5cb3b5d6a440dc236f274bb3e",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/transformer/attention.py": {
+        "./src/chatterbox/models/s3gen/transformer/attention.py": {
           "git_blob": "95e1d84035e84b27cfa88680c3d42fc84c0b7aed",
           "sha256": "28c38f1e3ea1aeac1526e98f8349d9f068e25f1f6ae246c60badc3d540d62794",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/transformer/convolution.py": {
+        "./src/chatterbox/models/s3gen/transformer/convolution.py": {
           "git_blob": "4d5d96149154776000991a681a666fbe55e562fe",
           "sha256": "eb5f41f324a97225c73b9c430af8bb231bd77386ef18450bb0fd329f469ab4e1",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/transformer/encoder_layer.py": {
+        "./src/chatterbox/models/s3gen/transformer/encoder_layer.py": {
           "git_blob": "efbb12dd365770bebe8bca75276fe63be260a08f",
           "sha256": "1920582be2c9b7cf7835e7b539118ec1eb9da8f2c711c6257f8598b3792951b9",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/transformer/activation.py": {
+        "./src/chatterbox/models/s3gen/transformer/activation.py": {
           "git_blob": "8cea54816385d3b6585ccc2417bc71630d578177",
           "sha256": "a4a96caea9f7b05111286de5ea760bdfdf9c4e53448f53420857dc04a50440c2",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/transformer/embedding.py": {
+        "./src/chatterbox/models/s3gen/transformer/embedding.py": {
           "git_blob": "eae8c8ecabb15b4174cc3aa73c070ae702bb5f82",
           "sha256": "3646e748783fe6c069b424cc9cbfe81bc54a5ccfea1ae7041df398a603cccd3e",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/transformer/subsampling.py": {
+        "./src/chatterbox/models/s3gen/transformer/subsampling.py": {
           "git_blob": "e17c2e324e3afb24e1b619effe29cef07c9c5b3a",
           "sha256": "31fc0347a851abc1205dfd4cf68099c0c416589c3e99a07b250e8630cece19d0",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/transformer/upsample_encoder.py": {
+        "./src/chatterbox/models/s3gen/transformer/upsample_encoder.py": {
           "git_blob": "766a5e4e77070ff5579b1a567607c2879391bf8a",
           "sha256": "1794ff01b678791ad665d7b0c0999448e760fc1dcb3bc8208de5f58510c1f68c",
           "mode": "100644"
         },
-        "src/chatterbox/models/s3gen/hifigan.py": {
+        "./src/chatterbox/models/s3gen/hifigan.py": {
           "git_blob": "33f9387e8018169d175fba777a9d70d89035348a",
           "sha256": "e49f4723323937493ecf5f6c7f1934f57766ef46c74eaf7c60bf456a1c6fe897",
           "mode": "100644",
@@ -11044,7 +11044,7 @@
             "MIT"
           ]
         },
-        "src/chatterbox/models/s3gen/xvector.py": {
+        "./src/chatterbox/models/s3gen/xvector.py": {
           "git_blob": "6eb99af4aad25b33698211aa033d182d2f753379",
           "sha256": "c7c759920cbf1aac9f12e0a15c1bf3d38da51ca9d3ea7a7b53cf740c86fe17fa",
           "mode": "100644",
@@ -11054,7 +11054,7 @@
           ],
           "license_note": "MIT file declaration; Apache-2.0 3D-Speaker and ESPnet underlying source attribution retained. Mixed permissive source reference in existing isolated selection; not relicensed or redistributed."
         },
-        "src/chatterbox/models/s3gen/matcha/decoder.py": {
+        "./src/chatterbox/models/s3gen/matcha/decoder.py": {
           "git_blob": "6919f32d9d0a04a0c734190d8b815abb40ad69db",
           "sha256": "a9f35df7b3eb1c7defb8744626b32ef0504a519a066f3240fde90393a39b3488",
           "mode": "100644",
@@ -11063,7 +11063,7 @@
           ],
           "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
         },
-        "src/chatterbox/models/s3gen/matcha/flow_matching.py": {
+        "./src/chatterbox/models/s3gen/matcha/flow_matching.py": {
           "git_blob": "add7b08c4661ae7b56a19898cab3e088414a1b40",
           "sha256": "56614b92aad52f713c198ae089d47e6a7df13450f3cf5d1144f65fb34c35107d",
           "mode": "100644",
@@ -11072,7 +11072,7 @@
           ],
           "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
         },
-        "src/chatterbox/models/s3gen/matcha/text_encoder.py": {
+        "./src/chatterbox/models/s3gen/matcha/text_encoder.py": {
           "git_blob": "276eee7350b884cd37fd313f1e44db487a77f577",
           "sha256": "a1e993ad219d95dee864e010d8415e7057abb6131a21550093d83db0279b01cb",
           "mode": "100644",
@@ -11081,7 +11081,7 @@
           ],
           "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
         },
-        "src/chatterbox/models/s3gen/matcha/transformer.py": {
+        "./src/chatterbox/models/s3gen/matcha/transformer.py": {
           "git_blob": "dd1afa3aff5383912209e508676c6885e13ef4ee",
           "sha256": "66ff2092d974a99b251b9d8e5c08bbcecceaedfaf41e2bd8af2b4bc7a56dcbea",
           "mode": "100644",
@@ -11091,7 +11091,7 @@
           ],
           "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
         },
-        "src/chatterbox/models/s3gen/__init__.py": {
+        "./src/chatterbox/models/s3gen/__init__.py": {
           "git_blob": "bef618df9cff52479712a67364c1922b2e27ebff",
           "sha256": "1eb98b785c481502e515676da0e65afbfd8fa2254ae303b6fa9714db6a52730c",
           "mode": "100644",
@@ -11100,7 +11100,7 @@
           ],
           "license_note": "Two import declarations only; upstream MIT root grant retained; referenced runtime not admitted."
         },
-        "src/chatterbox/models/s3gen/const.py": {
+        "./src/chatterbox/models/s3gen/const.py": {
           "git_blob": "ef86d13e752a9571646c2a78f8fffa106ac1ce58",
           "sha256": "0a3a957453060ca081a427e71559889f65e45181e6d7befa649e7314cd90e516",
           "mode": "100644",
@@ -11109,7 +11109,7 @@
           ],
           "license_note": "Two scalar constants; upstream MIT root grant retained."
         },
-        "src/chatterbox/models/s3gen/transformer/__init__.py": {
+        "./src/chatterbox/models/s3gen/transformer/__init__.py": {
           "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "mode": "100644",
@@ -11118,7 +11118,7 @@
           ],
           "license_note": "Empty package initializer; upstream MIT root grant retained."
         },
-        "src/chatterbox/models/s3gen/utils/intmeanflow.py": {
+        "./src/chatterbox/models/s3gen/utils/intmeanflow.py": {
           "git_blob": "a83e712ebc0602c9ca76b720dc4d75f116fda596",
           "sha256": "df3c73d77244518c7b90224c2a5180bf0435d27868f598cb876cfcf812aa5285",
           "mode": "100644",
@@ -11127,7 +11127,7 @@
           ],
           "license_note": "Small tensor-initialization helper cites section 3.3 of arXiv:2510.07979 as method reference; no third-party source attribution identified; upstream MIT root grant retained. Static inspection only."
         },
-        "src/chatterbox/models/s3gen/configs.py": {
+        "./src/chatterbox/models/s3gen/configs.py": {
           "git_blob": "b09b2e52c2873095c81a0d1d7cb97130cefdc7f5",
           "sha256": "15a84f5819e0fe1371ae4f5ac7e3cfb56df52cf36704401586efddd0383697fb",
           "mode": "100644",
@@ -11137,7 +11137,7 @@
           ],
           "license_note": "Six flow parameters exactly match CosyVoice2 configuration at historical Apache-2.0 pin; conservatively preserve Chatterbox MIT and CosyVoice Apache-2.0 grants."
         },
-        "src/chatterbox/models/s3gen/utils/mel.py": {
+        "./src/chatterbox/models/s3gen/utils/mel.py": {
           "git_blob": "907d2b5770d2690b3e53a05e1952e3848b96ee41",
           "sha256": "afbb6fe14c30e104cb2617230daa2a6770f97452948b2e6f6eea4a4c2f4ff3ba",
           "mode": "100644",
@@ -11147,7 +11147,7 @@
           ],
           "license_note": "Explicit Matcha-TTS audio.py copy, matching mel cache, pad, STFT and normalization block; earlier HiFi-GAN meldataset.py correlation; default extraction parameters explicitly derive from CosyVoice2 YAML. Preserve MIT source notices and Apache-2.0 configuration provenance."
         },
-        "src/chatterbox/models/s3gen/s3gen.py": {
+        "./src/chatterbox/models/s3gen/s3gen.py": {
           "git_blob": "1207616c3fd4761d5f7bb71bc4bd7e24664e4366",
           "sha256": "b3ea20b6f3f98dacfa3c2c99502bbf3dfbe7a77362f2ce0d16783d4324e6fc96",
           "mode": "100644",
@@ -11156,7 +11156,7 @@
           ],
           "license_note": "Explicit CosyVoice Apache-2.0 adaptation; matching configuration, 24 kHz/16 kHz reference preparation, two-to-one token/mel alignment, prompt feature/embedding arguments, flow and HiFT inference calls. Exact CosyVoice2 YAML, frontend and model source pinned. No runtime/weights clearance."
         },
-        "src/chatterbox/models/s3gen/transformer/positionwise_feed_forward.py": {
+        "./src/chatterbox/models/s3gen/transformer/positionwise_feed_forward.py": {
           "git_blob": "b7a2cf6e7315e3a5ed2794423daff0a59cc5b208",
           "sha256": "6e8038e3bcc8ca086ddca508fb9b9d40bf3ab98bebabcf5c94935d032329d0f8",
           "mode": "100644",
@@ -11164,6 +11164,159 @@
             "Apache-2.0"
           ],
           "license_note": "Byte-identical historical CosyVoice file with Shigeki Karita/Mobvoi attribution; corresponding WeNet and ESPnet source, explicit LitGPT PR #823 merge and Mistral historical MoE source: top-k routing, per-expert weighted accumulation and reshape; all Apache-2.0 licenses preserved."
+        },
+        "./example_for_mac.py": {
+          "git_blob": "9e6a2490243edba42423a0f96c73b15e1323f744",
+          "sha256": "bd41e3fa1011555af14500f2970589a993bdf8ae07bfffe6593051f3b45dd35c",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. macOS speech example, no execution or model acquisition."
+        },
+        "./example_tts.py": {
+          "git_blob": "7cce350581a8c48433563dc5863c853815ce88f7",
+          "sha256": "d0736f855d99c173977020fd9e5130d054465ae2117deaffaffde4de1aadcb4f",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. English/multilingual speech example, no execution or model acquisition."
+        },
+        "./example_tts_nano.py": {
+          "git_blob": "2f677b3409f1f36d8d228c491ef761f25829989e",
+          "sha256": "ae99bf2c4f8cd0275aaff6326831da26ba13b54ae198943d642bda33d49f76de",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Nano speech example, no execution or voice cloning."
+        },
+        "./example_tts_turbo.py": {
+          "git_blob": "2d9a7e312a31f69ce263d28046118b8042ac6e20",
+          "sha256": "4e2062e56140bd8113e22073026678e32572e2bd27b821491a0e7b8435a0a1b9",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Turbo speech example, no execution or voice cloning."
+        },
+        "./example_vc.py": {
+          "git_blob": "6255a0a38a49b41813112d7dea98982a9f4d0624",
+          "sha256": "bfd8aab938279acd86565cd792ed3133021c7637a9e4252a8f4cc627730b3b11",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Voice conversion example, no execution or voice cloning."
+        },
+        "./gradio_tts_app.py": {
+          "git_blob": "cda7912bbc475a8cc0d2f3c1f76a8c7f6688c669",
+          "sha256": "0176a9f4a2279f26947fc83719414f6b9a8e001bc34d70f9bec9534b64bb4422",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Gradio TTS interface example; no server startup or model download."
+        },
+        "./gradio_tts_turbo_app.py": {
+          "git_blob": "a903132128e8f1d9fa8db10a9fac8724b80ebd72",
+          "sha256": "e38e33e363783c1b43ed392d1470afc34d631f7f98e1a378b6671b80c5b515bd",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Gradio Turbo interface source; embedded external demo audio URL is not a license grant and may not be fetched or played by this admission."
+        },
+        "./gradio_vc_app.py": {
+          "git_blob": "2202e6ba15aacd912a4350081cf9c86785568d0d",
+          "sha256": "48a1d5c82017156b69b69a004ade78e74735a86ff18f253a9918deb53db85e48",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Gradio voice conversion interface; no server startup or voice cloning."
+        },
+        "./multilingual_app.py": {
+          "git_blob": "719e534eaca06e4405f1ff9bb2051a3ba00d4885",
+          "sha256": "b3ac8593363909f68d71a9cfe198094ce2e39a813f4733186413e46346aed0b3",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Multilingual interface source and sample strings; external demo audio URLs are not admitted, fetched or played."
+        },
+        "./src/chatterbox/__init__.py": {
+          "git_blob": "190cfbf2301b48bb985ae0b2adbf771f60a35918",
+          "sha256": "dab20a9fb088c06cba044bc3b0ba2c52a914d5b5d51e6266bfd220d23f1bea41",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Version lookup and package imports."
+        },
+        "./src/chatterbox/finetune.py": {
+          "git_blob": "0973629a2552c14b57d811199da805f375658892",
+          "sha256": "f7245cf97a0d7f52ebecb62cc4ad40859f624bc406def96160ebb7267d799dcb",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Training, local manifest validation, checkpoint load/save and preview logic; dataset, checkpoint and training execution not admitted."
+        },
+        "./src/chatterbox/models/__init__.py": {
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Empty model package initializer."
+        },
+        "./src/chatterbox/models/utils.py": {
+          "git_blob": "a4abce5d072e1a7d3699051130913661a5605af0",
+          "sha256": "c30615629f906acf71c67104a78d36f682c635e55b808d7d8022d47a2738b225",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Small AttrDict helper."
+        },
+        "./src/chatterbox/mtl_tts.py": {
+          "git_blob": "ec5ebff418f6abf283127c4de6bbe99580f29e69",
+          "sha256": "936759044e54cffe8c68b91b32e01da0bc032a1e084f769f0403080d86ad153c",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Multilingual TTS orchestration and conditioning; checkpoint, tokenizer, dependencies, voices and watermark runtime not admitted."
+        },
+        "./src/chatterbox/tts.py": {
+          "git_blob": "4737f1823cf97b7ea98b1b06c1d5d8e3be62cacd",
+          "sha256": "7896787bc17e20eafcd1dce7b8a4a6ea3a6478baab771c60d63e9e81f5564195",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. English TTS orchestration and conditioning; checkpoint, tokenizer, dependencies, voices and watermark runtime not admitted."
+        },
+        "./src/chatterbox/tts_turbo.py": {
+          "git_blob": "e708f0c88abd6c615b64da725f344a1312098433",
+          "sha256": "2f27e8ff2fa35181fdd2849367fb96ecc2cb87a1088ca7520c8bd51946599f08",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Turbo/Nano TTS and conditioning; remote snapshot and fallback network path not admitted."
+        },
+        "./src/chatterbox/vc.py": {
+          "git_blob": "a9c32ed3567192f07eee68a78c0517c1324892fc",
+          "sha256": "4093a7edf32b1174999b00a74b5b83de193763c65249b0d5288d5f45f3ac2d71",
+          "mode": "100644",
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Chatterbox root MIT grant; no conflicting source declaration or explicit external copied-code attribution identified in static review. Voice conversion and conditioning; pretrained checkpoints, builtin voice, dependencies and watermark runtime not admitted."
         }
       },
       "upstream_provenance": [
@@ -11529,7 +11682,129 @@
             }
           }
         }
-      ]
+      ],
+      "excluded_files": {
+        "./.github/workflows/install_check.yml": {
+          "git_blob": "8276d9731af2107fd45520918454b9b4b60dc27b",
+          "mode": "100644",
+          "reason": "CI workflow; execution outside source-only admission."
+        },
+        "./.gitignore": {
+          "git_blob": "18154f54162eaef803cdca01a1062d5700b52d98",
+          "mode": "100644",
+          "reason": "Repository housekeeping; outside Python source admission."
+        },
+        "./Chatterbox-Multilingual.png": {
+          "git_blob": "01c0efafb74474ca902099ad59368f39753d29bb",
+          "mode": "100644",
+          "reason": "Artwork/branding asset; separate rights not qualified."
+        },
+        "./Chatterbox-Turbo.jpg": {
+          "git_blob": "9f7fcc55cef000c5ef1c818c491f135915b9c82a",
+          "mode": "100644",
+          "reason": "Artwork/branding asset; separate rights not qualified."
+        },
+        "./LICENSE": {
+          "git_blob": "c1e82fe06523f528c975719352c223a82c8f28ce",
+          "mode": "100644",
+          "reason": "Exact controlling license already preserved in THIRD_PARTY_NOTICES.md; not an executable source file."
+        },
+        "./README.md": {
+          "git_blob": "0cd5bcc21c0a91b647444922ecae7736d5140a1d",
+          "mode": "100644",
+          "reason": "Upstream documentation and linked media outside Python source boundary."
+        },
+        "./pyproject.toml": {
+          "git_blob": "381ed774eae577cb244d699f47b64953980ce72f",
+          "mode": "100644",
+          "reason": "Build and dependency installation metadata; distribution/dependencies not qualified, including a moving Perth master reference."
+        },
+        "./src/chatterbox/models/s3tokenizer/__init__.py": {
+          "git_blob": "cb2973ab128fde44060d3f2d37e3c1bdc7a25d96",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-s3tokenizer"
+        },
+        "./src/chatterbox/models/s3tokenizer/s3tokenizer.py": {
+          "git_blob": "8648608ae4d8f28bfeec090b5fdb426b6b0ad336",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-s3tokenizer"
+        },
+        "./src/chatterbox/models/t3/__init__.py": {
+          "git_blob": "c15519f6107cd9f4d825e420d2ecbd85e92c8671",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/t3/inference/t3_hf_backend.py": {
+          "git_blob": "239374b21c41700ef7340ca8ca80353af09e4b2a",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/t3/llama_configs.py": {
+          "git_blob": "eb38a7eb867bf6c0c01129722d22c62906607ca3",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/t3/modules/cond_enc.py": {
+          "git_blob": "b5f15c685783fbb048f6c0e86fc2ea8fbf1ec3de",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/t3/modules/learned_pos_emb.py": {
+          "git_blob": "9b197f218192688f743a904676d66ff741eb33e3",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/t3/modules/perceiver.py": {
+          "git_blob": "be9c5b863ce43ab43c0124a8ae0fa125b0da9673",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/t3/modules/t3_config.py": {
+          "git_blob": "000129ac389d0c4417060ce790e20417e7b3ac6a",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/t3/t3.py": {
+          "git_blob": "57532f4f5a35e28a56825699e4bf080e0a25d25f",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-t3"
+        },
+        "./src/chatterbox/models/tokenizers/__init__.py": {
+          "git_blob": "fdf6d727a14bc20a0ce3a5dd41cf1ce44b6b330a",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-tokenizers"
+        },
+        "./src/chatterbox/models/tokenizers/tokenizer.py": {
+          "git_blob": "5e3bd55e3104e1c6715a1e44558250564a06b135",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-tokenizers"
+        },
+        "./src/chatterbox/models/voice_encoder/__init__.py": {
+          "git_blob": "529e1e63e89f179ec06829bfc5f1afc80912433f",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-voice-encoder-source"
+        },
+        "./src/chatterbox/models/voice_encoder/config.py": {
+          "git_blob": "8e9782a20eac8bc41afaf38d80a8af862adac232",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-voice-encoder-source"
+        },
+        "./src/chatterbox/models/voice_encoder/melspec.py": {
+          "git_blob": "69147fc8c591c9364ff829a157af0ea3fcbd5770",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-voice-encoder-source"
+        },
+        "./src/chatterbox/models/voice_encoder/voice_encoder.py": {
+          "git_blob": "d986f17fd6afab59364863b5e92fd56eec21236b",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-voice-encoder-source"
+        },
+        "./tests/test_finetune.py": {
+          "git_blob": "fdc67d5650ffc1899e33af390777dc526de04197",
+          "mode": "100644",
+          "reason": "Independently admitted MIT source scope: chatterbox-finetune-test-source"
+        }
+      }
     },
     {
       "name": "sonic-rift-soundscape-source",

@@ -16864,7 +16864,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: LICENSE
+### chatterbox-python-source-selection: LICENSE
 
 Source: https://github.com/resemble-ai/chatterbox/blob/cc812d31d4a9b05452a1b906b086f5417a4cbd4a/LICENSE
 
@@ -16892,7 +16892,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/cosyvoice/LICENSE
+### chatterbox-python-source-selection: upstream/cosyvoice/LICENSE
 
 Source: https://github.com/FunAudioLLM/CosyVoice/blob/b6c5f9dfd2253c591969c8b13d72a6586e18de72/LICENSE
 
@@ -17784,7 +17784,7 @@ Optional speech, sound and music engines, their packages and their model
 weights are licensed separately by their owners. See THIRD_PARTY_NOTICES.md.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/wenet/LICENSE
+### chatterbox-python-source-selection: upstream/wenet/LICENSE
 
 Source: https://github.com/wenet-e2e/wenet/blob/d2c41cb34258b4e696bc3e87f88b20ee76e4bae8/LICENSE
 
@@ -17992,7 +17992,7 @@ Source: https://github.com/wenet-e2e/wenet/blob/d2c41cb34258b4e696bc3e87f88b20ee
    limitations under the License.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/LICENSE
+### chatterbox-python-source-selection: upstream/espnet/LICENSE
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/LICENSE
 
@@ -18200,7 +18200,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
    limitations under the License.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/conformer/convolution.py.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/conformer/convolution.py.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/espnet/nets/pytorch_backend/conformer/convolution.py
 
@@ -18210,7 +18210,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/conformer/encoder_layer.py.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/conformer/encoder_layer.py.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/espnet/nets/pytorch_backend/conformer/encoder_layer.py
 
@@ -18219,7 +18219,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/transformer/encoder_layer.py.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/transformer/encoder_layer.py.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/espnet/nets/pytorch_backend/transformer/encoder_layer.py
 
@@ -18228,7 +18228,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/transformer/embedding.py.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/transformer/embedding.py.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/espnet/nets/pytorch_backend/transformer/embedding.py
 
@@ -18237,7 +18237,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/transformer/subsampling.py.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/transformer/subsampling.py.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/espnet/nets/pytorch_backend/transformer/subsampling.py
 
@@ -18246,7 +18246,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/conformer/encoder.py.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/conformer/encoder.py.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/espnet/nets/pytorch_backend/conformer/encoder.py
 
@@ -18255,7 +18255,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/transformer/encoder.py.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/transformer/encoder.py.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ababe684/espnet/nets/pytorch_backend/transformer/encoder.py
 
@@ -18264,7 +18264,7 @@ Source: https://github.com/espnet/espnet/blob/5410797ebc8c4db040a3c0e23eb47051ab
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/transformer/embedding.py-20210219.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/transformer/embedding.py-20210219.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/4aa87ea8f4b51bad6655b79d56264975df499aa1/espnet/nets/pytorch_backend/transformer/embedding.py
 
@@ -18273,7 +18273,7 @@ Source: https://github.com/espnet/espnet/blob/4aa87ea8f4b51bad6655b79d56264975df
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/conformer/swish.py-20210219.copyright-header
+### chatterbox-python-source-selection: upstream/espnet/conformer/swish.py-20210219.copyright-header
 
 Source: https://github.com/espnet/espnet/blob/4aa87ea8f4b51bad6655b79d56264975df499aa1/espnet/nets/pytorch_backend/conformer/swish.py
 
@@ -18283,7 +18283,7 @@ Source: https://github.com/espnet/espnet/blob/4aa87ea8f4b51bad6655b79d56264975df
 #  Apache 2.0  (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/espnet/LICENSE-20210219
+### chatterbox-python-source-selection: upstream/espnet/LICENSE-20210219
 
 Source: https://github.com/espnet/espnet/blob/4aa87ea8f4b51bad6655b79d56264975df499aa1/LICENSE
 
@@ -18491,7 +18491,7 @@ Source: https://github.com/espnet/espnet/blob/4aa87ea8f4b51bad6655b79d56264975df
    limitations under the License.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/snake/LICENSE
+### chatterbox-python-source-selection: upstream/snake/LICENSE
 
 Source: https://github.com/EdwardDixon/snake/blob/3d3cc95b82c43a885501720f87e4698f50965d99/LICENSE
 
@@ -18519,7 +18519,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/bigvgan/LICENSE
+### chatterbox-python-source-selection: upstream/bigvgan/LICENSE
 
 Source: https://github.com/NVIDIA/BigVGAN/blob/c79aa203b409e1fd52842552f09672189aaaa839/LICENSE
 
@@ -18547,7 +18547,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/bigvgan/incl_licenses/LICENSE_2
+### chatterbox-python-source-selection: upstream/bigvgan/incl_licenses/LICENSE_2
 
 Source: https://github.com/NVIDIA/BigVGAN/blob/c79aa203b409e1fd52842552f09672189aaaa839/incl_licenses/LICENSE_2
 
@@ -18575,7 +18575,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/whisper/LICENSE
+### chatterbox-python-source-selection: upstream/whisper/LICENSE
 
 Source: https://github.com/openai/whisper/blob/e58f28804528831904c3b6f2c0e473f346223433/LICENSE
 
@@ -18603,7 +18603,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/hifigan/LICENSE
+### chatterbox-python-source-selection: upstream/hifigan/LICENSE
 
 Source: https://github.com/jik876/hifi-gan/blob/4769534d45265d52a904b850da5a622601885777/LICENSE
 
@@ -18631,7 +18631,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/parallelwavegan/LICENSE
+### chatterbox-python-source-selection: upstream/parallelwavegan/LICENSE
 
 Source: https://github.com/kan-bayashi/ParallelWaveGAN/blob/22f097e14d02be8fc77bad1ac1cf9943424a08ae/LICENSE
 
@@ -18659,7 +18659,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/bigvgan/incl_licenses/LICENSE_1
+### chatterbox-python-source-selection: upstream/bigvgan/incl_licenses/LICENSE_1
 
 Source: https://github.com/NVIDIA/BigVGAN/blob/c79aa203b409e1fd52842552f09672189aaaa839/incl_licenses/LICENSE_1
 
@@ -18687,7 +18687,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/funasr/LICENSE
+### chatterbox-python-source-selection: upstream/funasr/LICENSE
 
 Source: https://github.com/alibaba-damo-academy/FunASR/blob/ab2148ec182db2b5d18d38f2dd690922d2cf56b8/LICENSE
 
@@ -18714,7 +18714,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/3dspeaker/speakerlab/models/campplus/DTDNN.py.copyright-header
+### chatterbox-python-source-selection: upstream/3dspeaker/speakerlab/models/campplus/DTDNN.py.copyright-header
 
 Source: https://github.com/alibaba-damo-academy/3D-Speaker/blob/776734858f8d338fbcde7909df32f384e37b3a1a/speakerlab/models/campplus/DTDNN.py
 
@@ -18723,7 +18723,7 @@ Source: https://github.com/alibaba-damo-academy/3D-Speaker/blob/776734858f8d338f
 # Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/3dspeaker/speakerlab/models/campplus/layers.py.copyright-header
+### chatterbox-python-source-selection: upstream/3dspeaker/speakerlab/models/campplus/layers.py.copyright-header
 
 Source: https://github.com/alibaba-damo-academy/3D-Speaker/blob/776734858f8d338fbcde7909df32f384e37b3a1a/speakerlab/models/campplus/layers.py
 
@@ -18732,7 +18732,7 @@ Source: https://github.com/alibaba-damo-academy/3D-Speaker/blob/776734858f8d338f
 # Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/3dspeaker/LICENSE
+### chatterbox-python-source-selection: upstream/3dspeaker/LICENSE
 
 Source: https://github.com/alibaba-damo-academy/3D-Speaker/blob/776734858f8d338fbcde7909df32f384e37b3a1a/LICENSE
 
@@ -18940,7 +18940,7 @@ Source: https://github.com/alibaba-damo-academy/3D-Speaker/blob/776734858f8d338f
    limitations under the License.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/matcha/LICENSE
+### chatterbox-python-source-selection: upstream/matcha/LICENSE
 
 Source: https://github.com/shivammehta25/Matcha-TTS/blob/256adc55d3219053d2d086db3f9bd9a4bde96fb1/LICENSE
 
@@ -18968,7 +18968,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/glowtts/LICENSE
+### chatterbox-python-source-selection: upstream/glowtts/LICENSE
 
 Source: https://github.com/jaywalnut310/glow-tts/blob/13e997689d643410f5d9f1f9a73877ae85e19bc2/LICENSE
 
@@ -18996,7 +18996,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/labml/license
+### chatterbox-python-source-selection: upstream/labml/license
 
 Source: https://github.com/labmlai/annotated_deep_learning_paper_implementations/blob/a0679ecd90b41b8e012995a6bdf095edae590b17/license
 
@@ -19024,7 +19024,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/diffusers/LICENSE
+### chatterbox-python-source-selection: upstream/diffusers/LICENSE
 
 Source: https://github.com/huggingface/diffusers/blob/7f551e29ff4ad05615cb38530a8940811f9e5936/LICENSE
 
@@ -19232,7 +19232,7 @@ Source: https://github.com/huggingface/diffusers/blob/7f551e29ff4ad05615cb38530a
    limitations under the License.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/diffusers/attention.py.copyright-header
+### chatterbox-python-source-selection: upstream/diffusers/attention.py.copyright-header
 
 Source: https://github.com/huggingface/diffusers/blob/7f551e29ff4ad05615cb38530a8940811f9e5936/src/diffusers/models/attention.py
 
@@ -19252,7 +19252,7 @@ Source: https://github.com/huggingface/diffusers/blob/7f551e29ff4ad05615cb38530a
 # limitations under the License.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/litgpt/LICENSE
+### chatterbox-python-source-selection: upstream/litgpt/LICENSE
 
 Source: https://github.com/Lightning-AI/litgpt/blob/74b8df0c3f07fc31d9d1a49e870a1f7955329ad8/LICENSE
 
@@ -19460,7 +19460,7 @@ Source: https://github.com/Lightning-AI/litgpt/blob/74b8df0c3f07fc31d9d1a49e870a
    limitations under the License.
 ```
 
-### chatterbox-s3gen-flow-source-selection: upstream/mistral-src/LICENSE
+### chatterbox-python-source-selection: upstream/mistral-src/LICENSE
 
 Source: https://github.com/mistralai/mistral-src/blob/b46d6de2ee5ba5a9dc6f8ecac2a8a38251377929/LICENSE
 
@@ -19666,4 +19666,32 @@ Source: https://github.com/mistralai/mistral-src/blob/b46d6de2ee5ba5a9dc6f8ecac2
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+```
+
+### chatterbox-finetune-test-source: LICENSE
+
+Source: https://github.com/resemble-ai/chatterbox/blob/cc812d31d4a9b05452a1b906b086f5417a4cbd4a/LICENSE
+
+```text
+MIT License
+
+Copyright (c) 2025 Resemble AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
