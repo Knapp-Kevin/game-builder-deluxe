@@ -129,7 +129,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 13)
+        self.assertEqual(len(selections), 12)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -223,6 +223,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
 
 
     def test_rift_and_chatterbox_boundaries(self):
+        from pipelines.audit_licenses import selection_matches_tree
         manifest = json.loads((ROOT / "manifest.json").read_text())
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         ch = next(e for e in lock["packages"] if e["name"] == "chatterbox-s3gen-flow-source-selection")
@@ -233,29 +234,43 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             "transformer/activation.py", "transformer/embedding.py",
             "transformer/subsampling.py", "transformer/upsample_encoder.py",
             "hifigan.py", "xvector.py", "matcha/decoder.py", "matcha/flow_matching.py",
-            "matcha/text_encoder.py", "matcha/transformer.py")})
-        self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 14)
+            "matcha/text_encoder.py", "matcha/transformer.py",
+            "__init__.py", "configs.py", "const.py", "s3gen.py", "transformer/__init__.py",
+            "transformer/positionwise_feed_forward.py", "utils/intmeanflow.py", "utils/mel.py")})
+        self.assertEqual(ch["kind"], "git-subtree")
+        self.assertNotIn("excluded_files", ch)
+        partition = copy.deepcopy(ch)
+        key = ch["source_path"] + "/__init__.py"
+        partition["excluded_files"] = {key: {**partition["files"].pop(key), "reason": "test-only reconstruction"}}
+        self.assertTrue(selection_matches_tree(partition))
+        partition["files"][ch["source_path"] + "/const.py"]["git_blob"] = "0" * 40
+        self.assertFalse(selection_matches_tree(partition))
+        self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 18)
         self.assertEqual({(p["repository"], p["commit"]): len(p["files"]) for p in ch["upstream_provenance"]},
-                         {("https://github.com/FunAudioLLM/CosyVoice", "b6c5f9dfd2253c591969c8b13d72a6586e18de72"): 14,
-                          ("https://github.com/wenet-e2e/wenet", "d2c41cb34258b4e696bc3e87f88b20ee76e4bae8"): 6,
-                          ("https://github.com/espnet/espnet", "5410797ebc8c4db040a3c0e23eb47051ababe684"): 8,
+                         {("https://github.com/FunAudioLLM/CosyVoice", "b6c5f9dfd2253c591969c8b13d72a6586e18de72"): 18,
+                          ("https://github.com/wenet-e2e/wenet", "d2c41cb34258b4e696bc3e87f88b20ee76e4bae8"): 7,
+                          ("https://github.com/espnet/espnet", "5410797ebc8c4db040a3c0e23eb47051ababe684"): 9,
                           ("https://github.com/espnet/espnet", "4aa87ea8f4b51bad6655b79d56264975df499aa1"): 2,
                           ("https://github.com/EdwardDixon/snake", "3d3cc95b82c43a885501720f87e4698f50965d99"): 1,
                           ("https://github.com/NVIDIA/BigVGAN", "c79aa203b409e1fd52842552f09672189aaaa839"): 3,
                           ("https://github.com/openai/whisper", "e58f28804528831904c3b6f2c0e473f346223433"): 1,
-                          ("https://github.com/jik876/hifi-gan", "4769534d45265d52a904b850da5a622601885777"): 2,
+                          ("https://github.com/jik876/hifi-gan", "4769534d45265d52a904b850da5a622601885777"): 3,
                           ("https://github.com/kan-bayashi/ParallelWaveGAN", "22f097e14d02be8fc77bad1ac1cf9943424a08ae"): 3,
                           ("https://github.com/alibaba-damo-academy/FunASR", "ab2148ec182db2b5d18d38f2dd690922d2cf56b8"): 3,
                           ("https://github.com/alibaba-damo-academy/3D-Speaker", "776734858f8d338fbcde7909df32f384e37b3a1a"): 2,
-                          ("https://github.com/shivammehta25/Matcha-TTS", "256adc55d3219053d2d086db3f9bd9a4bde96fb1"): 4,
+                          ("https://github.com/shivammehta25/Matcha-TTS", "256adc55d3219053d2d086db3f9bd9a4bde96fb1"): 5,
                           ("https://github.com/jaywalnut310/glow-tts", "13e997689d643410f5d9f1f9a73877ae85e19bc2"): 4,
                           ("https://github.com/labmlai/annotated_deep_learning_paper_implementations", "a0679ecd90b41b8e012995a6bdf095edae590b17"): 1,
-                          ("https://github.com/huggingface/diffusers", "7f551e29ff4ad05615cb38530a8940811f9e5936"): 1})
-        self.assertEqual(len(ch["licenses"]), 30)
-        for path in ("hifigan.py", "xvector.py", "matcha/transformer.py"):
+                          ("https://github.com/huggingface/diffusers", "7f551e29ff4ad05615cb38530a8940811f9e5936"): 1,
+                          ("https://github.com/Lightning-AI/litgpt", "74b8df0c3f07fc31d9d1a49e870a1f7955329ad8"): 1,
+                          ("https://github.com/mistralai/mistral-src", "b46d6de2ee5ba5a9dc6f8ecac2a8a38251377929"): 1})
+        self.assertEqual(len(ch["licenses"]), 32)
+        for path in ("hifigan.py", "xvector.py", "matcha/transformer.py", "configs.py", "utils/mel.py"):
             self.assertEqual(set(ch["files"][ch["source_path"] + "/" + path]["license_components"]), {"MIT", "Apache-2.0"})
-        for path in ("matcha/decoder.py", "matcha/flow_matching.py", "matcha/text_encoder.py"):
+        for path in ("matcha/decoder.py", "matcha/flow_matching.py", "matcha/text_encoder.py", "__init__.py", "const.py", "transformer/__init__.py", "utils/intmeanflow.py"):
             self.assertEqual(ch["files"][ch["source_path"] + "/" + path]["license_components"], ["MIT"])
+        for path in ("s3gen.py", "transformer/positionwise_feed_forward.py"):
+            self.assertEqual(ch["files"][ch["source_path"] + "/" + path]["license_components"], ["Apache-2.0"])
         self.assertEqual(ch["upstream_provenance"][0]["commit"], "b6c5f9dfd2253c591969c8b13d72a6586e18de72")
         sonic = [e for e in lock["packages"] if e["name"].startswith("sonic-rift-")]
         self.assertEqual({e["source_path"]: len(e["files"]) for e in sonic},

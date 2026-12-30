@@ -242,3 +242,14 @@ All new upstream entries are provenance only, not added runtime packages or disc
 | Chatterbox S3Gen | Existing exact pin | Six additional files, 19 total in isolated mixed-license selection. No standalone runtime dependency or repository admission. |
 
 Existing CosyVoice, ESPnet, BigVGAN and Snake evidence extended or retained; full dependency/model rights remain held.
+
+## Chatterbox final S3Gen exclusions (2026-12-30)
+
+| Candidate/source | Exact pin | Disposition |
+|---|---|---|
+| [Chatterbox S3Gen](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a/src/chatterbox/models/s3gen) | Existing pin | All eight formerly excluded Python files verified; complete 27-file mixed MIT/Apache-2.0 subtree now isolated as an inert source lock. |
+| [LitGPT](https://github.com/Lightning-AI/litgpt/commit/74b8df0c3f07fc31d9d1a49e870a1f7955329ad8) | PR #823 merge | Exact Apache-2.0 LICENSE and historical MoE implementation; provenance only. |
+| [Mistral source](https://github.com/mistralai/mistral-src/tree/b46d6de2ee5ba5a9dc6f8ecac2a8a38251377929) | Historical b46d6 | Exact Apache-2.0 LICENSE and MoE implementation; provenance only. |
+| CosyVoice, Matcha-TTS, HiFi-GAN, WeNet, ESPnet | Existing verified pins | Additional exact source hashes and original MIT/Apache-2.0 notices used to support the final exclusions. |
+
+No new star observations, dependencies or runtime activation. See [per-file evidence](docs/COMPONENT_ADMISSION.md#chatterbox-s3gen-full-source-boundary-2026-12-30). Whole Chatterbox distribution, model weights and voice/runtime rights remain held.

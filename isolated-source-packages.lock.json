@@ -10722,7 +10722,7 @@
       "license": "Apache-2.0",
       "source_only": true,
       "runtime_enabled": false,
-      "kind": "git-file-selection",
+      "kind": "git-subtree",
       "repository": "https://github.com/resemble-ai/chatterbox",
       "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
       "source_path": "src/chatterbox/models/s3gen",
@@ -10952,6 +10952,20 @@
           "commit": "7f551e29ff4ad05615cb38530a8940811f9e5936",
           "upstream_path": "src/diffusers/models/attention.py",
           "extraction": "Original copyright and Apache-2.0 declaration header"
+        },
+        {
+          "path": "upstream/litgpt/LICENSE",
+          "sha256": "ab89ceca19ca531005699095ca542f982fac92efd82f954f49ac17aa99a37cda",
+          "repository": "https://github.com/Lightning-AI/litgpt",
+          "commit": "74b8df0c3f07fc31d9d1a49e870a1f7955329ad8",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/mistral-src/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "repository": "https://github.com/mistralai/mistral-src",
+          "commit": "b46d6de2ee5ba5a9dc6f8ecac2a8a38251377929",
+          "upstream_path": "LICENSE"
         }
       ],
       "isolation": "external-process-only",
@@ -11076,48 +11090,80 @@
             "Apache-2.0"
           ],
           "license_note": "Coherent Matcha mixed-permissive subtree; MIT original grant retained; Apache-2.0 Diffusers derivative in transformer retained under separate original license. No relicensing or redistribution."
-        }
-      },
-      "excluded_files": {
+        },
         "src/chatterbox/models/s3gen/__init__.py": {
           "git_blob": "bef618df9cff52479712a67364c1922b2e27ebff",
+          "sha256": "1eb98b785c481502e515676da0e65afbfd8fa2254ae303b6fa9714db6a52730c",
           "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/configs.py": {
-          "git_blob": "b09b2e52c2873095c81a0d1d7cb97130cefdc7f5",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Two import declarations only; upstream MIT root grant retained; referenced runtime not admitted."
         },
         "src/chatterbox/models/s3gen/const.py": {
           "git_blob": "ef86d13e752a9571646c2a78f8fffa106ac1ce58",
+          "sha256": "0a3a957453060ca081a427e71559889f65e45181e6d7befa649e7314cd90e516",
           "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/s3gen.py": {
-          "git_blob": "1207616c3fd4761d5f7bb71bc4bd7e24664e4366",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Two scalar constants; upstream MIT root grant retained."
         },
         "src/chatterbox/models/s3gen/transformer/__init__.py": {
           "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
-        },
-        "src/chatterbox/models/s3gen/transformer/positionwise_feed_forward.py": {
-          "git_blob": "b7a2cf6e7315e3a5ed2794423daff0a59cc5b208",
-          "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Empty package initializer; upstream MIT root grant retained."
         },
         "src/chatterbox/models/s3gen/utils/intmeanflow.py": {
           "git_blob": "a83e712ebc0602c9ca76b720dc4d75f116fda596",
+          "sha256": "df3c73d77244518c7b90224c2a5180bf0435d27868f598cb876cfcf812aa5285",
           "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+          "license_components": [
+            "MIT"
+          ],
+          "license_note": "Small tensor-initialization helper cites section 3.3 of arXiv:2510.07979 as method reference; no third-party source attribution identified; upstream MIT root grant retained. Static inspection only."
+        },
+        "src/chatterbox/models/s3gen/configs.py": {
+          "git_blob": "b09b2e52c2873095c81a0d1d7cb97130cefdc7f5",
+          "sha256": "15a84f5819e0fe1371ae4f5ac7e3cfb56df52cf36704401586efddd0383697fb",
+          "mode": "100644",
+          "license_components": [
+            "MIT",
+            "Apache-2.0"
+          ],
+          "license_note": "Six flow parameters exactly match CosyVoice2 configuration at historical Apache-2.0 pin; conservatively preserve Chatterbox MIT and CosyVoice Apache-2.0 grants."
         },
         "src/chatterbox/models/s3gen/utils/mel.py": {
           "git_blob": "907d2b5770d2690b3e53a05e1952e3848b96ee41",
+          "sha256": "afbb6fe14c30e104cb2617230daa2a6770f97452948b2e6f6eea4a4c2f4ff3ba",
           "mode": "100644",
-          "reason": "Outside exact reviewed source boundary; no execution or redistribution clearance"
+          "license_components": [
+            "MIT",
+            "Apache-2.0"
+          ],
+          "license_note": "Explicit Matcha-TTS audio.py copy, matching mel cache, pad, STFT and normalization block; earlier HiFi-GAN meldataset.py correlation; default extraction parameters explicitly derive from CosyVoice2 YAML. Preserve MIT source notices and Apache-2.0 configuration provenance."
+        },
+        "src/chatterbox/models/s3gen/s3gen.py": {
+          "git_blob": "1207616c3fd4761d5f7bb71bc4bd7e24664e4366",
+          "sha256": "b3ea20b6f3f98dacfa3c2c99502bbf3dfbe7a77362f2ce0d16783d4324e6fc96",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Explicit CosyVoice Apache-2.0 adaptation; matching configuration, 24 kHz/16 kHz reference preparation, two-to-one token/mel alignment, prompt feature/embedding arguments, flow and HiFT inference calls. Exact CosyVoice2 YAML, frontend and model source pinned. No runtime/weights clearance."
+        },
+        "src/chatterbox/models/s3gen/transformer/positionwise_feed_forward.py": {
+          "git_blob": "b7a2cf6e7315e3a5ed2794423daff0a59cc5b208",
+          "sha256": "6e8038e3bcc8ca086ddca508fb9b9d40bf3ab98bebabcf5c94935d032329d0f8",
+          "mode": "100644",
+          "license_components": [
+            "Apache-2.0"
+          ],
+          "license_note": "Byte-identical historical CosyVoice file with Shigeki Karita/Mobvoi attribution; corresponding WeNet and ESPnet source, explicit LitGPT PR #823 merge and Mistral historical MoE source: top-k routing, per-expert weighted accumulation and reshape; all Apache-2.0 licenses preserved."
         }
       },
       "upstream_provenance": [
@@ -11180,6 +11226,22 @@
             "cosyvoice/hifigan/generator.py": {
               "git_blob": "326a1a70ae7707662939c20493b3a8e4b0906216",
               "sha256": "f74601e6febeb410a961e8ed8931b44074d385ded7f6f77ee918a029b3d42626"
+            },
+            "examples/libritts/cosyvoice2/conf/cosyvoice2.yaml": {
+              "git_blob": "df3610908881b31156b584e9c34be42179ffdab9",
+              "sha256": "55be636c47022d74406ff122e8f9d21b60c02ef6ffa6f3fa7c964c6604b12cb3"
+            },
+            "cosyvoice/cli/frontend.py": {
+              "git_blob": "36dcd1893533c6fb1f03b6f45d92f6425f7b36f4",
+              "sha256": "670ccb31a87d3844d41dc2b47904d56bd10768f76e7f67d11f4c7e32cf490151"
+            },
+            "cosyvoice/cli/model.py": {
+              "git_blob": "c1e441f08bc672eaf62b96b517413765f6ce7773",
+              "sha256": "f4b28b87d146610104248b4a9a9aa7de907b092a3845a57d7bcb89f9bdd64a25"
+            },
+            "cosyvoice/transformer/positionwise_feed_forward.py": {
+              "git_blob": "b7a2cf6e7315e3a5ed2794423daff0a59cc5b208",
+              "sha256": "6e8038e3bcc8ca086ddca508fb9b9d40bf3ab98bebabcf5c94935d032329d0f8"
             }
           }
         },
@@ -11210,6 +11272,10 @@
             "wenet/transformer/encoder.py": {
               "git_blob": "9add7e892cc7b8be2ca7891833700fe8be555bd8",
               "sha256": "a47d3cc0d48bd07b43b8f3cd14808b9120c98519671e0959a16f3211ae268b3b"
+            },
+            "wenet/transformer/positionwise_feed_forward.py": {
+              "git_blob": "73ba239e3f1e68f65650961f2c4ee6758729a06e",
+              "sha256": "b53f745eda61f07deb52975e4a6d2682eda361d08653fcefd7c4c01b7201a081"
             }
           }
         },
@@ -11248,6 +11314,10 @@
             "espnet/nets/pytorch_backend/nets_utils.py": {
               "git_blob": "497a3282b91c30899992101bb0123a6791529494",
               "sha256": "feef0f8e1e0e18493ae158227f5295226c0bd4aa089c04e9ff8e8a0cffe051f6"
+            },
+            "espnet/nets/pytorch_backend/transformer/positionwise_feed_forward.py": {
+              "git_blob": "219679209c2c4ab8ac71bbaf174bb21db65499dc",
+              "sha256": "c4db61e228ba3c55158d20ce53a1d5ec13e87a34148d38164230d4ac93d506b2"
             }
           }
         },
@@ -11314,6 +11384,10 @@
             "utils.py": {
               "git_blob": "aa2a536e6205ba4252b41bdfe05b491908b500be",
               "sha256": "bd93329bf20c16d5226bd9e57d26b1a4afc453fb267081d810a8e0d4ddc73bed"
+            },
+            "meldataset.py": {
+              "git_blob": "4502924513ce20fe972732c000b9d81dc6989480",
+              "sha256": "962d677d612eda63dd0cfecec8b85a6f01be5b3626e3bdba98139d0f689e9022"
             }
           }
         },
@@ -11386,6 +11460,10 @@
             "matcha/models/components/transformer.py": {
               "git_blob": "dd1afa3aff5383912209e508676c6885e13ef4ee",
               "sha256": "66ff2092d974a99b251b9d8e5c08bbcecceaedfaf41e2bd8af2b4bc7a56dcbea"
+            },
+            "matcha/utils/audio.py": {
+              "git_blob": "0bcd74df47fb006f68deb5a5f4a4c2fb0aa84f57",
+              "sha256": "2f741064bfcc9485d19a42356496d8ae24dec80c3d6ef5ca7f4e8abfbf9c61ca"
             }
           }
         },
@@ -11428,6 +11506,26 @@
             "src/diffusers/models/attention.py": {
               "git_blob": "804c34d617d3ad00a88ef1be926a578270f0a2e8",
               "sha256": "86078058e7f1732f0f07e250a8583b51b2ff7f7898f6e2bc6bd2bfbcd41ebc0c"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/Lightning-AI/litgpt",
+          "commit": "74b8df0c3f07fc31d9d1a49e870a1f7955329ad8",
+          "files": {
+            "lit_gpt/model.py": {
+              "git_blob": "9682609c60f50125d289de36f9ca025f1c1821fa",
+              "sha256": "e06be41a5750ac5e5e28a23a7beb9dc733c1d01ae56a8bae8d0a4331fa5a56e1"
+            }
+          }
+        },
+        {
+          "repository": "https://github.com/mistralai/mistral-src",
+          "commit": "b46d6de2ee5ba5a9dc6f8ecac2a8a38251377929",
+          "files": {
+            "moe_one_file_ref.py": {
+              "git_blob": "4def8e4863882eca0d3731d00af246d52f500a75",
+              "sha256": "5f49de99ef846645db018ff1df6ebbcbb7bd0910046a4e433d18edb5a388d4df"
             }
           }
         }

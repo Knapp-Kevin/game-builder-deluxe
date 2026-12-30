@@ -382,7 +382,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
-      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Whole distribution, s3gen, models/voices and runtime held. Nineteen S3Gen flow/pitch, class registry, mask, transformer, HiFi-GAN, XVector and Matcha mixed-permissive source files with explicit Apache-2.0 headers and exact historical CosyVoice, WeNet, ESPnet, Snake, BigVGAN, Whisper, HiFi-GAN, ParallelWaveGAN, FunASR, 3D-Speaker, Matcha-TTS, Glow-TTS, labml and Diffusers license/source provenance now isolated; remaining mixed S3Gen and runtime held.",
+      "integration": "Four MIT source scopes locked: t3, s3tokenizer, tokenizers, voice encoder (historical RTVC MIT notice and source attribution pinned). Complete 27-file S3Gen subtree source-locked at the existing pin with mixed original MIT/Apache-2.0 grants and exact pinned derivative notices, including Matcha, CosyVoice, HiFi-GAN, LitGPT and Mistral. No code copied or runtime enabled; whole distribution, models, voices and dependencies remain held.",
       "last_commit_date": "2026-12-25"
     },
     {
@@ -1115,7 +1115,7 @@
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "683e441ea681890043d64e7cfcd00722dd3cc711d202866efd0d0cf8fe9919ab",
+    "sha256": "26a283e22c871480eeb56ebe9daead4631f46d5d9225b8dbe7ed7c5f1d91a5d4",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1625,7 +1625,7 @@
         "name": "chatterbox-s3gen-flow-source-selection",
         "license": "Apache-2.0",
         "source_only": true,
-        "kind": "git-file-selection",
+        "kind": "git-subtree",
         "version": "commit-cc812d31d4a9",
         "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
       },
