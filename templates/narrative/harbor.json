@@ -1,0 +1,17 @@
+{
+  "premise": "A coastal settlement relies on a lantern bridge that opens with tidal power.",
+  "tone": {"intent": "optimistic exploration", "boundaries": ["no graphic violence"]},
+  "state": {"bridge_open": false, "harbor_trust": 0, "repair_parts": 1},
+  "start": "arrival",
+  "nodes": {
+    "arrival": {
+      "text": "The lantern bridge is dark. A harbor keeper offers a choice.",
+      "choices": [
+        {"label": "Repair the bridge", "target": "bridge", "effects": {"bridge_open": true, "repair_parts": 0}},
+        {"label": "Help the ferry keeper", "target": "ferry", "effects": {"harbor_trust": 1}}
+      ]
+    },
+    "bridge": {"text": "The bridge lights up and the market reopens.", "choices": []},
+    "ferry": {"text": "The ferry keeper grants passage and remembers your help.", "choices": []}
+  }
+}

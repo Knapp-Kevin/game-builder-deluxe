@@ -55,7 +55,9 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 | Model cleanup and export | [Blender Skills](external/blender-skills), [Blender Open MCP](external/blender-open-mcp) | Separate Blender installation |
 | Other engine routes | [Three.js DevTools](external/threejs-devtools-mcp), [Bevy Buddy](external/bevy-buddy) | Upstream build required; Bevy is source/example assistance |
 | Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
-| Additional candidates | [Research extension](docs/ADDITIONAL_RESEARCH.md) | Sculta, local TTS, asset utilities and Skillz methods await qualification |
+| Local sprite export, procedural 3D and NPC speech | [External adapters](docs/EXTERNAL_ADAPTERS.md) | Pixelorama, Sculta and Kokoro; bounded Linux/Godot handoff passed, external only |
+| Branching narrative | [Narrative fixture](templates/narrative/harbor.json) | Structural validation with `pipelines/validate_narrative.py` |
+| Additional candidates | [Research extension](docs/ADDITIONAL_RESEARCH.md) | Further candidates and admission gates |
 
 ## Connect your agent
 
