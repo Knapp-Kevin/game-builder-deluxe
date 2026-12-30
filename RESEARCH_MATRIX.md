@@ -214,3 +214,15 @@ No new star observations obtained. Pixelorama preferences and top-menu source sc
 | [Chatterbox S3Gen](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a/src/chatterbox/models/s3gen) | Existing exact pin | Convolution and encoder layer now source-locked; nine selected files total, remaining mixed stack held. |
 
 No standalone ESPnet or WeNet runtime dependency or new candidate scope introduced; historical provenance only.
+
+## S3Gen transformer attribution follow-up (2026-12-30)
+
+| Upstream attribution | Pin / date | Disposition |
+|---|---|---|
+| [Edward Dixon Snake](https://github.com/EdwardDixon/snake/tree/3d3cc95b82c43a885501720f87e4698f50965d99) | `3d3cc95b82c43a885501720f87e4698f50965d99` / 2021-02-07 | MIT exact LICENSE and historical activation source |
+| [BigVGAN v1](https://github.com/NVIDIA/BigVGAN/tree/c79aa203b409e1fd52842552f09672189aaaa839) | `c79aa203b409e1fd52842552f09672189aaaa839` / 2023-02-22 | MIT exact root and Snake bundled LICENSE_2; complete normalized Snake class match |
+| [Whisper v20231117](https://github.com/openai/whisper/tree/e58f28804528831904c3b6f2c0e473f346223433) | `e58f28804528831904c3b6f2c0e473f346223433` / 2023-11-17 | MIT exact root and model.py source provenance |
+| [ESPnet #2816](https://github.com/espnet/espnet/pull/2816) | `4aa87ea8f4b51bad6655b79d56264975df499aa1` / 2021-02-19 | Apache-2.0 root and encoder positional source, Swish |
+| Chatterbox | Existing exact pin | Four more transformer files; 13 total isolated source references in S3Gen selection. |
+
+All new upstream entries are provenance only, not added runtime packages or discovery scope.
