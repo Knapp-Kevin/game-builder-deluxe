@@ -20,3 +20,7 @@ For native starter qualification, use `pipelines/qualify_engine.py` with explici
 Use [engine-control MCPs](docs/ENGINE_CONTROL.md) for bounded Bevy headless state, movement and reset, and pre-authorized Unity/Unreal qualification jobs. The native jobs have a fixed target, executable and new output; never represent fixture acceptance as live editor acceptance or enable an upstream bridge based solely on an inventory handshake.
 
 Use the [portable scene contract](docs/SCENE_CONTROL.md) for shared primitive operations. Bevy manipulates live isolated ECS entities; Unity/Unreal manipulate staged plans until separately qualified editor import. Do not claim identical rendering or promote held DCC Buddy bridges.
+
+## Current scope freeze (owner directive)
+
+Prioritize incorporation of already-discovered component repositories with verified appropriate licensing. Do not expand scene features, engine-control surfaces, tools, or discovery scope without a new owner directive. Source-only reference Gitlinks do not authorize installing skills, running upstream scripts, loading agent hooks or activating MCP endpoints. Preserve historical rejected-method decisions and separate license admission from runtime qualification.
