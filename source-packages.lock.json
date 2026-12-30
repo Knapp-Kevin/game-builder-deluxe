@@ -11624,6 +11624,653 @@
           "git_blob": "b98b8527d7db6b4e345539c6d7ccbccbd7339ce8"
         }
       }
+    },
+    {
+      "name": "pixelorama-image-effect-dialogs-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/UI/Dialogs/ImageEffects",
+      "tree_sha": "a55556517216f5628c25ba7a08bcd15424081311",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        }
+      ],
+      "files": {
+        "src/UI/Dialogs/ImageEffects/BrightnessContrastDialog.gd": {
+          "git_blob": "5b1fa9ffe116c440aabba0c7ad9c207839e7d383",
+          "sha256": "bb241aecc3b097ad7053a9b7aa3e827b0f955a15f81d1ac56a7e63678244af1f"
+        },
+        "src/UI/Dialogs/ImageEffects/BrightnessContrastDialog.gd.uid": {
+          "git_blob": "69a6251a73f02e86f56576776f43ba5240a1b22b",
+          "sha256": "8e0d99fc776fb2734231ab62d630a97d32e90967589ac0ae326b6caf242bf4ff"
+        },
+        "src/UI/Dialogs/ImageEffects/BrightnessContrastDialog.tscn": {
+          "git_blob": "9251bb770b7f1858626e8b6b9dc648d1cf864f2c",
+          "sha256": "3ba37f496a285041a0604f7fcc47c6f54cffe3db6d88246cb24d357658f331f5"
+        },
+        "src/UI/Dialogs/ImageEffects/ColorCurvesDialog.gd": {
+          "git_blob": "cacbcee6891fd534894c828615218c0dfdeeb661",
+          "sha256": "ef3674bae1e8f6db05151f28e00fd5d4d2abfe6e1f2368c663de2f360fc45911"
+        },
+        "src/UI/Dialogs/ImageEffects/ColorCurvesDialog.gd.uid": {
+          "git_blob": "1bf75fb10382d7104299efad047e58aa3b121033",
+          "sha256": "a04d2f14c1c75f8e8512f65a3fe41463d1e4d42ee72a2b613778e50cb1f019b3"
+        },
+        "src/UI/Dialogs/ImageEffects/ColorCurvesDialog.tscn": {
+          "git_blob": "7a7d85fdd86214dc6045b1834c7f103ddafd0524",
+          "sha256": "fdb3a4f5f9c8b4ad9140fdc88b5f9564b3c3810ffb4cc2a961171c76163bcfd3"
+        },
+        "src/UI/Dialogs/ImageEffects/DesaturateDialog.gd": {
+          "git_blob": "a466db08bf323ef7cf0993fd57b98f0546fe2332",
+          "sha256": "db897dfa8673dcd151f944070c150c8b350ad8caf68ba83c94e2c9dffe4d582c"
+        },
+        "src/UI/Dialogs/ImageEffects/DesaturateDialog.gd.uid": {
+          "git_blob": "f46b22c9c2be195c3fb6238b4fe89e8f8a2e8b31",
+          "sha256": "02c8a022f0c13ab2fe4948ce33c158a5a66abb7065dc1608462dfa1a553141f5"
+        },
+        "src/UI/Dialogs/ImageEffects/DesaturateDialog.tscn": {
+          "git_blob": "281f6032eef82637ecde4323cdc875f31c0cbacc",
+          "sha256": "95be753ca9e5b77cf7a3271898ebc89fff4a4927e5a3d65563024f3ae33d86e4"
+        },
+        "src/UI/Dialogs/ImageEffects/DropShadowDialog.gd": {
+          "git_blob": "27369134bc97ed7903824a98a4420c86b87c72d3",
+          "sha256": "7491f5a50771de1a8d020924b3b682532f2d8b9734ee42b71f6bb6f4ffb25588"
+        },
+        "src/UI/Dialogs/ImageEffects/DropShadowDialog.gd.uid": {
+          "git_blob": "cc4d604fd263e392d89746fa882ba40c34c6424f",
+          "sha256": "0e22ec50ad37174b0bf7b6e2f28d752a4065cbe2c0cb67cd38950a4f7cffb3c3"
+        },
+        "src/UI/Dialogs/ImageEffects/DropShadowDialog.tscn": {
+          "git_blob": "417fd3136b04c784054907564dda7b8f90981669",
+          "sha256": "318d35a99a4b0ec569b7afbeafce83f07a68f824cf24a0d65e39fa66d7a531de"
+        },
+        "src/UI/Dialogs/ImageEffects/FlipImageDialog.gd": {
+          "git_blob": "32dc5c65aa69f1109e7a977eea4a3d5b0cf63710",
+          "sha256": "eedfd0087858635081ddd9a46ac93b410e985baf58610042325b97d13ee05122"
+        },
+        "src/UI/Dialogs/ImageEffects/FlipImageDialog.gd.uid": {
+          "git_blob": "5b0ede5c6ffbd0ac1460fc251c8a51051901de34",
+          "sha256": "b1e67835cc8f4236a5ce4c1073ef0a579cf8ee7b22c1194aeab43e89796c921e"
+        },
+        "src/UI/Dialogs/ImageEffects/FlipImageDialog.tscn": {
+          "git_blob": "f7c2f5f6b46cac4f19457ee23631bfa2f9bf4760",
+          "sha256": "c19f020c249d7c46ebcd3ca6caacc2e258ef3c965b8ee72a20c559e6b7f40da3"
+        },
+        "src/UI/Dialogs/ImageEffects/GaussianBlur.gd": {
+          "git_blob": "808560f496feb256577eddffc1a5e564f3a858f7",
+          "sha256": "3de03d6a220c5a185ba75e9599b8354a7a196aea890a7568e23ca6079d19559a"
+        },
+        "src/UI/Dialogs/ImageEffects/GaussianBlur.gd.uid": {
+          "git_blob": "9a298582f0a74ffe6915f5c2b566235ee956072a",
+          "sha256": "df96acc10a85d546f324e7d14f6fb835978d9710e7e68ddfc2291b8ddaa171e1"
+        },
+        "src/UI/Dialogs/ImageEffects/GaussianBlur.tscn": {
+          "git_blob": "1bf7725e470f1331a584c809b994e92805b7929f",
+          "sha256": "588de4a82339605490d712ed81a4878ce913390d27ec58e756bcf403e459743d"
+        },
+        "src/UI/Dialogs/ImageEffects/GradientDialog.gd": {
+          "git_blob": "a5766d99636a4deb162b0decabdaccccb78771d2",
+          "sha256": "57efaf8bebc394c114ee93c8a5687ba4e701d8b0978583259b2fcd596b6132fa"
+        },
+        "src/UI/Dialogs/ImageEffects/GradientDialog.gd.uid": {
+          "git_blob": "7a341a2b48f07d6eec8b0c6955045b23c5e64753",
+          "sha256": "0a3e63d90974b9fabcdf95f6e17af10acafcc52ec624a8ae319a4e386c07fa9b"
+        },
+        "src/UI/Dialogs/ImageEffects/GradientDialog.tscn": {
+          "git_blob": "ef51dac9e8f54d5794ca74aff4bf193280a91939",
+          "sha256": "358bd571a8ac5faca6711e8e362bb0739ac5f746d2c45de12606c166ea7a675d"
+        },
+        "src/UI/Dialogs/ImageEffects/GradientMapDialog.gd": {
+          "git_blob": "8543a908c645b62ef4dfb223a5e46096821b4379",
+          "sha256": "18117ca2ebbfd6b0eaa589fffa73c8667741bf050aff9b7be3329cfc534ada02"
+        },
+        "src/UI/Dialogs/ImageEffects/GradientMapDialog.gd.uid": {
+          "git_blob": "5bbcf578b6a7b3cf2905deb3986aeabb78fde805",
+          "sha256": "b1b9370e60f6c99351f37e5f109176db8a4ffa35aa599b9c2c2b9b212830aba2"
+        },
+        "src/UI/Dialogs/ImageEffects/GradientMapDialog.tscn": {
+          "git_blob": "4ab504782c9cff5342695dee862a82284748ea1c",
+          "sha256": "4c2aada5297da07131f4ca7e56c1471dba98ef45fa800b16d559beff95b782c4"
+        },
+        "src/UI/Dialogs/ImageEffects/HSVDialog.gd": {
+          "git_blob": "237f6a7bd78662b2d7089c8d71f2cf8165d51fb6",
+          "sha256": "18ffab9a9c71389aed7ca5bd4aa3c7e3ae8462a3afbd52762cab4b43026ee6da"
+        },
+        "src/UI/Dialogs/ImageEffects/HSVDialog.gd.uid": {
+          "git_blob": "3af5a0557ff3384b00e58acec9fa877be55c4133",
+          "sha256": "4feb0ae6d387b3978aff6e75b9bd02cdf66d9234acc559280d3153accd64d081"
+        },
+        "src/UI/Dialogs/ImageEffects/HSVDialog.tscn": {
+          "git_blob": "46704e7cb71d50a3a23b347e3d77db35a2893f49",
+          "sha256": "fd420aab8ef55ea0f934096420b37e83316520b10d5beb5b6b9e5435ba957bdc"
+        },
+        "src/UI/Dialogs/ImageEffects/ImageEffectParent.tscn": {
+          "git_blob": "e2db845bfba3b7815fcddd19d88a77c057957b6a",
+          "sha256": "50712e7e99d35aff981accf4895c622a623d5213dbf97838991a6c123dd73ce8"
+        },
+        "src/UI/Dialogs/ImageEffects/InvertColorsDialog.gd": {
+          "git_blob": "d69f35708a403e759bc9ae6d26940e033f386fc9",
+          "sha256": "770fb1ca9ec8d0b5915771eeaa463c11b2334c26997497152b7b1c064961dccc"
+        },
+        "src/UI/Dialogs/ImageEffects/InvertColorsDialog.gd.uid": {
+          "git_blob": "4f2f4fba4d2fd92091446c51a66a31422b12794c",
+          "sha256": "840d01b212165dc2d48eb7af73ce76ef720baef67c57e5fa4fc3f43ca57726a5"
+        },
+        "src/UI/Dialogs/ImageEffects/InvertColorsDialog.tscn": {
+          "git_blob": "15eb5e8e5c2a182886930184a25f0d98207679b5",
+          "sha256": "f08a49bb9c8f4870de3b927a6b3a959d4d00254c9b822345a3868359f6c489d3"
+        },
+        "src/UI/Dialogs/ImageEffects/OffsetScaleImage.gd": {
+          "git_blob": "29db8abff880f9b0a26e86b5f22a8f9626655138",
+          "sha256": "53f380e2b52518937c7c0b40ee151f01cff0f321bdb62f2c058497fc64faf2d0"
+        },
+        "src/UI/Dialogs/ImageEffects/OffsetScaleImage.gd.uid": {
+          "git_blob": "b56665229770d56f7161309849a0cf6c1aaf905a",
+          "sha256": "ccdaede57f9eee9c294c076ee6029e8274c83b4ffe4a57b55b77bd3591e12087"
+        },
+        "src/UI/Dialogs/ImageEffects/OffsetScaleImage.tscn": {
+          "git_blob": "0c005b0d66e4760ce96d01cba611b418918cb0e5",
+          "sha256": "c345f1d402cc46b375d9c0b087a4b24261fa44fab8fb1416c07c58ad11655c99"
+        },
+        "src/UI/Dialogs/ImageEffects/OutlineDialog.gd": {
+          "git_blob": "c6d65309d03937c43823a3db8bb0bcef1973b013",
+          "sha256": "8ebc2a568068b2a6661a606f15a7bddf3fb1bbfa68f3f99b361045ba547cd30e"
+        },
+        "src/UI/Dialogs/ImageEffects/OutlineDialog.gd.uid": {
+          "git_blob": "868d6fdd33306ee0284691947693d04c7cee7429",
+          "sha256": "e4501855659a51ee7c3f57bfeae55cd12a44ccbe40ac2d78c02794b2c35a22e1"
+        },
+        "src/UI/Dialogs/ImageEffects/OutlineDialog.tscn": {
+          "git_blob": "3e3af5b612a0685b058d4ccb8b0b0a7c95b8041c",
+          "sha256": "fc106e1515045e78b72a3a7301377527c5f9950d9010112b95e77741b96f569c"
+        },
+        "src/UI/Dialogs/ImageEffects/PalettizeDialog.gd": {
+          "git_blob": "eea89e99228896da4eae3c11d34b285f48ff80f0",
+          "sha256": "a357e3816b7cd535eea7ffd15d8a625b677fdb5fae6ad0e0f684a2b0b271ee90"
+        },
+        "src/UI/Dialogs/ImageEffects/PalettizeDialog.gd.uid": {
+          "git_blob": "415949aa0a7bfaaaa72c7bc6858c042c3c65af5e",
+          "sha256": "c4b83899e4ed8788bbe65c88b858bb0d7382bfaf6ce360eb66446d527db9f60a"
+        },
+        "src/UI/Dialogs/ImageEffects/PalettizeDialog.tscn": {
+          "git_blob": "075f2c508eccf0d46153319fda0598e5d942cef8",
+          "sha256": "7b8bfbeb015a376d49308b766e70f7d695e0208cdaca37d937a1a9d0319b4d7d"
+        },
+        "src/UI/Dialogs/ImageEffects/PixelizeDialog.gd": {
+          "git_blob": "0c466cca54ba6e4fbed205fa17911fccf2ab42ff",
+          "sha256": "34ef2bc15a1ca3f634720467dac2d9b7c204325d7eb2742419da479b36977be3"
+        },
+        "src/UI/Dialogs/ImageEffects/PixelizeDialog.gd.uid": {
+          "git_blob": "654eeeca726759bf1dcdc73f3d7d23317b23ddb0",
+          "sha256": "f68cc3257aa115a6c707357298771c72966ab24895bdd1a082d819274d76c218"
+        },
+        "src/UI/Dialogs/ImageEffects/PixelizeDialog.tscn": {
+          "git_blob": "56033cbacd744f0bc220dcf7506bb51be32ca2d7",
+          "sha256": "31c6f681569c011a74a850c5adc542498623cfc18462a1b00371c45e847b4684"
+        },
+        "src/UI/Dialogs/ImageEffects/Posterize.gd": {
+          "git_blob": "d113007f4ca4a61fdb6745230d8bffaa2117b2eb",
+          "sha256": "31f7a09c96900a76bb1643bf127563f9592857ece97ef71d513995de2ea4a586"
+        },
+        "src/UI/Dialogs/ImageEffects/Posterize.gd.uid": {
+          "git_blob": "c38bc6e19fc9ffc1c328e2aafe5251ee8ebf1d30",
+          "sha256": "164a3d8ca2844ba0f98baaeee11b927ffe02a1f5ef4556ad68c27240a207ed72"
+        },
+        "src/UI/Dialogs/ImageEffects/Posterize.tscn": {
+          "git_blob": "ab416bcda8707559838ca73689c5d5e680bbdab5",
+          "sha256": "0f271c8ac0f521925bde8a65145983d03698d0a1edb7de56ba48fb93ae0780b9"
+        },
+        "src/UI/Dialogs/ImageEffects/ResizeCanvas.gd": {
+          "git_blob": "5f5ee83bd05c6f7f60535d17fcf345525503c0d6",
+          "sha256": "c7e12872353dc2acfb4b922c7c763cc18d9f7b2b14dc751f867c4efdbb551483"
+        },
+        "src/UI/Dialogs/ImageEffects/ResizeCanvas.gd.uid": {
+          "git_blob": "67fe48aa2d4ffef1a4ca8df23107b8406f8802f2",
+          "sha256": "e9ecb405db2d02e9516682c507d674cb561b4f0d5c33ad931910caf94acce731"
+        },
+        "src/UI/Dialogs/ImageEffects/ResizeCanvas.tscn": {
+          "git_blob": "c40e86fdf8ceb9f15948039b7575f6f7682f18ea",
+          "sha256": "95be3aa21a54db642f88d060c5e51962ffe92aac2e18b57f5b2d1c7f8b6bf98d"
+        },
+        "src/UI/Dialogs/ImageEffects/RotateImage.gd": {
+          "git_blob": "74ab25f89a7c4f0fd48ab432bbab12242a941fe7",
+          "sha256": "509026a56a47007d0aad0c749a5e07f461f946edd76dccdec240f660eb52df8c"
+        },
+        "src/UI/Dialogs/ImageEffects/RotateImage.gd.uid": {
+          "git_blob": "9608187ab794183152a2443da130f3d4eb7c805e",
+          "sha256": "03875549cdecf306974e94c619f9765546ec4edc110e6d67818d32106f4c775a"
+        },
+        "src/UI/Dialogs/ImageEffects/RotateImage.tscn": {
+          "git_blob": "a503d421b7416c4c438e5ec40134aa50a500d377",
+          "sha256": "4584e1b4fad56ddde76ab13aa9fce540cea5cf8732616f7333f8f79ec8db6f44"
+        },
+        "src/UI/Dialogs/ImageEffects/ScaleImage.gd": {
+          "git_blob": "ec4b9b396dfb5bbd321c9ecca03b5b3766ec3d92",
+          "sha256": "599c5949dc895158ba036eb64dd0f26781c17401949d74ac10a169cc923b07e6"
+        },
+        "src/UI/Dialogs/ImageEffects/ScaleImage.gd.uid": {
+          "git_blob": "d1b64a9069498b6222fa2bf79e9758e14d42914f",
+          "sha256": "3d210e74de0128b8de6d7cfbe908c61aad2f9d2dea4fa57276d7b4603d4bb2be"
+        },
+        "src/UI/Dialogs/ImageEffects/ScaleImage.tscn": {
+          "git_blob": "7dd5a5c33baef2c0f83d398e1ea7f3a4fa1d8f3e",
+          "sha256": "f68e4e448a2424613cb6abbb4fb4b3914fa48aa283b27b6c07ffcee005e3cb28"
+        },
+        "src/UI/Dialogs/ImageEffects/ShaderEffect.gd": {
+          "git_blob": "3c1fb7e557e159ab6ae0a3cb57e360e6ad07f3cf",
+          "sha256": "21c2444eb58545ba46f276fea8e2b001241ba6e1797ad9ea440fdde02e2bbf39"
+        },
+        "src/UI/Dialogs/ImageEffects/ShaderEffect.gd.uid": {
+          "git_blob": "f4efefdb14c335bbf2fbf3e5ec1f0c49d7b22afa",
+          "sha256": "ebb0332e50715e072c147dfedc0fa58b117d3775217fa9d42d7bf5aaa7396cc4"
+        },
+        "src/UI/Dialogs/ImageEffects/ShaderEffect.tscn": {
+          "git_blob": "4586b72751e4a5bfdcc5a476f62955cf25d545e3",
+          "sha256": "ab931fcd6bc46497f2e6d9db5a61cfc47156848d24cd7c2c1412098ad6b27c5d"
+        },
+        "src/UI/Dialogs/ImageEffects/flat_to_isometric.gd": {
+          "git_blob": "44b25008521cb5e4bba7ac12bee4c2a50beec249",
+          "sha256": "bf4e66b200dfa20ca169ea7a6ac01513da4d112a9c19cf15f1e1d540dfee895a"
+        },
+        "src/UI/Dialogs/ImageEffects/flat_to_isometric.gd.uid": {
+          "git_blob": "e3424c75664bfffbb6c7963d84b86c3f1d026c2e",
+          "sha256": "e7959b2834010f677792143983335758ffc201f4383e8da21fb530e66f64d17d"
+        },
+        "src/UI/Dialogs/ImageEffects/flat_to_isometric.tscn": {
+          "git_blob": "af62743306cd0331725fc64a4e2fbc42296c8b7c",
+          "sha256": "4f4f1172fd72e1c649d1a83cadf4266006ad73942be6efbd72745bb32d35cede"
+        }
+      }
+    },
+    {
+      "name": "pixelorama-dialog-helpers-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/UI/Dialogs/HelperScripts",
+      "tree_sha": "c98767d5332d64f0c3cb4341809065a0f2acc534",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        }
+      ],
+      "files": {
+        "src/UI/Dialogs/HelperScripts/RowColumnLines.gd": {
+          "git_blob": "e45461cdaf2c3762a1d0c4b66afe92578a1363d5",
+          "sha256": "6b0dc8f934bdb62723e509abbd6169b12d738b90575bf9d40dd33fd4ee629436"
+        },
+        "src/UI/Dialogs/HelperScripts/RowColumnLines.gd.uid": {
+          "git_blob": "e75c704e7d09dd979585cef3d97f4496eee2295b",
+          "sha256": "ce92db2285a4c647d456f4dff6a4f28cbd4e69331fc9092f14601dfc4bfb6e90"
+        },
+        "src/UI/Dialogs/HelperScripts/SmartSlicePreview.gd": {
+          "git_blob": "c0208bff84f6223b0bf75edd2cef59df5d11eb12",
+          "sha256": "d8f2337a33f80af1df10074530bb279fda3b5c499c4b34ecb453abe06615246b"
+        },
+        "src/UI/Dialogs/HelperScripts/SmartSlicePreview.gd.uid": {
+          "git_blob": "341ae3e07ad59fc6500201f2f0ee3ca63d4414e5",
+          "sha256": "64f79a8b2e40d83b7bee42d00cdefefd5a18388186e8f320bbe7c50f073332c1"
+        }
+      }
+    },
+    {
+      "name": "pixelorama-rotation-shaders-source",
+      "version": "commit-f6ea1d2ec4a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Orama-Interactive/Pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "source_path": "src/Shaders/Effects/Rotation",
+      "tree_sha": "9ead1b8d4b9fe32172f82c889a198839aa954016",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
+        },
+        {
+          "path": "upstream/godot-omniscale/LICENSE",
+          "sha256": "e7a7cdbd15cffa753bf600f2bff5dae6cd54e15c1ed63c436a4220e21fd5bb35",
+          "repository": "https://github.com/deakcor/godot-omniscale",
+          "commit": "5dfee6e89cd955dd01dccfe70c9979f9b55bb1bf",
+          "upstream_path": "LICENSE"
+        },
+        {
+          "path": "upstream/godot-omniscale/embedded-MIT-notice",
+          "sha256": "44f304f4b0066251cae49fb236171ea9fc13fb0281f86bd061da978e81e4e4e9",
+          "repository": "https://github.com/deakcor/godot-omniscale",
+          "commit": "5dfee6e89cd955dd01dccfe70c9979f9b55bb1bf",
+          "upstream_path": "OmniScale.shader",
+          "source_url": "https://github.com/deakcor/godot-omniscale/blob/5dfee6e89cd955dd01dccfe70c9979f9b55bb1bf/OmniScale.shader",
+          "notice_extraction": "Copyright and MIT grant from original source header, comment delimiters removed"
+        },
+        {
+          "path": "upstream/cleanEdge/embedded-MIT-notice",
+          "sha256": "e8acfff66cee910e7f413fdf97f66fe8003fc18422e3bc2c91b2d63d82843d7c",
+          "repository": "https://gist.github.com/torcado194/e2794f5a4b22049ac0a41f972d14c329",
+          "commit": "43671bc6eb921e013b19ea74effecc3368fbd58c",
+          "upstream_path": "cleanEdge.gdshader",
+          "source_url": "https://gist.github.com/torcado194/e2794f5a4b22049ac0a41f972d14c329/43671bc6eb921e013b19ea74effecc3368fbd58c",
+          "notice_extraction": "Copyright and MIT grant from original source header, comment delimiters removed"
+        }
+      ],
+      "files": {
+        "src/Shaders/Effects/Rotation/CommonRotation.gdshaderinc": {
+          "git_blob": "69f62b64217d4d7001041b664c13b8e2f2218ae0",
+          "sha256": "2fd2a5d8b1bd38b392fc0af194ae04440f00122c0d5232ef28a1d3baf5e253e3"
+        },
+        "src/Shaders/Effects/Rotation/CommonRotation.gdshaderinc.uid": {
+          "git_blob": "75b0b14eaacca24810feac3a134d45d34de68276",
+          "sha256": "f52df564b36fcd449b112f36c32902be4573f73cd3c0eba008d1428ed40cf111"
+        },
+        "src/Shaders/Effects/Rotation/NearestNeighbour.gdshader": {
+          "git_blob": "0822139e8d0c3788d5e41adf8dc65f123d11356c",
+          "sha256": "b77a21ce8d5e1f7d4e9f683206477195d3bea3fbdc74992c2512bf769f7c7d56"
+        },
+        "src/Shaders/Effects/Rotation/NearestNeighbour.gdshader.uid": {
+          "git_blob": "453fbea41395dd9f4c3b2570540788151eaf3f08",
+          "sha256": "121d3adc6a72559201d94e7f8564ba1727a21ea71545e1526685823075bca1f1"
+        },
+        "src/Shaders/Effects/Rotation/OmniScale.gdshader": {
+          "git_blob": "28ff2f9abc99672d9a3d594bfb1a1b5c2f9a78b6",
+          "sha256": "ee055d140aa885c1fd3e222d2d78ccc939b6f42b4fe93e5d5fa34240e7798d4f"
+        },
+        "src/Shaders/Effects/Rotation/OmniScale.gdshader.uid": {
+          "git_blob": "b14e42a412587708847c0ed581683b07442290b2",
+          "sha256": "0e6b6d2c1b840d78b19704e97a786fb4546275c6c416ebc04a62bbf33f200207"
+        },
+        "src/Shaders/Effects/Rotation/SmearRotxel.gdshader": {
+          "git_blob": "087601b2e25b4015bc39f02ae2111e8d0535364b",
+          "sha256": "bc00d099a52cb23819ece3a038d971dd4bf576c32eca7b984a7ee2e60fe4c46a"
+        },
+        "src/Shaders/Effects/Rotation/SmearRotxel.gdshader.uid": {
+          "git_blob": "c8f02d209278c8c9b4e3a46f9f78b1f1b455db6f",
+          "sha256": "68793bd6de1d2f937204fd285ffba82fc3c388ad455accd67a0a6a1b9004bb8e"
+        },
+        "src/Shaders/Effects/Rotation/cleanEdge.gdshader": {
+          "git_blob": "4f969e7c00132c613944855680f8890a1f80b89d",
+          "sha256": "0f00e239cedcc8aec12b1522f1a7ea0ca9c73137ce5c5b6eaa7cf2c4358a5096"
+        },
+        "src/Shaders/Effects/Rotation/cleanEdge.gdshader.uid": {
+          "git_blob": "c790cb33ab8659400d19de6c2136faba6a4c57cc",
+          "sha256": "281f9886048b47e0d250a0ebf816eb66831a0388317d5a0dea29441f25bb7132"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/deakcor/godot-omniscale",
+          "commit": "5dfee6e89cd955dd01dccfe70c9979f9b55bb1bf",
+          "files": {
+            "OmniScale.shader": {
+              "git_blob": "195c0553abc3026fe52236b6b652da7aed1dd200",
+              "sha256": "1c448d9d6fb6d52431cbbf8cfef37836e4cc46a037fd6bbb4f6fd3e39c1d3222"
+            }
+          }
+        },
+        {
+          "repository": "https://gist.github.com/torcado194/e2794f5a4b22049ac0a41f972d14c329",
+          "commit": "43671bc6eb921e013b19ea74effecc3368fbd58c",
+          "files": {
+            "cleanEdge.gdshader": {
+              "git_blob": "b1e19dd278d6c8cbdef3dbdb104d93e8ff49f22c",
+              "sha256": "6e4399ee8d1320ecd69acc10ab47aed6ba6a35624ced377a3d4b547e45427051"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "vecto3d-controls-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "components/controls",
+      "tree_sha": "e5e6f6d2508e02736aeef131ac953e9ef24ea538",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ],
+      "files": {
+        "components/controls/background-controls.tsx": {
+          "git_blob": "5c673e744e000b63313b1f52074c94c20eb6bbcc",
+          "sha256": "8ae484070dd963e4987cca2abf28a2f0618403b3c7c2d84b5165283088f05fe0"
+        },
+        "components/controls/environment-controls.tsx": {
+          "git_blob": "504fbe1e96332d9f893ae9e256b0c930bb72b61a",
+          "sha256": "b8f95670399f0440a7d1d662ef42d6298b6c9a657f689c83377667a6fb399197"
+        },
+        "components/controls/geometry-controls.tsx": {
+          "git_blob": "d6f1c0b9456e82f1999de760a8fe1bdf2ec07140",
+          "sha256": "99446e7c8332f0c608787a5865d2e1d6890815fd10ea32020fe7b094c7f0b31a"
+        },
+        "components/controls/material-controls.tsx": {
+          "git_blob": "4c0139e3bf3d7fe659ea411c4f24f8a8bb5ac456",
+          "sha256": "1cc04fcbee95c7c5bc9db23afb02c1396f11c9305dc60dbe55028b71a3a7e96f"
+        },
+        "components/controls/texture-controls.tsx": {
+          "git_blob": "cf1d8d9b84874fe4c99707ea2832fa113edc0dcc",
+          "sha256": "613c2c3e249260ff63ed1ee345e2971799299708dab38ec2a0b4272509c36992"
+        }
+      }
+    },
+    {
+      "name": "vecto3d-edit-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "components/edit",
+      "tree_sha": "ff527bb13450856214c19bf38d13187a258f6bdb",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ],
+      "files": {
+        "components/edit/animated-tabs.tsx": {
+          "git_blob": "dc1416dd32682dba89c77c100563d4619d95f447",
+          "sha256": "67f7a89e19128fd4cbddfd77b75f6e0aa9308042b362e75ccf41fcbf91d71238"
+        },
+        "components/edit/edit-header.tsx": {
+          "git_blob": "fb59e2761f5c0071ec7adb6b7ada30d1c124223f",
+          "sha256": "68c042b054a6ed052333af80edf51c2cef301cd34d0afb5e76c5e8793c2ee4bf"
+        },
+        "components/edit/edit-managers.tsx": {
+          "git_blob": "7391ebeda8e8eecc76752b3d63181df22d2d3104",
+          "sha256": "010bb5d2293adbb6a5e5cbcac5a0c97b737c69d3c5906bd3c5aca92e6e6fc60c"
+        },
+        "components/edit/minimal-controls.tsx": {
+          "git_blob": "8ef93398b149e944ba79ffdac700fe32d946e2e8",
+          "sha256": "b0c6702414b58a0f61e0b36a11d9ec623fb2c124d8e9b6ceec155c5a8cffe1df"
+        },
+        "components/edit/minimal-export.tsx": {
+          "git_blob": "5ae38b4c0a7619157b77a0b62f3175b853b36c1e",
+          "sha256": "b6db7d55bd75e0e206654762f67209a5015931fe6b5db2cac549401070704cb1"
+        },
+        "components/edit/mobile-tab-bar.tsx": {
+          "git_blob": "42e2fdf93e39185915e9489e0e8538858e8cf50d",
+          "sha256": "c75f840c72469faff38e2e504e6b752bb97f4458f17327edcbe0d4c88b1b7a86"
+        },
+        "components/edit/model-viewport.tsx": {
+          "git_blob": "203dfce539565345a2094d21c9b9b2ebc02f6512",
+          "sha256": "fbd8591068884e803289f74c54bc5dd9662b5db2f72c9bfeff0f3dee5b939e6a"
+        }
+      }
+    },
+    {
+      "name": "vecto3d-previews-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "components/previews",
+      "tree_sha": "b2113dae97dd95367bbe498177817b12bb5beed4",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ],
+      "files": {
+        "components/previews/bevel-preview.tsx": {
+          "git_blob": "2b742068e9a93197b18500bafed553ac5f04905d",
+          "sha256": "73a523796008788226117994419fb4923f0c1781d18497d9baa2be1b1f7355fa"
+        },
+        "components/previews/environment-presets.tsx": {
+          "git_blob": "e255be62e093b73cc982fbf401a56bf3935e55f6",
+          "sha256": "cf9935d22867bd51c64888205daed61b951e2bd06b029efab956086d48db735b"
+        },
+        "components/previews/material-preset-preview.tsx": {
+          "git_blob": "aeab839a4b5c7ecb8fdfaed960aa5c0045a33f65",
+          "sha256": "fa22f8764ea1d4814fd82b887493338cb68f486a3c69586c31dfa9d8f421d8b0"
+        },
+        "components/previews/model-preview.tsx": {
+          "git_blob": "d0a06b36c2c3786c3389027444b63b5c4fc25a5b",
+          "sha256": "ca97ef5c0d1c902e3ff287a24dabc47695919cbf71a8cb7d9dd3a5f715fcf0ee"
+        },
+        "components/previews/post-processing-effects.tsx": {
+          "git_blob": "fba1ce0e0fe924a45c64ccb4b77aaacd246e6836",
+          "sha256": "3b0dcd1f1c7d0f23acda907cf759a67ab0fa38b486922e5265329f483330f109"
+        },
+        "components/previews/svg-model.tsx": {
+          "git_blob": "a61170d948dbfa41a40df2beee55b8a5f784ac5c",
+          "sha256": "aed88c163dd79203c691505f6f3592022de773976a3bdb7f07cc99433334ac9c"
+        }
+      }
+    },
+    {
+      "name": "vecto3d-forms-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "components/forms",
+      "tree_sha": "d6013ed28dbf9f2b33eccdccec10ea4cc7983876",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ],
+      "files": {
+        "components/forms/export-buttons.tsx": {
+          "git_blob": "84fac09cccc109770b8ef673ccbac660ed750cec",
+          "sha256": "0e73649e2f079a5a4f3bdbba55e4faa4c157803d0443480d7486f637b4d022b5"
+        },
+        "components/forms/file-upload.tsx": {
+          "git_blob": "6922952aba2ae2e3ef51ab7abe902702f78513f3",
+          "sha256": "4855a2f4368cf5782ae9e68b8287987e1f3aa37acfd91308f22e9db75d975508"
+        }
+      }
+    },
+    {
+      "name": "vecto3d-hooks-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "hooks",
+      "tree_sha": "305be0cf3ba0ec1ec481ac7ad1b27160c05b1b40",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        }
+      ],
+      "files": {
+        "hooks/use-debounce.ts": {
+          "git_blob": "c54bb176f8a395d27c219c1609b45c38e7f5e1c2",
+          "sha256": "f064bb4c215e505c373b58ea440240eee49a29e986f6bbb71654afbe526e6190"
+        },
+        "hooks/use-mobile-detection.ts": {
+          "git_blob": "69a4260397c2b5b2d79a614fc6ed2c703b47669f",
+          "sha256": "0fc8995f89278b5a23d75885f9c6b5286e82a89fd553a57464222cd35c00958c"
+        },
+        "hooks/use-texture-preloader.ts": {
+          "git_blob": "d5f4833a4e4aee30781d12793fd3e0aa92c13405",
+          "sha256": "3f8748984b89bf27c7bf2d052cb31382ac471baeae715c428ebfb68f774d9a69"
+        }
+      }
+    },
+    {
+      "name": "ludo-cli-skill-source",
+      "version": "commit-1746cf5f53dc",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Ludo-AI/ludo-cli",
+      "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83",
+      "source_path": "skills/ludo",
+      "tree_sha": "43fa5d1397e3c1016e446fab4048a37435dda6e9",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "eaea0184079866bc2e29fe14602b58e476c6b92892e1cc42fd6bd8ab2484a42f"
+        }
+      ],
+      "files": {
+        "skills/ludo/SKILL.md": {
+          "git_blob": "5b91d14ea193b42cf21dc0081b0454247da13fef",
+          "sha256": "72357412be96cb5afee4a46ade884d25c5f477b82f94c3dff3b74c92b448addc"
+        }
+      }
+    },
+    {
+      "name": "ludo-cli-openapi-source",
+      "version": "commit-1746cf5f53dc",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Ludo-AI/ludo-cli",
+      "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83",
+      "source_path": "spec",
+      "tree_sha": "1baebd9b9b2837f379f52d1d76511f4ea7ffa9ce",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "eaea0184079866bc2e29fe14602b58e476c6b92892e1cc42fd6bd8ab2484a42f"
+        }
+      ],
+      "files": {
+        "spec/openapi.json": {
+          "git_blob": "640d25f9483832945f3cd4651b302c450089ea32",
+          "sha256": "052dfe57542c9b487e114523bb81b12859ddc4291fdd1a47e4a0a53e6d55db1a"
+        }
+      }
     }
   ]
 }

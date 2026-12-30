@@ -278,7 +278,7 @@
       "license": "MIT",
       "license_file": "LICENSE",
       "capability": "Asset/audio/BYOK CLI",
-      "integration": "External-only candidate; CC0 fixtures outside allowlist and ambiguous third-party WebP corpus The src/ subtree also contains minimp3 CC0-derived code and third-party codec notices; no whole source package admitted.",
+      "integration": "External-only candidate; CC0 fixtures outside allowlist and ambiguous third-party WebP corpus The src/ subtree also contains minimp3 CC0-derived code and third-party codec notices; no whole source package admitted. Exact MIT-pinned skill and published OpenAPI document locked as inert references; no CLI install, proprietary backend, codecs or service activation.",
       "prerequisites": "Node/npm; optional hosted account",
       "stars_observed_2026_12_29": 21,
       "last_commit_date": "2026-12-29"
@@ -288,7 +288,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only. Four additional MIT source subtrees (cels, layers, utility tools and 3D shape editor) source-locked; full drawing-tool and editor distribution remain excluded. Seven MIT animation/canvas and related UI source subtrees source-locked; original Godot MIT derivative notices preserved. Mixed drawing tool and shader holds remain. Four further MIT editor-control, brush/pattern, global-options and tool-panel subtrees source-locked; exact historical Material Maker MIT notices preserved for curve and gradient derivatives.",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted. MIT palette source scope locked; historical Ottosson color-conversion MIT notice preserved; external editor only. Four additional MIT source subtrees (cels, layers, utility tools and 3D shape editor) source-locked; full drawing-tool and editor distribution remain excluded. Seven MIT animation/canvas and related UI source subtrees source-locked; original Godot MIT derivative notices preserved. Mixed drawing tool and shader holds remain. Four further MIT editor-control, brush/pattern, global-options and tool-panel subtrees source-locked; exact historical Material Maker MIT notices preserved for curve and gradient derivatives. Three further MIT scopes: effect-dialog and helper source plus rotation-shader source; exact OmniScale and cleanEdge MIT provenance retained. Other shader holds unchanged.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -358,7 +358,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4",
-      "integration": "External-only: tracked soundtrack, font and texture corpus with no verified exact individual asset licenses. Exact 13-file lib/ source scope separately locked; no media, font or texture corpus.",
+      "integration": "External-only: tracked soundtrack, font and texture corpus with no verified exact individual asset licenses. Exact 13-file lib/ source scope separately locked; no media, font or texture corpus. Five inert MIT control, edit, preview, form and hook scopes, 23 files, no media or runtime.",
       "last_commit_date": "2026-12-10"
     },
     {
@@ -636,7 +636,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "0bfaa2173b8a79408c4eeb2b9a7599ea787b1c1efe18040b6d25fa384b3f2a9d",
+    "sha256": "ab890bead44cd77bf5c96d8912faa55a60b8b56fca2ae2c57776fe962fd7a206",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -981,6 +981,86 @@
         "kind": "git-subtree",
         "version": "commit-f6ea1d2ec4a8",
         "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-image-effect-dialogs-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-dialog-helpers-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "pixelorama-rotation-shaders-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-f6ea1d2ec4a8",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "vecto3d-controls-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d8078ffb7df9",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "vecto3d-edit-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d8078ffb7df9",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "vecto3d-previews-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d8078ffb7df9",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "vecto3d-forms-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d8078ffb7df9",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "vecto3d-hooks-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d8078ffb7df9",
+        "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "ludo-cli-skill-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-1746cf5f53dc",
+        "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83"
+      },
+      {
+        "name": "ludo-cli-openapi-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-1746cf5f53dc",
+        "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83"
       }
     ]
   },

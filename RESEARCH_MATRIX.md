@@ -177,3 +177,10 @@ Five additional inert Apache-2.0 selections (99 files) at the existing pin: Godo
 - [External referral guide](docs/EXTERNAL_REFERRALS.md) specifies the appropriate official routes for already evaluated tools when project requirements exceed the qualified routes, without weakening admission or runtime gates.
 
 See [detailed evidence](docs/COMPONENT_ADMISSION.md#editor-control-provenance-and-external-referrals-2026-12-30).
+
+### Rotation shader and existing asset workflow source qualification (2026-12-30)
+
+- Pixelorama: 75 additional MIT files in image-effect dialogs, helpers and rotation shader subtrees. Exact [Godot OmniScale](https://github.com/deakcor/godot-omniscale/tree/5dfee6e89cd955dd01dccfe70c9979f9b55bb1bf) root MIT and Lior Halphon embedded MIT notice, and [cleanEdge](https://gist.github.com/torcado194/e2794f5a4b22049ac0a41f972d14c329/43671bc6eb921e013b19ea74effecc3368fbd58c) author's exact source-embedded MIT notice verified as derivative provenance only. CleanEdge revision dated 2026-12-26; no new standalone package or star observation.
+- Vecto3d: five additional MIT scoped source trees (23 files) at the existing pin, controls, editing, previews, forms and hooks; whole distribution and assets held.
+- Ludo CLI: exact MIT public skill and OpenAPI specification at existing pin, inert documentation only. Full mixed codec/asset package and runtime held; BYOK route subject to service and output rights.
+- [External referral guide](docs/EXTERNAL_REFERRALS.md) and README reflect these source boundaries. See [detailed evidence](docs/COMPONENT_ADMISSION.md#rotation-shader-provenance-svg-to-3d-and-asset-guidance-2026-12-30).
