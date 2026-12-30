@@ -204,3 +204,13 @@ No new star observations obtained. Pixelorama preferences and top-menu source sc
 | [Chatterbox](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a/src/chatterbox/models/s3gen) | `cc812d31d4a9b05452a1b906b086f5417a4cbd4a` | Three additional Apache-2.0 file references in existing isolated S3Gen selection (seven total); root MIT and historical CosyVoice Apache notices reverified. Remaining mixed stack held. |
 | [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | `23ac7e4553ddc49a8d813c4af155238f036a0de3` | 49 preliminary source files across frontend, Rust core and Python workers; effective published license absent at reviewed pin. Evaluation only. |
 | [GameFactory-3A licensing clarification](https://github.com/OpenDCAI/GameFactory-3A/issues/121) | Existing pinned source | No upstream clarification received; unresolved VFX and motion material stays held. |
+
+## S3Gen encoder provenance follow-up (2026-12-30)
+
+| Upstream attribution | Exact historical pin / date | Verified license and disposition |
+|---|---|---|
+| [WeNet](https://github.com/wenet-e2e/wenet/tree/d2c41cb34258b4e696bc3e87f88b20ee76e4bae8) | `d2c41cb34258b4e696bc3e87f88b20ee76e4bae8` / 2022-06-12 | Apache-2.0 exact LICENSE and two corresponding file hashes; attribution evidence only |
+| [ESPnet](https://github.com/espnet/espnet/tree/5410797ebc8c4db040a3c0e23eb47051ababe684) | `5410797ebc8c4db040a3c0e23eb47051ababe684` / 2020-08-01 | Apache-2.0 exact LICENSE, three source hashes and original copyright headers; attribution evidence only |
+| [Chatterbox S3Gen](https://github.com/resemble-ai/chatterbox/tree/cc812d31d4a9b05452a1b906b086f5417a4cbd4a/src/chatterbox/models/s3gen) | Existing exact pin | Convolution and encoder layer now source-locked; nine selected files total, remaining mixed stack held. |
+
+No standalone ESPnet or WeNet runtime dependency or new candidate scope introduced; historical provenance only.

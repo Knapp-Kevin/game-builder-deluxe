@@ -284,3 +284,11 @@ Current inventory: 15 MIT Gitlinks; 2 isolated Apache-2.0 Gitlinks; 55 scoped MI
 - **GameFactory-3A:** upstream licensing clarification [#121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) still has no comments. No source clearance inferred from silence.
 
 Source reference counts remain unchanged (67 isolated scopes); the Chatterbox S3Gen selection now contains seven files. No activation or feature expansion.
+
+## S3Gen convolution and encoder attribution (2026-12-30)
+
+- Two additional source-only files at the existing Chatterbox pin: `transformer/convolution.py` and `transformer/encoder_layer.py`, byte-identical to the previously pinned CosyVoice historical source, both retaining original Apache-2.0 headers. The explicit ESPnet attribution is traced through [WeNet v2.0.0](https://github.com/wenet-e2e/wenet/tree/d2c41cb34258b4e696bc3e87f88b20ee76e4bae8) (2022-06-12) and [ESPnet v.0.9.0](https://github.com/espnet/espnet/tree/5410797ebc8c4db040a3c0e23eb47051ababe684) (2020-08-01). Both exact Apache-2.0 LICENSE files inspected; ESPnet's original source copyright and license-declaration lines retained explicitly in notices (Johns Hopkins University, Northwestern Polytechnical University, Shigeki Karita). Historical provenance evidence, not an assertion that the derivative used these exact historical checkouts. Normalized substantive-line matches ESPnet to WeNet: 24/46 convolution, 54/121 conformer encoder, 32/73 transformer encoder; WeNet to CosyVoice: 103/105 convolution and 182/222 encoder. Both actual Chatterbox files are byte-identical to CosyVoice. Source hashes, notices and complete selection/exclusion partition updated. No imports or execution.
+- Embedding/subsampling (Whisper attribution), positionwise feedforward (lit-gpt/Mistral), activation (Snake MIT provenance), remaining mixed synthesis components and runtime continue held. No upstream source copied, installed or enabled.
+- Optic Rift main remains unchanged at `23ac7e4553ddc49a8d813c4af155238f036a0de3`, no published controlling license; source admission held. GameFactory #121 remains unanswered.
+
+Existing scope totals unchanged: 67 isolated references; Chatterbox's S3Gen selection now nine source files. No feature expansion.

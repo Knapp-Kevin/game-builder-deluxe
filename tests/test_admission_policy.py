@@ -228,8 +228,13 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         ch = next(e for e in lock["packages"] if e["name"] == "chatterbox-s3gen-flow-source-selection")
         self.assertEqual(set(ch["files"]), {ch["source_path"] + "/" + path for path in (
             "decoder.py", "f0_predictor.py", "flow.py", "flow_matching.py",
-            "utils/class_utils.py", "utils/mask.py", "transformer/attention.py")})
-        self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 7)
+            "utils/class_utils.py", "utils/mask.py", "transformer/attention.py",
+            "transformer/convolution.py", "transformer/encoder_layer.py")})
+        self.assertEqual(len(ch["upstream_provenance"][0]["files"]), 9)
+        self.assertEqual({p["repository"]: len(p["files"]) for p in ch["upstream_provenance"]},
+                         {"https://github.com/FunAudioLLM/CosyVoice": 9,
+                          "https://github.com/wenet-e2e/wenet": 2, "https://github.com/espnet/espnet": 3})
+        self.assertEqual(len(ch["licenses"]), 7)
         self.assertEqual(ch["upstream_provenance"][0]["commit"], "b6c5f9dfd2253c591969c8b13d72a6586e18de72")
         sonic = [e for e in lock["packages"] if e["name"].startswith("sonic-rift-")]
         self.assertEqual({e["source_path"]: len(e["files"]) for e in sonic},
