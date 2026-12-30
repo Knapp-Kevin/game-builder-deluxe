@@ -5,11 +5,17 @@ edition = "2024"
 rust-version = "1.89"
 license = "MIT"
 [dependencies]
-bevy = { version = "=0.18.1", optional = true, default-features = false, features = ["2d", "x11"] }
+bevy = { version = "=0.18.1", optional = true, default-features = false, features = ["std", "keyboard"] }
 [features]
 default = ["engine"]
-engine = ["dep:bevy"]
+headless = ["dep:bevy"]
+engine = ["headless", "bevy/default_app", "bevy/bevy_winit", "bevy/x11", "bevy/2d_bevy_render", "bevy/multi_threaded"]
 [[bin]]
 name = "gbd-bevy-starter"
 path = "src/main.rs"
 required-features = ["engine"]
+
+[[bin]]
+name = "gbd-bevy-smoke"
+path = "src/smoke.rs"
+required-features = ["headless"]

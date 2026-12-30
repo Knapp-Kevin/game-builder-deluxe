@@ -1,20 +1,21 @@
 # Bevy 2D starter
 
-**Qualification:** two original Rust simulation tests passed; engine build and rendering pending. Target Bevy 0.18.1, Rust 1.89+ (edition 2024).
+**Qualification:** two Rust rule tests, real headless Bevy ECS gameplay, and graphical starter Cargo compile check passed. Visual rendering and physical keyboard input remain pending. Target Bevy 0.18.1, Rust 1.89+ (edition 2024).
 
 ```sh
 python pipelines/create_project.py --engine bevy --output ../my-bevy-game
 cd ../my-bevy-game
-cargo run
+cargo fetch --locked
+cargo run --locked --bin gbd-bevy-starter
 ```
 
-Use a reviewed external Cargo dependency environment. Exact top-level Bevy version is pinned; the engine dependency graph has not been locked or cleared. No crate or Bevy engine assets are bundled. Linux may require platform audio, graphics and windowing development packages for Bevy's 2D profile; Windows requires a supported Rust/graphics toolchain. See Bevy's own setup guidance.
+Review external Cargo dependencies before fetching. The lock pins the runtime dependency graph; no crate source or engine assets are bundled. Linux needs supported X11 and graphics libraries; Windows needs a supported Rust/graphics toolchain. See Bevy's setup guidance.
 
-Move green square with arrows/WASD, reach the gold block, press R to reset. Goal logs `PLAYTEST PASS`. To test movement rules without engine dependencies:
+Move the green square with arrows/WASD, reach the gold block, press R to reset. Goal logs `PLAYTEST PASS`. The headless smoke runs the same ECS systems with deterministic keyboard resources and time:
 
 ```sh
-rustc --edition 2024 --test src/lib.rs -o rules-test
-./rules-test
+cargo run --offline --locked --no-default-features --features headless --bin gbd-bevy-smoke
+cargo check --offline --locked --bin gbd-bevy-starter
 ```
 
-Use the separately qualified read-only Bevy reference MCP for API examples. This does not require or expose a running scene control service.
+See the [native qualification runner](https://github.com/Knapp-Kevin/game-builder-deluxe/blob/main/docs/NATIVE_ENGINE_QUALIFICATION.md) for evidence and the separately qualified read-only Bevy reference MCP for API examples. This is not a running scene control service.
