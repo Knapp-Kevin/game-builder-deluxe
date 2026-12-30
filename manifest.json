@@ -250,7 +250,7 @@
       "url": "https://github.com/wrong-nebula/sculta",
       "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
       "license": "MIT (root); binary and asset provenance pending",
-      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json. Upstream benchmark and launch generators identified; prebuilt WASM is also included in the upstream npm files list, not a clean source-only package. No media-free release tag found.",
+      "integration": "Qualified bounded external native CLI and MCP smoke; no Gitlink; see external_adapters.json. Upstream benchmark and launch generators identified; prebuilt WASM is also included in the upstream npm files list, not a clean source-only package. No media-free release tag found. Separately locked MIT Python package sculta-api at the exact python/ subtree; native CLI and entire tree remain external-only.",
       "license_file": "LICENSE",
       "license_sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
     },
@@ -272,7 +272,7 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
       "license": "MIT (root only)",
-      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink.",
+      "integration": "Qualified external runtime only; tracked installer/utils/LICENSE is GNU GPL version 3, addons/aimg_io COPYING.txt is public-domain dedication and addons/dockable_container LICENSE is CC0. Whole-tree Gitlink excluded. Standalone upstream GIF addon identified at 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61; 23/24 addon blobs match Pixelorama, but the standalone tree contains sample images/GIFs with unverified individual rights; no Gitlink. The exact MIT addons/gdgifexporter subtree is separately source-locked; neither the whole editor nor the standalone sample-media tree is admitted.",
       "license_file": "LICENSE",
       "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9"
     },
@@ -299,7 +299,7 @@
       "url": "https://github.com/dcc-mcp/dcc-mcp-unreal",
       "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
       "license": "MIT root and packaging license",
-      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification",
+      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification PyPI 0.3.19 wheel lacks exact LICENSE and contains native plugin icon; scoped Python source has an unpinned Blueprint pattern attribution. Held.",
       "license_file": "LICENSE",
       "license_sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
     },
@@ -321,7 +321,7 @@
       "url": "https://github.com/dcc-mcp/dcc-mcp-unity",
       "commit": "e089a6b1b6ba264554625bfbad1add78c845e5e8",
       "license": "MIT root and UPM package exact LICENSE.md",
-      "integration": "External-only candidate: media rights, runtime deps and editor bridge security not cleared",
+      "integration": "External-only candidate: media rights, runtime deps and editor bridge security not cleared Published 0.19.0 wheel separately source-locked after artifact, license, and release-source equivalence checks; no installation or MCP activation.",
       "license_file": "LICENSE",
       "license_sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
     },
@@ -607,5 +607,35 @@
       "unreal": "staged plan and mock API import qualified; editor import pending"
     },
     "evidence": "docs/SCENE_CONTROL.md"
+  },
+  "source_package_lock": {
+    "path": "source-packages.lock.json",
+    "sha256": "c0c4e1f56e0e95389d0e47a2e8577e243b6daa46ccd3a9505df44088029d0222",
+    "packages": [
+      {
+        "name": "dcc-mcp-unity-wheel",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "wheel",
+        "version": "0.19.0",
+        "commit": "e089a6b1b6ba264554625bfbad1add78c845e5e8"
+      },
+      {
+        "name": "sculta-api",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subdirectory",
+        "version": "0.6.0",
+        "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275"
+      },
+      {
+        "name": "pixelorama-gdgifexporter",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-pinned",
+        "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      }
+    ]
   }
 }

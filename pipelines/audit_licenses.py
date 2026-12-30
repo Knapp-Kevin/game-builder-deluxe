@@ -22,6 +22,75 @@ def admission_allowed(entry):
             and path == "isolated/" + name and entry.get("source_only") is True)
 
 
+
+def audit_source_package_lock(root, manifest, notices):
+    """Validate the inert package lock and exact notices without fetching or installing."""
+    failures = []
+    registry = manifest.get("source_package_lock")
+    if registry is None:
+        return ["unregistered source package lock"] if (root / "source-packages.lock.json").exists() else failures
+    try:
+        if registry["path"] != "source-packages.lock.json":
+            return ["invalid source package lock path"]
+        raw = (root / registry["path"]).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != registry["sha256"]:
+            failures.append("source package lock hash mismatch")
+        lock = json.loads(raw)
+        if lock["schema_version"] != 1:
+            failures.append("unsupported source package lock schema")
+        summary = []
+        seen = set()
+        for entry in lock["packages"]:
+            name = entry["name"]
+            if name in seen:
+                failures.append("duplicate source package: " + name)
+            seen.add(name)
+            summary.append({k: entry[k] for k in ("name", "license", "source_only", "kind", "version", "commit")})
+            if (entry["license"] != "MIT" or entry["source_only"] is not True
+                    or entry["runtime_enabled"] is not False
+                    or entry["kind"] not in {"wheel", "git-subdirectory", "git-subtree"}):
+                failures.append("disallowed source package: " + name)
+            if any(item.get("source") == name for item in manifest.get("mcp_entries", [])):
+                failures.append("source package must not be an MCP binding: " + name)
+            if not all(re.fullmatch(r"[a-f0-9]{40}", entry[k]) for k in ("commit", "tree_sha")):
+                failures.append("unverified source package pin: " + name)
+            prefix = entry["source_path"] + "/"
+            if not entry["files"] or any(
+                    not path.startswith(prefix) or ".." in Path(path).parts
+                    or not re.fullmatch(r"[a-f0-9]{64}", item["sha256"])
+                    or not re.fullmatch(r"[a-f0-9]{40}", item["git_blob"])
+                    for path, item in entry["files"].items()):
+                failures.append("invalid source package file inventory: " + name)
+            if not entry["licenses"]:
+                failures.append("missing source package license inventory: " + name)
+            for item in entry["licenses"]:
+                heading = "### " + name + ": " + item["path"]
+                match = re.search(r"(?m)^" + re.escape(heading) + r"\n\n[^\n]*\n\n`{3}text\n(.*?)^`{3}$", notices, re.DOTALL)
+                if not match or hashlib.sha256(match.group(1).encode("utf-8")).hexdigest() != item["sha256"]:
+                    failures.append("source package license notice mismatch: " + heading)
+            if entry["kind"] == "wheel":
+                artifact = entry["artifact"]
+                if (not re.fullmatch(r"[a-f0-9]{64}", artifact["sha256"])
+                        or not artifact["url"].startswith("https://files.pythonhosted.org/")
+                        or not artifact["files"]
+                        or not artifact["licences"]
+                        or any(not re.fullmatch(r"[a-f0-9]{64}", h) for h in artifact["files"].values())
+                        or any(artifact["files"].get(path) != digest
+                               or digest not in {item["sha256"] for item in entry["licenses"]}
+                               for path, digest in artifact["licences"].items())):
+                    failures.append("invalid source wheel integrity inventory: " + name)
+            elif "artifact" in entry:
+                failures.append("unexpected source package artifact: " + name)
+            if entry["kind"] == "git-subdirectory":
+                expected = f"{name} @ git+{entry['repository']}.git@{entry['commit']}#subdirectory={entry['source_path']}"
+                if entry.get("dependency_reference") != expected:
+                    failures.append("unpinned source package dependency reference: " + name)
+        if summary != registry["packages"]:
+            failures.append("source package manifest/lock inventory mismatch")
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        failures.append("invalid source package lock: " + str(exc))
+    return failures
+
 def audit():
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     config = configparser.ConfigParser()
@@ -110,6 +179,7 @@ def audit():
                     failures.append("missing SHA-512 package integrity: " + name)
         except (OSError, ValueError, KeyError) as exc:
             failures.append("cannot read external package lock: " + str(exc))
+    failures.extend(audit_source_package_lock(ROOT, manifest, notices))
     # Scope: authored code and tracked upstream files; dependency/model rights need separate audit.
     for path in (ROOT / "pipelines").glob("*.py"):
         if re.search(r"(?i)\b(?:GPL-\d|AGPL-\d)\b", path.read_text(encoding="utf-8")):

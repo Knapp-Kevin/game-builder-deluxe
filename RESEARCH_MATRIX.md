@@ -74,3 +74,14 @@ Final admission follow-up: historical game/Web3D reference Gitlink (MIT) and sep
 | [Pixelorama's standalone GIF addon upstream](https://github.com/jegor377/godot-gdgifexporter/tree/76bd1f8b3f47ffe977a20673c13a0e16de7c5e61) | 76bd1f8b3f47ffe977a20673c13a0e16de7c5e61 / 2025-11-06 | MIT root and two nested licenses; sample media unverified | Source-boundary investigation only; external-only, no Gitlink or new feature |
 
 The prior star observations are retained; no new star count was obtained for these historic tags or the GIF addon. See [focused evidence](docs/COMPONENT_ADMISSION.md#focused-licensing-blocker-resolution-2026-12-29) for Sculta, Pixelorama and DCC Buddy Unity/Unreal exclusions and runtime prerequisites.
+
+## Scoped package follow-up (2026-12-30)
+
+| Component | Verified source boundary | License | Disposition |
+|---|---|---|---|
+| [DCC Buddy Unity 0.19.0](https://pypi.org/project/dcc-mcp-unity/0.19.0/) | Wheel exact SHA-256 and 98 source files at e089a6b1b6ba264554625bfbad1add78c845e5e8 | MIT root and embedded Unity package | Inert pinned wheel reference; no install or runtime binding |
+| [Sculta API 0.6.0](https://github.com/wrong-nebula/sculta/tree/36d0cfe89252ebdfd3bd8918f3783af2e897d275/python) | Exact python/ Git tree | MIT root and package declaration | Inert VCS subdirectory pin; CLI remains external |
+| [Pixelorama GIF exporter](https://github.com/Orama-Interactive/Pixelorama/tree/f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa/addons/gdgifexporter) | Exact addon Git tree | MIT root and two nested licenses | Inert scoped reference; whole editor remains external |
+| [DCC Buddy Unreal 0.3.19](https://pypi.org/project/dcc-mcp-unreal/0.3.19/) | Exact wheel hash, no included LICENSE, plugin icon retained | Metadata MIT only; exact release license absent | Held; newer source package also has unresolved derivative notice |
+
+See [scoped admission evidence](docs/COMPONENT_ADMISSION.md#scoped-package-admission-2026-12-30). No new discovery scope, dependencies installed, or features enabled.
