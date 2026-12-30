@@ -226,3 +226,19 @@ No standalone ESPnet or WeNet runtime dependency or new candidate scope introduc
 | Chatterbox | Existing exact pin | Four more transformer files; 13 total isolated source references in S3Gen selection. |
 
 All new upstream entries are provenance only, not added runtime packages or discovery scope.
+
+## S3Gen HiFi-GAN, XVector and Matcha attribution (2026-12-30)
+
+| Upstream | Exact historical pin / date | Source-only provenance |
+|---|---|---|
+| [HiFi-GAN](https://github.com/jik876/hifi-gan/tree/4769534d45265d52a904b850da5a622601885777) | `4769534d45265d52a904b850da5a622601885777` / 2020-12-02 | MIT exact LICENSE; model/util source |
+| [ParallelWaveGAN](https://github.com/kan-bayashi/ParallelWaveGAN/tree/22f097e14d02be8fc77bad1ac1cf9943424a08ae) | `22f097e14d02be8fc77bad1ac1cf9943424a08ae` / 2023-11-13 | MIT exact LICENSE; sine and HiFi-GAN model variants |
+| [FunASR](https://github.com/alibaba-damo-academy/FunASR/tree/ab2148ec182db2b5d18d38f2dd690922d2cf56b8) | `ab2148ec182db2b5d18d38f2dd690922d2cf56b8` / 2025-05-26 | MIT exact LICENSE; CAMPPlus |
+| [3D-Speaker](https://github.com/alibaba-damo-academy/3D-Speaker/tree/776734858f8d338fbcde7909df32f384e37b3a1a) | `776734858f8d338fbcde7909df32f384e37b3a1a` / 2025-05-22 | Apache-2.0 exact LICENSE and original DTDNN/layers copyrights |
+| [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS/tree/256adc55d3219053d2d086db3f9bd9a4bde96fb1) | `256adc55d3219053d2d086db3f9bd9a4bde96fb1` / 2024-01-12 | MIT exact LICENSE; four files |
+| [Glow-TTS](https://github.com/jaywalnut310/glow-tts/tree/13e997689d643410f5d9f1f9a73877ae85e19bc2) | `13e997689d643410f5d9f1f9a73877ae85e19bc2` / 2020-10-25 | MIT exact LICENSE; text encoder source lineage |
+| [labml](https://github.com/labmlai/annotated_deep_learning_paper_implementations/tree/a0679ecd90b41b8e012995a6bdf095edae590b17) | `a0679ecd90b41b8e012995a6bdf095edae590b17` / 2024-01-12 | MIT exact license; rotary embedding |
+| [Diffusers](https://github.com/huggingface/diffusers/tree/7f551e29ff4ad05615cb38530a8940811f9e5936) | `7f551e29ff4ad05615cb38530a8940811f9e5936` / 2023-12-27 | Apache-2.0 original LICENSE and attention-module copyright |
+| Chatterbox S3Gen | Existing exact pin | Six additional files, 19 total in isolated mixed-license selection. No standalone runtime dependency or repository admission. |
+
+Existing CosyVoice, ESPnet, BigVGAN and Snake evidence extended or retained; full dependency/model rights remain held.
