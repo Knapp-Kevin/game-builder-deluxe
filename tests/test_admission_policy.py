@@ -68,7 +68,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
     def test_gamefactory_scopes_are_inert_and_disjoint(self):
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         entries = [item for item in lock["packages"] if item["name"].startswith("gamefactory-3a-")]
-        self.assertEqual(len(entries), 64)
+        self.assertEqual(len(entries), 67)
         files = set()
         for item in entries:
             self.assertEqual(item["commit"], "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5")
@@ -79,14 +79,29 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(item["isolation"], "external-process-only")
             self.assertFalse(files.intersection(item["files"]))
             files.update(item["files"])
-        self.assertEqual(len(files), 973)
-        forbidden = ("world_mirror_utils/", "asset_pack.py", "scene_assets.py", "object_catalog.json", "scene_catalog.json",
+        self.assertEqual(len(files), 984)
+        forbidden = ("world_mirror_utils/", "world_mirror_model.py", "world_play_model.py", "asset_pack.py", "scene_assets.py", "object_catalog.json", "scene_catalog.json",
                      "PyRandom.cs", "lut_iridescent.png", "vat_shaders.py",
                      "UeFluidNodes.hlsl", "UeFluid.shader", "UeVat.shader",
                      "UePost.shader", "ParityTonemap.hlsl", "ParityScreen.shader",
                      "rig_io.py", "fetch_motion.py")
         self.assertFalse([path for path in files if any(s in path for s in forbidden)])
-        self.assertFalse([path for path in files if path.startswith(("scripts/", "extensions/", "test_data/"))])
+        self.assertEqual({p for p in files if p.startswith(("scripts/", "extensions/", "test_data/"))}, {
+            "scripts/asset_env_setup/gen_motion/create_humanoid_glb.py",
+            *{"extensions/real2sim/pipeline/" + name for name in (
+                "depth_mesh.py", "depth_surface.py", "geometry.py", "geometry_adapters.py",
+                "index.html", "main.js", "render.cjs", "run.py")}})
+        scene = next(item for item in entries if item["name"] == "gamefactory-3a-scene-model-registry-selection")
+        self.assertEqual(set(scene["files"]), {"models/__init__.py", "models/gen_3d_scene/__init__.py"})
+        self.assertEqual(len(scene["excluded_files"]), 197)
+        real2sim = next(item for item in entries if item["name"] == "gamefactory-3a-real2sim-geometry-source-selection")
+        self.assertEqual(len(real2sim["files"]), 8)
+        self.assertEqual(set(real2sim["excluded_files"]), {"extensions/real2sim/pipeline/predict.py"})
+        synthetic = next(item for item in entries if item["name"] == "gamefactory-3a-synthetic-humanoid-source-selection")
+        self.assertEqual(set(synthetic["files"]), {"scripts/asset_env_setup/gen_motion/create_humanoid_glb.py"})
+        self.assertEqual(len(synthetic["excluded_files"]), 6)
+        for entry in (scene, real2sim, synthetic):
+            self.assertTrue(all(f["license_components"] == ["Apache-2.0"] for f in entry["files"].values()))
         self.assertEqual({p for p in files if "/funcs/load/" in p or "/funcs/placement/" in p}, {
             "operators/gen_3d_object/funcs/load/asset_import.py",
             "operators/gen_3d_scene/funcs/placement/glb.py",
@@ -153,7 +168,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 16)
+        self.assertEqual(len(selections), 19)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
