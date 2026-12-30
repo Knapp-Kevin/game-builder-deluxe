@@ -129,7 +129,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 11)
+        self.assertEqual(len(selections), 13)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -158,7 +158,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             "src/UI/Nodes": 38, "src/UI/Buttons": 12,
             "src/UI/GlobalToolOptions": 5, "src/UI/ToolsPanel": 4,
             "src/UI/Dialogs/ImageEffects": 61, "src/UI/Dialogs/HelperScripts": 4,
-            "src/Shaders/Effects/Rotation": 10,
+            "src/Shaders/Effects/Rotation": 10, "src/Preferences": 11, "src/UI/TopMenuContainer": 7,
         }
         self.assertEqual({e["source_path"]: len(e["files"]) for e in packages}, expected)
         self.assertEqual(len(packages), len(expected))
@@ -168,6 +168,9 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         nodes = next(e for e in packages if e["source_path"] == "src/UI/Nodes")
         self.assertEqual(len(nodes["licenses"]), 3)
         self.assertEqual({p["commit"] for p in nodes["upstream_provenance"]}, {"7f3b8f0e6c63dc924ee6a2923574c01c0c3437d0", "5dbd41da982dec4a165fc7da36a6977a3d917f42"})
+        helpers = next(e for e in packages if e["source_path"] == "src/UI/Dialogs/HelperScripts")
+        self.assertEqual(len(helpers["licenses"]), 2)
+        self.assertEqual(helpers["upstream_provenance"][0]["commit"], "fd2b423497a377937dbc988e309cc95afd1436ca")
         rotation = next(e for e in packages if e["source_path"] == "src/Shaders/Effects/Rotation")
         self.assertEqual(len(rotation["licenses"]), 4)
         self.assertEqual({p["commit"] for p in rotation["upstream_provenance"]}, {"5dfee6e89cd955dd01dccfe70c9979f9b55bb1bf", "43671bc6eb921e013b19ea74effecc3368fbd58c"})
@@ -187,12 +190,14 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         isolated = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())["packages"]
         gamefactory = [e for e in isolated if e["name"].startswith("gamefactory-3a-")]
         kokoro = [e for e in isolated if e["name"].startswith("kokoro-")]
+        chatterbox = [e for e in isolated if e["name"].startswith("chatterbox-")]
+        sonic = [e for e in isolated if e["name"].startswith("sonic-rift-")]
         mit_links = sum(e["license"] == "MIT" for e in manifest["submodules"])
         apache_links = sum(e["license"] == "Apache-2.0" for e in manifest["submodules"])
         unique_files = len({path for e in gamefactory for path in e["files"]})
         expected = (f"{mit_links} MIT Gitlinks in `external/`, {apache_links} isolated Apache-2.0 Gitlinks, "
                     f"{len(mit)} scoped MIT source/package references, and {len(isolated)} isolated Apache-2.0 source references "
-                    f"({len(kokoro)} Kokoro and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
+                    f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
         readme = (ROOT / "README.md").read_text()
         self.assertIn(expected, readme, "Update the README inventory alongside any source admission")
 
@@ -215,3 +220,26 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         for url in ("https://github.com/Ludo-AI/ludo-cli", "https://github.com/lakshaybhushan/vecto3d"):
             self.assertIn(url, guide)
             self.assertIn(url, readme)
+
+
+    def test_rift_and_chatterbox_boundaries(self):
+        manifest = json.loads((ROOT / "manifest.json").read_text())
+        lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
+        ch = next(e for e in lock["packages"] if e["name"] == "chatterbox-s3gen-flow-source-selection")
+        self.assertEqual(len(ch["files"]), 4)
+        self.assertEqual(ch["upstream_provenance"][0]["commit"], "b6c5f9dfd2253c591969c8b13d72a6586e18de72")
+        sonic = [e for e in lock["packages"] if e["name"].startswith("sonic-rift-")]
+        self.assertEqual({e["source_path"]: len(e["files"]) for e in sonic},
+                         {"this_voice_thing/core/soundscape": 6, "this_voice_thing/engines": 13,
+                          "this_voice_thing/integrations": 1})
+        for e in sonic + [ch]:
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+            self.assertEqual(e["license"], "Apache-2.0")
+        ludo = next(e for e in manifest["submodules"] if e["name"] == "ludo-cli")
+        self.assertTrue(ludo["source_only"])
+        self.assertEqual(ludo["commit"], "fbe6961f592826e3e61685a24568fbdaf58ee3cb")
+        self.assertFalse(any(e["name"] == "optic-rift" for e in manifest["submodules"]))
+        for url in ("https://github.com/Knapp-Kevin/sonic-rift", "https://github.com/Knapp-Kevin/optic-rift"):
+            self.assertIn(url, (ROOT / "README.md").read_text())
+            self.assertIn(url, (ROOT / "docs/EXTERNAL_REFERRALS.md").read_text())
