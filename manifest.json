@@ -451,7 +451,7 @@
       "license": "Apache-2.0 root; mixed third-party materials excluded",
       "license_file": "LICENSE",
       "license_sha256": "758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3",
-      "integration": "61 isolated inert scoped source references (929 files); 11 partial-tree selections with excluded-file inventory and reconstructed tree SHA. No full Gitlink, runtime, models, unqualified vendor code, assets or installer execution.",
+      "integration": "64 isolated inert scoped source references (973 unique files); 14 partial-tree selections with excluded-file inventory and reconstructed tree SHA. Additional independent initializers, metrics, asset/GLB helpers and regression/terrain/VFX harness source; no full Gitlink, runtime, third-party assets, unresolved shaders, motion exporters or installer execution.",
       "last_commit_date": "2026-12-29"
     },
     {
@@ -470,7 +470,7 @@
       "url": "https://github.com/Knapp-Kevin/optic-rift",
       "commit": "23ac7e4553ddc49a8d813c4af155238f036a0de3",
       "license": "Unverified: no controlling LICENSE in exact tree",
-      "integration": "Evaluation-only referral; no source admission, runtime or release qualification. Reviewed main lacks a controlling license. Recheck an effective published source license and exact scope before admission.",
+      "integration": "Evaluation only: 49 candidate frontend/native/worker source files at unchanged pin; owner selected Apache-2.0 and exact license/notice patch is prepared, but no controlling upstream LICENSE published. Registered actor, required native preflight/CI gate and distinct review under upstream governance remain prerequisites; no source or runtime admission.",
       "capability": "Local-first image/video creation, model discovery and media editing"
     }
   ],
@@ -1123,7 +1123,7 @@
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "56d88203737911871f4f4a46b1ebd6a9a31fd3d0dd9374a6937f111a21d5460f",
+    "sha256": "5e8f6a732854d094d9545160ed4bc21d6abbae1ace46ac5565aea157e9bfd272",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1660,6 +1660,30 @@
         "kind": "git-file-selection",
         "version": "commit-ead609899804",
         "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8"
+      },
+      {
+        "name": "gamefactory-3a-model-initializers-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-operator-helpers-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "gamefactory-3a-remaining-regression-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-b185ac5bc627",
+        "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
       }
     ]
   }

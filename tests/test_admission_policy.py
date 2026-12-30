@@ -68,7 +68,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
     def test_gamefactory_scopes_are_inert_and_disjoint(self):
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         entries = [item for item in lock["packages"] if item["name"].startswith("gamefactory-3a-")]
-        self.assertEqual(len(entries), 61)
+        self.assertEqual(len(entries), 64)
         files = set()
         for item in entries:
             self.assertEqual(item["commit"], "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5")
@@ -79,14 +79,38 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(item["isolation"], "external-process-only")
             self.assertFalse(files.intersection(item["files"]))
             files.update(item["files"])
-        self.assertEqual(len(files), 929)
-        forbidden = ("world_mirror_utils/", "/funcs/load/", "/funcs/placement/",
+        self.assertEqual(len(files), 973)
+        forbidden = ("world_mirror_utils/", "asset_pack.py", "scene_assets.py", "object_catalog.json", "scene_catalog.json",
                      "PyRandom.cs", "lut_iridescent.png", "vat_shaders.py",
                      "UeFluidNodes.hlsl", "UeFluid.shader", "UeVat.shader",
                      "UePost.shader", "ParityTonemap.hlsl", "ParityScreen.shader",
                      "rig_io.py", "fetch_motion.py")
         self.assertFalse([path for path in files if any(s in path for s in forbidden)])
         self.assertFalse([path for path in files if path.startswith(("scripts/", "extensions/", "test_data/"))])
+        self.assertEqual({p for p in files if "/funcs/load/" in p or "/funcs/placement/" in p}, {
+            "operators/gen_3d_object/funcs/load/asset_import.py",
+            "operators/gen_3d_scene/funcs/placement/glb.py",
+            "operators/gen_3d_scene/funcs/placement/place_assets.py"})
+        helpers = next(item for item in entries if item["name"] == "gamefactory-3a-operator-helpers-selection")
+        self.assertEqual(set(helpers["files"]), {
+            "operators/__init__.py", "operators/gen_3d_object/funcs/load/asset_import.py",
+            "operators/gen_3d_object/metrics/__init__.py", "operators/gen_3d_scene/funcs/placement/glb.py",
+            "operators/gen_3d_scene/funcs/placement/place_assets.py",
+            "operators/gen_3d_scene/metrics/__init__.py", "operators/gen_motion/metrics/__init__.py",
+            "operators/hf_asset.py"})
+        initializers = next(item for item in entries if item["name"] == "gamefactory-3a-model-initializers-selection")
+        self.assertEqual(set(initializers["files"]), {
+            "models/gen_3d_object/trellis_utils/__init__.py",
+            "models/gen_3d_object/trellis_utils/trellis_2_utils/__init__.py"})
+        remaining = next(item for item in entries if item["name"] == "gamefactory-3a-remaining-regression-source-selection")
+        self.assertEqual(len(remaining["files"]), 34)
+        self.assertEqual(len(remaining["excluded_files"]), 33)
+        self.assertEqual({p for p in remaining["files"] if p.endswith(".cs")}, {
+            "test/vfx_test/A3Game_VFXPlayerBuilder.cs", "test/vfx_test/A3Game_VFXReviewRenderer.cs",
+            "test/vfx_test/A3Game_VFXRuntimeCapture.cs", "test/vfx_test/A3Game_VFXSmoke.cs"})
+        for entry in (helpers, initializers, remaining):
+            self.assertTrue(all(f["license_components"] == ["Apache-2.0"] for f in entry["files"].values()))
+        self.assertFalse(any(Path(p).name == "setup.py" or p.endswith((".png", ".json")) for p in helpers["files"] | initializers["files"] | remaining["files"]))
         unity = next(item for item in entries if item["name"] == "gamefactory-3a-unity-vfx-source-selection")
         self.assertIn("engine_adapters/unity3d/vfx/effect_tree/unity_project/Assets/VFXGen/Shaders/UEParity/UeParityLighting.hlsl", unity["files"])
         self.assertEqual(unity["upstream_provenance"][0]["commit"], "89f1751925f2d8dc4a4f084b688a77f406ff4470")
@@ -129,7 +153,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 13)
+        self.assertEqual(len(selections), 16)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
