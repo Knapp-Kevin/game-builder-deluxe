@@ -290,3 +290,13 @@ No new star observations. See [scope evidence](docs/COMPONENT_ADMISSION.md#indep
 | [Vecto3d](https://github.com/lakshaybhushan/vecto3d/tree/d8078ffb7df9e03c32bad0c58f6dad743b0bafd7) | Existing pin | MIT two additional complete source trees; stylesheet/UI template provenance, media and runtime held. |
 
 No new star observations; existing runtime prerequisites unchanged. See [scope evidence](docs/COMPONENT_ADMISSION.md#engine-cli-wrappers-and-complete-mit-source-boundaries-2026-12-30).
+
+## Independent geometry and engine helper scope evidence (2026-12-30)
+
+| Candidate | Verified revision | Disposition |
+|---|---|---|
+| [Sculta](https://github.com/wrong-nebula/sculta/tree/36d0cfe89252ebdfd3bd8918f3783af2e897d275) | Existing MIT pin | Five complete source subtrees, 23 files. CAD ISO tables, print profiles and test fixture provenance held. |
+| [Vecto3d](https://github.com/lakshaybhushan/vecto3d/tree/d8078ffb7df9e03c32bad0c58f6dad743b0bafd7) | Existing MIT pin | One recording-result modal source subtree. Shared UI/style provenance held. |
+| [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing Apache-2.0 pin | Two original Godot helper/documentation files in fully partitioned selection. 69 scopes / 1006 unique files. Shader ports, externally recovered game examples and other third-party provenance held. Issue #121 unanswered. |
+
+Existing runtime prerequisites and star observations unchanged. See [scope evidence](docs/COMPONENT_ADMISSION.md#independent-geometry-assembly-and-original-engine-helper-source-2026-12-30).
