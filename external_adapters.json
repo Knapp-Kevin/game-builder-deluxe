@@ -1,0 +1,39 @@
+{
+  "pixelorama": {
+    "url": "https://github.com/Orama-Interactive/Pixelorama",
+    "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+    "root_license": "MIT",
+    "license_sha256": "07ddf85025568856f9b92fb7193589dd055c749c563aa9b2d4e943eb53ef61f9",
+    "distribution": "external-only",
+    "reason": "External-only: GPL installer utilities, CC0 and Unlicense nested code. No redistribution.",
+    "qualification": "bounded Linux runtime and Godot 4.8 handoff passed; external-only; see docs/EXTERNAL_ADAPTERS.md"
+  },
+  "sculta": {
+    "url": "https://github.com/wrong-nebula/sculta",
+    "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+    "root_license": "MIT",
+    "license_sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675",
+    "distribution": "external-only",
+    "reason": "External-only: prebuilt WASM and sample asset provenance not cleared; native build separate. Locked Rust dependency unicode-ident also requires Unicode-3.0 outside the allowlist.",
+    "qualification": "bounded Linux runtime and Godot 4.8 handoff passed; external-only; see docs/EXTERNAL_ADAPTERS.md"
+  },
+  "kokoro": {
+    "url": "https://github.com/hexgrad/kokoro",
+    "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+    "root_license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "distribution": "external-only",
+    "reason": "External-only: Apache-2.0 root, model card separately declares Apache-2.0; runtime and voice assets not bundled.",
+    "model": {
+      "repository": "hexgrad/Kokoro-82M",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license_declared": "Apache-2.0 (publisher model card)",
+      "files": {
+        "config.json": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f",
+        "kokoro-v1_0.pth": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+        "voices/af_heart.pt": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff"
+      }
+    },
+    "qualification": "bounded Linux runtime and Godot 4.8 handoff passed; external-only; see docs/EXTERNAL_ADAPTERS.md"
+  }
+}

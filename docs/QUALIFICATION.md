@@ -27,3 +27,7 @@ From the candidate branch, run `python pipelines/bootstrap.py --strict`, `python
 Banner: `docs/assets/banner.svg`, original vector geometry created for this project after owner authorization, MIT root, SHA-256 `73767326dd73343fa91f4d2fe63396fe0b89dcba7d1ccc163afdb652cad9f083`; informative alt text in README. Replace only with owner-approved project-specific identity. Inkscape raster render inspected locally. Badges state root MIT and Godot 4 prototype, link to LICENSE and actual template; no CI status or release claims.
 
 Prior README was a manually authored scaffold, no generated markers or formatter configuration in root tree. Preservation: introduction/status retained in opening; bootstrap retained in Quick start; MCP instructions superseded by local pinned builds in Connect your agent; validator claims updated for new checks; licensing retained in Licensing and contribution; reproducibility and outstanding limits retained in Architecture and verification and this evidence document. No direct main push or branch policy bypass.
+
+## Progressive qualification follow-up
+
+See [external adapter evidence](EXTERNAL_ADAPTERS.md) for Linux Pixelorama, Sculta and Kokoro runtime tests and Godot asset import, plus the original narrative validator. These routes remain external-only and are not a release signoff.
