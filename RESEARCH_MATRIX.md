@@ -107,3 +107,11 @@ See [scoped admission evidence](docs/COMPONENT_ADMISSION.md#scoped-package-admis
 | [Ludo CLI](https://github.com/Ludo-AI/ludo-cli/tree/1746cf5f53dc32cdd4a7dd27fa43e617135bbe83/src) | 1746cf5f53dc32cdd4a7dd27fa43e617135bbe83 | MIT root, CC0-derived minimp3 and separately attributed codecs; whole source subtree held |
 
 [Detailed evidence](docs/COMPONENT_ADMISSION.md#core-unreal-skill-and-sculta-source-boundary-follow-up-2026-12-30). Scoped source lock entries do not grant runtime or installation authority.
+
+## Remaining source boundary follow-up (2026-12-30)
+
+- [Gamedev agent skills v1.0.0](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/68622882bc0f969b304558928321a5f8c09c86a3): 2026-06-25; exact Apache-2.0 LICENSE and NOTICE; isolated source Gitlink only, no router activation. Newer media-bearing tree remains external.
+- Unity Agent Client, GodSVG, Vecto3d and O-Voxel (two scopes): exact MIT source-only references in the package lock, no full repository, engine deployment or asset bundling.
+- Chatterbox historical tag, Media Production Skills historical source and Kokoro remain held for their respective prior licensing/asset boundaries.
+
+See [exact pins and scope evidence](docs/COMPONENT_ADMISSION.md#isolated-router-and-remaining-clean-source-boundaries-2026-12-30); existing star/date observations retained.

@@ -137,6 +137,14 @@ def audit():
                 failures.append("license drift vs pinned submodule: " + name)
             elif entry.get("license_sha256") and hashlib.sha256(local.read_bytes()).hexdigest() != entry["license_sha256"]:
                 failures.append("license hash mismatch: " + name)
+        if entry.get("notice_file"):
+            notice_path = ROOT / path / entry["notice_file"]
+            heading = "### " + name + ": " + entry["notice_file"]
+            match = re.search(r"(?m)^" + re.escape(heading) + r"\n\n[^\n]*\n\n`{3}text\n(.*?)^`{3}$", notices, re.DOTALL)
+            if (not notice_path.is_file() or not match
+                    or notice_path.read_bytes() != match.group(1).encode("utf-8")
+                    or hashlib.sha256(notice_path.read_bytes()).hexdigest() != entry.get("notice_sha256")):
+                failures.append("upstream notice mismatch: " + name)
     # Detect named nested license files and common copyleft declarations in tracked files.
     nested = {e["path"]: e["license"] for e in manifest.get("nested_licenses", [])}
     seen = set()

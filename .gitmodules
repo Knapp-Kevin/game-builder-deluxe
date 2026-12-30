@@ -43,3 +43,6 @@
 [submodule "external/dcc-mcp-blender"]
 	path = external/dcc-mcp-blender
 	url = https://github.com/dcc-mcp/dcc-mcp-blender.git
+[submodule "isolated/awesome-gamedev-agent-skills"]
+	path = isolated/awesome-gamedev-agent-skills
+	url = https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git
