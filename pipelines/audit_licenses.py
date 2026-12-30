@@ -23,14 +23,16 @@ def admission_allowed(entry):
 
 
 
-def audit_source_package_lock(root, manifest, notices):
+def audit_source_package_lock(root, manifest, notices, *, isolated=False):
     """Validate the inert package lock and exact notices without fetching or installing."""
     failures = []
-    registry = manifest.get("source_package_lock")
+    registry_name = "isolated_source_package_lock" if isolated else "source_package_lock"
+    lock_path = "isolated-source-packages.lock.json" if isolated else "source-packages.lock.json"
+    registry = manifest.get(registry_name)
     if registry is None:
-        return ["unregistered source package lock"] if (root / "source-packages.lock.json").exists() else failures
+        return ["unregistered source package lock"] if (root / lock_path).exists() else failures
     try:
-        if registry["path"] != "source-packages.lock.json":
+        if registry["path"] != lock_path:
             return ["invalid source package lock path"]
         raw = (root / registry["path"]).read_bytes()
         if hashlib.sha256(raw).hexdigest() != registry["sha256"]:
@@ -46,7 +48,9 @@ def audit_source_package_lock(root, manifest, notices):
                 failures.append("duplicate source package: " + name)
             seen.add(name)
             summary.append({k: entry[k] for k in ("name", "license", "source_only", "kind", "version", "commit")})
-            if (entry["license"] != "MIT" or entry["source_only"] is not True
+            allowed_licenses = {"Apache-2.0", "BSD-3-Clause"} if isolated else {"MIT"}
+            if (entry["license"] not in allowed_licenses or entry["source_only"] is not True
+                    or (isolated and (entry.get("isolation") != "external-process-only" or entry["kind"] != "git-subtree"))
                     or entry["runtime_enabled"] is not False
                     or entry["kind"] not in {"wheel", "git-subdirectory", "git-subtree"}):
                 failures.append("disallowed source package: " + name)
@@ -191,6 +195,7 @@ def audit():
         except (OSError, ValueError, KeyError) as exc:
             failures.append("cannot read external package lock: " + str(exc))
     failures.extend(audit_source_package_lock(ROOT, manifest, notices))
+    failures.extend(audit_source_package_lock(ROOT, manifest, notices, isolated=True))
     # Scope: authored code and tracked upstream files; dependency/model rights need separate audit.
     for path in (ROOT / "pipelines").glob("*.py"):
         if re.search(r"(?i)\b(?:GPL-\d|AGPL-\d)\b", path.read_text(encoding="utf-8")):

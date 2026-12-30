@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "name": "kokoro-python-source",
+      "version": "0.9.4-source",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/hexgrad/kokoro",
+      "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+      "source_path": "kokoro",
+      "tree_sha": "7596d36ae2ea017287382f6de6818a79b265f8dd",
+      "files": {
+        "kokoro/__init__.py": {
+          "sha256": "9ef0313aea8ce55a6949240d71c5fd4371ad3245e4df4473fcf61ea24bb10a96",
+          "git_blob": "9156e5c5a699f735e000083a8f1c5165e08d58c1"
+        },
+        "kokoro/__main__.py": {
+          "sha256": "cc7ddae46048b6480f5d65cfca58349b7bc7f393dcb727aa71d75e7c524e455f",
+          "git_blob": "34ee21a3c3258013e4675be08f1dcb13e49bc4d7"
+        },
+        "kokoro/custom_stft.py": {
+          "sha256": "94fed3f9ac22bba31135bf8c4ea795762c7ab3ff44f1984d11e7babf27462d69",
+          "git_blob": "c9cf0d21f7d8e7583eafa685a7902c3cd46ffc25"
+        },
+        "kokoro/istftnet.py": {
+          "sha256": "66515cb3369d1c0bbb2015ad7293d019fb1f80fefcb2d56e70e73b6b146af11c",
+          "git_blob": "f1c536e16e9d19986c599726e3b4d09813f250d1"
+        },
+        "kokoro/model.py": {
+          "sha256": "301c55350a068c4ed3b4cbd1209d2afb848bebca72db5657405e47e9dfb604db",
+          "git_blob": "a7622ba923d0b8b9fc559057cfc5e90b90846231"
+        },
+        "kokoro/modules.py": {
+          "sha256": "6e14dadc706efc9a8d90e8b4919d45d57342555b242c642cd26f26c65eedc085",
+          "git_blob": "f183bd374e317d2090ea621f9ce1a36d5681a644"
+        },
+        "kokoro/pipeline.py": {
+          "sha256": "499982bbc23a1019681cdb4c327c1d911e7034e240721b95686ff1a8f15c2a9a",
+          "git_blob": "3377069191477750aead9ac8ea9bf6f9728f73c3"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "upstream/StyleTTS2/LICENSE",
+          "sha256": "7f023c12a1d6b25583506f6fc77f5287c7c71b65c0f886922f14153bcc07dfa9",
+          "repository": "https://github.com/yl4579/StyleTTS2",
+          "commit": "5cedc71c333f8d8b8551ca59378bdcc7af4c9529"
+        }
+      ],
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/yl4579/StyleTTS2",
+          "commit": "5cedc71c333f8d8b8551ca59378bdcc7af4c9529",
+          "files": {
+            "Modules/istftnet.py": {
+              "sha256": "22ad68ea744fc6ba6035948f90fefc18c42f9bc26324dd7ab23df6e2231e1512",
+              "git_blob": "7a8c5093f833aa2b211a7a380b1b2220424012eb"
+            },
+            "Modules/utils.py": {
+              "sha256": "2204d95f1d6f734437d4dfbdfa7e994ed973a6e9dafd79a05a38713b6a8b3322",
+              "git_blob": "2bf5fd72d7e70c4e5b443b43566b6f69e1954ee8"
+            },
+            "models.py": {
+              "sha256": "d9f54b98514d142dd20663318784a63805b2b718ace7a44b738431c6d0f48daf",
+              "git_blob": "84bbb03d5545ad072ada890b12d3e32bfdaf7c6e"
+            },
+            "Utils/PLBERT/util.py": {
+              "sha256": "f9e4ed98d2f05f0961141aa262f87d887b1665e9dfa99564e36d4ecb21d9ce73",
+              "git_blob": "304ed5149708ff1cd7228571a6a02dcdc88b2f24"
+            }
+          }
+        }
+      ],
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "kokoro-js-source",
+      "version": "1.2.1-source",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/hexgrad/kokoro",
+      "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+      "source_path": "kokoro.js/src",
+      "tree_sha": "fe9b7ba4a4ee075ebfc37808ff3c874c7df28563",
+      "files": {
+        "kokoro.js/src/kokoro.js": {
+          "sha256": "97cbc36e4ab00fea35d3f8ca3a23ae199f787069f83774bb86e7886321c92e68",
+          "git_blob": "b2f58b0706ab4b1e1b31e6e9977033bbf7a4048d"
+        },
+        "kokoro.js/src/phonemize.js": {
+          "sha256": "fc8f3c63edd56bdaa967b92274ad6df891a1926211fbc884675b7069f398a2d4",
+          "git_blob": "2ed8ef92691ea6ca3a608a4a662e5f1cd9fe851a"
+        },
+        "kokoro.js/src/splitter.js": {
+          "sha256": "fe0c9c6d3deaef78c6acbfe5c32ea5734b8d05922c5ba67fded37fb5bfb46bb0",
+          "git_blob": "4683e95b129b319678e09228404e21f8a1f44c10"
+        },
+        "kokoro.js/src/voices.js": {
+          "sha256": "7650e788fcf0e2dfc6ad13ef185f3f1d1362b4360e3623e1ba39a699b376d201",
+          "git_blob": "7146350bb9d14900d7135fdfa5cffb609b8b74e0"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "isolation": "external-process-only"
+    }
+  ]
+}

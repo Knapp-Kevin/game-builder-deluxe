@@ -297,7 +297,7 @@
       "url": "https://github.com/hexgrad/kokoro",
       "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
       "license": "Apache-2.0 (root only)",
-      "integration": "Bounded external runtime smoke and Godot import passed; no Gitlink; see external_adapters.json",
+      "integration": "Isolated Apache-2.0 Python and JavaScript source locks; exact upstream StyleTTS2 MIT notice preserved. Published wheel differs from source pin; wheel, weights, voices and automatic runtime installation excluded. Existing opt-in external smoke evidence unchanged.",
       "license_file": "LICENSE",
       "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
     },
@@ -368,7 +368,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa",
-      "integration": "External-only: MIT root; Apache-2.0 source headers and third-party provenance, package/model/voice rights pending.",
+      "integration": "Three MIT source scopes locked: t3, s3tokenizer, tokenizers. Whole distribution, voice encoder, s3gen, models/voices and runtime held.",
       "last_commit_date": "2026-12-25"
     },
     {
@@ -378,7 +378,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb",
-      "integration": "External-only: assets/hdri/license.txt declares CC0; model and native dependencies not cleared. Exact O-Voxel Python and native source paths separately locked; excluded Eigen Gitlink, assets, model weights and all runtime/native dependencies. Broader trellis2 module has an unpinned GLIDE reference and remains held.",
+      "integration": "Exact MIT O-Voxel Python/native and trellis2 model source scopes locked; GLIDE MIT attribution pinned and preserved. Excludes Eigen Gitlink, assets, weights and runtime/native dependencies.",
       "last_commit_date": "2026-06-05"
     },
     {
@@ -626,7 +626,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "da91f28a5576724e0f246db035a40c2ab251c7b4fbb33c00d48e233bb012bc87",
+    "sha256": "53c25d4d59eea404395a8d66e3e8dbb00956b40e1b601466208611b212f58e99",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -795,6 +795,60 @@
         "kind": "git-subtree",
         "version": "0.0.1-source",
         "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd"
+      },
+      {
+        "name": "chatterbox-t3",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cc812d31d4a9",
+        "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
+      },
+      {
+        "name": "chatterbox-s3tokenizer",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cc812d31d4a9",
+        "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
+      },
+      {
+        "name": "chatterbox-tokenizers",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cc812d31d4a9",
+        "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
+      },
+      {
+        "name": "trellis2-model-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-75fbf0183001",
+        "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd"
+      }
+    ]
+  },
+  "isolated_source_package_lock": {
+    "path": "isolated-source-packages.lock.json",
+    "sha256": "5e6793d16bb0951b4a45d424cce19dacccfee55b5e82d9e10b5e66e6ecbb6554",
+    "packages": [
+      {
+        "name": "kokoro-python-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.9.4-source",
+        "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec"
+      },
+      {
+        "name": "kokoro-js-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "1.2.1-source",
+        "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec"
       }
     ]
   }

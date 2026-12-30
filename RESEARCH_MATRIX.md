@@ -115,3 +115,13 @@ See [scoped admission evidence](docs/COMPONENT_ADMISSION.md#scoped-package-admis
 - Chatterbox historical tag, Media Production Skills historical source and Kokoro remain held for their respective prior licensing/asset boundaries.
 
 See [exact pins and scope evidence](docs/COMPONENT_ADMISSION.md#isolated-router-and-remaining-clean-source-boundaries-2026-12-30); existing star/date observations retained.
+
+## Chatterbox, Kokoro and TRELLIS.2 attribution follow-up (2026-12-30)
+
+| Candidate | Scope and disposition |
+|---|---|
+| Chatterbox | Three exact MIT source scopes (12 files) locked; mixed-origin full package and voice/model materials remain held. |
+| TRELLIS.2 | Exact MIT model subtree (93 files) locked following audit of referenced GLIDE MIT source at 69b530740eb6cef69442d6180579ef5ba9ef063e (2022-03-21). Existing O-Voxel scopes unchanged. |
+| Kokoro | Two isolated Apache-2.0 source scopes (11 files), Python and JavaScript; StyleTTS2 root MIT at 5cedc71c333f8d8b8551ca59378bdcc7af4c9529 (2024-03-06), four exact cited files verified. Published wheel differs from inspected pin; no runtime, voices or models admitted. |
+
+See [source attribution evidence](docs/COMPONENT_ADMISSION.md#chatterbox-kokoro-and-trellis2-source-attribution-follow-up-2026-12-30), exact license notices and both source locks. GLIDE and StyleTTS2 are attribution evidence only, not new component admissions. Existing star/date observations retained.
