@@ -66,7 +66,10 @@ def audit_source_package_lock(root, manifest, notices):
             for item in entry["licenses"]:
                 heading = "### " + name + ": " + item["path"]
                 match = re.search(r"(?m)^" + re.escape(heading) + r"\n\n[^\n]*\n\n`{3}text\n(.*?)^`{3}$", notices, re.DOTALL)
-                if not match or hashlib.sha256(match.group(1).encode("utf-8")).hexdigest() != item["sha256"]:
+                text = match.group(1) if match else ""
+                if item.get("trailing_newline") is False:
+                    text = text.removesuffix("\n")
+                if not match or hashlib.sha256(text.encode("utf-8")).hexdigest() != item["sha256"]:
                     failures.append("source package license notice mismatch: " + heading)
             if entry["kind"] == "wheel":
                 artifact = entry["artifact"]

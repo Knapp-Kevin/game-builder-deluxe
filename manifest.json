@@ -227,7 +227,7 @@
       "license": "MIT",
       "license_file": "LICENSE",
       "capability": "Unity engine MCP",
-      "integration": "external-only; excluded from Gitlinks: Unity Companion / Package Distribution License in nested package",
+      "integration": "external-only; excluded from Gitlinks: Unity Companion / Package Distribution License in nested package The independently verified Coplay 10.4.0 server wheel is source-locked; the separate Unity editor package and dependencies remain held.",
       "prerequisites": "Unity Editor; upstream server setup",
       "stars_observed_2026_12_29": 17183,
       "last_commit_date": "2026-12-29"
@@ -299,7 +299,7 @@
       "url": "https://github.com/dcc-mcp/dcc-mcp-unreal",
       "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
       "license": "MIT root and packaging license",
-      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification PyPI 0.3.19 wheel lacks exact LICENSE and contains native plugin icon; scoped Python source has an unpinned Blueprint pattern attribution. Held.",
+      "integration": "External-only candidate; media, dependencies, native plugin and authentication require qualification PyPI 0.3.19 wheel lacks exact LICENSE and contains native plugin icon; scoped Python source has an unpinned Blueprint pattern attribution. Held. The exact 12-file native C++ source subtree is now separately MIT source-locked, with root LICENSE, NOTICE and Fab license preserved. The Python package, full plugin and wheel remain held.",
       "license_file": "LICENSE",
       "license_sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
     },
@@ -392,7 +392,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "24b2d12f8eae1106ed8f7c6554e01b47a4ed90696d49aaf92797807a1e78ab04",
-      "integration": "External-only: media, test PNG corpus, packaging and shared-core endpoint security not cleared. Historical clean source is separately pinned at external/dcc-mcp-blender; this newer candidate remains held and is not the admitted pin.",
+      "integration": "External-only: media, test PNG corpus, packaging and shared-core endpoint security not cleared. Historical clean source is separately pinned at external/dcc-mcp-blender; this newer candidate remains held and is not the admitted pin. The independently verified 0.2.35 text-only wheel is source-locked; the current full tree and dependencies remain held.",
       "last_commit_date": "2026-10-25"
     },
     {
@@ -402,7 +402,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
-      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged. Tracked vendor DCC application icons not cleared. Historical clean source is separately pinned at external/dcc-mcp-core; this newer candidate remains held and is not the admitted pin."
+      "integration": "External-only: exact source root MIT; release dependencies not cleared and isolated unauthenticated handshake acknowledged. Tracked vendor DCC application icons not cleared. Historical clean source is separately pinned at external/dcc-mcp-core; this newer candidate remains held and is not the admitted pin. Core 0.22.7 pure wheel contains generated 710-package third-party release notices and depends on dcc-mcp-server; full release inventory remains unqualified."
     },
     {
       "name": "bevy-engine",
@@ -610,7 +610,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "c0c4e1f56e0e95389d0e47a2e8577e243b6daa46ccd3a9505df44088029d0222",
+    "sha256": "8e573e6afbdbef936d1c61cdc4d3d20713efc6cbe71e3f5619ec2c9461a1272d",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -635,6 +635,30 @@
         "kind": "git-subtree",
         "version": "commit-pinned",
         "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa"
+      },
+      {
+        "name": "dcc-mcp-unreal-native-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "0.3.20-source",
+        "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae"
+      },
+      {
+        "name": "dcc-mcp-blender-wheel",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "wheel",
+        "version": "0.2.35",
+        "commit": "f4321fd9d0174adcbc05eaf6822b606e6a70d5af"
+      },
+      {
+        "name": "coplay-unity-server-wheel",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "wheel",
+        "version": "10.4.0",
+        "commit": "a2918e7255010d5dfa7ce0dfc149f4411635f228"
       }
     ]
   }

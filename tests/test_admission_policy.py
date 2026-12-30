@@ -44,3 +44,5 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             errors = audit_source_package_lock(root, changed, notices)
             self.assertIn("disallowed source package: dcc-mcp-unity-wheel", errors)
         self.assertTrue(audit_source_package_lock(ROOT, manifest, notices.replace("Copyright (c) 2026 loonghao", "Copyright altered")))
+        self.assertIn("source package license notice mismatch: ### dcc-mcp-unreal-native-source: NOTICE",
+                      audit_source_package_lock(ROOT, manifest, notices.replace("appreciated but optional", "changed")))
