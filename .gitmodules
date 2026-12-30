@@ -31,3 +31,9 @@
 [submodule "external/narrative-skills"]
 	path = external/narrative-skills
 	url = https://github.com/bladecoder/narrative-skills.git
+[submodule "external/game-web3d-skills"]
+	path = external/game-web3d-skills
+	url = https://github.com/j4flmao/agent-skills.git
+[submodule "isolated/agent-game-forge"]
+	path = isolated/agent-game-forge
+	url = https://github.com/0x0funky/agent-game-forge.git

@@ -82,7 +82,7 @@ Expected output contains `PLAYTEST PASS` and the process exits zero. This checks
 
 ## Component inventory
 
-The [component admission register](docs/COMPONENT_ADMISSION.md) distinguishes pinned MIT source references from external-only, held, and rejected candidates. Source admission does not enable an upstream runtime. Current scope is incorporating already-discovered components; new scene features and engine controls are paused.
+The [component admission register](docs/COMPONENT_ADMISSION.md) distinguishes pinned MIT source references, separately isolated Apache-2.0 source references, and external-only, held or rejected candidates. Source admission does not enable an upstream runtime. Current scope is incorporating already-discovered components; new scene features and engine controls are paused.
 
 ## Choose a workflow
 
@@ -97,7 +97,8 @@ The [component admission register](docs/COMPONENT_ADMISSION.md) distinguishes pi
 | Unity / Unreal / web | [Engine starters](docs/ENGINE_STARTERS.md) | Native editor or browser workflow; [native qualification MCPs](docs/ENGINE_CONTROL.md) for Unity/Unreal |
 | Creative workflows | [Scenario Skills](external/scenario-skills), [Ludo CLI (external candidate)](https://github.com/Ludo-AI/ludo-cli) | Service features require user-owned credentials |
 | Local sprite export, procedural 3D and NPC speech | [External adapters](docs/EXTERNAL_ADAPTERS.md) | Pixelorama, Sculta and Kokoro; bounded Linux/Godot handoff passed, external only |
-| Game-engine and story methods | [Godot Skills](external/godot-skills), [Narrative Skills](external/narrative-skills) | MIT pinned reference-only; historical method restrictions, no automatic installation |
+| Game-engine and story methods | [Godot Skills](external/godot-skills), [Narrative Skills](external/narrative-skills), [game/Web3D references](external/game-web3d-skills) | MIT pinned reference-only; historical method restrictions, no automatic installation |
+| Standalone authoring IDE reference | [Agent Game Forge](isolated/agent-game-forge) | Isolated Apache-2.0 source only; not installed or activated |
 | Branching narrative | [Narrative fixture](templates/narrative/harbor.json) | Structural validation with `pipelines/validate_narrative.py` |
 | Additional candidates | [Research extension](docs/ADDITIONAL_RESEARCH.md) | Further candidates and admission gates |
 

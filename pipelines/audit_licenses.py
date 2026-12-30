@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check pinned Gitlinks, license notices and denylisted license types."""
 import configparser
+import hashlib
 import json
 import re
 import subprocess
@@ -9,6 +10,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+def admission_allowed(entry):
+    """Main external tree remains MIT; non-MIT source stays isolated and inert."""
+    path = entry.get("path", "")
+    name = entry.get("name", "")
+    if not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", name):
+        return False
+    if entry.get("license") == "MIT":
+        return path == "external/" + name
+    return (entry.get("license") in {"Apache-2.0", "BSD-3-Clause"}
+            and path == "isolated/" + name and entry.get("source_only") is True)
+
+
 def audit():
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     config = configparser.ConfigParser()
@@ -16,20 +29,21 @@ def audit():
     notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
     failures = []
     gitlinks = {}
-    proc = subprocess.run(["git", "ls-tree", "-r", "HEAD", "external"], cwd=ROOT, text=True, capture_output=True)
+    proc = subprocess.run(["git", "ls-tree", "-r", "HEAD"], cwd=ROOT, text=True, capture_output=True)
     if proc.returncode:
         failures.append("cannot inspect Gitlinks: " + proc.stderr.strip())
     else:
         for line in proc.stdout.splitlines():
             prefix, path = line.split("\t", 1)
             mode, kind, sha = prefix.split()
-            gitlinks[path] = (mode, kind, sha)
+            if mode == "160000" or path.startswith(("external/", "isolated/")):
+                gitlinks[path] = (mode, kind, sha)
     paths = {entry["path"] for entry in manifest["submodules"]}
     if set(gitlinks) != paths:
         failures.append("Gitlink paths do not match manifest")
     for entry in manifest["submodules"]:
         path, sha = entry["path"], entry["commit"]
-        if entry["license"] != "MIT":
+        if not admission_allowed(entry):
             failures.append("disallowed submodule license: " + path)
         if gitlinks.get(path) != ("160000", "commit", sha):
             failures.append("incorrect Gitlink: " + path)
@@ -37,6 +51,9 @@ def audit():
         if section not in config or config[section].get("path") != path or config[section].get("url") != entry["url"]:
             failures.append("incorrect .gitmodules: " + path)
         name = entry["name"]
+        if path.startswith("isolated/") and any(
+                item.get("source") == name for item in manifest.get("mcp_entries", [])):
+            failures.append("isolated source must not be an MCP binding: " + name)
         match = re.search(r"(?m)^## " + re.escape(name) + r"\s*\n.*?\x60\x60\x60text\n(.*?)\n\x60\x60\x60", notices, re.DOTALL)
         if not match:
             failures.append("missing exact upstream license in notices: " + name)
@@ -46,6 +63,8 @@ def audit():
                 failures.append("missing initialized upstream LICENSE: " + name)
             elif local.read_text(encoding="utf-8").strip() != match.group(1).strip():
                 failures.append("license drift vs pinned submodule: " + name)
+            elif entry.get("license_sha256") and hashlib.sha256(local.read_bytes()).hexdigest() != entry["license_sha256"]:
+                failures.append("license hash mismatch: " + name)
     # Detect named nested license files and common copyleft declarations in tracked files.
     nested = {e["path"]: e["license"] for e in manifest.get("nested_licenses", [])}
     seen = set()

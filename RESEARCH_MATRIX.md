@@ -62,3 +62,5 @@ See [qualification evidence](docs/DCC_BUDDY_QUALIFICATION.md).
 ## Component admission follow-up
 
 See [component admission register](docs/COMPONENT_ADMISSION.md) for exact historical pins, root license hashes, additional asset/license findings and incorporation decisions. Godot Skills and Narrative Skills were admitted as source-only MIT Gitlinks; the remaining inspected sources have explicit external-only dispositions. Earlier rows preserve historical observations, not current admission status.
+
+Final admission follow-up: historical game/Web3D reference Gitlink (MIT) and separately isolated Agent Game Forge reference Gitlink (Apache-2.0) are incorporated, with exact notices and unchanged runtime gates. See [current dispositions](docs/COMPONENT_ADMISSION.md).

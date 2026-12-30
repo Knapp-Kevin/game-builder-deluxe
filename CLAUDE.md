@@ -24,3 +24,5 @@ Use the [portable scene contract](docs/SCENE_CONTROL.md) for shared primitive op
 ## Current scope freeze (owner directive)
 
 Prioritize incorporation of already-discovered component repositories with verified appropriate licensing. Do not expand scene features, engine-control surfaces, tools, or discovery scope without a new owner directive. Source-only reference Gitlinks do not authorize installing skills, running upstream scripts, loading agent hooks or activating MCP endpoints. Preserve historical rejected-method decisions and separate license admission from runtime qualification.
+
+Keep `external/` MIT-only; `isolated/` is reserved for explicitly documented Apache-2.0/BSD-3-Clause inert source references, never runtime MCP entries. Agent Game Forge is reference-only and does not introduce an IDE integration.
