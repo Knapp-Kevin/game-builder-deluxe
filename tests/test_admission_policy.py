@@ -68,7 +68,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
     def test_gamefactory_scopes_are_inert_and_disjoint(self):
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         entries = [item for item in lock["packages"] if item["name"].startswith("gamefactory-3a-")]
-        self.assertEqual(len(entries), 59)
+        self.assertEqual(len(entries), 60)
         files = set()
         for item in entries:
             self.assertEqual(item["commit"], "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5")
@@ -79,7 +79,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(item["isolation"], "external-process-only")
             self.assertFalse(files.intersection(item["files"]))
             files.update(item["files"])
-        self.assertEqual(len(files), 921)
+        self.assertEqual(len(files), 925)
         forbidden = ("world_mirror_utils/", "/funcs/load/", "/funcs/placement/",
                      "PyRandom.cs", "lut_iridescent.png", "vat_shaders.py",
                      "UeFluidNodes.hlsl", "UeFluid.shader", "UeVat.shader",
@@ -113,6 +113,11 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
              "browser_serving_adapters", "ue5_playtest_input", "mesh_cleanup",
              "api_3d_object", "hi3d", "hy3d", "rodin", "meshy_recovery", "tripo_recovery")
         })
+        addl = next(item for item in entries if item["name"] == "gamefactory-3a-scene-audio-web-regression-selection")
+        self.assertEqual(set(addl["files"]), {
+            f"test/test_{name}.py" for name in
+            ("3d_scene_code", "api_audio", "browser_serving_cg_video", "three_realism_world")
+        })
         trellis = next(item for item in entries if item["name"] == "gamefactory-3a-trellis2-code")
         self.assertEqual(len(trellis["upstream_provenance"]), 2)
         self.assertEqual(len(trellis["licenses"]), 3)
@@ -122,7 +127,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 9)
+        self.assertEqual(len(selections), 10)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -145,9 +150,15 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         expected = {
             "addons/gdgifexporter": 24, "src/Palette": 15, "src/Classes/Cels": 12,
             "src/Classes/Layers": 12, "src/Tools/UtilityTools": 21, "src/Tools/3DTools": 3,
+            "src/UI/Timeline": 54, "src/UI/Canvas": 51, "src/UI/CanvasPreviewContainer": 3,
+            "src/UI/PerspectiveEditor": 12, "src/UI/ReferenceImages": 10,
+            "src/UI/Recorder": 3, "src/UI/ColorPickers": 3,
         }
         self.assertEqual({e["source_path"]: len(e["files"]) for e in packages}, expected)
         self.assertEqual(len(packages), len(expected))
+        timeline = next(e for e in packages if e["source_path"] == "src/UI/Timeline")
+        self.assertEqual(len(timeline["upstream_provenance"]), 2)
+        self.assertEqual(len(timeline["licenses"]), 3)
         files = set()
         for e in packages:
             self.assertEqual(e["license"], "MIT")
