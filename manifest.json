@@ -2302,6 +2302,36 @@
       "license_sha256": "9e23899170d96e708b24a2afce11e96d169c8cebf1bd24ac60b675a400cb1cf1",
       "last_commit_date": "2026-05-08",
       "integration": "ZIP/TAR archive entry metadata and ordering controls; explicit fixed dates and modes required; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "godot-benchmarks-physics-source",
+      "url": "https://github.com/godotengine/godot-benchmarks",
+      "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "e7d6b4c3460c7ecf0ceee89329fa45ef40e13d9b0753ae5a5f1d0cd7024c0662",
+      "last_commit_date": "2026-11-12",
+      "integration": "Engine-specific 2D/3D physics workloads for collision areas, raycasts, rigid bodies, character bodies and triangle meshes; external fixture scenes excluded; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "godot-benchmarks-navigation-source",
+      "url": "https://github.com/godotengine/godot-benchmarks",
+      "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "e7d6b4c3460c7ecf0ceee89329fa45ef40e13d9b0753ae5a5f1d0cd7024c0662",
+      "last_commit_date": "2026-11-12",
+      "integration": "Engine-specific AStar and navigation agent workloads; external supplemental scenes, navmeshes and icons excluded; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "gwj-accessible-options-source",
+      "url": "https://github.com/GodotWildJam/gwj-accessibility-scripts",
+      "commit": "2d530660167af47b3fd85ec9097ac80d292c4010",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "6a158396583ddb9e5f85fb0c41d9168956f3690bf78af59ba2f802e0145a0cd0",
+      "last_commit_date": "2026-12-08",
+      "integration": "Config-backed settings, audio mute and volume controls, single-action rebinding and reusable UI scenes; no plugin or artwork; inert reference only; no runtime, dependencies or assets admitted."
     }
   ],
   "mcp_entries": [
@@ -2499,7 +2529,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "eae6dc0f611b59a935b7a8f2db1f068b32369ef3c8d65a45ceaa911151c618c4",
+    "sha256": "598284e8f263a6b22c7d2cbdeb7a2e038203fa62ed8908b952fef05527e31797",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -4260,6 +4290,30 @@
         "kind": "git-subtree",
         "version": "commit-52d1d349dfa2",
         "commit": "52d1d349dfa2bf17956ecab56f477736688a9c5e"
+      },
+      {
+        "name": "godot-benchmarks-physics-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-ff8e67af1eac",
+        "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb"
+      },
+      {
+        "name": "godot-benchmarks-navigation-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-ff8e67af1eac",
+        "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb"
+      },
+      {
+        "name": "gwj-accessible-options-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-2d530660167a",
+        "commit": "2d530660167af47b3fd85ec9097ac80d292c4010"
       }
     ]
   },

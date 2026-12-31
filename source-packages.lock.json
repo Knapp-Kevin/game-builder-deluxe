@@ -25180,6 +25180,318 @@
           "git_blob": "b91ab3420563b9ee90750f0750450371137e25b9"
         }
       }
+    },
+    {
+      "name": "godot-benchmarks-physics-source",
+      "version": "commit-ff8e67af1eac",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/godotengine/godot-benchmarks",
+      "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+      "source_path": "benchmarks/physics",
+      "tree_sha": "8d496c6d7c0a47565cc1771d092e10fb3ee6e8ea",
+      "files": {
+        "benchmarks/physics/area_2d.gd": {
+          "sha256": "01a4fd9334dd021f01dd3d6825489512162148ffcc92c8b748662243c5921ef5",
+          "git_blob": "4c75feffb631b8f30a5ce1d931d9689117cf7da0",
+          "mode": "100644"
+        },
+        "benchmarks/physics/area_2d.gd.uid": {
+          "sha256": "8f2fd0df6d726547f6ad6c2fcb93bd26a5c6f5a8a817dfe54fc03952b13c9a5e",
+          "git_blob": "84f40525352e66d21f20d17c1bc06af38f8400cc",
+          "mode": "100644"
+        },
+        "benchmarks/physics/area_3d.gd": {
+          "sha256": "523d5eaf14bf18c2162b996ed6494e5f6eab019bc304fb2dddf70369b0225bcb",
+          "git_blob": "5906e294bbc53c87cf5b2b4164e2d597e41a71e0",
+          "mode": "100644"
+        },
+        "benchmarks/physics/area_3d.gd.uid": {
+          "sha256": "85781267916fd3b2a5b036cfba3ef5f45300c763c6c833b95d19ce374435df70",
+          "git_blob": "c55f4ed4e42e836c3980905c0b77a671ab6fc168",
+          "mode": "100644"
+        },
+        "benchmarks/physics/character_body_2d.gd": {
+          "sha256": "b0731413cada88fd5f8d4973ac3fdd1a19703e484034eeb11c1d425d5f63e47c",
+          "git_blob": "3500da3b007ad831c6f0909a036667102d4e1fd3",
+          "mode": "100644"
+        },
+        "benchmarks/physics/character_body_2d.gd.uid": {
+          "sha256": "bbc09de14dc0f16c8ca4ed6dab08de9953d9a671a77cbe4d38c4f04d0a0c2f19",
+          "git_blob": "cf26cdb515e6492d3078dec6e081643ae1baf6c5",
+          "mode": "100644"
+        },
+        "benchmarks/physics/character_body_3d.gd": {
+          "sha256": "c032fe902cd487bc38fa6206b5177a7f61a44d9c609d02f60387f808bb7d7efc",
+          "git_blob": "3f93fb3e1530d0eda0d4996af2a60b1c08bffe87",
+          "mode": "100644"
+        },
+        "benchmarks/physics/character_body_3d.gd.uid": {
+          "sha256": "df293d2a456c59076ddcb8985be9a7f552990e71004e69fd3c61f250bb85eac2",
+          "git_blob": "2a78c81c6b00f745645a85419a12cacc0a0013be",
+          "mode": "100644"
+        },
+        "benchmarks/physics/raycast_2d.gd": {
+          "sha256": "58b93de4317400c41c07b498a9f61c0136fba752123ae7a47ddea4be4745eb2b",
+          "git_blob": "911b0df8102780c54d69f84b6588687712d9bc97",
+          "mode": "100644"
+        },
+        "benchmarks/physics/raycast_2d.gd.uid": {
+          "sha256": "72d954115fe2122f2c699d9d4f132b4fe07a57fc107d836488d7b9205236ac34",
+          "git_blob": "760ba8eccb74c8d7939e613b374cf77934758dd5",
+          "mode": "100644"
+        },
+        "benchmarks/physics/raycast_3d.gd": {
+          "sha256": "b96e64462073595098f959c1672fad4ed781765ebf3b93f5566292456ec3aed7",
+          "git_blob": "3e0521eef6661c6bb455dd46b4535073159af648",
+          "mode": "100644"
+        },
+        "benchmarks/physics/raycast_3d.gd.uid": {
+          "sha256": "60e5090f88265d633d9a6389dc46348eb9e8f609acbdd9499848fff674033372",
+          "git_blob": "c14617f417070c5a92d516db7f680f85ce3a806c",
+          "mode": "100644"
+        },
+        "benchmarks/physics/rigid_body_2d.gd": {
+          "sha256": "97507fea10815a18f397f0db5bdc7c6db4a9648ed23cb3b4755b1b8ca4aa4be1",
+          "git_blob": "2e78fa69bad8a1845bbda3288704dbf45254c861",
+          "mode": "100644"
+        },
+        "benchmarks/physics/rigid_body_2d.gd.uid": {
+          "sha256": "e46e8194ba4fcf1ed70e139f422f294d2868e9ce6f35780725b2948a7121178d",
+          "git_blob": "0f1c9a5764054e3908a34a013e0f4594111074fb",
+          "mode": "100644"
+        },
+        "benchmarks/physics/rigid_body_3d.gd": {
+          "sha256": "7720ae9289eb4878e73eec743be6a44cf443dc8c6183c35c30df4e5a97943806",
+          "git_blob": "bd50e19eddad9fb6afe9b95298021ca6410fab8f",
+          "mode": "100644"
+        },
+        "benchmarks/physics/rigid_body_3d.gd.uid": {
+          "sha256": "6a72a98865afe92180dcb18b8d974efdeab81db62c05646a75c6aabbbd1391b5",
+          "git_blob": "45a25e69cf90d79fa79ddcc64f0597c91aa1d4b5",
+          "mode": "100644"
+        },
+        "benchmarks/physics/softbody_3d.gd": {
+          "sha256": "2fda03f5d5fea47a317176d556fda9ec9768e76f72968975931309abdae0e9da",
+          "git_blob": "a03df07946c8591510ad25d3eb90414c1a79ec18",
+          "mode": "100644"
+        },
+        "benchmarks/physics/softbody_3d.gd.uid": {
+          "sha256": "a368fbe827b850c60dc6a1d59275c7e552f3ed38c658913bb293dd133cf1988b",
+          "git_blob": "d9b4d5bf0a7e00d6f91c90a6f8e7d20a84c89031",
+          "mode": "100644"
+        },
+        "benchmarks/physics/triangle_mesh.gd": {
+          "sha256": "3a7b82bac4ade699563ab0659f59ec8d9c8e72c7543a3ad8328fb9fa43975eda",
+          "git_blob": "6f3046f2cae836aea7318e61293d3076d0b1f802",
+          "mode": "100644"
+        },
+        "benchmarks/physics/triangle_mesh.gd.uid": {
+          "sha256": "fed7e6c25093cef7b28451c7d02f2282f996d27cb4e52c0824ffbac8b8718a04",
+          "git_blob": "1e963669c1a0bb47c2f645221b0e749aa273e2cb",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "e7d6b4c3460c7ecf0ceee89329fa45ef40e13d9b0753ae5a5f1d0cd7024c0662"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "b2130114ef7e72793dfe45100b52bf28f2fd5f8ea873bfb18a990805043c11f0",
+          "git_blob": "9b739ca1f54f31cabe9d16bd4522dbe63ed333a8"
+        }
+      }
+    },
+    {
+      "name": "godot-benchmarks-navigation-source",
+      "version": "commit-ff8e67af1eac",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/godotengine/godot-benchmarks",
+      "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+      "source_path": "benchmarks/navigation",
+      "tree_sha": "5982c71316fe5664cce40d9450b55a21753427b1",
+      "files": {
+        "benchmarks/navigation/astar_2d.gd": {
+          "sha256": "0a9baf50322a4941627fcd4908af82827c344e883cfc8f0cfa441bff8e0e97ad",
+          "git_blob": "46e03964b5b2f43603485fd9173088083d738444",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/astar_2d.gd.uid": {
+          "sha256": "29c78993595cbcd2afa540dfec6b17ac9e6c04e6c0add1b6a4ff144165dc430f",
+          "git_blob": "fda554cc3bec648e3d613122ad18196a73f4af55",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/astar_3d.gd": {
+          "sha256": "96950d8ca80ce3286330ff12a6666b299a21851df45f2a66c6154f25f42cbaf1",
+          "git_blob": "76791277af7dbe936711d3a375e048b5f89de03a",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/astar_3d.gd.uid": {
+          "sha256": "1220b7d6bf86a727ecc454aab2b8221dbe1b3baf054ac42610531e357adddd7a",
+          "git_blob": "8d916d13ff5acf73bb3eedb1e773247be72f6b36",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/moving_agents_2d.gd": {
+          "sha256": "a5d07ce98cc6d1563b866ef4dd03452bc2b2ec3043ab97e357e49e68f2f68062",
+          "git_blob": "0acc3a46527c78bae9fc0b528c032996c4e269a6",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/moving_agents_2d.gd.uid": {
+          "sha256": "59b9ea57ffff82d3b25609e796eceabae408fd78b6142178f956140433845524",
+          "git_blob": "a445ed76c6737081414a9a029541c60b839a2edb",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/moving_agents_3d.gd": {
+          "sha256": "0db1bb3cb2361bc142a8f56548b058462847224ed9773c0f99d247a1be9e533e",
+          "git_blob": "c11aac5e3cc901f8f1f69df4cf4f4797b7dfc94e",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/moving_agents_3d.gd.uid": {
+          "sha256": "7c9e57338928f83e2292d8a2a9b5f14889152edf61b0b316d23243122b7d239e",
+          "git_blob": "5250a65bc67b354e8a721f2ee95ad1a9f5cf75ac",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/navigation_2d.gd": {
+          "sha256": "a7bd17deb5f8642618cb248386219e07cbcad2d86b2983cdbb3c40a867589d2e",
+          "git_blob": "1c3260404539882b3c1e48ae1178c53cf6fd728f",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/navigation_2d.gd.uid": {
+          "sha256": "f3c66c3c98e3f9817f019e6c1779762f0e955dfdefcaaad35e4af2d4d258b362",
+          "git_blob": "a40443ca4d071a37621447f916bd74f2b7af844e",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/navigation_3d.gd": {
+          "sha256": "6453bc338912b0a5a7f37d8d2d90a4d5c29b7d47c6c93fb2782e845bfd7bce78",
+          "git_blob": "21a219ae252f5e328802d5f20d895bf8fa18c8e5",
+          "mode": "100644"
+        },
+        "benchmarks/navigation/navigation_3d.gd.uid": {
+          "sha256": "cbd84f62e21447b5fe7d2dba74c23c602e8a3f804f2091511682843edcc02584",
+          "git_blob": "c22960bf4de480a9195bb5db451fc9968ee9bd36",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "e7d6b4c3460c7ecf0ceee89329fa45ef40e13d9b0753ae5a5f1d0cd7024c0662"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "b2130114ef7e72793dfe45100b52bf28f2fd5f8ea873bfb18a990805043c11f0",
+          "git_blob": "9b739ca1f54f31cabe9d16bd4522dbe63ed333a8"
+        }
+      }
+    },
+    {
+      "name": "gwj-accessible-options-source",
+      "version": "commit-2d530660167a",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/GodotWildJam/gwj-accessibility-scripts",
+      "commit": "2d530660167af47b3fd85ec9097ac80d292c4010",
+      "source_path": "addons/gwj_accessibility_scripts/options",
+      "tree_sha": "5a515e88b13ba8a0ef8db03e47d71e4c30aca5fc",
+      "files": {
+        "addons/gwj_accessibility_scripts/options/config.gd": {
+          "sha256": "09a3d342311bd3126fdc913e20386f7c1b501d9f298e4c45b377761581408605",
+          "git_blob": "6d6b69ce760667795d9878b84c0d4c69dc821579",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/config.gd.uid": {
+          "sha256": "452e807307a35d7aed3aeff88f9dbf5c41847e19dbdb8644bfd3a91be9565691",
+          "git_blob": "26263814a1fc6dc46c7e21708f5ca123c1c1712d",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/mute_button.gd": {
+          "sha256": "26783161b99d9803ae76c492207b09cce531915c8cd3ca9160b282ae88add5e1",
+          "git_blob": "a96e194f723ddc8cd3a6cb780a933e0ba0983a85",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/mute_button.gd.uid": {
+          "sha256": "c0c83bed8beb2868059c843c48ef2b18cfa85de4efa02f922d8f2866e764ba66",
+          "git_blob": "e264904edf412228143d05abea51a29431179471",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/mute_button.tscn": {
+          "sha256": "c60442c13ca8e98790fe8dfb5ba65eb742696112784ae4ebb6588606903a74aa",
+          "git_blob": "3d03b29f2854a99452ff8682f30ee145954d0e16",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/rebindable_action.gd": {
+          "sha256": "e7d907feaba80f565d1b41972c1db896ab557b5e4e2ced9d9ced32f7e3bedae2",
+          "git_blob": "8457fb0e38dfae4b7771d88fed7073646decd29c",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/rebindable_action.gd.uid": {
+          "sha256": "ab2aac5dc6da262c06bf4a5253afd39a977f90c1e7f754ef0c9bcfb09155bbb5",
+          "git_blob": "1842d373d5caa136874be0542ca66ce35b3154c6",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/rebindable_action.tscn": {
+          "sha256": "7d2a5e64f619455bc97df60f150460875c8add47a111cf75b31c7407b7218f29",
+          "git_blob": "d3ab82a444dffed765f7042cd9856926ee9d39d2",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/setting_slider.gd": {
+          "sha256": "62a847c3c30d2d556e8213e3d6a0ef63746029d944bfc5fe36962888705c82e6",
+          "git_blob": "3a6ce639083a4c91d11dc824456db61cc691bbd9",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/setting_slider.gd.uid": {
+          "sha256": "fc87847f861c22c6329b4c539053b106392d2110af3657301a96442ab60db379",
+          "git_blob": "05ff380ce5e3f6dcf121a5b3b96537ac39f9f42d",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/setting_slider.tscn": {
+          "sha256": "b52521a193ba540510955797644e9b88b9b3095376054e26549628b2a22493d3",
+          "git_blob": "acd5f16497cfff6339ac7596071e8d9e5beb9da8",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/volume_slider.gd": {
+          "sha256": "d7ae89783648f8a65555b48699fb3a5930038f85b3823f584b5020b458f00a85",
+          "git_blob": "b8aa49b9dbba2f3a25e43fd91b228a83335e94b4",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/volume_slider.gd.uid": {
+          "sha256": "138b782fc85afe4eca19fcc655797e939a0e5a459f1505bfcd98de8ba0309177",
+          "git_blob": "8766349a105191d20bad51e5ac44038ae455e455",
+          "mode": "100644"
+        },
+        "addons/gwj_accessibility_scripts/options/volume_slider.tscn": {
+          "sha256": "5b28059a93ec29cc3b93aba6c67a0f8a10e0b76d5359efd3df55b177f2dff833",
+          "git_blob": "e0590a1627db914d9c1de24b1c4ab947ffa64567",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "6a158396583ddb9e5f85fb0c41d9168956f3690bf78af59ba2f802e0145a0cd0"
+        },
+        {
+          "path": "addons/gwj_accessibility_scripts/LICENSE.txt",
+          "sha256": "6a158396583ddb9e5f85fb0c41d9168956f3690bf78af59ba2f802e0145a0cd0"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "654fbdceaad16b6ca5418f6a9516c94df6203868f1ff4088839134e53464e2a4",
+          "git_blob": "a307ee9c52a9cc84c6d6130fe24fa59f93d88e99"
+        }
+      }
     }
   ]
 }

@@ -633,3 +633,14 @@ Stars not re-observed; exact source pins and grants inspected on admitted scopes
 | [repro-zipfile](https://github.com/drivendataorg/repro-zipfile/tree/b9345becaf8750216338bb793e1d13902c5834c6) (2026-12-02) | Exact MIT plus PSF-2.0 LICENSE | Out-of-allowlist code; external referral only. |
 | [Godot Replayer](https://github.com/drsounds/godot-replayer-system/tree/8668e027a075d45985fb18398690085627f4c348) (2022-09-25) | Exact MIT LICENSE, scripts contain MIT headers | Mixed artwork subtree, still held. |
 | [rigorous](https://github.com/douglaslassance/rigorous), [Godot Rollback Netcode](https://github.com/snopek-games/godot-rollback-netcode) | Unverified: clone unavailable | No admission. |
+
+## North Star remaining capability gaps (2026-12-31)
+
+| Candidate / exact pin | License | Scope / prerequisite |
+|---|---|---|
+| [godot-benchmarks-physics-source](https://github.com/godotengine/godot-benchmarks/tree/ff8e67af1eac6054f011ee7137163b64bd0bf7fb) (2026-11-12) | MIT | benchmarks/physics (20 files); inert reference only; Engine-specific 2D/3D physics workloads for collision areas, raycasts, rigid bodies, character bodies and triangle meshes; external fixture scenes excluded. |
+| [godot-benchmarks-navigation-source](https://github.com/godotengine/godot-benchmarks/tree/ff8e67af1eac6054f011ee7137163b64bd0bf7fb) (2026-11-12) | MIT | benchmarks/navigation (12 files); inert reference only; Engine-specific AStar and navigation agent workloads; external supplemental scenes, navmeshes and icons excluded. |
+| [gwj-accessible-options-source](https://github.com/GodotWildJam/gwj-accessibility-scripts/tree/2d530660167af47b3fd85ec9097ac80d292c4010) (2026-12-08) | MIT | addons/gwj_accessibility_scripts/options (14 files); inert reference only; Config-backed settings, audio mute and volume controls, single-action rebinding and reusable UI scenes; no plugin or artwork. |
+| [GodotInputRecorder](https://github.com/bitwes/GodotInputRecorder/tree/c86544f0b4c8efbbd5bc80572265c36eef793546) | Not established | Held; no controlling LICENSE found, no runtime or asset admission. |
+| [Godot Input Helper](https://github.com/nathanhoad/godot_input_helper/tree/f2ea55d5a770478d397a91eea6c7851d7c331ebc) | MIT root and addon | Mixed artwork, editor update/download code and overlapping remapping scope; held. |
+| [godot-ci](https://github.com/abarichello/godot-ci/tree/22a1d65c9eeb61b560cf3b1782a0c8d553d54333) | MIT root | Build/publish container and actions require separately authorized downloads/credentials and no distinct bounded source subtree identified; reference only. |
