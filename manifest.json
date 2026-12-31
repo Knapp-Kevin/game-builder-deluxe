@@ -1732,6 +1732,156 @@
       "license_sha256": "0b64833222e3c6a426ad29362d26334619fe02eaf2b89ea9c37805521896c920",
       "last_commit_date": "2026-12-25",
       "integration": "Managed mod interoperability attributes and reflection registration source; no loading or patch execution; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "gamefxai-animation-retarget-source",
+      "url": "https://github.com/GameFXAI/reverse-animate-anything",
+      "commit": "5aeda9f079b69ca29a35e393e7db809dea974b2b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c361ae04c487097fb792d910121ebda341a9309dd77faf335c85a25a9b79bad9",
+      "last_commit_date": "2026-12-17",
+      "integration": "Humanoid/creature skeletal retargeting, foot contacts, IK, motion refinement and GLB export methods; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "yarnspinner-saliency",
+      "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb",
+      "last_commit_date": "2026-12-23",
+      "integration": "Branching narrative and conditional dialogue authoring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "yarnspinner-types",
+      "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb",
+      "last_commit_date": "2026-12-23",
+      "integration": "Branching narrative and conditional dialogue authoring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "yarnspinner-markup",
+      "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb",
+      "last_commit_date": "2026-12-23",
+      "integration": "Branching narrative and conditional dialogue authoring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "yarnspinner-control-flow-analysis",
+      "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb",
+      "last_commit_date": "2026-12-23",
+      "integration": "Branching narrative and conditional dialogue authoring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "yarnspinner-compiler-visitors",
+      "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb",
+      "last_commit_date": "2026-12-23",
+      "integration": "Branching narrative and conditional dialogue authoring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "terrain3d-tools",
+      "url": "https://github.com/TokisanGames/Terrain3D",
+      "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "f7ecc09ce65c97828130728072c5a6ed3cc185d3bf0436e51a15828ad9ceca7c",
+      "last_commit_date": "2026-12-28",
+      "integration": "Terrain heightmap and region/scene utility source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "terrain3d-utils",
+      "url": "https://github.com/TokisanGames/Terrain3D",
+      "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "f7ecc09ce65c97828130728072c5a6ed3cc185d3bf0436e51a15828ad9ceca7c",
+      "last_commit_date": "2026-12-28",
+      "integration": "Terrain heightmap and region/scene utility source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "godot-voxel-simple-generation",
+      "url": "https://github.com/Zylann/godot_voxel",
+      "commit": "6e520932e288a6e255eca977fb2a580351f0acf3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "3a1f742145830b5702fe9e7aa2566c5896012a88fb3f70a00d6fd64e9cc203ee",
+      "last_commit_date": "2026-12-28",
+      "integration": "Voxel terrain generation source, excluding graph and vendor dependencies; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "godot-voxel-multipass-generation",
+      "url": "https://github.com/Zylann/godot_voxel",
+      "commit": "6e520932e288a6e255eca977fb2a580351f0acf3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "3a1f742145830b5702fe9e7aa2566c5896012a88fb3f70a00d6fd64e9cc203ee",
+      "last_commit_date": "2026-12-28",
+      "integration": "Voxel terrain generation source, excluding graph and vendor dependencies; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "blast-lowlevel-source",
+      "url": "https://github.com/NVIDIAGameWorks/Blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "license": "BSD-3-Clause scoped source only",
+      "license_file": "PACKAGE-LICENSES/blast-sdk-LICENSE.md",
+      "license_sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273",
+      "last_commit_date": "2026-09-28",
+      "integration": "NVIDIA Blast destruction asset/chunk, bond and actor family source reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "blast-lowlevel-interface",
+      "url": "https://github.com/NVIDIAGameWorks/Blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "license": "BSD-3-Clause scoped source only",
+      "license_file": "PACKAGE-LICENSES/blast-sdk-LICENSE.md",
+      "license_sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273",
+      "last_commit_date": "2026-09-28",
+      "integration": "NVIDIA Blast destruction asset/chunk, bond and actor family source reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "blast-fracture-authoring-selection",
+      "url": "https://github.com/NVIDIAGameWorks/Blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "license": "BSD-3-Clause scoped source only",
+      "license_file": "PACKAGE-LICENSES/blast-sdk-LICENSE.md",
+      "license_sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273",
+      "last_commit_date": "2026-09-28",
+      "integration": "Fracture authoring interfaces excluding incomplete cutout grant; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "google-benchmark-public-headers",
+      "url": "https://github.com/google/benchmark",
+      "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-12-22",
+      "integration": "Native microbenchmark API and statistics interfaces; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "google-benchmark-measurement-selection",
+      "url": "https://github.com/google/benchmark",
+      "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-12-22",
+      "integration": "Native benchmark registration, execution, counters, reporting and statistics source reference; inert source reference only, dependencies and runtime excluded."
     }
   ],
   "mcp_entries": [
@@ -1929,7 +2079,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "14090f2f8f04a1fcc27e467b597b9dee2efaf35d1a7cdc817922a9151e47d82e",
+    "sha256": "8d1a2e43399539277e4b046582a9bfe5cb8c204d7801868b90099b4c11ed1317",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -3378,12 +3528,92 @@
         "kind": "git-subtree",
         "version": "commit-c2060542a3b8",
         "commit": "c2060542a3b8034f4f7492fca2df7cbe90a0eba7"
+      },
+      {
+        "name": "gamefxai-animation-retarget-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-5aeda9f079b6",
+        "commit": "5aeda9f079b69ca29a35e393e7db809dea974b2b"
+      },
+      {
+        "name": "yarnspinner-saliency",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-be40c83ca038",
+        "commit": "be40c83ca03812590194fde354d216a44311c0c9"
+      },
+      {
+        "name": "yarnspinner-types",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-be40c83ca038",
+        "commit": "be40c83ca03812590194fde354d216a44311c0c9"
+      },
+      {
+        "name": "yarnspinner-markup",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-be40c83ca038",
+        "commit": "be40c83ca03812590194fde354d216a44311c0c9"
+      },
+      {
+        "name": "yarnspinner-control-flow-analysis",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-be40c83ca038",
+        "commit": "be40c83ca03812590194fde354d216a44311c0c9"
+      },
+      {
+        "name": "yarnspinner-compiler-visitors",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-be40c83ca038",
+        "commit": "be40c83ca03812590194fde354d216a44311c0c9"
+      },
+      {
+        "name": "terrain3d-tools",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-2d1bf6272afe",
+        "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922"
+      },
+      {
+        "name": "terrain3d-utils",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-2d1bf6272afe",
+        "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922"
+      },
+      {
+        "name": "godot-voxel-simple-generation",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-6e520932e288",
+        "commit": "6e520932e288a6e255eca977fb2a580351f0acf3"
+      },
+      {
+        "name": "godot-voxel-multipass-generation",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-6e520932e288",
+        "commit": "6e520932e288a6e255eca977fb2a580351f0acf3"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "065a2924b57f7417b602119da69d7db772c6bc0bfb8b326df50fc1f8c41652e9",
+    "sha256": "2a8a50fa003c886e9d46c5041eca3b9a0ae882fb16bae7f2cf51d13567fe870c",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -4128,6 +4358,46 @@
         "kind": "git-file-selection",
         "version": "commit-f7f8d6884f09",
         "commit": "f7f8d6884f09ce95b4a0fccf617463d7d5b639c5"
+      },
+      {
+        "name": "blast-lowlevel-source",
+        "license": "BSD-3-Clause",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-636e7eb43b8d",
+        "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7"
+      },
+      {
+        "name": "blast-lowlevel-interface",
+        "license": "BSD-3-Clause",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-636e7eb43b8d",
+        "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7"
+      },
+      {
+        "name": "blast-fracture-authoring-selection",
+        "license": "BSD-3-Clause",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-636e7eb43b8d",
+        "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7"
+      },
+      {
+        "name": "google-benchmark-public-headers",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-44fe2bc08fd9",
+        "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc"
+      },
+      {
+        "name": "google-benchmark-measurement-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-44fe2bc08fd9",
+        "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc"
       }
     ]
   }

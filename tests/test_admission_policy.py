@@ -207,11 +207,38 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
                           "assertion_metadata")})
         self.assertTrue({"LICENSE-MIT", "LICENSE-APACHE"} <= {x["path"] for x in c2pa["licenses"]})
 
+    def test_animation_narrative_terrain_benchmark_scopes_are_inert(self):
+        mit = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
+        isolated = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())["packages"]
+        expected = {
+            "gamefxai-animation-retarget-source": 11, "yarnspinner-saliency": 6,
+            "yarnspinner-types": 11, "yarnspinner-markup": 6,
+            "yarnspinner-control-flow-analysis": 2, "yarnspinner-compiler-visitors": 9,
+            "terrain3d-tools": 5, "terrain3d-utils": 4, "godot-voxel-simple-generation": 12,
+            "godot-voxel-multipass-generation": 9, "blast-lowlevel-source": 13,
+            "blast-lowlevel-interface": 2, "blast-fracture-authoring-selection": 5,
+            "google-benchmark-public-headers": 13, "google-benchmark-measurement-selection": 12,
+        }
+        scopes = {e["name"]: e for e in mit + isolated if e["name"] in expected}
+        self.assertEqual({n: len(e["files"]) for n, e in scopes.items()}, expected)
+        for e in scopes.values():
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+            if e["license"] != "MIT":
+                self.assertEqual(e["isolation"], "external-process-only")
+        blast = scopes["blast-fracture-authoring-selection"]
+        self.assertEqual(blast["license"], "BSD-3-Clause")
+        self.assertIn("include/extensions/authoring/NvBlastExtAuthoringCutout.h", blast["excluded_files"])
+        benchmark = scopes["google-benchmark-measurement-selection"]
+        self.assertEqual(benchmark["license"], "Apache-2.0")
+        self.assertIn("src/complexity.cc", benchmark["excluded_files"])
+        self.assertIn("src/cycleclock.h", benchmark["excluded_files"])
+
     def test_selected_tree_requires_complete_partition_and_exclusions(self):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 28)
+        self.assertEqual(len(selections), 30)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)

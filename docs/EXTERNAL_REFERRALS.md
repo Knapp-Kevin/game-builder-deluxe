@@ -139,3 +139,15 @@ See research matrix and admission register for exact pins and exclusions.
 | Asset provenance | [C2PA Rust SDK](https://github.com/contentauth/c2pa-rs) | Isolated dual-grant Apache/MIT selection; trust, signing, validation and input media remain separate. |
 
 See research matrix and admission register for exact pins and exclusions.
+
+## Animation, narrative, terrain, destruction and benchmarking routes (2026-12-31)
+
+| Capability | Upstream | Boundary |
+|---|---|---|
+| Retargeting and procedural animation | [GameFXAI Reverse Animate Anything](https://github.com/GameFXAI/reverse-animate-anything), [UniVRM](https://github.com/vrm-c/UniVRM), [THREE.IK](https://github.com/jsantell/THREE.IK) | MIT GameFXAI retarget/IK source only; other routes held for exact notices or external attribution. No clips, media, model weights or native/Node runtime. |
+| Branching dialogue | [Yarn Spinner](https://github.com/YarnSpinnerTool/YarnSpinner) | MIT conditional content, markup and compiler reference; full compiler, grammar generator, runtime and game-specific narrative excluded. |
+| Terrain generation | [Voxel Tools](https://github.com/Zylann/godot_voxel), [Terrain3D](https://github.com/TokisanGames/Terrain3D) | MIT selected generator/import/region sources; native plugin, terrain assets and third-party shaders/algorithms outside qualification. |
+| Destruction | [NVIDIA Blast](https://github.com/NVIDIAGameWorks/Blast) | Isolated BSD-3-Clause low-level and authoring-interface sources; one incomplete cutout header, full mixed authoring tree, binaries and dependencies held. |
+| Performance benchmarks | [Google Benchmark](https://github.com/google/benchmark), [nanobench](https://github.com/martinus/nanobench) | Isolated Apache-2.0 public API and bounded measurement source; nanobench external attribution held. No measured result or deployed benchmark runner. |
+
+See research matrix and admission register for exact pins and exclusions.

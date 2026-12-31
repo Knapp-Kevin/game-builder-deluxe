@@ -17479,6 +17479,548 @@
           "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
         }
       }
+    },
+    {
+      "name": "blast-lowlevel-source",
+      "version": "commit-636e7eb43b8d",
+      "license": "BSD-3-Clause",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/NVIDIAGameWorks/Blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "source_path": "source/sdk/lowlevel",
+      "tree_sha": "bcb6f25485e3b48429b9bd67c438520ac42d0bd2",
+      "files": {
+        "source/sdk/lowlevel/NvBlastActor.cpp": {
+          "sha256": "af72ff2a94ad681ff01c3e04ae80aae28958b3c344417f4f0ded5916a7301e15",
+          "git_blob": "d318b4a7e60d983a6af57f82c89effb28e77e9b7",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastActor.h": {
+          "sha256": "805b0275b4cad31aa213d6aa33d91c51dbd1f1dd7a92b507a8fd91e597221774",
+          "git_blob": "39b5bf2809c006f61ac727612bcf663af6b019c2",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastActorSerializationBlock.cpp": {
+          "sha256": "1ca75fb45f9328a33aaad16b276ded906594c5efa15966122eef12ee877af2d9",
+          "git_blob": "3efba13e73ffa707f058f23344a03f36794aac50",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastActorSerializationBlock.h": {
+          "sha256": "7210c23702aa9c3170cde9f1a1e88e534dec939b0fb6fd6b9dece759e62c80ac",
+          "git_blob": "74983f837a32f1280afd169cdf02ee4b91fba547",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastAsset.cpp": {
+          "sha256": "d9fd71a67d6fd004f63e3f2639960d6f9036d87f11e48a1ae7b8510f631a0c74",
+          "git_blob": "5f5c45d19224d81b08d0ca3e4bb19359c6238679",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastAsset.h": {
+          "sha256": "38428109d614d34601e0378d8170bdd8892038c1cc00a470b0633341269fcecf",
+          "git_blob": "eebe066af37d90a010e81e9b64ebe642e18fa2ed",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastAssetHelper.cpp": {
+          "sha256": "9fb6ff5632e6d10e2879099f6f25a4ce9257f0b820136a72fe5a1693f6dcdec6",
+          "git_blob": "bcf62f16d50b8d4b81c5503889e8953e1bcaf9b8",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastChunkHierarchy.h": {
+          "sha256": "37b5a10f6adfc824e3dfbf022e9eef3eeadcfec9cb6a49d932ae98f711820acd",
+          "git_blob": "bdc947e9e82d98cd186c4a00ca41f5b7f3b902b0",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastFamily.cpp": {
+          "sha256": "372b9bc6320680cc69ec96200edff90bf3af2520c76aac4f2d8584fd81504263",
+          "git_blob": "a0398066cf4a223b76644959b5bc60dd55ad20e4",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastFamily.h": {
+          "sha256": "28fe56abbc996f42f77b256f8d28b0be78fc87b02153347edc10cb4bf6866a00",
+          "git_blob": "b70dca48157c48342d9f9407b6218370de719f17",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastFamilyGraph.cpp": {
+          "sha256": "f7e076abe2efc9990247c4da06b71a0a70110393a2a355ac19eb120cf61ee40d",
+          "git_blob": "05007126a14cf2c19eb1216ff0b723f8f5208724",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastFamilyGraph.h": {
+          "sha256": "e9851b3c0e3e023a7eb7673b366e6a40e5791025a34d110bd092d87dea791061",
+          "git_blob": "a81caeff4668001fb8f6d3afb95ff575271f1905",
+          "mode": "100644"
+        },
+        "source/sdk/lowlevel/NvBlastSupportGraph.h": {
+          "sha256": "1c45dc9a4d6bc8858c8fb5dc226a9283ed53a01abc7e6f45a293dc86c3a1a309",
+          "git_blob": "a6e3c1c7c7e0ec69852f4730a5f17f7518b45c2e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "PACKAGE-LICENSES/blast-sdk-LICENSE.md",
+          "sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273"
+        },
+        {
+          "path": "source/sdk/lowlevel/NvBlastActor.cpp#L1-L25",
+          "sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3331fa8f991c264e30e093fff12bc85b6a3580157602cf5599cfb33cc8f243d2",
+          "git_blob": "3aa599126d687f9818cfa9c2e732d1be57da081a"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "blast-lowlevel-interface",
+      "version": "commit-636e7eb43b8d",
+      "license": "BSD-3-Clause",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/NVIDIAGameWorks/Blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "source_path": "include/lowlevel",
+      "tree_sha": "d4776b266a864c6158d8d67aab24353d2c9d5c8a",
+      "files": {
+        "include/lowlevel/NvBlast.h": {
+          "sha256": "e27c14923d3ea50fa728d3522f861d3bf96581b112e773ea97d7249efbff461f",
+          "git_blob": "8e86b74aaffb1cb335c10de77be08272a560598d",
+          "mode": "100644"
+        },
+        "include/lowlevel/NvBlastTypes.h": {
+          "sha256": "4a0b21cf3bf008d34716c10ec1555523bcc2d4158b0bbac16e64c8ac9d1677ae",
+          "git_blob": "8726f94fd99a32ca5c6abd0230e1b366ff81a5f1",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "PACKAGE-LICENSES/blast-sdk-LICENSE.md",
+          "sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273"
+        },
+        {
+          "path": "include/lowlevel/NvBlast.h#L1-L25",
+          "sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3331fa8f991c264e30e093fff12bc85b6a3580157602cf5599cfb33cc8f243d2",
+          "git_blob": "3aa599126d687f9818cfa9c2e732d1be57da081a"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "blast-fracture-authoring-selection",
+      "version": "commit-636e7eb43b8d",
+      "license": "BSD-3-Clause",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/NVIDIAGameWorks/Blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "source_path": "include/extensions/authoring",
+      "tree_sha": "422ebff13d09dc73f3b109cfccd6013485cd5f0c",
+      "files": {
+        "include/extensions/authoring/NvBlastExtAuthoring.h": {
+          "sha256": "46e76bd4dafe315df4dbb73a0dc024c66a24b9ed5e72beab214af332edd525aa",
+          "git_blob": "1579970324c3e88f73c412c155eb1f3d10e81aee",
+          "mode": "100644"
+        },
+        "include/extensions/authoring/NvBlastExtAuthoringBondGenerator.h": {
+          "sha256": "61c51b14c60b3ba52195770d10d97fd6b5c9d4a96ddaf1142054396f0aa0ea4e",
+          "git_blob": "e1e136ce6f49e7927c0dfb71014a205ea17b63ac",
+          "mode": "100644"
+        },
+        "include/extensions/authoring/NvBlastExtAuthoringBooleanTool.h": {
+          "sha256": "5265cf167368a23b005892caac963fd52479e5d568f1573cc9c61f62505595d9",
+          "git_blob": "05c002ace51b57fa66169edc65aa574d0e7b9785",
+          "mode": "100644"
+        },
+        "include/extensions/authoring/NvBlastExtAuthoringFractureTool.h": {
+          "sha256": "8ae59f3377fdbfdfe37ee4c34592c86b247da215a976f65d825e52f3a275c5ec",
+          "git_blob": "ba3c24859056c923de2f3ad589064fea9af97d70",
+          "mode": "100644"
+        },
+        "include/extensions/authoring/NvBlastExtAuthoringMeshCleaner.h": {
+          "sha256": "f8650a4e4d2d2cb5178a6beea2b8a8ef906336b8319ece6f48b0bd8ee1b2fd06",
+          "git_blob": "06e75edcd7c7af8bc38788ffef02922c6909cd9d",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "PACKAGE-LICENSES/blast-sdk-LICENSE.md",
+          "sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273"
+        },
+        {
+          "path": "include/extensions/authoring/NvBlastExtAuthoring.h#L1-L25",
+          "sha256": "3f9ab13f4b26908285c8b86ae264d98916afaeeaf5bb0108190305cad7679273"
+        },
+        {
+          "path": "include/extensions/authoring/NvBlastExtAuthoringBondGenerator.h#L1-L25",
+          "sha256": "b8ffeb22918dfb40ff2bcc6c9b5c5728912090b5e9700cc214629fe2dfe0e12d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3331fa8f991c264e30e093fff12bc85b6a3580157602cf5599cfb33cc8f243d2",
+          "git_blob": "3aa599126d687f9818cfa9c2e732d1be57da081a"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "include/extensions/authoring/NvBlastExtAuthoringCutout.h": {
+          "git_blob": "c9b5173865c0786bd8873c8757cf13ca48ed93b9",
+          "mode": "100644",
+          "reason": "File has incomplete disclaimer header and lacks BSD redistribution grant; controlling scope unresolved"
+        }
+      }
+    },
+    {
+      "name": "google-benchmark-public-headers",
+      "version": "commit-44fe2bc08fd9",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/google/benchmark",
+      "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc",
+      "source_path": "include/benchmark",
+      "tree_sha": "8b78d0ca43f7508b80c0eeab98f778353da8dec9",
+      "files": {
+        "include/benchmark/benchmark.h": {
+          "sha256": "3dfa2dd39fd4075e6f3fec4161cdacea6d18d23243cf9e95211750a5779f0d9c",
+          "git_blob": "b23f590b8121a584322f2e9dca77d878137cf164",
+          "mode": "100644"
+        },
+        "include/benchmark/benchmark_api.h": {
+          "sha256": "218b6e173397461713c5360825ec1f3ea9ebeec30c3c49e39bb10734b116f086",
+          "git_blob": "d7ba187467f31e769d0b9a8302d50d0c7e6826f5",
+          "mode": "100644"
+        },
+        "include/benchmark/counter.h": {
+          "sha256": "3f9c9e5c80976fe1b822548f7cced6be3f00bfd662c3f79d808644ca437cb20a",
+          "git_blob": "20fb3682b31599dbf48ca4bcd1e311abc5cfdfce",
+          "mode": "100644"
+        },
+        "include/benchmark/export.h": {
+          "sha256": "d2de28d4d9b82bfef5636ad2d88ac464e130a55b810f110c7f47203d6ba0d5e2",
+          "git_blob": "f96f8596cd9f5c086678868e8959d3aa35277432",
+          "mode": "100644"
+        },
+        "include/benchmark/macros.h": {
+          "sha256": "3885c86ae35fc4a702915cd565ea677a927ac4af8e86d687b2099768172b63b7",
+          "git_blob": "17f19ac272c44884f6d906f645f793853f7f61a2",
+          "mode": "100644"
+        },
+        "include/benchmark/managers.h": {
+          "sha256": "5e9f1696cb19d3336efd0a602abf288e180ebb55708904f7ca2c2cc0b57bae06",
+          "git_blob": "7d6600182a9be3de9578fcd420d0303e80c2abc2",
+          "mode": "100644"
+        },
+        "include/benchmark/registration.h": {
+          "sha256": "fe026ce7c42ce69e01132f626394d22016c3d5b29871d8db41053696ea2da84e",
+          "git_blob": "5ac08de3fc6f2a1a9dc7925a63572b56c262ac24",
+          "mode": "100644"
+        },
+        "include/benchmark/reporter.h": {
+          "sha256": "6b96d650797bdd7e24408afa3c844f6d78e4a45d60ec75d0f67a6157100db0ab",
+          "git_blob": "43e693d3b73886014f936bba25601f6eb3ed15f6",
+          "mode": "100644"
+        },
+        "include/benchmark/state.h": {
+          "sha256": "fbb4a32f2840864ccec9d50e30f1b9914a075a5f838cf223590288d0de0eec2f",
+          "git_blob": "feafa4c7511a9cda1256bb7f4b27b8df5d069815",
+          "mode": "100644"
+        },
+        "include/benchmark/statistics.h": {
+          "sha256": "6a55699ad5e1a6563728a1cee7323482665112cda1150a8f8ef8d0b225771ec9",
+          "git_blob": "084af454be562b7f8ec1904525d2e8c3263cf922",
+          "mode": "100644"
+        },
+        "include/benchmark/sysinfo.h": {
+          "sha256": "a0d992ff9aad350042d3c47fd78b0f58dd120b49d7f171031c0d25d56d0c9fcf",
+          "git_blob": "711e64d7fb1aae7f883ca5c4e43460c9200ea0ec",
+          "mode": "100644"
+        },
+        "include/benchmark/types.h": {
+          "sha256": "b56767e2d7df0d5a4936a68471b074ebddab0e9addeffaee74a66dd43f15674a",
+          "git_blob": "a82ffb90cc2060a015edd14897c08aa74f709265",
+          "mode": "100644"
+        },
+        "include/benchmark/utils.h": {
+          "sha256": "09dd85a10208fe7dc12b2c2055df1134c2ecd047d1944006bc4e739aa947a45f",
+          "git_blob": "4a10c874cc58f2a71a7ce7f610fdba5f92cdba77",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "include/benchmark/benchmark.h#L1-L13",
+          "sha256": "41c118f4c3cbd80bb49836c201f135ef330a60e46b86925ed4715940b47378bc"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "b6f45a8909df4e7a8e01760917253c317387ab2c65b82b53ec561b88f2589adc",
+          "git_blob": "77a2336d960810446186771bdfceadc967dc1cf7"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "google-benchmark-measurement-selection",
+      "version": "commit-44fe2bc08fd9",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/google/benchmark",
+      "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc",
+      "source_path": "src",
+      "tree_sha": "4089ba870c668bda7d28866391662b82834cac15",
+      "files": {
+        "src/benchmark.cc": {
+          "sha256": "9ff442568f813dc014417ea6e7c17f41b7252170f687d27f43be9e261d28ed4a",
+          "git_blob": "74c8b842ef48452a0c702f007b28d296420e54db",
+          "mode": "100644"
+        },
+        "src/benchmark_register.cc": {
+          "sha256": "00ce9affdfcd06672fbdcfe12453566b1ef851fccdc962b30c8a72b42c6ebad6",
+          "git_blob": "97dee295f9b54ddc12f55ddfe4616eae652e1eef",
+          "mode": "100644"
+        },
+        "src/benchmark_register.h": {
+          "sha256": "7598bb90803e13b3ac24cd0ed51e02388f26896de5e8cd465ba7ee93d595d153",
+          "git_blob": "e0ace51ef00da928eb36b97f6213d4033a86518f",
+          "mode": "100644"
+        },
+        "src/benchmark_runner.cc": {
+          "sha256": "36d5e0438f55c75b0e737f662948bd105e61bee6fcb600801e671767e84490db",
+          "git_blob": "9ebc3d536aba0e3518e8c05b9cb95c8ef0b926a3",
+          "mode": "100644"
+        },
+        "src/benchmark_runner.h": {
+          "sha256": "62c1d100a6d6630916e162b0d91e1bdf5f7f31dd75ab0e2394cbf2e6fb73166b",
+          "git_blob": "9a2231a2a4bfe836c3d752a75983ae72b4ae6d88",
+          "mode": "100644"
+        },
+        "src/console_reporter.cc": {
+          "sha256": "c8ffdb377389d7a328d4610524d7b45ecdf6a3bc65a88c82c719e7094728251a",
+          "git_blob": "8cde0e72072e1edb16ee90096d44cf72def01cf1",
+          "mode": "100644"
+        },
+        "src/counter.cc": {
+          "sha256": "c20e57859cf07b7590edcc65928a8a229be37354911fb345d69e3c20dc239e8f",
+          "git_blob": "4bdd5e9b59234f98b6dbea11ccf46c73b0985f15",
+          "mode": "100644"
+        },
+        "src/counter.h": {
+          "sha256": "dbb0427a33a5329a6067e19ebe1a77109e60c87ab3eabd5220885126af8f16d4",
+          "git_blob": "811a667a572c19a341a78bd4396bae8c3ee8980c",
+          "mode": "100644"
+        },
+        "src/json_reporter.cc": {
+          "sha256": "7d0bec503db7bb0b2ee71e53c4018717415f6fe6476d0b3bcbceaf5a9e0f700a",
+          "git_blob": "7c6cb0c1f99685c4b0b7cfee8dc619976bcc7792",
+          "mode": "100644"
+        },
+        "src/reporter.cc": {
+          "sha256": "318db16675c55556ca34b9710ea7ebdcb0c6bdc85e531f775d74eaef89967659",
+          "git_blob": "999f0fdd3d91863f48e118e25022366606d05d2e",
+          "mode": "100644"
+        },
+        "src/statistics.cc": {
+          "sha256": "84875daa960dcd9163ab6f04d52d581cef6f110458cc30e7c031282df33bff52",
+          "git_blob": "619bb667462099e875f474c4c67acd0a211f1b0b",
+          "mode": "100644"
+        },
+        "src/statistics.h": {
+          "sha256": "42436f44fe389f9c40cf30d6c08fb644f04d0298a5b1e1b1f217b28326e9f3a9",
+          "git_blob": "2e56c53608b5658f95879b56462bd15912bf9d6e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "src/benchmark.cc#L1-L13",
+          "sha256": "41c118f4c3cbd80bb49836c201f135ef330a60e46b86925ed4715940b47378bc"
+        },
+        {
+          "path": "src/statistics.cc#L1-L14",
+          "sha256": "b9305e281b8022cfc21c959189c5056bff9795bcbc8e1f7cf4d484ee5cb36455"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "b6f45a8909df4e7a8e01760917253c317387ab2c65b82b53ec561b88f2589adc",
+          "git_blob": "77a2336d960810446186771bdfceadc967dc1cf7"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "src/CMakeLists.txt": {
+          "git_blob": "59d3aeac0fb96a0474d7fc6dc96558c3599ac295",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/arraysize.h": {
+          "git_blob": "51a50f2dff271a01b57bc280404bfeab0ed1ab4c",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/benchmark_api_internal.cc": {
+          "git_blob": "df5ec74638bd2cb70a6cde5b67ae09d6449dd2d9",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/benchmark_api_internal.h": {
+          "git_blob": "af9c9f596183fed53ed96245e5354d349d3f8613",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/benchmark_main.cc": {
+          "git_blob": "05016439ecea8990fe858ec6cd344c087fbba5dc",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/benchmark_name.cc": {
+          "git_blob": "710eb6db4bb30cd996645ced306602a2f1a0a6fb",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/check.cc": {
+          "git_blob": "3e2a40b4bde4de44163dc31c1959b99c6a1a1704",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/check.h": {
+          "git_blob": "b6fc22ff0b92b91ded92b0ecf7fe6372e26eb8ab",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/colorprint.cc": {
+          "git_blob": "b7a63464425c73cc678f81ba0de0745028453ca0",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/colorprint.h": {
+          "git_blob": "469045c5f57f5c6918a4e80671cc5a6d68956579",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/commandlineflags.cc": {
+          "git_blob": "99a240c122412b946d45b2b6557910f9b86b3e66",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/commandlineflags.h": {
+          "git_blob": "5f9ebf1d56e836db416f8dec7af33f512bb73dfb",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/complexity.cc": {
+          "git_blob": "71fb55d743df2e18d1e659b9f45d0ee772505b5d",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/complexity.h": {
+          "git_blob": "06002be215f7b465e1b1f00ce2e9f54356ee1797",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/csv_reporter.cc": {
+          "git_blob": "3e21d11f0a876a8df0a4be5ae5c66f3c242844c1",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/cycleclock.h": {
+          "git_blob": "4401689dec5d583450ea3d52ddb1b8ccf1491be0",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/internal_macros.h": {
+          "git_blob": "a0bd0e1447f12a3623134ee9cb429f0ebeeba7ed",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/log.h": {
+          "git_blob": "57b7bdfc45b148684f6f0618cba11021a11daf72",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/mutex.h": {
+          "git_blob": "a1e6f2acf57cafa0563201dc41392ca95815870c",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/perf_counters.cc": {
+          "git_blob": "de718c3f1dcc916aae4ea811b7fd8088226b78d7",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/perf_counters.h": {
+          "git_blob": "89af64086db03af3eabf7803834d8890096caae2",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/re.h": {
+          "git_blob": "1486dd8778a6b05fb4323c6ee7bf27b2bfe0ee14",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/string_util.cc": {
+          "git_blob": "8e70de8fc8ace7cf397734e1fe7d4bbb39d0d02e",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/string_util.h": {
+          "git_blob": "1c57fa29fd7d262fe1debb1292b790433396bcaf",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/sysinfo.cc": {
+          "git_blob": "5ad48e596542d83254eec234ce94ee41407efd45",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/thread_manager.h": {
+          "git_blob": "01ed0c1db5fd5c4ac572bac2c38502b03d0dcaf3",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/thread_timer.h": {
+          "git_blob": "eb23f5956150f0bfde5b26fbb0f77dbc445b7418",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/timers.cc": {
+          "git_blob": "d029dfbb25dc733b6c23d3888de78cb30156cfb3",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        },
+        "src/timers.h": {
+          "git_blob": "690086b36ca68ad0797efd99bf24c420ef5982b9",
+          "mode": "100644",
+          "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
+        }
+      }
     }
   ]
 }
