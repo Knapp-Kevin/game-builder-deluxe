@@ -682,6 +682,146 @@
       "license_sha256": "f409a37a40e823efefddac3140d991141633d4db3cec4f8667bc23b846dcc335",
       "last_commit_date": "2026-10-06",
       "integration": "Inert complete Haxe level-definition subtree for entities, enums, fields, layers, auto-layer rules and tilesets. Full editor, assets, runtime and dependencies not admitted."
+    },
+    {
+      "name": "ozz-current-animation-headers",
+      "url": "https://github.com/guillaumeblanc/ozz-animation",
+      "commit": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "3ddd93e9888fe70b9d61675ceb1c4278a579dc67171678f015de114efe815852",
+      "last_commit_date": "2026-08-01",
+      "integration": "Current skeletal animation, blending, sampling and IK interfaces only; current implementation held for explicit two-bone IK inspiration-source review."
+    },
+    {
+      "name": "ozz-080-animation-source",
+      "url": "https://github.com/guillaumeblanc/ozz-animation",
+      "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "06ff27d9357c655bfff3c7d8407b53dcf6dfd77f2d53fd90dc5d6deee8815f11",
+      "last_commit_date": "2016-03-09",
+      "integration": "Historical 0.8.0 skeletal implementation for sampling and blending; excludes later IK source; no execution or installation."
+    },
+    {
+      "name": "ozz-080-animation-headers",
+      "url": "https://github.com/guillaumeblanc/ozz-animation",
+      "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "06ff27d9357c655bfff3c7d8407b53dcf6dfd77f2d53fd90dc5d6deee8815f11",
+      "last_commit_date": "2016-03-09",
+      "integration": "Matching historical 0.8.0 interfaces; not ABI-compatible claim with current headers."
+    },
+    {
+      "name": "jolt-rigid-body-source",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3",
+      "last_commit_date": "2026-12-30",
+      "integration": "Rigid body state, mass, inertia, motion and locking; mathematical references, no identified copied implementation. Native engine, other subsystems and assets unqualified."
+    },
+    {
+      "name": "jolt-character-controller-source",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3",
+      "last_commit_date": "2026-12-30",
+      "integration": "Physical and virtual character movement and contact handling. Native engine, other subsystems and assets unqualified."
+    },
+    {
+      "name": "jolt-broadphase-source",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3",
+      "last_commit_date": "2026-12-30",
+      "integration": "Quad-tree and brute-force collision broadphase, filtering and query interfaces. Native engine, other subsystems and assets unqualified."
+    },
+    {
+      "name": "llamacpp-simple-chat-reference",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "last_commit_date": "2026-12-31",
+      "integration": "Local model chat-loop source reference; no model, inference execution, backend or dependencies included."
+    },
+    {
+      "name": "llamacpp-grammar-reference",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "last_commit_date": "2026-12-31",
+      "integration": "Grammar-constrained structured NPC response patterns; no model or runtime, examples inert."
+    },
+    {
+      "name": "easystar-grid-navigation-source",
+      "url": "https://github.com/prettymuchbryce/easystarjs",
+      "commit": "10615147add3af46f76a5d86ee7b7e7bebf83ac5",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "dbb23ecd59fbe6d317945837e986daa8a4c9bdf2f228d01c1834db7f109a5f6d",
+      "last_commit_date": "2020-11-18",
+      "integration": "Asynchronous A* grid pathfinding source only; heap dependency and runtime unqualified."
+    },
+    {
+      "name": "gltf-transform-asset-io",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
+      "last_commit_date": "2026-12-29",
+      "integration": "glTF readers/writers and IO boundaries; source only; external dependencies, codecs, examples, and full runtime excluded."
+    },
+    {
+      "name": "gltf-transform-asset-properties",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
+      "last_commit_date": "2026-12-29",
+      "integration": "glTF scene graph, node, mesh, material, animation and accessor representation; source only; external dependencies, codecs, examples, and full runtime excluded."
+    },
+    {
+      "name": "gltf-transform-meshopt-wrapper",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
+      "last_commit_date": "2026-12-29",
+      "integration": "Meshopt compression marshaling with external codec; source only; external dependencies, codecs, examples, and full runtime excluded."
+    },
+    {
+      "name": "gltf-transform-mesh-quantization",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
+      "last_commit_date": "2026-12-29",
+      "integration": "Mesh quantization extension metadata; source only; external dependencies, codecs, examples, and full runtime excluded."
+    },
+    {
+      "name": "gltf-transform-mesh-instancing",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
+      "last_commit_date": "2026-12-29",
+      "integration": "GPU instancing extension serialization; source only; external dependencies, codecs, examples, and full runtime excluded."
     }
   ],
   "mcp_entries": [
@@ -879,7 +1019,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "061c1c44f23ae08f9baf0331d4e98f797bf5055ce6327c937dc6347a925d810c",
+    "sha256": "9690ad59d14577229de04c268d43b51656f4e7d7b461bd4cbfd88f332d482bf9",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1608,6 +1748,118 @@
         "kind": "git-subtree",
         "version": "commit-2b7b5512f2f8",
         "commit": "2b7b5512f2f88fa281cb6492debbb26ead7838d4"
+      },
+      {
+        "name": "ozz-current-animation-headers",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-744eb9d99f60",
+        "commit": "744eb9d99f606eda849acb0b1204f7a3dc20bca1"
+      },
+      {
+        "name": "ozz-080-animation-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4866bf95cf2b",
+        "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22"
+      },
+      {
+        "name": "ozz-080-animation-headers",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4866bf95cf2b",
+        "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22"
+      },
+      {
+        "name": "jolt-rigid-body-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-294d99a680c0",
+        "commit": "294d99a680c085d9afcd398a8e38c84854e249eb"
+      },
+      {
+        "name": "jolt-character-controller-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-294d99a680c0",
+        "commit": "294d99a680c085d9afcd398a8e38c84854e249eb"
+      },
+      {
+        "name": "jolt-broadphase-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-294d99a680c0",
+        "commit": "294d99a680c085d9afcd398a8e38c84854e249eb"
+      },
+      {
+        "name": "llamacpp-simple-chat-reference",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-ffb7903aa2c2",
+        "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b"
+      },
+      {
+        "name": "llamacpp-grammar-reference",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-ffb7903aa2c2",
+        "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b"
+      },
+      {
+        "name": "easystar-grid-navigation-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-10615147add3",
+        "commit": "10615147add3af46f76a5d86ee7b7e7bebf83ac5"
+      },
+      {
+        "name": "gltf-transform-asset-io",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-18cd42c548ff",
+        "commit": "18cd42c548ffce8b7697fada34bd334816a86c33"
+      },
+      {
+        "name": "gltf-transform-asset-properties",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-18cd42c548ff",
+        "commit": "18cd42c548ffce8b7697fada34bd334816a86c33"
+      },
+      {
+        "name": "gltf-transform-meshopt-wrapper",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-18cd42c548ff",
+        "commit": "18cd42c548ffce8b7697fada34bd334816a86c33"
+      },
+      {
+        "name": "gltf-transform-mesh-quantization",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-18cd42c548ff",
+        "commit": "18cd42c548ffce8b7697fada34bd334816a86c33"
+      },
+      {
+        "name": "gltf-transform-mesh-instancing",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-18cd42c548ff",
+        "commit": "18cd42c548ffce8b7697fada34bd334816a86c33"
       }
     ]
   },

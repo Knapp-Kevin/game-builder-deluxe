@@ -533,7 +533,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(scope["license"], "MIT")
         self.assertTrue(scope["source_only"])
         self.assertFalse(scope["runtime_enabled"])
-        self.assertIn("91 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn("105 scoped MIT source/package references", (ROOT / "README.md").read_text())
 
     def test_targeted_discovery_source_locks(self):
         lock = json.loads((ROOT / "source-packages.lock.json").read_text())
@@ -546,4 +546,25 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(e["license"], "MIT")
             self.assertTrue(e["source_only"])
             self.assertFalse(e["runtime_enabled"])
-        self.assertIn("91 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn("105 scoped MIT source/package references", (ROOT / "README.md").read_text())
+
+    def test_five_layer_source_locks(self):
+        lock = json.loads((ROOT / "source-packages.lock.json").read_text())
+        expected = {
+            "ozz-current-animation-headers": 15, "ozz-080-animation-source": 8,
+            "ozz-080-animation-headers": 6, "jolt-rigid-body-source": 26,
+            "jolt-character-controller-source": 7, "jolt-broadphase-source": 14,
+            "llamacpp-simple-chat-reference": 3, "llamacpp-grammar-reference": 9,
+            "easystar-grid-navigation-source": 3, "gltf-transform-asset-io": 8,
+            "gltf-transform-asset-properties": 20, "gltf-transform-meshopt-wrapper": 5,
+            "gltf-transform-mesh-quantization": 2, "gltf-transform-mesh-instancing": 3,
+        }
+        scopes = {e["name"]: e for e in lock["packages"] if e["name"] in expected}
+        self.assertEqual({name: len(e["files"]) for name, e in scopes.items()}, expected)
+        for e in scopes.values():
+            self.assertEqual(e["license"], "MIT")
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertEqual(scopes["ozz-080-animation-source"]["commit"], scopes["ozz-080-animation-headers"]["commit"])
+        self.assertNotEqual(scopes["ozz-current-animation-headers"]["commit"], scopes["ozz-080-animation-source"]["commit"])
+        self.assertIn("105 scoped MIT source/package references", (ROOT / "README.md").read_text())
