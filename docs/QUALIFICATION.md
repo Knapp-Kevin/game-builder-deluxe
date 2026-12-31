@@ -47,3 +47,7 @@ See [native engine qualification](NATIVE_ENGINE_QUALIFICATION.md) for Bevy ECS e
 ## Repeatable existing Godot workflow (2026-12-31)
 
 See [workflow reproduction](WORKFLOW_REPRODUCTION.md) for two independent runs of existing original workflow steps, exact input/source hashes, six smoke tests and ten negative cases. No new runtime activation or feature development.
+
+## Five-priority production qualification (2026-12-31)
+
+See [production qualification](PRODUCTION_QUALIFICATION.md) for two independent repeatable existing-route tests of original UV, four-map material bake, bounded two-bone retarget, 180-tick movement replay and commit-pinned source ZIP with extracted Godot smoke. No new runtime or feature.

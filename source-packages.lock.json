@@ -24764,6 +24764,422 @@
           "git_blob": "5d607a5cfe9883d6625533798834c063bc899491"
         }
       }
+    },
+    {
+      "name": "texturecraft-bake-settings-source",
+      "version": "commit-9608a4cbe4c8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "source_path": "crates/core/src/bake",
+      "tree_sha": "401847c0c5a8885e009fadea0bc49c7c0100d096",
+      "files": {
+        "crates/core/src/bake/ambient_occlusion_attenuation.rs": {
+          "sha256": "c391bd03571fa873a1c3797b82f4e19ec9159b85fd05e080b3e0421c49567ae1",
+          "git_blob": "92e2dffb75232485db86963023d6fd2e96d5290d",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/ambient_occlusion_settings.rs": {
+          "sha256": "3a5fa164ad0f96fdaa824758ec823c189cd1e37b23f7c8a994ba3de3154b18e0",
+          "git_blob": "3ba308c0c6bb2bdabf48acc0521181a3482bda7f",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/backface_mode.rs": {
+          "sha256": "a88fb7fae1746d0c59842ee9d7af69cb7f9fa52b878b028cbca5e3ec8e173df6",
+          "git_blob": "2b46f5859194931aaf1fee9535a396809a3083c4",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/bake_antialiasing.rs": {
+          "sha256": "9863e17a8b5c790d42ce261f23cdb89b174da76f32f2512bd95246c4b46512e4",
+          "git_blob": "8d7cff98fb083696c60d4699381a6b374929e192",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/bake_paint_target.rs": {
+          "sha256": "2fb9a887f669faaf9be4a09f7d1dd64487ec7e9ee007e8a9e9f1cd546ab1a343",
+          "git_blob": "ed59c5c6fe2f7bb8dc7a4ab232f2dab0ff38c5df",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/bake_resolution.rs": {
+          "sha256": "ded519c12e9706ea17f84aa2896d415e79fea394b838a4593e2fd1164e06a1b5",
+          "git_blob": "1ff491860ac70f8bff0f221ac8201138cb8c6548",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/bake_settings.rs": {
+          "sha256": "91ac5f8a1582c58a019899294215fdec2fd2046664d7e388e7c04af6fc96da5d",
+          "git_blob": "8d121419d0b5c4975b8027b15dfa2f1fed4805e4",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/baked_map.rs": {
+          "sha256": "35714ebd48e3244446d174e0a1a563db708af721a9b4794d063c51737510adcc",
+          "git_blob": "ed6e695d23beaddf31b3c2d061a3444d7fe9fb10",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/bent_normal_settings.rs": {
+          "sha256": "db2c06a72087fea19f8b09f6a80ddfa51074aa81c89da648b8bffbb25ca60928",
+          "git_blob": "dcc03cda775c08ce71485b16c6e689c502ab9546",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/cage_settings.rs": {
+          "sha256": "757ef703711d9ea781570c87c2630a41f5453f680d1a2c92663864ecdbc2e8be",
+          "git_blob": "13b189290b220a1b2825052174f0158b6dded5e2",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/cage_type.rs": {
+          "sha256": "c90630cf105e13a75d58865e00977b7d82983611168dd8ed26113e9ea4333dd2",
+          "git_blob": "1985055ff67ba09f1a10998f594212fb820ba24e",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/common_bake_settings.rs": {
+          "sha256": "ac91fb97fea051a98d56e527f326a3de3336bf40fedaefd87dede72c32d3edc6",
+          "git_blob": "3f743fff7ae60b869a88085e94dc4eb2dc105a39",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/curvature_method.rs": {
+          "sha256": "2cd2a1d7a603e66e93c8e4bc360fd69fc9b1101327b08d9a4bbc86a6cf6fcb2d",
+          "git_blob": "32ac645ba182ebac1d957ace8f9229717c51a5ed",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/curvature_settings.rs": {
+          "sha256": "1f52847f2cfb5406343d9adc498f02f9f7fa02d7900d8c346f862c290f504ba9",
+          "git_blob": "66b4e732506a48cf29e85ed09d6024cc6fe97055",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/ground_plane_settings.rs": {
+          "sha256": "b07fb9f5c5bac20e9e9ddffb2e1603d201a037d201698aa5d36d10b004e6d99e",
+          "git_blob": "077c9bfd7a7c8010aacbd9f34bb09c3f0ffcf8a0",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/height_normalization.rs": {
+          "sha256": "030408290b572e94359f63e994fea2232c4f46d042524d82b35affd5b02ad4fe",
+          "git_blob": "84113725c5029833dd3621a113297d182d5cfa8d",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/height_settings.rs": {
+          "sha256": "3c08ff5b68cd07b5256af12636d23bc2ad00a01b9af0208be27cbadc526a3a68",
+          "git_blob": "4200acf52a9fc7ea9c7a09368c47d948ac5c545f",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/high_poly_settings.rs": {
+          "sha256": "257e1f444899ed81b20bc3d0ef387271dfaefb1ba6ec2b37a67b8b3610008e5d",
+          "git_blob": "5c27f5d1d06e0c485aad64f4de0bba0455908278",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/id_color_generator.rs": {
+          "sha256": "b19c87539a175e7e5a4ea6ce683153e4600b1b095ece3a65d4b9aa2835e03b5b",
+          "git_blob": "33b279d780e1098c014112423328213c9259fbaf",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/id_color_source.rs": {
+          "sha256": "c4517dbd6965e8272c8caa9939a5921351401858d3a86738d7f2c4ec2d2d725b",
+          "git_blob": "6551f5fc6a22eb075f9e39cdcf94e03011adeebf",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/id_settings.rs": {
+          "sha256": "47839599247f5310bbacea3804234ff5a1b67552e2c699da3657151a38e8c2c3",
+          "git_blob": "3a7f20d4219bd0b37518f95d313e156320a81428",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/map_settings.rs": {
+          "sha256": "06eb134fd67aa1a79e1fff434dc7efddd9a4fd962ecd77ae80433d637e870bf1",
+          "git_blob": "47849b6e03c9f7990a1787bee5aec3b660267aa5",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/mesh_curvature_settings.rs": {
+          "sha256": "d31fbff6d81c352869fd50b7aee01931277bd4912da609b7af71ff3afbaa7b99",
+          "git_blob": "55860ecb359b59013afd0a643c901c004f8909e7",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/mesh_map_settings.rs": {
+          "sha256": "23a56667eeb406552303047905837e8e4e030c7d8db2ef49f186287348e82686",
+          "git_blob": "c0a386738abc14914c27c3217a9b4ce723d6801d",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/mesh_match_mode.rs": {
+          "sha256": "09e24ff3b1e5406d78ca2a71bb1a3be80a7f2b8836777ba672b51413980c7ef4",
+          "git_blob": "7030f640779ca3984cef73e8430bb58b08a832bd",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/normal_map_curvature_settings.rs": {
+          "sha256": "4a25d703be8a8bc01c18093c1ff8177fd9c27602c0ae726159dd159a0e2a635b",
+          "git_blob": "cb31b904221b1172a4b64c6e9b73539314040aa5",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/position_axis.rs": {
+          "sha256": "1a1f304c4f9c24274b11fa97da16d6fb08696c8739ef29fc292541b4c613e076",
+          "git_blob": "0507e9028876837eaf2e4b2509cef9bc3caf156b",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/position_mode.rs": {
+          "sha256": "1f333edcb7b68955c87699cdf06c5fa43f50a408875ad32baa4deb604d9494ad",
+          "git_blob": "dbba5e73e78135365f3b1b9614d84a38038de633",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/position_normalization_scale.rs": {
+          "sha256": "0bc25d36f9d25034daf600d68c65d721f62749c800d0f22c26a7ad140424625d",
+          "git_blob": "ef51c8c339e8fdd165eee77e123cebf06fb2bcf2",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/position_settings.rs": {
+          "sha256": "38fc84b6ebba99f4f50998392b8251b4ab8a7eea9c3f5e399f2b1f0c1a144d2a",
+          "git_blob": "9fe621106ea86cca6b8cf30d2bc7b3dea5013c97",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/ray_distribution.rs": {
+          "sha256": "74accf3aec51a69905c5b987e7a71bfb362f8958ab5b491c19c71508496ab52a",
+          "git_blob": "4d38a28730ff4cd8b5db96a3d01e27a62c3cda19",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/ray_settings.rs": {
+          "sha256": "34b9586be9a8eb125b970c30e4d2275e133959ee56466daca1ade673d6fdfed6",
+          "git_blob": "5aa76651b4df0de1f5a2d036786214be412ad704",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/self_occlusion.rs": {
+          "sha256": "171655eb830731fd7790b90db741c0b2e137880006979c4d20f9f37db1ea13c6",
+          "git_blob": "a48f592dd92de59a18b739eabb17bf31bcc584ad",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/skew_correction_method.rs": {
+          "sha256": "8a6e66acf5ff5a608e66d5fe31c59198bf4688df89f1442b57619dc15d4812ba",
+          "git_blob": "82e0a41ed04a121e77bebc0d0a568ee19c28063c",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/skew_settings.rs": {
+          "sha256": "eb99a221eb5e80fb52a2664c4fe4512d4c2b486d182d7897bcf49ca82de1e1e3",
+          "git_blob": "8a42b0fcc444bce8f747e8b7498440fe4c1d1d57",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/thickness_normalization.rs": {
+          "sha256": "708be6443707fb3837989cd158497dda9b08d4d6b3c4d672c0a71147e3ab83a4",
+          "git_blob": "1a01a86e62efbd3d47529c48b20c64526405c01e",
+          "mode": "100644"
+        },
+        "crates/core/src/bake/thickness_settings.rs": {
+          "sha256": "ff1b3436ff561ebbb4ee9405e462da688efad9dac0ee550f5bafb2f6fd299650",
+          "git_blob": "659391a2972cbb2b77a255a8bcd9e9c6e260655a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "bbb029d4c93d0337521bb465c9a632ce6ab287200299ec2b6e4c3702e40cf78a"
+        }
+      ],
+      "provenance_context": {
+        "ATTRIBUTION.md": {
+          "sha256": "6ee6a03342d1918d95c4a8f43eb167576c6b340e5072412bf0907302a963874e",
+          "git_blob": "5d607a5cfe9883d6625533798834c063bc899491"
+        }
+      }
+    },
+    {
+      "name": "netfox-property-snapshot-source",
+      "version": "commit-339830e360bb",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/foxssake/netfox",
+      "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0",
+      "source_path": "addons/netfox/properties",
+      "tree_sha": "6cbed36bdb6bca257e9e4fa5ecca5cf0489a82a8",
+      "files": {
+        "addons/netfox/properties/property-cache.gd": {
+          "sha256": "0822434a282f4b6f7e8c3340c7acb5dc593a34a1b7c3768f6e71ac758313de9c",
+          "git_blob": "177b9c9a4962a5de367922e4589894db90d23a5b",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-cache.gd.uid": {
+          "sha256": "bd7292c1195003f973ce40d122cc1d2373e2ab197c1bb88d0d35fbd4c1053e0c",
+          "git_blob": "b9302706b3548a59e468b506d563cf33abb3e240",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-config.gd": {
+          "sha256": "ce4a836db7ff2a56666e6e3a470135672f6511e72a0a7acf8b589edfa4d6876c",
+          "git_blob": "c5c65968c11f5521bf7049e4a854d8a6088b8d11",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-config.gd.uid": {
+          "sha256": "559ac00ff68f846a197ab35246a0f6e71a615f3020d85bcd4bbb8fc0ddd826d6",
+          "git_blob": "c054f7e840a9782f56f3a489735b6b2091171191",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-entry.gd": {
+          "sha256": "be22233c9493dbc8053a5a1af1bb09f7e4a2c757084e2ca8b2176d575c07520f",
+          "git_blob": "a88fe7cae6de3bec3adbee0d8a968505c358d6b1",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-entry.gd.uid": {
+          "sha256": "bebaeb4b0ea329369eba1873bc86bc2f05526b7db1061b9ee0bb92e0e0c88321",
+          "git_blob": "078819d33f84a34754a1c390620241a68f9538b8",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-history-buffer.gd.uid": {
+          "sha256": "bf338bc6d4bf2d5e9af30e2271d281bc0fe87a350a6649af63abd65858b3654f",
+          "git_blob": "6033df2e6c2090b249f3700b3ca9e7c9e88e2f77",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-snapshot.gd": {
+          "sha256": "e2a52ee57d9561be5ead7721dba54ebe939ea17748c58f45aa44a6e4223fce22",
+          "git_blob": "f11faa586ef98e6c89d53ddf12664c3556c6c9de",
+          "mode": "100644"
+        },
+        "addons/netfox/properties/property-snapshot.gd.uid": {
+          "sha256": "d58c13f2896f1f731f73ee8dd7484d7eeac97166abbd5724848a1a156fde80fa",
+          "git_blob": "44fbb0adc65fde6ef812761d6d9ab5ae3256f959",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "56b43fff9d16012f7169581442ba2fc807a7dd9baa46bdc12fbe7384fb4618e3"
+        },
+        {
+          "path": "addons/netfox/LICENSE",
+          "sha256": "56b43fff9d16012f7169581442ba2fc807a7dd9baa46bdc12fbe7384fb4618e3"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7649a8f25df5358a7b6a5d9efc6ff3b51930c6406d6cb1530c5eda55edccdda4",
+          "git_blob": "7e880659fc8a9f724e0c4292cb657c0354323bb8"
+        }
+      }
+    },
+    {
+      "name": "netfox-rollback-source",
+      "version": "commit-339830e360bb",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/foxssake/netfox",
+      "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0",
+      "source_path": "addons/netfox/rollback",
+      "tree_sha": "d256346f973d8e600857375aa7ea7ed9d6f8b40f",
+      "files": {
+        "addons/netfox/rollback/network-rollback.gd": {
+          "sha256": "18eb9d22680c08ba41d7a7eb956490a79cde6a3611f43747ca66475d59ff58bd",
+          "git_blob": "1cadb9977a3a0e901151333fee9a0e7ab8f75978",
+          "mode": "100644"
+        },
+        "addons/netfox/rollback/network-rollback.gd.uid": {
+          "sha256": "da03032ad2ac7fff9c6058587d2983d8d7517ea5e5e7bc3e2b00d1afd6027b87",
+          "git_blob": "4223c235f7f96ce642cb838e25e96c59157c70bf",
+          "mode": "100644"
+        },
+        "addons/netfox/rollback/predictive-synchronizer.gd": {
+          "sha256": "3459c82d7fb05916b5b6ac67e4d6e11f7f7073ea63ec7757ede158ff14a2f71e",
+          "git_blob": "771966d6148521be9e5450ab9ac206df28ebb023",
+          "mode": "100644"
+        },
+        "addons/netfox/rollback/predictive-synchronizer.gd.uid": {
+          "sha256": "df612ef603bdfb0797c9ac072a666e483904cfe746caf95b09d7461411ad14d9",
+          "git_blob": "8d37300612e407ee02a12f42e89059f91e234985",
+          "mode": "100644"
+        },
+        "addons/netfox/rollback/rollback-freshness-store.gd.uid": {
+          "sha256": "353758ac5c4aa65c0d281351c2df24f0063bd8da9544be89b64dad894930cee3",
+          "git_blob": "0a6150ebe5c0ec4d2f51bfcec58e7b3630cd70cc",
+          "mode": "100644"
+        },
+        "addons/netfox/rollback/rollback-synchronizer.gd": {
+          "sha256": "17e69df4fcb184ab513373964dfb0668152fc301dd337e46c7ba2e077ff25dbc",
+          "git_blob": "3005200e2c5d9aee02a6247135725f60805f3276",
+          "mode": "100644"
+        },
+        "addons/netfox/rollback/rollback-synchronizer.gd.uid": {
+          "sha256": "ae79025d877261b375b362bc3a31c903f12d546d8ec2afcbcfe5f2a15839eb22",
+          "git_blob": "e3c8b72a717a2c8ca2d61f54b3edc4a77ae80c40",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "56b43fff9d16012f7169581442ba2fc807a7dd9baa46bdc12fbe7384fb4618e3"
+        },
+        {
+          "path": "addons/netfox/LICENSE",
+          "sha256": "56b43fff9d16012f7169581442ba2fc807a7dd9baa46bdc12fbe7384fb4618e3"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7649a8f25df5358a7b6a5d9efc6ff3b51930c6406d6cb1530c5eda55edccdda4",
+          "git_blob": "7e880659fc8a9f724e0c4292cb657c0354323bb8"
+        }
+      }
+    },
+    {
+      "name": "node-archiver-packaging-source",
+      "version": "commit-52d1d349dfa2",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/archiverjs/node-archiver",
+      "commit": "52d1d349dfa2bf17956ecab56f477736688a9c5e",
+      "source_path": "lib",
+      "tree_sha": "731c4f49a8568dae210bc5334f4a597ee271540e",
+      "files": {
+        "lib/core.js": {
+          "sha256": "3ea44cd44e7ff1d4683e73478026facb074aa99cea3765d8f45868240bcfd486",
+          "git_blob": "1bcf33af97bc7ab8b22a9183165f5682d41f2a75",
+          "mode": "100644"
+        },
+        "lib/error.js": {
+          "sha256": "e6ebdc06255432cfaa4665959005eda03ed4d77b6d911a510dfb9d0f8f5f5561",
+          "git_blob": "1bb99a7a34bfccd595d46f30c1cfa44aad52d277",
+          "mode": "100644"
+        },
+        "lib/plugins/json.js": {
+          "sha256": "c05172296bba6ca7771fcafd674f82f36638e12339f37800904b0bc2673c4cbc",
+          "git_blob": "b377c90ed8d7c2801142e2e8fd9dabbbadf6464e",
+          "mode": "100644"
+        },
+        "lib/plugins/tar.js": {
+          "sha256": "865db950ac4b616e5ab525e6d1695cc50a29a56ec7dace32534d74f95bcd066c",
+          "git_blob": "1a4e1d0431bf5bd702f1c5526b0e6dbe558f9a69",
+          "mode": "100644"
+        },
+        "lib/plugins/zip.js": {
+          "sha256": "380856b66b23c65071addd49c6cb20a307e10eae2035983419bdd885413090f2",
+          "git_blob": "59bf5bb37c42a7eec451b91661f4a0c57bb31101",
+          "mode": "100644"
+        },
+        "lib/utils.js": {
+          "sha256": "bc8bb4a8673348f7be511436dabb3c27955695027f409768651510d477f61291",
+          "git_blob": "b8e7e180264ced70dceaa94fbfa8834b5340f52f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9e23899170d96e708b24a2afce11e96d169c8cebf1bd24ac60b675a400cb1cf1",
+          "trailing_newline": false
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "201dd93f2929ff94a0c47285ef971d3e155e6c3744621d6796d06e59a94ffa0b",
+          "git_blob": "b91ab3420563b9ee90750f0750450371137e25b9"
+        }
+      }
     }
   ]
 }

@@ -94,3 +94,35 @@ class ReadmeInventoryTests(unittest.TestCase):
             self.assertEqual(entry["license"], license_id)
             self.assertTrue(entry["source_only"])
             self.assertFalse(entry["runtime_enabled"])
+
+    def test_production_evidence_and_source_admissions(self):
+        import hashlib
+        evidence = json.loads((ROOT / "docs/evidence/production-qualification.json").read_text())
+        self.assertEqual(evidence["reproducer_sha256"],
+                         hashlib.sha256((ROOT / "tests/reproduce_production_checks.py").read_bytes()).hexdigest())
+        self.assertTrue(evidence["identical_runs"])
+        self.assertEqual(len(evidence["runs"]), 2)
+        self.assertEqual(*evidence["runs"])
+        for run in evidence["runs"]:
+            self.assertEqual(run["blender"]["uv"]["interior_overlap_pairs"], 0)
+            self.assertEqual(run["blender"]["uv"]["nondegenerate_faces"], 6)
+            self.assertEqual(set(run["map_sha256"]), {"base_color.png", "normal.png", "roughness.png", "metallic.png"})
+            self.assertEqual(len(run["blender"]["retarget"]["frames"]), 3)
+            self.assertEqual(run["first_changed_tick"], 140)
+            self.assertEqual(run["replay_ticks"], 180)
+            self.assertNotEqual(run["changed_trace_sha256"], run["replay_sha256"])
+            self.assertEqual(run["package_smoke"], "PLAYTEST PASS")
+            self.assertEqual(len(run["package_entries"]), 5)
+        scopes = {e["name"]: e for lock in ("source-packages.lock.json", "isolated-source-packages.lock.json")
+                  for e in json.loads((ROOT / lock).read_text())["packages"]}
+        for name, count, license_id in (
+                ("openabf-uv-parameterization-source", 20, "Apache-2.0"),
+                ("texturecraft-bake-settings-source", 37, "MIT"),
+                ("netfox-property-snapshot-source", 9, "MIT"),
+                ("netfox-rollback-source", 7, "MIT"),
+                ("node-archiver-packaging-source", 6, "MIT")):
+            entry = scopes[name]
+            self.assertEqual(len(entry["files"]), count)
+            self.assertEqual(entry["license"], license_id)
+            self.assertTrue(entry["source_only"])
+            self.assertFalse(entry["runtime_enabled"])

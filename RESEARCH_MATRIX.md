@@ -616,3 +616,20 @@ Exact upstream pins/license files inspected; stars not re-observed.
 | [UVAtlas](https://github.com/microsoft/UVAtlas/tree/3a7eaedb26dec6c1a5b5321692b6da2a6902cd4c) (2026-04-22) | Exact MIT LICENSE | Archived; isochart attribution unresolved, reference only. |
 | [DirectXMesh](https://github.com/microsoft/DirectXMesh/tree/e7265b13be07af36f1d2bbf5e3260ac9b610bb62) (2026-12-16) | Exact MIT LICENSE | Mesh cleanup/normal/tangent/optimization useful; cache optimization attribution and full scope review pending. |
 | [Material Painter](https://github.com/alla2001/material-painter/tree/f176e6c7d86779d0f944482c11346d772a2291b3) (2026-11-18) | Exact GPL-3.0 LICENSE | Rejected from bundling; independently licensed external route only. |
+
+## UV, material, retarget, replay and packaging follow-up (2026-12-31)
+
+Stars not re-observed; exact source pins and grants inspected on admitted scopes.
+
+| Candidate / exact pin and date | License | Scope / prerequisite |
+|---|---|---|
+| [openabf-uv-parameterization-source](https://github.com/educelab/OpenABF/tree/6a314139fd48d1c13a90baa200ebd706e014b31c) (2026-12-03) | Apache-2.0 | include/OpenABF (20 files); inert source, separately reviewed external dependencies prerequisite. |
+| [texturecraft-bake-settings-source](https://github.com/thepixopik/texturecraft/tree/9608a4cbe4c87ed0b47a45bce414396a52cf696c) (2026-11-17) | MIT | crates/core/src/bake (37 files); inert source, separately reviewed external dependencies prerequisite. |
+| [netfox-property-snapshot-source](https://github.com/foxssake/netfox/tree/339830e360bb7bda1c5ff4641471f2b91bc690b0) (2026-12-11) | MIT | addons/netfox/properties (9 files); inert source, separately reviewed external dependencies prerequisite. |
+| [netfox-rollback-source](https://github.com/foxssake/netfox/tree/339830e360bb7bda1c5ff4641471f2b91bc690b0) (2026-12-11) | MIT | addons/netfox/rollback (7 files); inert source, separately reviewed external dependencies prerequisite. |
+| [node-archiver-packaging-source](https://github.com/archiverjs/node-archiver/tree/52d1d349dfa2bf17956ecab56f477736688a9c5e) (2026-05-08) | MIT | lib (6 files); inert source, separately reviewed external dependencies prerequisite. |
+| [three-vrm humanoid](https://github.com/pixiv/three-vrm/tree/d381848d37a6342b9e4b0c1dc94a91e0d0b95648/packages/three-vrm-core/src/humanoid) | MIT root; cited VRM spec grant not recovered at 94e82dd346fa6cf0337c4421728640e5252dd38e | Held 16-file full subtree, no humanoid runtime. |
+| [three-ws-retarget](https://github.com/nirholas/three-ws-retarget/tree/98a93b0b223d5a8d7e71422bf87002be056af0d5) (2026-12-12) | Exact Apache-2.0 LICENSE | Only source public entry references absent monorepo implementation; held. |
+| [repro-zipfile](https://github.com/drivendataorg/repro-zipfile/tree/b9345becaf8750216338bb793e1d13902c5834c6) (2026-12-02) | Exact MIT plus PSF-2.0 LICENSE | Out-of-allowlist code; external referral only. |
+| [Godot Replayer](https://github.com/drsounds/godot-replayer-system/tree/8668e027a075d45985fb18398690085627f4c348) (2022-09-25) | Exact MIT LICENSE, scripts contain MIT headers | Mixed artwork subtree, still held. |
+| [rigorous](https://github.com/douglaslassance/rigorous), [Godot Rollback Netcode](https://github.com/snopek-games/godot-rollback-netcode) | Unverified: clone unavailable | No admission. |

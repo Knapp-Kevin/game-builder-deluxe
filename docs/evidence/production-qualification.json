@@ -1,0 +1,327 @@
+{
+  "blender": "Blender 4.3.2",
+  "git": "git version 2.56.1",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "identical_runs": true,
+  "python": "3.12.16",
+  "reproducer_sha256": "bf7dc9655708c9d5a3cc6e3454f8ad73a68bfd8e7401754d31bf89ed020c2eb1",
+  "runs": [
+    {
+      "blender": {
+        "maps": {
+          "base_color": {
+            "alpha_positive_texels": 736,
+            "channel_min_max": [
+              [
+                0.286275,
+                0.47451
+              ],
+              [
+                0.392157,
+                0.654902
+              ],
+              [
+                0.470588,
+                0.784314
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          },
+          "metallic": {
+            "alpha_positive_texels": 1024,
+            "channel_min_max": [
+              [
+                0.0,
+                0.2
+              ],
+              [
+                0.0,
+                0.2
+              ],
+              [
+                0.0,
+                0.2
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          },
+          "normal": {
+            "alpha_positive_texels": 1024,
+            "channel_min_max": [
+              [
+                0.501961,
+                0.501961
+              ],
+              [
+                0.501961,
+                0.501961
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          },
+          "roughness": {
+            "alpha_positive_texels": 1024,
+            "channel_min_max": [
+              [
+                0.0,
+                0.4
+              ],
+              [
+                0.0,
+                0.4
+              ],
+              [
+                0.0,
+                0.4
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          }
+        },
+        "retarget": {
+          "frames": [
+            {
+              "frame": 1,
+              "orientation_errors": [
+                0.0,
+                0.0
+              ],
+              "target_tip": [
+                0.0,
+                3.0,
+                0.0
+              ]
+            },
+            {
+              "frame": 5,
+              "orientation_errors": [
+                0.0,
+                0.0
+              ],
+              "target_tip": [
+                -2.56066,
+                1.06066,
+                0.0
+              ]
+            },
+            {
+              "frame": 9,
+              "orientation_errors": [
+                0.0,
+                0.0
+              ],
+              "target_tip": [
+                2.049038,
+                2.049038,
+                0.0
+              ]
+            }
+          ],
+          "source_bone_length": 1,
+          "target_bone_length": 1.5
+        },
+        "uv": {
+          "interior_overlap_pairs": 0,
+          "max_face_area": 0.10352325,
+          "min_face_area": 0.10352324,
+          "nondegenerate_faces": 6,
+          "uv_loops": 24
+        }
+      },
+      "changed_trace_sha256": "e98c68dd2253c4fcad735a295bd8a53e87bb2e6b1ab4111707f8ef3b30601937",
+      "first_changed_tick": 140,
+      "map_sha256": {
+        "base_color.png": "4d9f021e983f0f4b402ca21554a38fe8dafad7d2706c11fb6789598a10c6d091",
+        "metallic.png": "3c4e4de4a19a7b1bebc922c0a334cdd28101cc6b5d09ae25307e60c647e6405a",
+        "normal.png": "c7676eac665a63efa3cf22c59c79d1ff81981d2ca8c104496244e5d07b1ffa29",
+        "roughness.png": "9655480aa85016d6f5531e24f8db05fe2b31ce33d6bb500d04d1159619305723"
+      },
+      "package_entries": {
+        "game/templates/2d-top-down/README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "game/templates/2d-top-down/main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "game/templates/2d-top-down/main.tscn": "9aa2f96cb391157d2f5cce5cff88f9af9d5fc296243e934a5c922712326e7083",
+        "game/templates/2d-top-down/plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "game/templates/2d-top-down/project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      },
+      "package_sha256": "2c2be9ac3f7ad54344d0f523441ce26a72616cf5cdc8a39942ee72e5544a7917",
+      "package_smoke": "PLAYTEST PASS",
+      "replay_sha256": "4b33b67d73186c8a6fed2d331ca6893450c3b300039b3c58d9a9ef85b339c76e",
+      "replay_ticks": 180
+    },
+    {
+      "blender": {
+        "maps": {
+          "base_color": {
+            "alpha_positive_texels": 736,
+            "channel_min_max": [
+              [
+                0.286275,
+                0.47451
+              ],
+              [
+                0.392157,
+                0.654902
+              ],
+              [
+                0.470588,
+                0.784314
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          },
+          "metallic": {
+            "alpha_positive_texels": 1024,
+            "channel_min_max": [
+              [
+                0.0,
+                0.2
+              ],
+              [
+                0.0,
+                0.2
+              ],
+              [
+                0.0,
+                0.2
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          },
+          "normal": {
+            "alpha_positive_texels": 1024,
+            "channel_min_max": [
+              [
+                0.501961,
+                0.501961
+              ],
+              [
+                0.501961,
+                0.501961
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          },
+          "roughness": {
+            "alpha_positive_texels": 1024,
+            "channel_min_max": [
+              [
+                0.0,
+                0.4
+              ],
+              [
+                0.0,
+                0.4
+              ],
+              [
+                0.0,
+                0.4
+              ]
+            ],
+            "size": [
+              32,
+              32
+            ]
+          }
+        },
+        "retarget": {
+          "frames": [
+            {
+              "frame": 1,
+              "orientation_errors": [
+                0.0,
+                0.0
+              ],
+              "target_tip": [
+                0.0,
+                3.0,
+                0.0
+              ]
+            },
+            {
+              "frame": 5,
+              "orientation_errors": [
+                0.0,
+                0.0
+              ],
+              "target_tip": [
+                -2.56066,
+                1.06066,
+                0.0
+              ]
+            },
+            {
+              "frame": 9,
+              "orientation_errors": [
+                0.0,
+                0.0
+              ],
+              "target_tip": [
+                2.049038,
+                2.049038,
+                0.0
+              ]
+            }
+          ],
+          "source_bone_length": 1,
+          "target_bone_length": 1.5
+        },
+        "uv": {
+          "interior_overlap_pairs": 0,
+          "max_face_area": 0.10352325,
+          "min_face_area": 0.10352324,
+          "nondegenerate_faces": 6,
+          "uv_loops": 24
+        }
+      },
+      "changed_trace_sha256": "e98c68dd2253c4fcad735a295bd8a53e87bb2e6b1ab4111707f8ef3b30601937",
+      "first_changed_tick": 140,
+      "map_sha256": {
+        "base_color.png": "4d9f021e983f0f4b402ca21554a38fe8dafad7d2706c11fb6789598a10c6d091",
+        "metallic.png": "3c4e4de4a19a7b1bebc922c0a334cdd28101cc6b5d09ae25307e60c647e6405a",
+        "normal.png": "c7676eac665a63efa3cf22c59c79d1ff81981d2ca8c104496244e5d07b1ffa29",
+        "roughness.png": "9655480aa85016d6f5531e24f8db05fe2b31ce33d6bb500d04d1159619305723"
+      },
+      "package_entries": {
+        "game/templates/2d-top-down/README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "game/templates/2d-top-down/main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "game/templates/2d-top-down/main.tscn": "9aa2f96cb391157d2f5cce5cff88f9af9d5fc296243e934a5c922712326e7083",
+        "game/templates/2d-top-down/plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "game/templates/2d-top-down/project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      },
+      "package_sha256": "2c2be9ac3f7ad54344d0f523441ce26a72616cf5cdc8a39942ee72e5544a7917",
+      "package_smoke": "PLAYTEST PASS",
+      "replay_sha256": "4b33b67d73186c8a6fed2d331ca6893450c3b300039b3c58d9a9ef85b339c76e",
+      "replay_ticks": 180
+    }
+  ],
+  "source_commit": "0192559a18ac3ace064850532d91f386643ea97b"
+}

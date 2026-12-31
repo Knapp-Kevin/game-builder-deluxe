@@ -19079,6 +19079,139 @@
         }
       },
       "isolation": "external-process-only"
+    },
+    {
+      "name": "openabf-uv-parameterization-source",
+      "version": "commit-6a314139fd48",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/educelab/OpenABF",
+      "commit": "6a314139fd48d1c13a90baa200ebd706e014b31c",
+      "source_path": "include/OpenABF",
+      "tree_sha": "b748c7bd1b7ac139ae436f7c3f514adfacbed0c9",
+      "files": {
+        "include/OpenABF/ABF.hpp": {
+          "sha256": "a778af213d99ac362018995e1ab5faea0031f2039f8036f125317e9ed9bcdce6",
+          "git_blob": "6ad26f868149cd0716502215a5ce85937212f166",
+          "mode": "100644"
+        },
+        "include/OpenABF/ABFPlusPlus.hpp": {
+          "sha256": "9240ab47578964541bbc12d16d6f4da11f9d17d1a8d94f0d8764176c0c3d4bc9",
+          "git_blob": "1612cc2533f65a5bc8ad0a0087f619a71cd3a869",
+          "mode": "100644"
+        },
+        "include/OpenABF/AngleBasedLSCM.hpp": {
+          "sha256": "fd04f71dce014b55f247f4256efc2ca93c5909783904d74b79df8cb79761c6b7",
+          "git_blob": "1ce626a7cf8ffb1453cf7c87bd7df323a60f6c16",
+          "mode": "100644"
+        },
+        "include/OpenABF/BarrierRelaxation.hpp": {
+          "sha256": "47587a196faeb4446e43d5b06cb4f01d9df61911737e3e7fcb22fdb0470902e3",
+          "git_blob": "0dd55ca51aae59d165414757ffce692ddc9c42a6",
+          "mode": "100644"
+        },
+        "include/OpenABF/ChartPacking.hpp": {
+          "sha256": "323d869b374bb757b9c74c04d232be2a75eb7bfb26fb7c4ee04ff44feb5d3769",
+          "git_blob": "083cd960b05112b52a5bdaf9ec22e404ee7391d8",
+          "mode": "100644"
+        },
+        "include/OpenABF/Exceptions.hpp": {
+          "sha256": "5bb4a420316441860109a5b59056d3fef61ad2c13bec4b9a153bcc90c44b4826",
+          "git_blob": "0eda14aacba99423c9c2e512e852f7712bcf4e0b",
+          "mode": "100644"
+        },
+        "include/OpenABF/HalfEdgeMesh.hpp": {
+          "sha256": "b9e6531f6661a03ed197274585c7262ab6059be851bc7323ba87ee40ad5267b5",
+          "git_blob": "a3e1b2004c3904193ed8ac3bbc6e5a1b6d3c861d",
+          "mode": "100644"
+        },
+        "include/OpenABF/HierarchicalLSCM.hpp": {
+          "sha256": "70b7642216a5aac40ca8c9c11b8edac7a1e89e412fb8518c019dd65c4d22dc20",
+          "git_blob": "55b2ad5198ac788500696c30db72efdb67ddd972",
+          "mode": "100644"
+        },
+        "include/OpenABF/Injectivity.hpp": {
+          "sha256": "0d558fb49543ba20de0d6c33a6ee5614faa9f8906c04ae9fd99e014b65eb11cd",
+          "git_blob": "d8d8b61fd5d8ab9bed40b4cd07dfd38f07740d04",
+          "mode": "100644"
+        },
+        "include/OpenABF/Math.hpp": {
+          "sha256": "e3178413827922f2e8c8c1180df91b902cb7e946d3487fefb3c7e02c7726df65",
+          "git_blob": "0a75d0544d323350abf2e9c4890cadd9dd1026aa",
+          "mode": "100644"
+        },
+        "include/OpenABF/MeshIO.hpp": {
+          "sha256": "1ba0d7818a8b45660080341e0a62d488129eea7ecfcc0dd28b5f7a127bdb75be",
+          "git_blob": "d4f321c68c883a0873c46572aad6983567fb0006",
+          "mode": "100644"
+        },
+        "include/OpenABF/MeshIOFormats.hpp": {
+          "sha256": "eb8859844b3fd69394dcf39db78ada6c4f2d17ae0929511c8694f4e518917904",
+          "git_blob": "ec6aafd8f76b0b74d81116818dd39dc7b64729a8",
+          "mode": "100644"
+        },
+        "include/OpenABF/MeshIOUtils.hpp": {
+          "sha256": "5015592f27593a99001a1c7faf596c921e4259aceae446c59b40dfca8f17cdf8",
+          "git_blob": "64e71ec2df40488a51d504619203b5583c54c726",
+          "mode": "100644"
+        },
+        "include/OpenABF/MeshMerge.hpp": {
+          "sha256": "a51b7f905c8993fdebb335aa12a4f5d15a39b9068f92069707511a90eaae6c3c",
+          "git_blob": "cc2be5581243d72577042f9f98dbb03a5a48e82d",
+          "mode": "100644"
+        },
+        "include/OpenABF/OpenABF.hpp": {
+          "sha256": "037024222fd29ee08120f8f760fb8cf465ed6d0fbb7dac5b1b93b5fe0aa76062",
+          "git_blob": "b82eec01f3c3c70e5634a80aac96ffda2143a003",
+          "mode": "100644"
+        },
+        "include/OpenABF/OverlapRepair.hpp": {
+          "sha256": "2ec574aa1185c9e40622ce5ef7869c48e1f642681369fb0f112e345157c3e515",
+          "git_blob": "c7d3ba8513a5b72910eadf717b999187805f740b",
+          "mode": "100644"
+        },
+        "include/OpenABF/Vec.hpp": {
+          "sha256": "6c25155db688fa73137ec351f9a8441985a5f1ed3f558456459282da8831da96",
+          "git_blob": "e4db26501d5b5c9f89914fbc597c4bf559f8a0ff",
+          "mode": "100644"
+        },
+        "include/OpenABF/detail/LSCMSystem.hpp": {
+          "sha256": "9754cdf24d66cd7da84314277566be59c4ba098f981024f11484ede7b98903e1",
+          "git_blob": "5bad345a73d8b3db0c8baf18f0eda202c8a0de6f",
+          "mode": "100644"
+        },
+        "include/OpenABF/detail/LayoutBoundary.hpp": {
+          "sha256": "1eb7c2f1a1af31cf70d7bbe0c514e24374758869539aac8d35db2595cc0a1970",
+          "git_blob": "843de32cbe60be66c278115f9b41b24bc5489a5a",
+          "mode": "100644"
+        },
+        "include/OpenABF/detail/SymmetricDirichlet.hpp": {
+          "sha256": "12cbf76ba4fb4e89b0fd7c154807d45a6c6b3d4e1f3f7c976890e050843c15fa",
+          "git_blob": "fc1bc113ecb25ca9101c8f3afdf66a094079a637",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "baf5ca3196c6f220f33bacf759fe1a8d5a2cb10c0c37ba7536bec2e244d4a014",
+          "trailing_newline": false
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "f68105159fea10af5c8c3cb60a80bf7440119270de5536c00f8d8d42f040f75d",
+          "trailing_newline": false
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "a202cb25257d1ec5498d4d1a049363b02dc1276d3c126e54fe82b950b6f3ab52",
+          "git_blob": "a7bb115bd7bfed7ef5d3a67d71def24da381d412"
+        }
+      },
+      "isolation": "external-process-only"
     }
   ]
 }

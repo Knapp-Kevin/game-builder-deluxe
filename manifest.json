@@ -2252,6 +2252,56 @@
       "license_sha256": "b5c26c8a2ad6dd7cac6646e470a32ee42d23c36124caac4e66c989b6545b2a44",
       "last_commit_date": "2026-08-27",
       "integration": "Layout, link, materials/products and metadata models for reproducible handoff evidence; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "openabf-uv-parameterization-source",
+      "url": "https://github.com/educelab/OpenABF",
+      "commit": "6a314139fd48d1c13a90baa200ebd706e014b31c",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "baf5ca3196c6f220f33bacf759fe1a8d5a2cb10c0c37ba7536bec2e244d4a014",
+      "last_commit_date": "2026-12-03",
+      "integration": "Angle-based UV flattening, conformal maps, chart packing and overlap repair; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "texturecraft-bake-settings-source",
+      "url": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE-MIT",
+      "license_sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e",
+      "last_commit_date": "2026-11-17",
+      "integration": "Typed mesh-map settings, cage, normal, AO, curvature, ray and resolution controls; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "netfox-property-snapshot-source",
+      "url": "https://github.com/foxssake/netfox",
+      "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "56b43fff9d16012f7169581442ba2fc807a7dd9baa46bdc12fbe7384fb4618e3",
+      "last_commit_date": "2026-12-11",
+      "integration": "Property snapshots, diff/patch and state comparison for rollback replay; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "netfox-rollback-source",
+      "url": "https://github.com/foxssake/netfox",
+      "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "56b43fff9d16012f7169581442ba2fc807a7dd9baa46bdc12fbe7384fb4618e3",
+      "last_commit_date": "2026-12-11",
+      "integration": "Rollback tick orchestration and prediction source; multiplayer runtime held; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "node-archiver-packaging-source",
+      "url": "https://github.com/archiverjs/node-archiver",
+      "commit": "52d1d349dfa2bf17956ecab56f477736688a9c5e",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9e23899170d96e708b24a2afce11e96d169c8cebf1bd24ac60b675a400cb1cf1",
+      "last_commit_date": "2026-05-08",
+      "integration": "ZIP/TAR archive entry metadata and ordering controls; explicit fixed dates and modes required; inert reference only; no runtime, dependencies or assets admitted."
     }
   ],
   "mcp_entries": [
@@ -2449,7 +2499,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "06585fb1fbee66a378276568740acd53b24791701cd223aba3c3d867241e99d7",
+    "sha256": "eae6dc0f611b59a935b7a8f2db1f068b32369ef3c8d65a45ceaa911151c618c4",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -4178,12 +4228,44 @@
         "kind": "git-subtree",
         "version": "commit-9608a4cbe4c8",
         "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c"
+      },
+      {
+        "name": "texturecraft-bake-settings-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9608a4cbe4c8",
+        "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c"
+      },
+      {
+        "name": "netfox-property-snapshot-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-339830e360bb",
+        "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0"
+      },
+      {
+        "name": "netfox-rollback-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-339830e360bb",
+        "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0"
+      },
+      {
+        "name": "node-archiver-packaging-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-52d1d349dfa2",
+        "commit": "52d1d349dfa2bf17956ecab56f477736688a9c5e"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "af43715fe67c64afba51291d51c1cd26bf6263ca35d54510a4418e9993e0625d",
+    "sha256": "4437f49f5db6b5a81fbd62fa6232c26b06c112dd4023a8dca3fa565704d5e536",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -5064,6 +5146,14 @@
         "kind": "git-subtree",
         "version": "commit-e352b43ad7cb",
         "commit": "e352b43ad7cb8915d84c36d791aa61346152a0a3"
+      },
+      {
+        "name": "openabf-uv-parameterization-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-6a314139fd48",
+        "commit": "6a314139fd48d1c13a90baa200ebd706e014b31c"
       }
     ]
   }
