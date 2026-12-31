@@ -185,7 +185,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 21)
+        self.assertEqual(len(selections), 22)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -248,14 +248,31 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         kokoro = [e for e in isolated if e["name"].startswith("kokoro-")]
         chatterbox = [e for e in isolated if e["name"].startswith("chatterbox-")]
         sonic = [e for e in isolated if e["name"].startswith("sonic-rift-")]
+        khronos = [e for e in isolated if e["name"].startswith("khronos-")]
         mit_links = sum(e["license"] == "MIT" for e in manifest["submodules"])
         apache_links = sum(e["license"] == "Apache-2.0" for e in manifest["submodules"])
         unique_files = len({path for e in gamefactory for path in e["files"]})
         expected = (f"{mit_links} MIT Gitlinks in `external/`, {apache_links} isolated Apache-2.0 Gitlinks, "
                     f"{len(mit)} scoped MIT source/package references, and {len(isolated)} isolated Apache-2.0 source references "
-                    f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
+                    f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift, {len(khronos)} Khronos shader and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
         readme = (ROOT / "README.md").read_text()
         self.assertIn(expected, readme, "Update the README inventory alongside any source admission")
+
+    def test_independent_alternatives_remain_inert_and_bounded(self):
+        mit = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
+        isolated = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())["packages"]
+        radix = [e for e in mit if e["repository"] == "https://github.com/radix-ui/primitives"]
+        self.assertEqual({e["source_path"]: len(e["files"]) for e in radix},
+                         {"packages/react/label/src": 3, "packages/react/select/src": 3})
+        shader = next(e for e in isolated if e["name"] == "khronos-pbr-neutral-shader-selection")
+        self.assertEqual(set(shader["files"]), {"PBR_Neutral/pbrNeutral.glsl"})
+        self.assertEqual(set(shader["excluded_files"]), {
+            "PBR_Neutral/README.md", "PBR_Neutral/config.ocio",
+            "PBR_Neutral/lut-writer.mjs", "PBR_Neutral/pbrNeutral.cube"})
+        self.assertEqual(shader["isolation"], "external-process-only")
+        for entry in radix + [shader]:
+            self.assertTrue(entry["source_only"])
+            self.assertFalse(entry["runtime_enabled"])
 
     def test_sculta_additional_scopes_are_complete_and_inert(self):
         packages = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]

@@ -12906,6 +12906,82 @@
           "git_blob": "749d482264fe7b339eaf53d2bcdb34bfb668c561"
         }
       }
+    },
+    {
+      "name": "radix-label-source",
+      "version": "commit-c86dc05ec93f",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/radix-ui/primitives",
+      "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a",
+      "source_path": "packages/react/label/src",
+      "tree_sha": "1ff184f556e7af3349b01050b842ebb4602a0aed",
+      "files": {
+        "packages/react/label/src/index.ts": {
+          "sha256": "97a659a33252c10f5984cffaf513ce50ec1666baa46886dc72bb6380236edd1b",
+          "git_blob": "4aed836857b8bd6d1811fada29ed2298b9416109"
+        },
+        "packages/react/label/src/label.test.tsx": {
+          "sha256": "75c7d662db9c4573c70a6564e25edfba32493f8bffb842fbe22bf9d277e33a75",
+          "git_blob": "861d2be98eaf8398bf73c98c90bb7c69d86f5cb9"
+        },
+        "packages/react/label/src/label.tsx": {
+          "sha256": "4ae357f462c3ee06fad145d502ead5463e8807d7b8ecf4bffaa3eeea519ceb7a",
+          "git_blob": "13feffec82e5b6978355ec31033c7628a1f24754"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ],
+      "provenance_context": {
+        "packages/react/label/package.json": {
+          "sha256": "53a0ad3ed86829597708ff7ea91b8f9f02dd257eb909d328af37c0c2a8439eb6",
+          "git_blob": "68a8693457b05e754daa0598bcf7d21f53d4a505"
+        }
+      }
+    },
+    {
+      "name": "radix-select-source",
+      "version": "commit-c86dc05ec93f",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/radix-ui/primitives",
+      "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a",
+      "source_path": "packages/react/select/src",
+      "tree_sha": "eef8a31fae30b793d3586dd991a48f4d446b18f4",
+      "files": {
+        "packages/react/select/src/index.ts": {
+          "sha256": "40d4b270bbd3012c1a4a91efc7962c7581a1822888f4b3486edeaf3bdce82a6f",
+          "git_blob": "444d1139cf2b873b13532701a5b1a03fd1d0f3e8"
+        },
+        "packages/react/select/src/select.test.tsx": {
+          "sha256": "0e955cedb422bc9fc0934c76543dff4b4003e40ba372fc9356a2321267b805b9",
+          "git_blob": "990c747f2cf8998853dcc7ccb456f6399e2458a3"
+        },
+        "packages/react/select/src/select.tsx": {
+          "sha256": "2d6fb98fd0c6c22c7117426e8e19f7dd093ef4ad2e3f58ff9782eb449bf1df44",
+          "git_blob": "28dba6340309e3ef5de9f3a0a3fae584fea2ed6e"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+        }
+      ],
+      "provenance_context": {
+        "packages/react/select/package.json": {
+          "sha256": "8331b56a869fd9eac90db7bcbf317f21de0fe14f1c7deb1a2fa0013d6d396bbb",
+          "git_blob": "c233ebbdc3b7e52280f9012e6574e2daffa6d454"
+        }
+      }
     }
   ]
 }

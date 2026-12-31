@@ -15445,6 +15445,64 @@
           "reason": "Outside independently attributed original Godot helper; browser/native examples discuss externally derived gameplay behavior and separate upstream rights, not cleared here."
         }
       }
+    },
+    {
+      "name": "khronos-pbr-neutral-shader-selection",
+      "version": "commit-180b1a7bddec",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/KhronosGroup/ToneMapping",
+      "commit": "180b1a7bddec33f73fe41712a2963cc3ad8e5547",
+      "source_path": "PBR_Neutral",
+      "tree_sha": "22448b7db5ea3116e9b22b5e7d66ecf62bffe123",
+      "files": {
+        "PBR_Neutral/pbrNeutral.glsl": {
+          "sha256": "087a1542c8d12d2d0fb89f570057e4e8365cc04eee5bff76c6e365cfa69f3734",
+          "git_blob": "1e0e7e0b22aa1bd33549b4e97dfaef4779548fe2",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "LICENSES/Apache-2.0.txt",
+          "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+        }
+      ],
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "PBR_Neutral/README.md": {
+          "mode": "100644",
+          "git_blob": "7360196d7932dbcac3d750ecf56dc76b2bdda38f",
+          "reason": "CC-BY-4.0 documentation outside admission allowlist"
+        },
+        "PBR_Neutral/config.ocio": {
+          "mode": "100644",
+          "git_blob": "d0113503bb94e79bd38585c542c3d6414b8bd57b",
+          "reason": "Color management configuration outside shader-only boundary"
+        },
+        "PBR_Neutral/lut-writer.mjs": {
+          "mode": "100644",
+          "git_blob": "d3922906931cadf2670ac53857ccbd554be90230",
+          "reason": "LUT generation tooling outside shader-only boundary"
+        },
+        "PBR_Neutral/pbrNeutral.cube": {
+          "mode": "100644",
+          "git_blob": "82ed019e231ea6009023d5cbcdec89aae2582642",
+          "reason": "Generated LUT, not source shader"
+        }
+      },
+      "provenance_context": {
+        ".reuse/dep5": {
+          "sha256": "7ae3881d3bcbafe39283cc92689ed1d77ffa71685fc524843021d1c20c155bcc",
+          "git_blob": "4a727ea70405f89eddad9f7a3c94e4e5f2234e26"
+        }
+      }
     }
   ]
 }

@@ -322,3 +322,16 @@ Existing star observations and runtime prerequisites unchanged. See [detailed ev
 | [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing Apache-2.0 pin | Seven shader blobs unchanged since VFX introduction `77abbea`; original UE material rights not established. Existing [#121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) remains the clarification channel. No promotion. |
 
 Existing source inventory, star observations and runtime prerequisites unchanged. See [exact history evidence](docs/COMPONENT_ADMISSION.md#authorized-upstream-clarification-and-exact-shader-history-2026-12-30).
+
+## Targeted independent alternatives (2026-12-30)
+
+Only capability gaps from the existing backlog; no broader discovery.
+
+| Candidate | Stars (web snapshot) / last commit | Exact license | Capability / method / prerequisites |
+|---|---|---|---|
+| [Radix Primitives](https://github.com/radix-ui/primitives/tree/c86dc05ec93f24ef1a1475d551124abd7335365a) | ~20k / 2026-12-28 | MIT LICENSE, exact hash in lock | Label and select, 2 complete inert pinned source scopes; React and Radix peer dependencies not installed. Slider held. |
+| [Khronos ToneMapping](https://github.com/KhronosGroup/ToneMapping/tree/180b1a7bddec33f73fe41712a2963cc3ad8e5547) | 119 (older snapshot) / 2026-10-06 | Apache-2.0 shader; CC BY 4.0 docs excluded; exact LICENSE.md, LICENSES/Apache-2.0.txt and REUSE mapping reviewed | 1 isolated GLSL selection; engine-specific integration and visual acceptance unqualified. |
+| [JSCAD](https://github.com/jscad/OpenJSCAD.org/tree/c0c34d0e6db988acb19b00fd7eef389c9cfbced9) | ~3.3k / 2026-12-27 | MIT root LICENSE verified; derivative provenance held | Reference-only expansion/offset; Node and modeling dependencies not qualified. |
+| [simple-linear-scale](https://github.com/tmcw-up-for-adoption/simple-linear-scale/tree/29d243115b2d8a9ece0c1b24e2a3de7ea294b7b2) | Not observed / 2015-08-24 | ISC declared, no exact LICENSE file | Derivative comparator only; excluded. |
+
+See [exact admission boundaries](docs/COMPONENT_ADMISSION.md#independent-alternatives-and-clarification-window-2026-12-30).
