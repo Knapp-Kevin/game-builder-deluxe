@@ -381,3 +381,20 @@ Stars not observed for these exact candidates; none inferred. All admissions are
 | [libfluid](https://github.com/lukedan/libfluid/tree/cb78d82a34b3d01d3278ef39274a0b4ce72bcde8) | 2021-08-27 | Apache-2.0 LICENSE.txt; no isolated source partition qualified | C++/CMake; third-party deps |
 
 Stars were not observed at exact candidate revisions; no inferred figures. All admissions are inert source-only subtree pins. See [qualification evidence](docs/COMPONENT_ADMISSION.md#historical-fxaa-chain-and-independent-3d-fluid-shaders-2026-12-30).
+
+## WaterBall, Trinity, Blub and libfluid follow-up (2026-12-30)
+
+| Repository / exact revision | Reviewed commit date | Exact license / disposition | Prerequisites |
+|---|---|---|---|
+| [WaterBall](https://github.com/matsuoka-601/WaterBall/tree/94130dced92b083ece104ff8fbaf559949d86635) | 2025-02-22 | MIT LICENSE; eight-file MLS-MPM source pin, original MIT notice retained | WebGPU/TypeScript, host unqualified |
+| [incremental_mpm](https://github.com/nialltl/incremental_mpm/tree/2c4659230ec1added189913da11ed67f182f5b4d) | 2019-04-29 | MIT LICENSE, historical comparator only | Unity, not installed |
+| [libfluid](https://github.com/lukedan/libfluid/tree/cb78d82a34b3d01d3278ef39274a0b4ce72bcde8) | 2021-08-27 | Apache-2.0 LICENSE.txt; 3-file MAC-only isolated selection in two partitions; pressure/FLIP held | C++/CMake, unqualified |
+| [GridFluidSim3D](https://github.com/rlguy/GridFluidSim3D/tree/5dbd0ca028fc6a7ec8d9e9db56501a814c0f09f1) | 2017-10-24 | Zlib LICENSE.md; comparator only, outside allowlist | C++ |
+| [apic2d historical](https://github.com/nepluno/apic2d/tree/89c3074d171be3aed73344b6be016211b2e7abf5) | 2021-08-27 | Apache-2.0 LICENSE; comparator only | C++ |
+| [shiokaze](https://github.com/ryichando/shiokaze/tree/d8c16046884f2ba3903c215d357bce54a35fd235) | 2023-09-16 | No controlling root LICENSE; cited earlier source not qualified | C++ |
+| [Trinity](https://github.com/jamportz/Trinity/tree/a019599f4ab7a8de7b6d138fc87093e53b6d6424) | 2026-12-16 | MIT LICENSE; held attributed PRNG provenance | WebGL |
+| [Blub](https://github.com/Wumpf/blub/tree/939f346cf3a8e2173834d46fe6979ae42a0d4cc2) | 2022-12-17 | MIT LICENSE; simulation and screen shader scopes held | Rust/wgpu |
+| [gpu-fluid](https://github.com/tunabrain/gpu-fluid/tree/9a4fe4a0c1bd59e95d32a339d988fbf18356ca15) | 2013-08-02 | Zlib LICENSE; comparator only, outside allowlist | OpenGL |
+| [WebGL-PIC-FLIP-Fluid](https://github.com/austinEng/WebGL-PIC-FLIP-Fluid/tree/4f03fb817024f9595f48a832fc162bec02bae2c9) | 2026-12-17 | No tracked LICENSE at reviewed pin, comparator only | WebGL |
+
+Stars not observed at exact pinned revisions. See [admission evidence](docs/COMPONENT_ADMISSION.md#waterball-derivative-resolution-and-libfluid-isolated-mac-grid-2026-12-30).

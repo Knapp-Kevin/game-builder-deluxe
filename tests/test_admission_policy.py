@@ -185,7 +185,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 22)
+        self.assertEqual(len(selections), 24)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -249,12 +249,13 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         chatterbox = [e for e in isolated if e["name"].startswith("chatterbox-")]
         sonic = [e for e in isolated if e["name"].startswith("sonic-rift-")]
         khronos = [e for e in isolated if e["name"].startswith("khronos-")]
+        libfluid = [e for e in isolated if e["name"].startswith("libfluid-")]
         mit_links = sum(e["license"] == "MIT" for e in manifest["submodules"])
         apache_links = sum(e["license"] == "Apache-2.0" for e in manifest["submodules"])
         unique_files = len({path for e in gamefactory for path in e["files"]})
         expected = (f"{mit_links} MIT Gitlinks in `external/`, {apache_links} isolated Apache-2.0 Gitlinks, "
                     f"{len(mit)} scoped MIT source/package references, and {len(isolated)} isolated Apache-2.0 source references "
-                    f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift, {len(khronos)} Khronos shader and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
+                    f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift, {len(khronos)} Khronos shader, {len(libfluid)} libfluid and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
         readme = (ROOT / "README.md").read_text()
         self.assertIn(expected, readme, "Update the README inventory alongside any source admission")
 
@@ -289,6 +290,30 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(len(entries["jscad-expansions-source"]["upstream_provenance"]), 2)
         self.assertEqual(len(entries["webgpu-sph-simulation-source"]["upstream_provenance"]), 1)
         self.assertFalse(any("fxaa" in p.lower() for name in expected for p in entries[name]["files"]))
+
+    def test_waterball_and_libfluid_have_strict_boundaries(self):
+        mit = {e["name"]: e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]}
+        isolated = {e["name"]: e for e in json.loads((ROOT / "isolated-source-packages.lock.json").read_text())["packages"]}
+        w = mit["waterball-mls-mpm-source"]
+        self.assertEqual((w["kind"], w["license"], w["source_path"], len(w["files"])),
+                         ("git-subtree", "MIT", "mls-mpm", 8))
+        self.assertEqual(len(w["licenses"]), 2)
+        self.assertEqual(len(w["upstream_provenance"]), 1)
+        for name, paths, exclusions in [
+            ("libfluid-mac-grid-source-selection", {"src/mac_grid.cpp"}, 17),
+            ("libfluid-mac-grid-header-selection", {"include/fluid/mac_grid.h", "include/fluid/data_structures/grid.h"}, 30),
+        ]:
+            e = isolated[name]
+            self.assertEqual((e["kind"], e["license"], e["isolation"]),
+                             ("git-file-selection", "Apache-2.0", "external-process-only"))
+            self.assertEqual(set(e["files"]), paths)
+            self.assertEqual(len(e["excluded_files"]), exclusions)
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertTrue(w["source_only"])
+        self.assertFalse(w["runtime_enabled"])
+        self.assertFalse(any(e["repository"] in {"https://github.com/jamportz/Trinity", "https://github.com/Wumpf/blub"}
+                             for e in mit.values()))
 
     def test_independent_3d_fluid_scopes_exclude_fxaa_and_runtime(self):
         entries = {e["name"]: e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]}

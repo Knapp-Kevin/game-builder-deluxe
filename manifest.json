@@ -602,6 +602,26 @@
       "license_sha256": "20f27f251e0c5d26638dbb60f3868f54af36b34e832b68abcf179f8af8aae1b0",
       "last_commit_date": "2026-10-21",
       "integration": "Six-file WebGPU 3D MLS-MPM/APIC solver and particle renderer shader scope; GPU/host unqualified."
+    },
+    {
+      "name": "waterball-mls-mpm-source",
+      "url": "https://github.com/matsuoka-601/WaterBall",
+      "commit": "94130dced92b083ece104ff8fbaf559949d86635",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "7f265ec09ad9301c68f559b816866b1d4c826a958d25e8e214c5e3a28735a64e",
+      "last_commit_date": "2025-02-22",
+      "integration": "Complete eight-file 3D WebGPU MLS-MPM scope; exact Niall TL derivative attribution; renderer and host dependencies not admitted."
+    },
+    {
+      "name": "libfluid-mac-grid",
+      "url": "https://github.com/lukedan/libfluid",
+      "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8",
+      "license": "Apache-2.0 isolated scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2021-08-27",
+      "integration": "Two isolated complete partitions of src and include/fluid, admitting MAC grid storage and staggered face sampling only; pressure/meshing/simulation/third-party dependencies held."
     }
   ],
   "mcp_entries": [
@@ -799,7 +819,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "481f2d66989a77261b41ab9c821e45a63173e6998dc2c1e57ad86145488e34eb",
+    "sha256": "50db1e338243212be946cf19334f38ca08a8e11fccb32cf5da301381d7895bb1",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1464,12 +1484,20 @@
         "kind": "git-subtree",
         "version": "commit-c8db8260fbb9",
         "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89"
+      },
+      {
+        "name": "waterball-mls-mpm-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-94130dced92b",
+        "commit": "94130dced92b083ece104ff8fbaf559949d86635"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "beb7bfe6f24356acebc924620c535899f22fd0919f5cd5822e43ef35de444206",
+    "sha256": "f63a9658de6d2c731c016e72ebf211d5cfc4af00d6f904f17cee234c5af16f74",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -2078,6 +2106,22 @@
         "kind": "git-file-selection",
         "version": "commit-180b1a7bddec",
         "commit": "180b1a7bddec33f73fe41712a2963cc3ad8e5547"
+      },
+      {
+        "name": "libfluid-mac-grid-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-cb78d82a34b3",
+        "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8"
+      },
+      {
+        "name": "libfluid-mac-grid-header-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-cb78d82a34b3",
+        "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8"
       }
     ]
   }
