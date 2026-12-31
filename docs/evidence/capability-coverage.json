@@ -13,7 +13,7 @@
     },
     {
       "name": "3D geometry, CAD and asset preparation",
-      "references": 41
+      "references": 42
     },
     {
       "name": "Engine control",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Rendering, material and textures",
-      "references": 18
+      "references": 19
     },
     {
       "name": "Audio, speech and SFX",
@@ -61,11 +61,11 @@
     },
     {
       "name": "QA, replay and measurement",
-      "references": 18
+      "references": 20
     },
     {
       "name": "Delivery and provenance",
-      "references": 6
+      "references": 7
     }
   ],
   "references": [
@@ -3155,6 +3155,51 @@
       "license": "Apache-2.0",
       "domain": "Delivery and provenance",
       "source_path": "in_toto/models"
+    },
+    {
+      "name": "openabf-uv-parameterization-source",
+      "kind": "source-scope",
+      "repository": "educelab/openabf",
+      "commit": "6a314139fd48d1c13a90baa200ebd706e014b31c",
+      "license": "Apache-2.0",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "include/OpenABF"
+    },
+    {
+      "name": "texturecraft-bake-settings-source",
+      "kind": "source-scope",
+      "repository": "thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "crates/core/src/bake"
+    },
+    {
+      "name": "netfox-property-snapshot-source",
+      "kind": "source-scope",
+      "repository": "foxssake/netfox",
+      "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/netfox/properties"
+    },
+    {
+      "name": "netfox-rollback-source",
+      "kind": "source-scope",
+      "repository": "foxssake/netfox",
+      "commit": "339830e360bb7bda1c5ff4641471f2b91bc690b0",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/netfox/rollback"
+    },
+    {
+      "name": "node-archiver-packaging-source",
+      "kind": "source-scope",
+      "repository": "archiverjs/node-archiver",
+      "commit": "52d1d349dfa2bf17956ecab56f477736688a9c5e",
+      "license": "MIT",
+      "domain": "Delivery and provenance",
+      "source_path": "lib"
     }
   ]
 }
