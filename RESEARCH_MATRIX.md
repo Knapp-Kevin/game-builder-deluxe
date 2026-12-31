@@ -409,3 +409,12 @@ Stars not observed at exact pinned revisions. See [admission evidence](docs/COMP
 | [Trinity](https://github.com/jamportz/Trinity/tree/a019599f4ab7a8de7b6d138fc87093e53b6d6424) | 2026-12-16 | MIT root; prior PRNG provenance hold remains | WebGL |
 
 See [qualification details](docs/COMPONENT_ADMISSION.md#fluid-provenance-follow-up-and-bounded-solver-admission-2026-12-31). No star snapshots inferred.
+
+## Repository-wide admission reconciliation (2026-12-31)
+
+| Candidate | Known stars/date | Verified license and scope | Integration / prerequisites |
+|---|---|---|---|
+| [Resource2Skill](https://github.com/microsoft/Resource2Skill/tree/1d562f932f65a7fe7ecfc40f946ad97b4b4dc866/domains/blender) | 672 (Dec 29 snapshot); 2026-12-02 pin | [MIT LICENSE](https://github.com/microsoft/Resource2Skill/blob/1d562f932f65a7fe7ecfc40f946ad97b4b4dc866/LICENSE); complete 11-file Blender domain | Locked source-only skill distillation/retrieval reference. In-process bpy, arbitrary-code execution, generated skill/media corpus, full dependencies and runtime excluded. |
+| [Optic Rift](https://github.com/Knapp-Kevin/optic-rift/tree/23ac7e4553ddc49a8d813c4af155238f036a0de3) | Main rechecked Dec 31 | No published controlling grant at unchanged pin | Held pending owner-controlled Apache-2.0 publication. |
+
+Unresolved fluid source provenance deferred as directed. Check the [clarification calendar](docs/EXTERNAL_REFERRALS.md#upstream-clarification-window-and-independent-alternatives) for verified upstream issue status.
