@@ -15520,12 +15520,23 @@
           "sha256": "d1cedc0ad198ea5661892b500ee004d5da8ca36b72cfb5b2446dd77270b956dd",
           "git_blob": "d714ca700c57c0f1aa8e9e2bfa35fb3e8404c841",
           "mode": "100644"
+        },
+        "src/simulation.cpp": {
+          "sha256": "ee7fc477fd18722c176f0b84820e51f539aab33a5930ca546124269e0bc3d656",
+          "git_blob": "c715b668432b39b0829eb60f1650412764785e46",
+          "mode": "100644"
         }
       },
       "licenses": [
         {
           "path": "LICENSE.txt",
           "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "upstream/shiokaze/macnbflip3.cpp-header",
+          "sha256": "2523b279ebed3e8eb3ab46f7cb09d7ac52c9df0952a268b4d45004579bc62f1c",
+          "repository": "https://github.com/ryichando/shiokaze",
+          "commit": "53997a4dcaee9ae8c55dcdbd9077f95f1f6c052a"
         }
       ],
       "isolation": "external-process-only",
@@ -15605,11 +15616,6 @@
           "git_blob": "8011709c1679bd24653c36f16930a0e8d19cdf6d",
           "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
         },
-        "src/simulation.cpp": {
-          "mode": "100644",
-          "git_blob": "c715b668432b39b0829eb60f1650412764785e46",
-          "reason": "Shiokaze derivative source provenance unresolved"
-        },
         "src/voxelizer.cpp": {
           "mode": "100644",
           "git_blob": "a844fe519ffa9bb852c3d18ee220e34638789dc2",
@@ -15625,7 +15631,20 @@
           "sha256": "7e8f90508c892563ecaa748a8a2566043bf880e3cf7fd469e356b12b3d3d1c7c",
           "git_blob": "7024beadb958b78c7bf2a86bdd19cdb79166d65f"
         }
-      }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/ryichando/shiokaze",
+          "commit": "53997a4dcaee9ae8c55dcdbd9077f95f1f6c052a",
+          "files": {
+            "src/flip/macnbflip3.cpp": {
+              "sha256": "e1a15b3749126eb9e070c0f240b84d32b25512ec007b1add3176fcc0443d005e",
+              "git_blob": "48f8dd8c5001b34d60f0213b4ec90a073b941c81"
+            }
+          },
+          "license_note": "Exact file-level MIT-style notice retained for attributed correction method. Distinct kernel and neighbor implementation; no Shiokaze repository admission."
+        }
+      ]
     },
     {
       "name": "libfluid-mac-grid-header-selection",
@@ -15647,6 +15666,21 @@
         "include/fluid/mac_grid.h": {
           "sha256": "8b669638c8eeb5dc3e91a574187aa5987835fcb944c5a2bce87a045729565aca",
           "git_blob": "ab61be896d2a958a0716ddc8c1242a2ab85ef302",
+          "mode": "100644"
+        },
+        "include/fluid/simulation.h": {
+          "sha256": "3180bff838b42563c24f460ef874a7b77f12941382c4e3e50c3a55d84d7674d7",
+          "git_blob": "d8ec5c14366d0a2eae9cfa4c4436b84fdf63af2f",
+          "mode": "100644"
+        },
+        "include/fluid/data_structures/source.h": {
+          "sha256": "6f73ea6a830dadba035ab29ef26b245939df3502950cb14bd764b8fa867d8943",
+          "git_blob": "8bc865dae3fb19ca59e28f1840a755f535d4b6d7",
+          "mode": "100644"
+        },
+        "include/fluid/data_structures/space_hashing.h": {
+          "sha256": "1f00f0a8c2fb12c261ce8b5af0a12de55c9086d4f3cd3d9a8f4a971f6fc218b7",
+          "git_blob": "736e05068c9487f92895be3db98cc613ef1d052d",
           "mode": "100644"
         }
       },
@@ -15681,16 +15715,6 @@
         "include/fluid/data_structures/short_vec.h": {
           "mode": "100644",
           "git_blob": "193a40f8b10e31741b34edc1df20d4cee7ad7009",
-          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
-        },
-        "include/fluid/data_structures/source.h": {
-          "mode": "100644",
-          "git_blob": "8bc865dae3fb19ca59e28f1840a755f535d4b6d7",
-          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
-        },
-        "include/fluid/data_structures/space_hashing.h": {
-          "mode": "100644",
-          "git_blob": "736e05068c9487f92895be3db98cc613ef1d052d",
           "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
         },
         "include/fluid/math/constants.h": {
@@ -15796,11 +15820,6 @@
         "include/fluid/renderer/spectrum.h": {
           "mode": "100644",
           "git_blob": "036113ec8a8e0080c6eddcc3a1450d855fbc2289",
-          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
-        },
-        "include/fluid/simulation.h": {
-          "mode": "100644",
-          "git_blob": "d8ec5c14366d0a2eae9cfa4c4436b84fdf63af2f",
           "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
         },
         "include/fluid/voxelizer.h": {

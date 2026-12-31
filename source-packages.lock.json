@@ -13850,6 +13850,40 @@
           "license_note": "Guide explicitly links this MIT example. Matching quadratic weights, density/volume, pressure clamp, viscosity strain and eq_16_term_0 momentum scatter structure; WaterBall extends 2D C# to 3D WGSL. Retain exact original MIT notice."
         }
       ]
+    },
+    {
+      "name": "blub-conservative-voxelization-shaders",
+      "version": "commit-939f346cf3a8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Wumpf/blub",
+      "commit": "939f346cf3a8e2173834d46fe6979ae42a0d4cc2",
+      "source_path": "shader/voxelize",
+      "tree_sha": "57a8499224fa91cd592c1288aae4de1e6acb816d",
+      "files": {
+        "shader/voxelize/conservative_hull.frag": {
+          "sha256": "f04d7e4ad711fbb5c3271ce30f12f8ebdcfec28005a00f93f7b89edd8ae60dd9",
+          "git_blob": "a727aab2ae3e516a6de2455fd4087ef4c085d218"
+        },
+        "shader/voxelize/conservative_hull.vert": {
+          "sha256": "cdfb8b68543ccb4064c3aebab216aaef15aacdd70043ad6229c9b59d45444e56",
+          "git_blob": "41fe86926085930a05aeb80f7e3e0d7419515eaa"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "0994afb3553e80d8c17f96f6e3a56a9a35582b7f9b45ce5900b82f7b9e3867b9"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "45d76917bd9f6c3071b67a4af90ebdea97be78490b9538d16a324dac0f854659",
+          "git_blob": "2235e426a43db3237f6579a7fcfbfc605fb8cace"
+        }
+      }
     }
   ]
 }

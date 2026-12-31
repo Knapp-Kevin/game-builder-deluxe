@@ -398,3 +398,14 @@ Stars were not observed at exact candidate revisions; no inferred figures. All a
 | [WebGL-PIC-FLIP-Fluid](https://github.com/austinEng/WebGL-PIC-FLIP-Fluid/tree/4f03fb817024f9595f48a832fc162bec02bae2c9) | 2026-12-17 | No tracked LICENSE at reviewed pin, comparator only | WebGL |
 
 Stars not observed at exact pinned revisions. See [admission evidence](docs/COMPONENT_ADMISSION.md#waterball-derivative-resolution-and-libfluid-isolated-mac-grid-2026-12-30).
+
+## Fluid source boundary follow-up (2026-12-31)
+
+| Repository / exact revision | Reviewed commit date | License / disposition | Prerequisites |
+|---|---|---|---|
+| [Blub](https://github.com/Wumpf/blub/tree/939f346cf3a8e2173834d46fe6979ae42a0d4cc2) | 2022-12-17 | Exact MIT LICENSE; complete two-file voxelize source pin; other shader directories held | Rust/wgpu/GPU, not qualified |
+| [libfluid](https://github.com/lukedan/libfluid/tree/cb78d82a34b3d01d3278ef39274a0b4ce72bcde8) | 2021-08-27 | Exact Apache-2.0 LICENSE.txt; seven files in two complete isolated partitions; pressure and meshing held | C++/CMake, dependencies unqualified |
+| [Shiokaze cited source](https://github.com/ryichando/shiokaze/blob/53997a4dcaee9ae8c55dcdbd9077f95f1f6c052a/src/flip/macnbflip3.cpp) | Historical cited pin | Exact MIT-style file-level notice, comparator only; no root LICENSE | C++, not installed |
+| [Trinity](https://github.com/jamportz/Trinity/tree/a019599f4ab7a8de7b6d138fc87093e53b6d6424) | 2026-12-16 | MIT root; prior PRNG provenance hold remains | WebGL |
+
+See [qualification details](docs/COMPONENT_ADMISSION.md#fluid-provenance-follow-up-and-bounded-solver-admission-2026-12-31). No star snapshots inferred.

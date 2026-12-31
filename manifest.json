@@ -621,7 +621,17 @@
       "license_file": "LICENSE.txt",
       "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "last_commit_date": "2021-08-27",
-      "integration": "Two isolated complete partitions of src and include/fluid, admitting MAC grid storage and staggered face sampling only; pressure/meshing/simulation/third-party dependencies held."
+      "integration": "Two isolated complete source/header partitions, MAC grid and PIC/FLIP/APIC step orchestration, source and spatial-hash data structures; pressure solver, meshing, imported dependencies and runtime held."
+    },
+    {
+      "name": "blub-conservative-voxelization-shaders",
+      "url": "https://github.com/Wumpf/blub",
+      "commit": "939f346cf3a8e2173834d46fe6979ae42a0d4cc2",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "0994afb3553e80d8c17f96f6e3a56a9a35582b7f9b45ce5900b82f7b9e3867b9",
+      "last_commit_date": "2022-12-17",
+      "integration": "Complete two-file conservative hull voxelization shader reference for fluid boundary velocity; host and imported shader dependencies not qualified."
     }
   ],
   "mcp_entries": [
@@ -819,7 +829,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "50db1e338243212be946cf19334f38ca08a8e11fccb32cf5da301381d7895bb1",
+    "sha256": "17f94ff8b58835d326d4664e5c021b6b22601dd56cd360cad773ca8a1ea27de2",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1492,12 +1502,20 @@
         "kind": "git-subtree",
         "version": "commit-94130dced92b",
         "commit": "94130dced92b083ece104ff8fbaf559949d86635"
+      },
+      {
+        "name": "blub-conservative-voxelization-shaders",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-939f346cf3a8",
+        "commit": "939f346cf3a8e2173834d46fe6979ae42a0d4cc2"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "f63a9658de6d2c731c016e72ebf211d5cfc4af00d6f904f17cee234c5af16f74",
+    "sha256": "34ffe579dc2e853da53718c1d0b1b3a6254eaee34e560d5a036daeec0d0c9ca3",
     "packages": [
       {
         "name": "kokoro-python-source",
