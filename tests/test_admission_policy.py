@@ -533,7 +533,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(scope["license"], "MIT")
         self.assertTrue(scope["source_only"])
         self.assertFalse(scope["runtime_enabled"])
-        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn(f"{len(lock['packages'])} scoped MIT source/package references", (ROOT / "README.md").read_text())
 
     def test_targeted_discovery_source_locks(self):
         lock = json.loads((ROOT / "source-packages.lock.json").read_text())
@@ -546,7 +546,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(e["license"], "MIT")
             self.assertTrue(e["source_only"])
             self.assertFalse(e["runtime_enabled"])
-        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn(f"{len(lock['packages'])} scoped MIT source/package references", (ROOT / "README.md").read_text())
 
     def test_five_layer_source_locks(self):
         lock = json.loads((ROOT / "source-packages.lock.json").read_text())
@@ -567,7 +567,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertFalse(e["runtime_enabled"])
         self.assertEqual(scopes["ozz-080-animation-source"]["commit"], scopes["ozz-080-animation-headers"]["commit"])
         self.assertNotEqual(scopes["ozz-current-animation-headers"]["commit"], scopes["ozz-080-animation-source"]["commit"])
-        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn(f"{len(lock['packages'])} scoped MIT source/package references", (ROOT / "README.md").read_text())
 
     def test_four_layer_source_locks(self):
         lock = json.loads((ROOT / "source-packages.lock.json").read_text())
@@ -579,4 +579,4 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertTrue(e["source_only"])
             self.assertFalse(e["runtime_enabled"])
         self.assertNotIn("colyseus-schema-encoding", {e["name"] for e in lock["packages"]})
-        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn(f"{len(lock['packages'])} scoped MIT source/package references", (ROOT / "README.md").read_text())
