@@ -418,3 +418,27 @@ All three current upstream HEADs remain at their reviewed pins; exact root LICEN
 **Specific outstanding evidence requests (prepared locally, not sent):** Sculta: identify source/license or independent provenance for ISO/DIN and manufacturer datasets; upstream may publish separately scoped complete code trees without those tables. Vecto3d: identify origin and applicable notice for brand graphics and animated UI, or publish a distinct clean reusable-component subtree. GameFactory: identify exact original UE custom node/material sources and controlling terms, and whether tonemap/lighting is independently authored or derivative. Existing #121 remains the clarification channel; no duplicate issue opened.
 
 Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 70 scoped MIT references, 75 isolated references (69 GameFactory / 1006 unique files, 2 Kokoro, 1 Chatterbox, 3 Sonic Rift). Only two complete new MIT source subtrees (five files); no new runtime, upstream source copied, build, feature expansion or license-policy exception.
+
+## Authorized upstream clarification and exact shader history (2026-12-30)
+
+The three reviewed upstream pins are unchanged. This entry supersedes the previous unsent-request status; it does not change any source admission or license policy.
+
+- Sculta: owner-authorized [issue #1001](https://github.com/wrong-nebula/sculta/issues/1001) submitted and verified, requesting origin and controlling terms for CAD tolerance and manufacturer print-profile data. The maintainer's [relicensing clarification #362](https://github.com/wrong-nebula/sculta/issues/362#issuecomment-8160210658) records MIT from v0.6.0, consent under MIT or Apache and removal/rewrite of nonconsenting contributions; v0.5.1 and earlier retain prior terms. This corroborates the existing root-license pin, not the distinct ISO/DIN and manufacturer data provenance.
+- Vecto3d: owner-authorized [issue #43](https://github.com/lakshaybhushan/vecto3d/issues/43) submitted and verified, requesting reusable UI/template and brand-icon provenance. The stylesheet's verified derivative notices remain intact; shared UI and graphics remain held.
+- GameFactory-3A: [existing #121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) remains the clarification channel; no duplicate was posted.
+
+At GameFactory pin `b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5`, examined 404 commits in the fetched reachable history. All seven held shader blobs trace to the same [VFX introduction commit](https://github.com/OpenDCAI/GameFactory-3A/commit/77abbeadaa86fad4bc56b4faba14ab8f45b50d52) (2026-12-14); exact blobs are unchanged between introduction and the current pin. The introduction's Apache-2.0 LICENSE matches the current verified SHA-256 `758427a1643f76d7a4e4cb382392e264f50598b20f6ecf103a6121ebfa01c4c3`. No original UE master .uasset/.umap or separately licensed master source was found in the introduction tree.
+
+| Held file | Git blob at introduction and current pin |
+|---|---|
+| UeFluidNodes.hlsl | `8c23a7f69aef53085d10d3c76cbd064725acfdf0` |
+| ParityScreen.shader | `e29fdec21d2928b064c0d1925e7ae97e29ee720f` |
+| ParityTonemap.hlsl | `c7c3f512f086e3a38204e4efd980d8e968f10f86` |
+| UePost.shader | `c1c91cfca96046de90a9a0191c4f109632db4a6d` |
+| UeVat.shader | `25715e21b136a9c9a98f361d6a912fefac653b87` |
+| vat_shaders.py | `bd6ff43516f00dd7923f1e300ec82d1bb50259d1` |
+| UeFluid.shader | `b0de4649274b743003decf0a49b54d585b6e5bc0` |
+
+The companion [Inverse-VFX dataset](https://huggingface.co/datasets/dongyu2005/Inverse-VFX/tree/89f1751925f2d8dc4a4f084b688a77f406ff4470) distinguishes MIT executor code from CC BY 4.0 benchmark/author-created assets and individually licensed third-party resources, including external Niagara examples. The previously verified executor license is not an independent rights grant for UE master materials or engine-derived shaders. No admission inferred from repository-level Apache or dataset-level MIT terms. All seven exclusions retained pending traceable original material sources and applicable terms.
+
+Inventory unchanged: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 70 scoped MIT references, 75 isolated references (69 GameFactory / 1006 unique files, 2 Kokoro, 1 Chatterbox, 3 Sonic Rift). No source added, runtime executed, feature expanded or licensing exception made.

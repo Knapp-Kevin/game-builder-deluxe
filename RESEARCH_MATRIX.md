@@ -312,3 +312,13 @@ Existing runtime prerequisites and star observations unchanged. See [scope evide
 | [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing Apache-2.0 pin | Shader provenance unresolved; no source promotion. Issue #121 unanswered. |
 
 Existing star observations and runtime prerequisites unchanged. See [detailed evidence](docs/COMPONENT_ADMISSION.md#cad-print-ui-and-shader-provenance-resolution-2026-12-30).
+
+## Upstream clarification and shader history (2026-12-30)
+
+| Candidate | Reviewed pin | Disposition |
+|---|---|---|
+| [Sculta](https://github.com/wrong-nebula/sculta/tree/36d0cfe89252ebdfd3bd8918f3783af2e897d275) | Existing MIT pin | [#1001](https://github.com/wrong-nebula/sculta/issues/1001) submitted and verified; CAD/print implementation held. |
+| [Vecto3d](https://github.com/lakshaybhushan/vecto3d/tree/d8078ffb7df9e03c32bad0c58f6dad743b0bafd7) | Existing MIT pin | [#43](https://github.com/lakshaybhushan/vecto3d/issues/43) submitted and verified; shared UI/brand graphics held. |
+| [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing Apache-2.0 pin | Seven shader blobs unchanged since VFX introduction `77abbea`; original UE material rights not established. Existing [#121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) remains the clarification channel. No promotion. |
+
+Existing source inventory, star observations and runtime prerequisites unchanged. See [exact history evidence](docs/COMPONENT_ADMISSION.md#authorized-upstream-clarification-and-exact-shader-history-2026-12-30).
