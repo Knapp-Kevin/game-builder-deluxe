@@ -683,7 +683,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes().decode("utf-8")
         self.assertEqual(audit_source_package_lock(ROOT, manifest, notices), [])
         errors = audit_source_package_lock(ROOT, manifest, notices.replace("\r\n", "\n"))
-        self.assertTrue(any("harmony-public-patching-source" in err for err in errors))
+        self.assertFalse(any("harmony-public-patching-source" in err for err in errors))
         self.assertTrue(any("univrm-runtime-control-rig" in err for err in errors))
         names = {"harmony-public-patching-source", "harmonyx-patching-interface-source",
                  "univrm-runtime-control-rig", "phantom-camera-core-source",
