@@ -632,6 +632,56 @@
       "license_sha256": "0994afb3553e80d8c17f96f6e3a56a9a35582b7f9b45ce5900b82f7b9e3867b9",
       "last_commit_date": "2022-12-17",
       "integration": "Complete two-file conservative hull voxelization shader reference for fluid boundary velocity; host and imported shader dependencies not qualified."
+    },
+    {
+      "name": "ink-narrative-runtime-source",
+      "url": "https://github.com/inkle/ink",
+      "commit": "4011b8c0a01828c61dd2331613c1038a3a5f294b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "8ade0ddc1c3ede9acaf6febf2742400aa0dff808f35b202962fe073a184e8d4a",
+      "last_commit_date": "2026-11-16",
+      "integration": "Inert complete C# runtime source: branching dialogue, story state, variables and serialization; compiler, examples, binaries, dependencies and engine integration unqualified."
+    },
+    {
+      "name": "skillz-character-motivation-interview",
+      "url": "https://github.com/Knapp-Kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "license": "MIT scoped source only",
+      "license_file": "skills/authored/character-motivation-interview/LICENSE",
+      "license_sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322",
+      "last_commit_date": "2026-12-24",
+      "integration": "Authored Skillz MIT package reference only. Original fictional character development and canon separation. No automatic skill installation, execution or feedback submission."
+    },
+    {
+      "name": "skillz-narrative-scene-gap-audit",
+      "url": "https://github.com/Knapp-Kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "license": "MIT scoped source only",
+      "license_file": "skills/authored/narrative-scene-gap-audit/LICENSE",
+      "license_sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322",
+      "last_commit_date": "2026-12-24",
+      "integration": "Authored Skillz MIT package reference only. Read-only narrative consistency and continuity analysis. No automatic skill installation, execution or feedback submission."
+    },
+    {
+      "name": "skillz-first-run-experience-validator",
+      "url": "https://github.com/Knapp-Kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "license": "MIT scoped source only",
+      "license_file": "skills/authored/first-run-experience-validator/LICENSE",
+      "license_sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322",
+      "last_commit_date": "2026-12-24",
+      "integration": "Authored Skillz MIT package reference only. Evidence-based first-run usability and failure classification. No automatic skill installation, execution or feedback submission."
+    },
+    {
+      "name": "ldtk-level-definition-source",
+      "url": "https://github.com/deepnight/ldtk",
+      "commit": "2b7b5512f2f88fa281cb6492debbb26ead7838d4",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f409a37a40e823efefddac3140d991141633d4db3cec4f8667bc23b846dcc335",
+      "last_commit_date": "2026-10-06",
+      "integration": "Inert complete Haxe level-definition subtree for entities, enums, fields, layers, auto-layer rules and tilesets. Full editor, assets, runtime and dependencies not admitted."
     }
   ],
   "mcp_entries": [
@@ -829,7 +879,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "75b17bf9d33831cca926c8c2c3a1c2f2f8eff3b8e6ffffcb88eb95c2495d2cbf",
+    "sha256": "061c1c44f23ae08f9baf0331d4e98f797bf5055ce6327c937dc6347a925d810c",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1518,6 +1568,46 @@
         "kind": "git-subtree",
         "version": "commit-1d562f932f65",
         "commit": "1d562f932f65a7fe7ecfc40f946ad97b4b4dc866"
+      },
+      {
+        "name": "ink-narrative-runtime-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4011b8c0a018",
+        "commit": "4011b8c0a01828c61dd2331613c1038a3a5f294b"
+      },
+      {
+        "name": "skillz-character-motivation-interview",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-994c1d3ca0a1",
+        "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434"
+      },
+      {
+        "name": "skillz-narrative-scene-gap-audit",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-994c1d3ca0a1",
+        "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434"
+      },
+      {
+        "name": "skillz-first-run-experience-validator",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-994c1d3ca0a1",
+        "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434"
+      },
+      {
+        "name": "ldtk-level-definition-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-2b7b5512f2f8",
+        "commit": "2b7b5512f2f88fa281cb6492debbb26ead7838d4"
       }
     ]
   },

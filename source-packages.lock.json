@@ -13954,6 +13954,388 @@
           "git_blob": "7456d3f2114e190b6e1637a87337eb8e002efdfa"
         }
       }
+    },
+    {
+      "name": "ink-narrative-runtime-source",
+      "version": "commit-4011b8c0a018",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/inkle/ink",
+      "commit": "4011b8c0a01828c61dd2331613c1038a3a5f294b",
+      "source_path": "ink-engine-runtime",
+      "tree_sha": "0f07c18a042423fcdccf2cf315f2fe69baae52c8",
+      "files": {
+        "ink-engine-runtime/CallStack.cs": {
+          "sha256": "3a3f8230c120a42d2bc6a40b0bb2f6bd7f53f1814116ea245a1ca93443cff8d3",
+          "git_blob": "30f379f0fdf3c4842916bddee965cdb6b69ec207"
+        },
+        "ink-engine-runtime/Choice.cs": {
+          "sha256": "e04520d4bc490c0dea6e47aa1e5e90ece835cfbc14ec61e0f499def33e1d1863",
+          "git_blob": "1610f3f23414baa1a0ad2b3afb369ad6eb80cae7"
+        },
+        "ink-engine-runtime/ChoicePoint.cs": {
+          "sha256": "8b9d5db6be07bcf5a36124762c047003abea13223be7b2cd4284495cd8dc19ce",
+          "git_blob": "d212dea5ecef2fb50c36e9d7bc29d2f4677445bb"
+        },
+        "ink-engine-runtime/Container.cs": {
+          "sha256": "b15e9e4da486244ae1774daa154dc1aa4a29d80c868240efdcb8ec9c20edb9e8",
+          "git_blob": "7654a1fdaf668d969db49dde0e321cc3b50d3f77"
+        },
+        "ink-engine-runtime/ControlCommand.cs": {
+          "sha256": "fb3656fb953c557733f2eb15b255329fa326d8813e7daed80caff21b0a729427",
+          "git_blob": "a4e59d451bf4e762ff14d7558d44c526a9a0a0e8"
+        },
+        "ink-engine-runtime/DebugMetadata.cs": {
+          "sha256": "16bc8206a12586225b0564e988b09fe2b016ca732f05a25173c8dd67dd50e91f",
+          "git_blob": "1d06f309601be1aa8be9db5af2721a4119bffc27"
+        },
+        "ink-engine-runtime/Divert.cs": {
+          "sha256": "9b9e6e291c9ca0449ddf21f07b2f50d0bb56149cf770a55f8b57acf32978993a",
+          "git_blob": "5c15a6822fc948affdbd3fe110d325169e21177c"
+        },
+        "ink-engine-runtime/Error.cs": {
+          "sha256": "e49ad61beaa8764417990867aa9c39cca81fb425bab188e17aac56aeecb50780",
+          "git_blob": "38a5dc54e1c00168d8463cb60efa9292ecfa3300"
+        },
+        "ink-engine-runtime/Flow.cs": {
+          "sha256": "84424f634b4d07bf9aac5949da80a02544f16c57828c6ab1b2fbcee899c15e56",
+          "git_blob": "37da8ec26378afaebf5a6f2d21349fce46bcb6d2"
+        },
+        "ink-engine-runtime/Glue.cs": {
+          "sha256": "1bde0c02fe8c4a87e12a533cad83f3eb00dd241eaa3f2020aee8d7b78c57a8e4",
+          "git_blob": "cfdfb2553c2841d5ac27fc152e659a4f0895df4a"
+        },
+        "ink-engine-runtime/INamedContent.cs": {
+          "sha256": "9d791f7a12d82e2c4976016c6170d4961422f02d1ebe22804ce475e8a6a12aca",
+          "git_blob": "3e45199585c094d0b8d1c5a4175d40d124cba87d"
+        },
+        "ink-engine-runtime/InkList.cs": {
+          "sha256": "a4bf43663462a0c42d7ca0c59c7d44768f882db715c5f54c637b5d09e6724543",
+          "git_blob": "cb386c8c0013d78552a0c82105c0d0754124b6be"
+        },
+        "ink-engine-runtime/JsonSerialisation.cs": {
+          "sha256": "4b8b214505ede872e724675bd05c7ecc87ec6d86b09105394c63bde1178da747",
+          "git_blob": "b6ca4ab3c7cc779c7d0b0417ab2440e6c06f6e44"
+        },
+        "ink-engine-runtime/ListDefinition.cs": {
+          "sha256": "493f3379995da4fa49302ddc276659150a65600e48c0d1be54b10c7324da0211",
+          "git_blob": "94370bd254217a72b7cae5ab151fad68b33f040f"
+        },
+        "ink-engine-runtime/ListDefinitionsOrigin.cs": {
+          "sha256": "059b6ade51bd7825800fdb06ec92671b9169fd725984ef84f9a63aed72755c4a",
+          "git_blob": "a3838215853c103b3c58fedb03b89b40e37fd1fa"
+        },
+        "ink-engine-runtime/NativeFunctionCall.cs": {
+          "sha256": "e050cb423d5c0fd3c854fe9720d79c3c27c132cd5b5d76bc7f901c707204976a",
+          "git_blob": "32101008eb5c525f0bf98da2d74b14ade2ceb93a"
+        },
+        "ink-engine-runtime/Object.cs": {
+          "sha256": "d0054093a306270e7ae5f710a0cd816d619663e5f6afa134bebe0d0e0773d5bb",
+          "git_blob": "8a5c41bd8a07f4e99105baf461c85eb4c7a1af58"
+        },
+        "ink-engine-runtime/Path.cs": {
+          "sha256": "1c940aa8f7a1fc1c114fb271aee38b8507a3a167c1ab09e0b8120aa64c8de6c4",
+          "git_blob": "428b2fc763076aa18dabefbdb6a352133e4382c5"
+        },
+        "ink-engine-runtime/Pointer.cs": {
+          "sha256": "89f2e1378db5124aed55d58060c806a791a70eb333e98a73223381e974fe55ea",
+          "git_blob": "66fec9a73a1a505f88c8aa846096f64ba6bb966c"
+        },
+        "ink-engine-runtime/Profiler.cs": {
+          "sha256": "e56d1754b7d538db056ae0e81a9a1fefb4bed862dcbbe5c384cf898bd65f2c9d",
+          "git_blob": "5de70a1440f141226d317cec575e9a36b91716cd"
+        },
+        "ink-engine-runtime/PushPop.cs": {
+          "sha256": "37616544617f8846a19b4e1290080607f823af2d03c33ef354dba596ec3e1d82",
+          "git_blob": "42a29bfbda15d80bf44e7a0092ffbe4b4cd7603c"
+        },
+        "ink-engine-runtime/SearchResult.cs": {
+          "sha256": "9aa562665d815cc0bd339e496dfbc0228f7ed941fea8a12cd0876c2b40f8482e",
+          "git_blob": "e3a8c24686ade8eef6c066af37d86c1f8039e63d"
+        },
+        "ink-engine-runtime/SimpleJson.cs": {
+          "sha256": "bf7c32271a54f568edf3e3c726108d1f18c53193bc8131699e4c752d8cc8bbf3",
+          "git_blob": "977b0f3bc6903c346ddc1a3d9417ae553d73612f"
+        },
+        "ink-engine-runtime/StatePatch.cs": {
+          "sha256": "5e5906efc2f7154170c7603e6f990911dcbaea8aa600a70d6a83ac9960dff699",
+          "git_blob": "2cc56403a88de6731bbdab266ff7e8bcc5153967"
+        },
+        "ink-engine-runtime/Story.cs": {
+          "sha256": "10a150e6438360f346bfad4ffd17749bcdc5ae851fd11e4bb957ed27e0604340",
+          "git_blob": "45292b9b4e0fc4fc2ea4e496f4c4a19637e8ec0f"
+        },
+        "ink-engine-runtime/StoryException.cs": {
+          "sha256": "6993aa38c828a1d76027e776c1bd2f3fdbd95f54df5b86b930f641b9db7c4c8c",
+          "git_blob": "5b0a20fb5a09e086d127c0027874f428b8cdb921"
+        },
+        "ink-engine-runtime/StoryState.cs": {
+          "sha256": "a44bf0bbc26b6a6a9b3a34b658330f97b742ebde63578c11125873d69c4a5d7a",
+          "git_blob": "b505255ca0842d8f863684cbd6c3d9ba2fd79485"
+        },
+        "ink-engine-runtime/StringJoinExtension.cs": {
+          "sha256": "0aa43366b08ee029ac5a56377717805888e46149b264db1c10c77edf3773c225",
+          "git_blob": "d650fae6bc69eb5449b5a218235a184d6123dfa1"
+        },
+        "ink-engine-runtime/Tag.cs": {
+          "sha256": "f9ec45926ebeb3c8753351cbd997d6347fa8aad525c31ee8f9a91d9ef33d6654",
+          "git_blob": "14f904d9e36db3f956224bd988daf3fdee0d9ac3"
+        },
+        "ink-engine-runtime/Value.cs": {
+          "sha256": "3abd3cbea9d2e8a0bc7b5e282f107f6832a3316f4f5ed15c45b108161c66ce54",
+          "git_blob": "94892469598f0091eda821109bfc089d114fa2b6"
+        },
+        "ink-engine-runtime/VariableAssignment.cs": {
+          "sha256": "8b40e2e6c48f42f310168c8e34f947af27e9fe7ccd205afe4f16c709ff71f17c",
+          "git_blob": "1c3a433ec1164006c0cc2eeb131591d5a49ca19f"
+        },
+        "ink-engine-runtime/VariableReference.cs": {
+          "sha256": "41226b1348a57acbfd127fd68b2b37632446111a87bf56c06c5fdcd6a2038ba9",
+          "git_blob": "74033127a69a4dbc6a107e696bc34474e5d974ff"
+        },
+        "ink-engine-runtime/VariablesState.cs": {
+          "sha256": "cf87cdf1d6504a9b686a6b5fea1bbd917195de45b18dbcc0d78841c0fddd9b7a",
+          "git_blob": "b74c2afa2587bd3d3b2cfd627dba485b02a006c5"
+        },
+        "ink-engine-runtime/Void.cs": {
+          "sha256": "f7e5d018a1591b1b7a728196c29e7acc5bfbcd5bdfabada52dab704cb5d88c8e",
+          "git_blob": "340570d9d343b34e25ded0c1331a4aa2ced6b032"
+        },
+        "ink-engine-runtime/ink-engine-runtime.csproj": {
+          "sha256": "a1e8ed003a9e299867ea2bd00fd3fbdbfbb346744296445cbd9d802352a3ee47",
+          "git_blob": "89c15ef59038230b27386b2f4174ae753efa5d6f"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "8ade0ddc1c3ede9acaf6febf2742400aa0dff808f35b202962fe073a184e8d4a"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "d4e1fb8405be61ba17d6aa08a2d7ca719521b0bc18278302a62af4826747d161",
+          "git_blob": "24e9b7cb22ea38181ee651b93ae3f7edb609fa76"
+        }
+      }
+    },
+    {
+      "name": "skillz-character-motivation-interview",
+      "version": "commit-994c1d3ca0a1",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Knapp-Kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "source_path": "skills/authored/character-motivation-interview",
+      "tree_sha": "898305a8e473a152cf7a32773a093e50580d07fa",
+      "files": {
+        "skills/authored/character-motivation-interview/LICENSE": {
+          "sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322",
+          "git_blob": "023abdb34298b27580d1d303084aca942050585e"
+        },
+        "skills/authored/character-motivation-interview/README.md": {
+          "sha256": "604f0ea69eff554987c061be89b534e5dff8abea8de2a750edd2f9ae5575b403",
+          "git_blob": "243bb24bafad7ef570fef2014e138acd8790e379"
+        },
+        "skills/authored/character-motivation-interview/SKILL.md": {
+          "sha256": "a1c61b0b32513872e944cf1b6ca99873f79826851a1c9393ea3bfefbeed48155",
+          "git_blob": "89d853a96907255ed3aa266905abd378d6e87e35"
+        },
+        "skills/authored/character-motivation-interview/examples/acceptance-cases.md": {
+          "sha256": "e2eb2c1778c7264dc172f84a499a345f822265adc60ca429ff8c87327a34b993",
+          "git_blob": "dd9ae0f4f73cc0c5e97846230d2d285ad7ad287e"
+        },
+        "skills/authored/character-motivation-interview/preferences/README.md": {
+          "sha256": "c83e161d663192311ce76a06dadc8ea94103cc5ef9a6b8b850769903761a60ec",
+          "git_blob": "07535149a720a89fe6c079798103c83fd3ecd0b0"
+        },
+        "skills/authored/character-motivation-interview/preferences/example.json": {
+          "sha256": "11b89f7bed2d83a77eeb322347fe43c02856c67bb940db3220af82bc2ba0c4e8",
+          "git_blob": "60cddb7e0237207536207fd81a0769a37372e945"
+        },
+        "skills/authored/character-motivation-interview/preferences/schema.json": {
+          "sha256": "fc8d1c3a40f0323a4cd4dbab7a974cc35eee39595f46bccc8a286c2ef616d797",
+          "git_blob": "697bdbaa9553f046fa00add6e2906160ea1f8e4f"
+        }
+      },
+      "licenses": [
+        {
+          "path": "skills/authored/character-motivation-interview/LICENSE",
+          "sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "accf0012f01b14a724dcce513d07ee6306ac08673430a816a6b034119a8d4d75",
+          "git_blob": "89a6dd65a5f0ef9248dfb71064fd67324e4da5b7"
+        }
+      }
+    },
+    {
+      "name": "skillz-narrative-scene-gap-audit",
+      "version": "commit-994c1d3ca0a1",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Knapp-Kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "source_path": "skills/authored/narrative-scene-gap-audit",
+      "tree_sha": "96e140b8cd0adfca066daf041ef32a5f462bcc1b",
+      "files": {
+        "skills/authored/narrative-scene-gap-audit/LICENSE": {
+          "sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322",
+          "git_blob": "023abdb34298b27580d1d303084aca942050585e"
+        },
+        "skills/authored/narrative-scene-gap-audit/README.md": {
+          "sha256": "a9ba51eb101a2c404249300256e45da7e9b29901b210364b9b6e0d1a480db1c9",
+          "git_blob": "4d146bf4efae73a647656a7d79aba64bde98d65d"
+        },
+        "skills/authored/narrative-scene-gap-audit/SKILL.md": {
+          "sha256": "c8706c8c52f9ed0ef79527cf1927a9ff6663f933979464d195fac2c4a7a52a01",
+          "git_blob": "78424615b30edbf994c88634dba5febe0243dd91"
+        },
+        "skills/authored/narrative-scene-gap-audit/examples/acceptance-cases.md": {
+          "sha256": "ab58fb836c7c2f4e1661e6d68737e7fef83909712ddfe7345f5f3f464b433a55",
+          "git_blob": "f00eabf9198eef75234eb8a24b91aa4ae5761aa5"
+        },
+        "skills/authored/narrative-scene-gap-audit/preferences/README.md": {
+          "sha256": "6fafd3702bfb6ccf2c03f3f5287d14be42d0a2769e969e3cc70e820b275eeaa9",
+          "git_blob": "fd7d54052b6c9f7d54bbcc58a8ab78d9f30218f8"
+        },
+        "skills/authored/narrative-scene-gap-audit/preferences/example.json": {
+          "sha256": "91d8c017a93b567f42380443fe32193ca948880138e119f0b530275153618051",
+          "git_blob": "e9686bbb207fe2bd7fdcb429daf6c0b495a58060"
+        },
+        "skills/authored/narrative-scene-gap-audit/preferences/schema.json": {
+          "sha256": "d57a30668f53b396ef3382c3dcdffc5c5423fb52e60e9d26b65eb062f1d23511",
+          "git_blob": "ec5d4980c346167bd98f03b7e2ed29aa87c20706"
+        }
+      },
+      "licenses": [
+        {
+          "path": "skills/authored/narrative-scene-gap-audit/LICENSE",
+          "sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "accf0012f01b14a724dcce513d07ee6306ac08673430a816a6b034119a8d4d75",
+          "git_blob": "89a6dd65a5f0ef9248dfb71064fd67324e4da5b7"
+        }
+      }
+    },
+    {
+      "name": "skillz-first-run-experience-validator",
+      "version": "commit-994c1d3ca0a1",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Knapp-Kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "source_path": "skills/authored/first-run-experience-validator",
+      "tree_sha": "b9f52dff3052d090367cc8773a4f4c262a73ffe2",
+      "files": {
+        "skills/authored/first-run-experience-validator/LICENSE": {
+          "sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322",
+          "git_blob": "023abdb34298b27580d1d303084aca942050585e"
+        },
+        "skills/authored/first-run-experience-validator/README.md": {
+          "sha256": "d1e2036ef835b1a8e587eecefa52ee900ec547545dc0fa9e20fc35d7a4a4216f",
+          "git_blob": "a849e9270756bf059e68eea9b099a7c801da000b"
+        },
+        "skills/authored/first-run-experience-validator/SKILL.md": {
+          "sha256": "2a962eb25c0462f938262f829ff6d6936295fd5f24c0ea9436970a1b6d5d5298",
+          "git_blob": "7d5e02a0241bb16ffc805fc703678883486f6535"
+        },
+        "skills/authored/first-run-experience-validator/examples/acceptance.md": {
+          "sha256": "9a381c904b3a3982258b92a5fb7071d8dc52eee45c5aa94572d87719ac9ffc4d",
+          "git_blob": "901a83f5d8190a58d185f591ddae88b019f75f31"
+        },
+        "skills/authored/first-run-experience-validator/references/decision-contract.md": {
+          "sha256": "7844ea2cc8398271724b8078dd7b3781b2884a664ace92757d161e03422cc9bf",
+          "git_blob": "fdabab295511dcd665e11860999aab9d362c9bba"
+        },
+        "skills/authored/first-run-experience-validator/references/report-handoff.md": {
+          "sha256": "ab8a2cf93427d08833e3966e649bbf31e3ce2952b2805ec1eda15100c05601b0",
+          "git_blob": "7488404e7c2952943f0e0c78aa3e4cc428a21178"
+        },
+        "skills/authored/first-run-experience-validator/templates/evidence-ledger.md": {
+          "sha256": "c412d05113ba0c7691172087a2cd68e857178bcda245c487d350c5ed92b4c360",
+          "git_blob": "eb04bdb468ca597ae5f987424fb01629a737fc73"
+        }
+      },
+      "licenses": [
+        {
+          "path": "skills/authored/first-run-experience-validator/LICENSE",
+          "sha256": "067919285d981fc936acc681e117750ba7f49bf852314d4607ff286ea4d2b322"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "accf0012f01b14a724dcce513d07ee6306ac08673430a816a6b034119a8d4d75",
+          "git_blob": "89a6dd65a5f0ef9248dfb71064fd67324e4da5b7"
+        }
+      }
+    },
+    {
+      "name": "ldtk-level-definition-source",
+      "version": "commit-2b7b5512f2f8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/deepnight/ldtk",
+      "commit": "2b7b5512f2f88fa281cb6492debbb26ead7838d4",
+      "source_path": "src/electron.renderer/data/def",
+      "tree_sha": "795f3a74c989d1f4fd5eeffc58cb805260f9e74a",
+      "files": {
+        "src/electron.renderer/data/def/AutoLayerRuleDef.hx": {
+          "sha256": "6626d25e8df9b6a0b8b0654e57d51bdfb9f5de1b613f36f01e27270e756c18f8",
+          "git_blob": "a354a87a94d43929536d33e7a6bfceb7c3005d9e"
+        },
+        "src/electron.renderer/data/def/AutoLayerRuleGroupDef.hx": {
+          "sha256": "7c08fde9aa0c0019d92a7ee9d41b45ed3ea4cfe482113a5c229b964c2e217257",
+          "git_blob": "aff5d11155ff90e9c64d66e00b746a30cef2769b"
+        },
+        "src/electron.renderer/data/def/EntityDef.hx": {
+          "sha256": "fc9e493e8d6c1e903e20dfb62ab16529dc4266c508b9d79fb457e213b493159d",
+          "git_blob": "287abff31948bb2e183230bfb5f5f6e25b56a9b4"
+        },
+        "src/electron.renderer/data/def/EnumDef.hx": {
+          "sha256": "1de0d4fab33ffeb5c08448bcb4bb61484cf8a1b43ed93e32c731f581afa81d4d",
+          "git_blob": "4ce231c9017412d68ad965365ade75ffb2e165b8"
+        },
+        "src/electron.renderer/data/def/FieldDef.hx": {
+          "sha256": "e73d1ff05979c08e8a3f396dc1c4433fa42c686f4231f4b3deb85f66785e51e7",
+          "git_blob": "8845c65717be3414a852f5f06c4d8e6ff415402e"
+        },
+        "src/electron.renderer/data/def/LayerDef.hx": {
+          "sha256": "dfed8777b5801b315bf872751511aada722f68063aae18da9806f06e3aedb213",
+          "git_blob": "73013d4775bdf99dfb3f21eaa78033d38cb6fcdc"
+        },
+        "src/electron.renderer/data/def/TilesetDef.hx": {
+          "sha256": "a4c19d5fa524a8a480c84e764f9706624a470e26e5685bfe39f5e5ffcbecc5de",
+          "git_blob": "f62bdbaefb0ce71fd75d577c681a57d90aa29a60"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f409a37a40e823efefddac3140d991141633d4db3cec4f8667bc23b846dcc335"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "71d4480dbab809d5686ab87222ba483c0cd651bbf219ad1a16bb94ea90f66325",
+          "git_blob": "33f25a822f4e8d9f9a81ff719e2e874eeb62c771"
+        }
+      }
     }
   ]
 }

@@ -27,9 +27,9 @@ Consult the [external referral guide](docs/EXTERNAL_REFERRALS.md) before proposi
 
 For separately licensed tools, refer the user to official installation, purchase, BYOK or documented external-process workflows. Require appropriate user authorization before installation, execution, credentials, data transfer or charges; honor all license, asset, security and distribution constraints. Do not infer rights from a link or use a referral to evade a held or rejected decision. When provenance/security is unresolved, label reference-only evaluation and hold execution/redistribution until separately cleared. Preserve the strict admission allowlist and feature freeze; referral does not install, bind or enable anything.
 
-## Current scope freeze (owner directive)
+## Current discovery and feature boundary (owner directive)
 
-Prioritize incorporation of already-discovered component repositories with verified appropriate licensing. Do not expand scene features, engine-control surfaces, tools, or discovery scope without a new owner directive. Source-only reference Gitlinks do not authorize installing skills, running upstream scripts, loading agent hooks or activating MCP endpoints. Preserve historical rejected-method decisions and separate license admission from runtime qualification.
+Owner-approved December 31, 2026: resume targeted discovery of differentiated game-development capabilities and incorporate eligible exact-license-verified source. Feature development, new scene operations, runtime activation and engine-control expansion remain paused. Do not reference beneficiary projects as components, fixtures or dependencies. Source-only reference Gitlinks do not authorize installing skills, running upstream scripts, loading agent hooks or activating MCP endpoints. Preserve historical rejected-method decisions and separate license admission from runtime qualification.
 
 Keep `external/` MIT-only; `isolated/` is reserved for explicitly documented Apache-2.0/BSD-3-Clause inert source references, never runtime MCP entries. The separate `isolated-source-packages.lock.json` records inert Apache-2.0/BSD-3-Clause source subtrees only; never auto-fetch, install, import or bind these references. Agent Game Forge and the gamedev router are reference-only and do not introduce IDE integration or automatic routing.
 

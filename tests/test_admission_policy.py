@@ -533,4 +533,17 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(scope["license"], "MIT")
         self.assertTrue(scope["source_only"])
         self.assertFalse(scope["runtime_enabled"])
-        self.assertIn("86 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn("91 scoped MIT source/package references", (ROOT / "README.md").read_text())
+
+    def test_targeted_discovery_source_locks(self):
+        lock = json.loads((ROOT / "source-packages.lock.json").read_text())
+        expected = {"ink-narrative-runtime-source": 35, "ldtk-level-definition-source": 7,
+                    "skillz-character-motivation-interview": 7, "skillz-narrative-scene-gap-audit": 7,
+                    "skillz-first-run-experience-validator": 7}
+        scopes = {e["name"]: e for e in lock["packages"] if e["name"] in expected}
+        self.assertEqual({name: len(e["files"]) for name, e in scopes.items()}, expected)
+        for e in scopes.values():
+            self.assertEqual(e["license"], "MIT")
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertIn("91 scoped MIT source/package references", (ROOT / "README.md").read_text())
