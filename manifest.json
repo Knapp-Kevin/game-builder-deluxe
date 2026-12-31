@@ -822,6 +822,386 @@
       "license_sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165",
       "last_commit_date": "2026-12-29",
       "integration": "GPU instancing extension serialization; source only; external dependencies, codecs, examples, and full runtime excluded."
+    },
+    {
+      "name": "beehave-behavior-nodes",
+      "url": "https://github.com/bitbrain/beehave",
+      "commit": "fe589153fa780a3f88989578ceb5f539afffb7c2",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "b7b01f5f34016e8be5ba15ec3cbf88d64de580727647e6789986f11686e7a299",
+      "last_commit_date": "2026-09-20",
+      "integration": "Godot behavior-tree node source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "limboai-behavior-tasks",
+      "url": "https://github.com/limbonaut/limboai",
+      "commit": "fb3ff803e97c0f0fd49f57c9b7ffb1f949f2c048",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "1b2d39c48e02b683abfafa1187de21e75796cd54cd18f6f60ddf369529ee8240",
+      "last_commit_date": "2026-12-21",
+      "integration": "Godot C++ behavior-tree task source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "behaviortree-cpp-source-controls",
+      "url": "https://github.com/BehaviorTree/BehaviorTree.CPP",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "73619551b110524235fd4272e7236a6b6e2e162770b1d79cb929022d165e8706",
+      "last_commit_date": "2026-12-14",
+      "integration": "C++ behavior-tree control/decorator source and interfaces; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "behaviortree-cpp-source-decorators",
+      "url": "https://github.com/BehaviorTree/BehaviorTree.CPP",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "73619551b110524235fd4272e7236a6b6e2e162770b1d79cb929022d165e8706",
+      "last_commit_date": "2026-12-14",
+      "integration": "C++ behavior-tree control/decorator source and interfaces; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "behaviortree-cpp-header-controls",
+      "url": "https://github.com/BehaviorTree/BehaviorTree.CPP",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "73619551b110524235fd4272e7236a6b6e2e162770b1d79cb929022d165e8706",
+      "last_commit_date": "2026-12-14",
+      "integration": "C++ behavior-tree control/decorator source and interfaces; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "behaviortree-cpp-header-decorators",
+      "url": "https://github.com/BehaviorTree/BehaviorTree.CPP",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "73619551b110524235fd4272e7236a6b6e2e162770b1d79cb929022d165e8706",
+      "last_commit_date": "2026-12-14",
+      "integration": "C++ behavior-tree control/decorator source and interfaces; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-cpp",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for Cpp; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-csharp",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for CSharp; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-c",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for C; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-java",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for Java; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-glsl",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for GLSL; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-hlsl",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for HLSL; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-rust",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for Rust/src; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-javascript",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for JavaScript/src; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "fastnoise-lite-haxe",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c08da3239b919c12f4ec616b457a8dd0fc923c8102c8a742c4006fcb5de28fb0",
+      "last_commit_date": "2026-06-21",
+      "integration": "Procedural noise implementation for Haxe; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "debroglie-wfc",
+      "url": "https://github.com/BorisTheBrave/DeBroglie",
+      "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "6103df16e853ff02b51dcec7d987c42bca94a926a9ccf45b98d00b8dd35cc767",
+      "last_commit_date": "2025-12-21",
+      "integration": "Constraint-driven procedural generation C# source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "debroglie-topo",
+      "url": "https://github.com/BorisTheBrave/DeBroglie",
+      "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "6103df16e853ff02b51dcec7d987c42bca94a926a9ccf45b98d00b8dd35cc767",
+      "last_commit_date": "2025-12-21",
+      "integration": "Constraint-driven procedural generation C# source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "debroglie-models",
+      "url": "https://github.com/BorisTheBrave/DeBroglie",
+      "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "6103df16e853ff02b51dcec7d987c42bca94a926a9ccf45b98d00b8dd35cc767",
+      "last_commit_date": "2025-12-21",
+      "integration": "Constraint-driven procedural generation C# source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-input",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-rooms",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-matchmaker",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-serializer",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-ws-transport",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-testing",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-loadtest",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-shared-types",
+      "url": "https://github.com/colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "58f5d8920f8d425a9eec9e8cb07f9d0ac5ac08d2aba15f98270c0caddb9de3e4",
+      "last_commit_date": "2026-12-31",
+      "integration": "Multiplayer networking or test harness source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-schema-encoder",
+      "url": "https://github.com/colyseus/schema",
+      "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "38de086c59d8290eb7fc74642a1492bb3610ba39a74b991f2cb4685eb42464ec",
+      "last_commit_date": "2026-12-09",
+      "integration": "Multiplayer schema synchronization source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-schema-decoder",
+      "url": "https://github.com/colyseus/schema",
+      "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "38de086c59d8290eb7fc74642a1492bb3610ba39a74b991f2cb4685eb42464ec",
+      "last_commit_date": "2026-12-09",
+      "integration": "Multiplayer schema synchronization source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "colyseus-schema-types",
+      "url": "https://github.com/colyseus/schema",
+      "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "38de086c59d8290eb7fc74642a1492bb3610ba39a74b991f2cb4685eb42464ec",
+      "last_commit_date": "2026-12-09",
+      "integration": "Multiplayer schema synchronization source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "enet-network-headers",
+      "url": "https://github.com/lsalzman/enet",
+      "commit": "5aa1b688acc939f315307eb5e59df109638dbcdd",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "a29cd246638974da7c6edf423a0a69d4a6f7d759940b7cfa9a2bc3442ac3834c",
+      "last_commit_date": "2026-12-21",
+      "integration": "Reliable UDP protocol and public headers; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gdunit4-execution",
+      "url": "https://github.com/MikeSchulze/gdUnit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6be2166fe758ee8fbbc76cf676467cdb68a4756ed0ea079abc9eb987fc92bb7f",
+      "last_commit_date": "2026-12-28",
+      "integration": "Godot test infrastructure source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gdunit4-runners",
+      "url": "https://github.com/MikeSchulze/gdUnit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6be2166fe758ee8fbbc76cf676467cdb68a4756ed0ea079abc9eb987fc92bb7f",
+      "last_commit_date": "2026-12-28",
+      "integration": "Godot test infrastructure source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gdunit4-discovery",
+      "url": "https://github.com/MikeSchulze/gdUnit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6be2166fe758ee8fbbc76cf676467cdb68a4756ed0ea079abc9eb987fc92bb7f",
+      "last_commit_date": "2026-12-28",
+      "integration": "Godot test infrastructure source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gdunit4-parameters",
+      "url": "https://github.com/MikeSchulze/gdUnit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6be2166fe758ee8fbbc76cf676467cdb68a4756ed0ea079abc9eb987fc92bb7f",
+      "last_commit_date": "2026-12-28",
+      "integration": "Godot test infrastructure source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gdunit4-fuzzers",
+      "url": "https://github.com/MikeSchulze/gdUnit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6be2166fe758ee8fbbc76cf676467cdb68a4756ed0ea079abc9eb987fc92bb7f",
+      "last_commit_date": "2026-12-28",
+      "integration": "Godot test infrastructure source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gdunit4-asserts",
+      "url": "https://github.com/MikeSchulze/gdUnit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6be2166fe758ee8fbbc76cf676467cdb68a4756ed0ea079abc9eb987fc92bb7f",
+      "last_commit_date": "2026-12-28",
+      "integration": "Godot test infrastructure source; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gut-cli",
+      "url": "https://github.com/bitwes/Gut",
+      "commit": "cf45f668709d988346e766afee916d4169a9283b",
+      "license": "MIT scoped source only",
+      "license_file": "addons/gut/LICENSE.md",
+      "license_sha256": "872fea6e72319f72e4ec0aa10bd7ec535ed3124bf2718bd8e0140e9adafef917",
+      "last_commit_date": "2026-08-18",
+      "integration": "Godot test runner and mock templates; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "gut-double-templates",
+      "url": "https://github.com/bitwes/Gut",
+      "commit": "cf45f668709d988346e766afee916d4169a9283b",
+      "license": "MIT scoped source only",
+      "license_file": "addons/gut/LICENSE.md",
+      "license_sha256": "872fea6e72319f72e4ec0aa10bd7ec535ed3124bf2718bd8e0140e9adafef917",
+      "last_commit_date": "2026-08-18",
+      "integration": "Godot test runner and mock templates; inert source reference, no runtime or dependencies admitted."
     }
   ],
   "mcp_entries": [
@@ -1019,7 +1399,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "9690ad59d14577229de04c268d43b51656f4e7d7b461bd4cbfd88f332d482bf9",
+    "sha256": "cec3bdf514f5908126954bbf76f6797f40e065fe4fb51547c39c13adbd2d8ffe",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1860,6 +2240,310 @@
         "kind": "git-subtree",
         "version": "commit-18cd42c548ff",
         "commit": "18cd42c548ffce8b7697fada34bd334816a86c33"
+      },
+      {
+        "name": "beehave-behavior-nodes",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-fe589153fa78",
+        "commit": "fe589153fa780a3f88989578ceb5f539afffb7c2"
+      },
+      {
+        "name": "limboai-behavior-tasks",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-fb3ff803e97c",
+        "commit": "fb3ff803e97c0f0fd49f57c9b7ffb1f949f2c048"
+      },
+      {
+        "name": "behaviortree-cpp-source-controls",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4a4d1ca18c2f",
+        "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346"
+      },
+      {
+        "name": "behaviortree-cpp-source-decorators",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4a4d1ca18c2f",
+        "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346"
+      },
+      {
+        "name": "behaviortree-cpp-header-controls",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4a4d1ca18c2f",
+        "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346"
+      },
+      {
+        "name": "behaviortree-cpp-header-decorators",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4a4d1ca18c2f",
+        "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346"
+      },
+      {
+        "name": "fastnoise-lite-cpp",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-csharp",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-c",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-java",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-glsl",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-hlsl",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-rust",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-javascript",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "fastnoise-lite-haxe",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-785f37a9ad76",
+        "commit": "785f37a9ad76e283586a379675085f2063ae03f7"
+      },
+      {
+        "name": "debroglie-wfc",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-27b37fa7a54f",
+        "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da"
+      },
+      {
+        "name": "debroglie-topo",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-27b37fa7a54f",
+        "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da"
+      },
+      {
+        "name": "debroglie-models",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-27b37fa7a54f",
+        "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da"
+      },
+      {
+        "name": "colyseus-input",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-rooms",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-matchmaker",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-serializer",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-ws-transport",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-testing",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-loadtest",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-shared-types",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0af533733a63",
+        "commit": "0af533733a63f141b77fdfef45ea3376209a6d18"
+      },
+      {
+        "name": "colyseus-schema-encoder",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-82fffb5c48b0",
+        "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3"
+      },
+      {
+        "name": "colyseus-schema-decoder",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-82fffb5c48b0",
+        "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3"
+      },
+      {
+        "name": "colyseus-schema-types",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-82fffb5c48b0",
+        "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3"
+      },
+      {
+        "name": "enet-network-headers",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-5aa1b688acc9",
+        "commit": "5aa1b688acc939f315307eb5e59df109638dbcdd"
+      },
+      {
+        "name": "gdunit4-execution",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-264f025235ef",
+        "commit": "264f025235efb8e77024795fb555132c32291890"
+      },
+      {
+        "name": "gdunit4-runners",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-264f025235ef",
+        "commit": "264f025235efb8e77024795fb555132c32291890"
+      },
+      {
+        "name": "gdunit4-discovery",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-264f025235ef",
+        "commit": "264f025235efb8e77024795fb555132c32291890"
+      },
+      {
+        "name": "gdunit4-parameters",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-264f025235ef",
+        "commit": "264f025235efb8e77024795fb555132c32291890"
+      },
+      {
+        "name": "gdunit4-fuzzers",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-264f025235ef",
+        "commit": "264f025235efb8e77024795fb555132c32291890"
+      },
+      {
+        "name": "gdunit4-asserts",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-264f025235ef",
+        "commit": "264f025235efb8e77024795fb555132c32291890"
+      },
+      {
+        "name": "gut-cli",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cf45f668709d",
+        "commit": "cf45f668709d988346e766afee916d4169a9283b"
+      },
+      {
+        "name": "gut-double-templates",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cf45f668709d",
+        "commit": "cf45f668709d988346e766afee916d4169a9283b"
       }
     ]
   },
