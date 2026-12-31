@@ -185,7 +185,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 24)
+        self.assertEqual(len(selections), 25)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -254,7 +254,8 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         apache_links = sum(e["license"] == "Apache-2.0" for e in manifest["submodules"])
         unique_files = len({path for e in gamefactory for path in e["files"]})
         expected = (f"{mit_links} MIT Gitlinks in `external/`, {apache_links} isolated Apache-2.0 Gitlinks, "
-                    f"{len(mit)} scoped MIT source/package references, and {len(isolated)} isolated Apache-2.0 source references "
+                    f"{len(mit)} scoped MIT source/package references, and {len(isolated)} isolated Apache-2.0 source references: "
+                    f"{sum(map(len, (kokoro, chatterbox, sonic, khronos, libfluid, gamefactory)))} earlier scopes ("
                     f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift, {len(khronos)} Khronos shader, {len(libfluid)} libfluid and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
         readme = (ROOT / "README.md").read_text()
         self.assertIn(expected, readme, "Update the README inventory alongside any source admission")
