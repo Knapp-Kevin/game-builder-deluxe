@@ -580,3 +580,15 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertFalse(e["runtime_enabled"])
         self.assertNotIn("colyseus-schema-encoding", {e["name"] for e in lock["packages"]})
         self.assertIn(f"{len(lock['packages'])} scoped MIT source/package references", (ROOT / "README.md").read_text())
+
+    def test_six_layer_source_locks(self):
+        paths = ["source-packages.lock.json", "isolated-source-packages.lock.json"]
+        scopes = {e["name"]: e for p in paths for e in json.loads((ROOT / p).read_text())["packages"]}
+        expected = {'quest-manager-runtime': (2, 'MIT'), 'quest-manager-debugger': (4, 'MIT'), 'ggs-attributes-and-abilities-nodes': (5, 'MIT'), 'ggs-attributes-and-abilities-objects': (2, 'MIT'), 'ggs-attributes-and-abilities-resources': (7, 'MIT'), 'ggs-attributes-and-abilities-test': (2, 'MIT'), 'ggs-attributes-and-abilities-debug': (2, 'MIT'), 'ggs-attributes-and-abilities-inspector': (8, 'MIT'), 'ggs-inventory-system-nodes': (9, 'MIT'), 'ggs-inventory-system-objects': (1, 'MIT'), 'ggs-inventory-system-resources': (4, 'MIT'), 'ggs-inventory-system-test': (7, 'MIT'), 'expressobits-inventory-base': (18, 'MIT'), 'expressobits-inventory-constraints': (4, 'MIT'), 'expressobits-inventory-core': (10, 'MIT'), 'expressobits-inventory-craft': (2, 'MIT'), 'butler-validate': (1, 'MIT'), 'butler-mkzip': (1, 'MIT'), 'butler-verify': (1, 'MIT'), 'butler-repack': (1, 'MIT'), 'webgl-noise-shader-source': (13, 'MIT'), 'materialx-core-source': (36, 'Apache-2.0'), 'fluent-bundle-source': (9, 'Apache-2.0'), 'fluent-syntax-source': (7, 'Apache-2.0'), 'accesskit-schema-source': (2, 'Apache-2.0'), 'tracery-grammar-source': (10, 'Apache-2.0')}
+        for name, (count, license_id) in expected.items():
+            e = scopes[name]
+            self.assertEqual(len(e["files"]), count)
+            self.assertEqual(e["license"], license_id)
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertEqual(len(scopes["tracery-grammar-source"]["excluded_files"]), 3)

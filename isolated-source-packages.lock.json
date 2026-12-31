@@ -15838,6 +15838,516 @@
           "git_blob": "7024beadb958b78c7bf2a86bdd19cdb79166d65f"
         }
       }
+    },
+    {
+      "name": "materialx-core-source",
+      "version": "commit-174e43a86122",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/AcademySoftwareFoundation/MaterialX",
+      "commit": "174e43a861220ef45e44b6dbfc7bd27c32ddefa9",
+      "source_path": "source/MaterialXCore",
+      "tree_sha": "f3ede0654ab4a2ec219a399cb73c41e229ce4711",
+      "files": {
+        "source/MaterialXCore/CMakeLists.txt": {
+          "sha256": "59f9ff74741feff486d041915cd01af9c223f2b56369d421901efa2e91cc4434",
+          "git_blob": "c3c845afda1e3977134a95647b4fd1c6eba1e5ce",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Definition.cpp": {
+          "sha256": "4fbb9253bcd5b5c7e63ff3b10901aeadc74388e81e6764ab1c5da28ff9b11965",
+          "git_blob": "d69b9265fe79e1bf3800d107700b8e65d2afa922",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Definition.h": {
+          "sha256": "79875ce430c1dfd8bf4889824b1be2ec456c102141815632fb5928a3a3a89e62",
+          "git_blob": "01595b0c5309f382142f33f3181a315c6c03dd5c",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Document.cpp": {
+          "sha256": "9e5bcb495ab947f1adffb2ed1268e3659793bfbe5da293b25727e9e6b35ff29c",
+          "git_blob": "ec8bb54e844d722eb3dcb029db5dc3ff355c5dd3",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Document.h": {
+          "sha256": "a307b07ab6610065acdd3b17e926861b985f61a8c73de3435c74b520f9987be9",
+          "git_blob": "ab01bbbc114b3476d96d33f5e9ab35a6553a6076",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Element.cpp": {
+          "sha256": "89f1c385bc5cbfa5f8fc12605522260d9dbf6d2dfd1d92446720191ef0b1fc83",
+          "git_blob": "23ffbdbd14ee893a5b8660773d414975a6979989",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Element.h": {
+          "sha256": "e1aa04b3d4ef0847900e34fe3f6075135c8fb36891d62d1a80a278fb27542f9c",
+          "git_blob": "3bb15f2c7e412b43d3da22be8f4d9d9b6521200f",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Exception.h": {
+          "sha256": "27f855f7f2a856dfc64632cab7fff083fe017a86bd56ae324bc4bfa2a9735936",
+          "git_blob": "4cf51f1cd5c9abb91d838adda345109d29fe41ce",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Export.h": {
+          "sha256": "0d6d5ef6bea402e3ef4a2081185667b869caf81b14fe86c2858ee5c2f74b6ff0",
+          "git_blob": "a056a03faec0913bbe96a4ca838969475691c4bb",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Generated.h.in": {
+          "sha256": "d680140be1228fa06fbe2578c5bb20b66c755d0e54d68c4c220817249bdf2a04",
+          "git_blob": "ee01135614802ff3c860da84f34ed61715c10c0e",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Geom.cpp": {
+          "sha256": "15afc48b1f8da2e40985699dcaa391efe9b10a9a4584ea254660a47aab53c15c",
+          "git_blob": "d9617ddcbde7bcf8c9ef3760819f138e7d4bd8cd",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Geom.h": {
+          "sha256": "07532a711ed09e5df60d8e2ad62b4c60ce8a127c9c8faa00213dcbf842c28152",
+          "git_blob": "2910640a71822df4eb8f234cc2bdf6c118d4df6c",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Interface.cpp": {
+          "sha256": "98ad21f98ee1ead036293b922def5e6861fe7da2afcb181230c5eef10a5f30ed",
+          "git_blob": "ab9d0d96cd12c5092313abf8b489ae1d71572c48",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Interface.h": {
+          "sha256": "eca23559e3b60dc343d0550f601c1febe2b8a4896dd61b3eb6293c0b81f0e845",
+          "git_blob": "b60f98b2304d5c6692c61ac399654ad094cbb44d",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Library.h": {
+          "sha256": "a611f9254bcc9279f8ba05025ebcfe5a99ba72b8dae10e0f0ad8c109a1734490",
+          "git_blob": "48e4d7ab08a8e1e42ac5f5742d2aa7fc30389081",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Look.cpp": {
+          "sha256": "b4f986aba4c62c7f57124e60b60a2b6b5b1e58846879535921059171df0b9f24",
+          "git_blob": "0fc5173edc7891c88df567e8f1caf71c9fbaf73b",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Look.h": {
+          "sha256": "7991a0eeac1fbeea51d1f32014179c085e06c971963faf0c4e3ac9d3513be760",
+          "git_blob": "dadc54c72e5e748ac4e6fdfcd7c591738ac6b3cc",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Material.cpp": {
+          "sha256": "a7246ede3af8d13c148e3a53efd1682815f4089ead1cf1033b64623ec2a3deb9",
+          "git_blob": "0260025e1657cd03278a2cb1fbe0cbfb8892911e",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Material.h": {
+          "sha256": "0bf6da4f5f22ec3799d215d6c2fc33925100cb10eb93cd7ccdad3652edae62d0",
+          "git_blob": "0973f9ef95ebee878a6cdfae7937bc4eb8aabc4e",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Node.cpp": {
+          "sha256": "88ced1e81f59dadddc6dae6d62190d2d9891c2cb4b49982b382c411d8d4b6306",
+          "git_blob": "722d9d4494c00988417db1fc91bf17e114e8a033",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Node.h": {
+          "sha256": "0e8f79f49c0481cbb2e3fd587c56631ed56a5bbd086604c40aad89e33df9318f",
+          "git_blob": "d6700b45fbbbc9e245ec9753bff14d2eb7dcc407",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Property.cpp": {
+          "sha256": "6092c60be279581a55be5d042d4cbb4afaa2450cc88b8e9d10a5cdf58786efb7",
+          "git_blob": "1374b80dd46e2fe4880ee6ab705a9c0421062b4d",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Property.h": {
+          "sha256": "2814cf0166eab56b75913a434fa35bce045a0ea70ca896752f9ef5bfe591d201",
+          "git_blob": "b03be001493b32d6e9c87a84087ed44151b992d2",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Traversal.cpp": {
+          "sha256": "49c55c3f73215d0d79cf51839cda7022fef83aceb4ce8c48b3f34a2ec3cf3743",
+          "git_blob": "286e8abb4f95eb0def607b66bdf8893d523f84cb",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Traversal.h": {
+          "sha256": "6a2dc43c55b14fcc0145aae60d71be0b0af383e21fc7a33df0a89e643fb9030b",
+          "git_blob": "5579fe7629d9bf39ad4a43c8d2201af8eaacf3cc",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Types.cpp": {
+          "sha256": "9c33275acf83cc661e330589354c2b9b87ed97d0d3ccffffebec5d68a5525172",
+          "git_blob": "4b34e492955e406d306860823be56af09713be38",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Types.h": {
+          "sha256": "5b135e7b0564bd6824bb5a0c6a0e7084c3a408d4e0d37df911326f87da76e50b",
+          "git_blob": "4fd88cb12736ba757debfa465138ee27385bc251",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Unit.cpp": {
+          "sha256": "47168ae99d5aa625da87d5f11b9f61aec914a3576894a728de73cda69eec0c28",
+          "git_blob": "26018b74ed2394c8b251386b33bf644f81fb6b5d",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Unit.h": {
+          "sha256": "f3fbe6e7e865dd60f8586250551427a72ae2f8db46709d3d8c4c5eb28297d724",
+          "git_blob": "2b104f90a482f1c19c952eda5b4ef087a51a7c09",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Util.cpp": {
+          "sha256": "48dba2a48248101d67640a8a31af98f740396820d36f6fcb7d8c53d83bf0daaf",
+          "git_blob": "639b8f343c66cb2ad9cd89e9d7765aff492086dd",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Util.h": {
+          "sha256": "cee4388c3a7865725d19fd2c49130c747f9ab15eb5369fa6a1fcbfdeee6b3dd9",
+          "git_blob": "d6a834be059e31070054dc5e6266f23a03e51a88",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Value.cpp": {
+          "sha256": "f8b317b259653a127f5618db3369fae9d162ef0e913f43b53155e0da37165f98",
+          "git_blob": "08c4d6a6012a27bb197931423ea07ac89b31f07d",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Value.h": {
+          "sha256": "3192f199bb8926186aa3b99bbb61c82080daa95eb0477546ca1bdfbf97eb8598",
+          "git_blob": "db48b0bda674e6db92ca5a7209cd026dc9a90448",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Variant.cpp": {
+          "sha256": "f12364a4aa18b7892a377d27010874f13c34908387c716aa775da3b2193c660b",
+          "git_blob": "a72d6981b8d03b187a2d4af282b04151df787c35",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Variant.h": {
+          "sha256": "63123094957e16b9f922c6973d9256658da33e9e37c3bd9f41e8d5dd5ac13145",
+          "git_blob": "7da2fa1e78102edcf5fc1a8d77d70e02a93402b4",
+          "mode": "100644"
+        },
+        "source/MaterialXCore/Version.cpp": {
+          "sha256": "f89b65410c1013cc701c208de23354b103d5c6c03c0b7249291d4824d9c33a3c",
+          "git_blob": "cbac2f4145b4c8175809f6861ccbb476dd31dcd5",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+        },
+        {
+          "path": "source/MaterialXCore/Definition.cpp#L1-L3",
+          "sha256": "df9ef1b4013c23989f0d9a6c674881fe22ac5a6c527984dab078dc6ecd5747da"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c3406740cb37e42a58c49e357820bfb62fee7e9a520b56b1b573b0bd5ad4db78",
+          "git_blob": "e4470056f15af9ade480d3823ce340cb85769c04"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "fluent-bundle-source",
+      "version": "commit-9a925d2a38b8",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/projectfluent/fluent.js",
+      "commit": "9a925d2a38b893be735ff4429be8ad62132a204d",
+      "source_path": "fluent-bundle/src",
+      "tree_sha": "18ac13f8247e3a3a7055fe1459bc34d21c4d1f09",
+      "files": {
+        "fluent-bundle/src/ast.ts": {
+          "sha256": "f896c522fc19e48b98c5bc4c5a01edc2e21d374008aab49d4e4c0a87bc25e1c4",
+          "git_blob": "30e325979f7046d4e209012cb5d36c581a273f99",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/builtins.ts": {
+          "sha256": "cfa388c4de65f8f1743c1863d904f552db6b3d5f0c5bef31d9e1175eba728c32",
+          "git_blob": "2862616c1e0c716842ec7218c5179285f19f8113",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/bundle.ts": {
+          "sha256": "9d5e79660fcae3d5dc7a9eaa3be26bd7ec3dc6f531b980ae89fa41643e877e6a",
+          "git_blob": "3ec8dcd8f74cff1d26f85ee3bad6b86c7e331fb0",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/index.ts": {
+          "sha256": "2a1236b2d2b3a6e7548f0525080796c6f4dbaa4e0736df2d1963743467249939",
+          "git_blob": "0470f9e565d2bb35c7e7dee3b90fde51ad07da3c",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/memoizer.ts": {
+          "sha256": "145e4d64156bca1f7fac51ca47eb31e15b0b31304ba4c8a1fe05e95a8ca85a96",
+          "git_blob": "bbda46984121129450107d9814fe095faa8e5805",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/resolver.ts": {
+          "sha256": "fbd2e946287caccdb8578e4f883fcfa35c84c64fcd6ba0ca9b9c1382adbdcbc8",
+          "git_blob": "dd8afc3558891d8a48b82f20e7b49ff0077d65c6",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/resource.ts": {
+          "sha256": "588c47e482ae246ab38c4cb3400a79ff69dd63820fee234e174f2a4559e14025",
+          "git_blob": "778893fe3ac0d34ff9282f88fb5972f6b6fa66fc",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/scope.ts": {
+          "sha256": "5acc7f1b1621f26a221835d8c1a19c722194ba257933eb8df4ddf496a1d71a9a",
+          "git_blob": "b8ba6b61b146f3d8ac86d37bc175a39202653ed5",
+          "mode": "100644"
+        },
+        "fluent-bundle/src/types.ts": {
+          "sha256": "df00c8ed08e7311d02c207a61bd30521ae40bebdb792c81d9175d683a7ab6c46",
+          "git_blob": "5594861b054b08d529fa82715b9e0b3446db02f0",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "edae6bb683e0187423baa8adeedd31ec3e5778aa56be1f4c1269663e260adbaf"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "4bb714ed8f4739cb1c4ad06a7a9d98aac7e739c1427fdd34123de19276adec4a",
+          "git_blob": "f786d6ad746960145485b9f9c1e0f943b1f9b712"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "fluent-syntax-source",
+      "version": "commit-9a925d2a38b8",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/projectfluent/fluent.js",
+      "commit": "9a925d2a38b893be735ff4429be8ad62132a204d",
+      "source_path": "fluent-syntax/src",
+      "tree_sha": "cf40075d15c4045bb6d619bef3bf4af6d58741af",
+      "files": {
+        "fluent-syntax/src/ast.ts": {
+          "sha256": "13bf03d8d2cc3089e63a1b44519d29a849d43d81e18cf592eededfd8591cc763",
+          "git_blob": "0167bb42dc3a2bc86cef1ca7f12ce8efc08ea689",
+          "mode": "100644"
+        },
+        "fluent-syntax/src/errors.ts": {
+          "sha256": "cdb623ed90b0240d8229cd52aeaff7f2b4205ecd8a4a8538e398ff22ee1b5a2c",
+          "git_blob": "9150e8358f46058859336ca62946cd6a71987c0f",
+          "mode": "100644"
+        },
+        "fluent-syntax/src/index.ts": {
+          "sha256": "f508e5ff71997074c97d641e264577a26209a0c8102a1433071aba9904e48887",
+          "git_blob": "ebeb2ff1f8de076fd72f7036e94c92df58fcf0b3",
+          "mode": "100644"
+        },
+        "fluent-syntax/src/parser.ts": {
+          "sha256": "76eec38d7c39fcd1ac15ee38795185b5a61979eb14d806a2d894faca034f4ced",
+          "git_blob": "92afb20c7fe7454c6c58506d97aaefac2e015d58",
+          "mode": "100644"
+        },
+        "fluent-syntax/src/serializer.ts": {
+          "sha256": "7a7478bb2d85d726a93e647b350067c0c91805fa6b39adf5bac93ceb95a4bfcb",
+          "git_blob": "467c7888439bc0fda91b3527505914fbceabda3a",
+          "mode": "100644"
+        },
+        "fluent-syntax/src/stream.ts": {
+          "sha256": "57c627a8de8d273b92ee28ba697f0bc0996d1d04baa78a4181ef57fe11a948e0",
+          "git_blob": "37e2531fdb8c9ef073fa2ea5933a35d0fee6e9ea",
+          "mode": "100644"
+        },
+        "fluent-syntax/src/visitor.ts": {
+          "sha256": "b3407d7a5774220eec38da090aa115ef55ac5012332801046a2846cbcc53a240",
+          "git_blob": "a7a16b3cf2f5af1749f54976ebf3e4882bf1a5a6",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "edae6bb683e0187423baa8adeedd31ec3e5778aa56be1f4c1269663e260adbaf"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "4bb714ed8f4739cb1c4ad06a7a9d98aac7e739c1427fdd34123de19276adec4a",
+          "git_blob": "f786d6ad746960145485b9f9c1e0f943b1f9b712"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "accesskit-schema-source",
+      "version": "commit-e3d1bcfb7e71",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/AccessKit/accesskit",
+      "commit": "e3d1bcfb7e71853f182666d8bd9d8c4cdc0bad63",
+      "source_path": "accesskit/src",
+      "tree_sha": "d9faddc1af35e16750a5ba64ccb8e691ac283569",
+      "files": {
+        "accesskit/src/geometry.rs": {
+          "sha256": "2f2c37da6a856f1463c593bd2c01d07f237951556c3f72594cb05a2561afa7ed",
+          "git_blob": "a7cd1f2807af44c1e3323561d1752475fd04e55a",
+          "mode": "100644"
+        },
+        "accesskit/src/lib.rs": {
+          "sha256": "3014e8b9d23833a52dfb9ef8a69b8f4aebeb8ae431d7571b351e682aa73080ea",
+          "git_blob": "73262a8318cd5682521e23153203aef7b72d891b",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "path": "LICENSE.chromium",
+          "sha256": "845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308"
+        },
+        {
+          "path": "AUTHORS",
+          "sha256": "3bab8c36f6a85657504aaefb37c7ff34e29b8c917290f3d28a1f0920c992e502"
+        },
+        {
+          "path": "accesskit/src/geometry.rs#L1-L10",
+          "sha256": "cb908f6fee8d90f44979b32715de36c1694c6d091fae167ce567631a0b958501"
+        },
+        {
+          "path": "accesskit/src/lib.rs#L1-L9",
+          "sha256": "39e7c03e4e604262cb89b837faa1b50a4cede98164db77787210fb9a865b2b01"
+        },
+        {
+          "path": "upstream/kurbo/LICENSE-MIT",
+          "sha256": "23c23145f6eac25c28cdcc03d38506a5712a9a8cffb5bd5301457f6173ea696e",
+          "repository": "https://github.com/linebender/kurbo",
+          "commit": "da6747a941c96494e5a4a16962024045da4b5982"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "f5fac0f0c356d84dcd519c099b0a329b6bfc47b85cec6f6589f9f41445392472",
+          "git_blob": "944319df42c1ad77e15f9ddf73dc2270674bd7eb"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "tracery-grammar-source",
+      "version": "commit-11db07cb8e35",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/galaxykate/tracery",
+      "commit": "11db07cb8e3564477de7b9d1eef0b5bb5bd6f391",
+      "source_path": "js/tracery",
+      "tree_sha": "ca6e789e915151f65417e63a6827e49352a8139c",
+      "files": {
+        "js/tracery/action.js": {
+          "sha256": "995950f842d9efe8308c3af9d581710b9a9674c9b77d1ff70ff17f7782bbd892",
+          "git_blob": "f9c4ea0839e293d08aae61f484a84b20309949a4",
+          "mode": "100644"
+        },
+        "js/tracery/grammar.js": {
+          "sha256": "e55741de0e4a76538a35964ec3684f5cc41b1cd1659cd3991526f195275db236",
+          "git_blob": "fe847b7fa3e192f96fbeb8016826ab350691319c",
+          "mode": "100644"
+        },
+        "js/tracery/main.js": {
+          "sha256": "fce30b911c3fa57df519aeb39dd24e295c715bf45ef992778d5f6ecb2b5425a1",
+          "git_blob": "46eea86d2028394aa58cc8005107f3ccafdca841",
+          "mode": "100644"
+        },
+        "js/tracery/modifiers.js": {
+          "sha256": "5bf17d2a7a4938c9b4af8a9b06e12773a6f795d7f548d4727afed18a65b547f0",
+          "git_blob": "8ecb41c07c66fbec133f0abc0658a24515183fd3",
+          "mode": "100644"
+        },
+        "js/tracery/node.js": {
+          "sha256": "1eefad2e90f27d4221e25a8934a88934ef1c6bf5f196a76772384edc4298a965",
+          "git_blob": "7f2c1e1418f6b8945aa50735689fe67e2d2c552b",
+          "mode": "100644"
+        },
+        "js/tracery/rule/rule.js": {
+          "sha256": "6e0027e3248211235ec9a86d8690bd8486438163363a467dfa032fa47fa2d1f4",
+          "git_blob": "f2453e92ee9ae4bc9e62f94b6a88102b40bcbc8a",
+          "mode": "100644"
+        },
+        "js/tracery/rule/ruleset.js": {
+          "sha256": "2abf499eecb2565e8e5e2a96d17db27ec94ffc692cffe42a6948685ee0c915d1",
+          "git_blob": "21db1aed94c2878b7931dce77178165d68af8b19",
+          "mode": "100644"
+        },
+        "js/tracery/symbol.js": {
+          "sha256": "3b9a8f8202aaf43d32f95dbc49a7f0101a42c8e93ed82b62103e8f0c34d95ce7",
+          "git_blob": "5e062cba0ecdb369d9815cf0313f057486bf01df",
+          "mode": "100644"
+        },
+        "js/tracery/traceryCore.js": {
+          "sha256": "d186434518658c285236073a1935a982a272a3017b0b2721aa518497fb30c876",
+          "git_blob": "37c2992c732a1863fe7e5513a48ffdf7cc3a76b1",
+          "mode": "100644"
+        },
+        "js/tracery/utilities.js": {
+          "sha256": "91234864f8eba10830b7099fa2e8172e9a12ce59dd49094f55dd6f079ec4407a",
+          "git_blob": "81ac1ef0c1f933850ec7d6368875b9407d1fdb3e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.MD",
+          "sha256": "1594b231e4b39721ddd13d127212d3044c6f7c793de8d5662c24f049e87c4661"
+        }
+      ],
+      "provenance_context": {
+        "readme.md": {
+          "sha256": "8d296e266f3e3429d1c80aa991dc87a451297a89052f7d9e84546a597210a5c5",
+          "git_blob": "8898f32e8804c910aaf4b3a7f543cd2016f496eb"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "js/tracery/.DS_Store": {
+          "git_blob": "fb694a9b1f6494673ab30d8f1ba1cc2b62e223d9",
+          "mode": "100644",
+          "reason": "Opaque desktop metadata"
+        },
+        "js/tracery/almond.js": {
+          "git_blob": "2a0658829a00df8c2f97b4d37ae653ab3e3207a0",
+          "mode": "100644",
+          "reason": "Vendored Almond grant unqualified"
+        },
+        "js/tracery/inheritance.js": {
+          "git_blob": "051a800cc8d57579bacf58d55261a51a925211d0",
+          "mode": "100644",
+          "reason": "Separate third-party MIT attribution unresolved"
+        }
+      }
     }
   ]
 }
