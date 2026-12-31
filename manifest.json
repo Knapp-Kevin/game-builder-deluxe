@@ -472,6 +472,26 @@
       "license": "Unverified: no controlling LICENSE in exact tree",
       "integration": "Evaluation only: 49 candidate frontend/native/worker files at unchanged pin; exact owner-selected Apache-2.0 LICENSE/NOTICE/README candidate tree 9eb57b8ce5848284bd6c35b587bb73bc0462b27b prepared, but no controlling upstream LICENSE published. Registered actor, required preflight/CI and distinct review under upstream governance remain prerequisites; no source or runtime admission.",
       "capability": "Local-first image/video creation, model discovery and media editing"
+    },
+    {
+      "name": "radix-ui-primitives",
+      "url": "https://github.com/radix-ui/primitives",
+      "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a",
+      "license": "MIT root; scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "last_commit_date": "2026-12-28",
+      "integration": "Two complete MIT React label and select source subtrees (six files); inert alternative to Vecto3d shared UI. Slider held for cited ISC implementation without exact license file; full monorepo, dependencies and brand/icon assets not admitted."
+    },
+    {
+      "name": "khronos-tone-mapping",
+      "url": "https://github.com/KhronosGroup/ToneMapping",
+      "commit": "180b1a7bddec33f73fe41712a2963cc3ad8e5547",
+      "license": "Apache-2.0 GLSL by file-level REUSE declaration; CC-BY-4.0 documentation excluded",
+      "license_file": "LICENSE.md",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "last_commit_date": "2026-10-06",
+      "integration": "Isolated one-file GLSL selection with complete five-file PBR_Neutral partition; independently authored tone-mapping alternative, not UE material or visual parity. No LUT, documentation, configuration, generator or runtime admitted."
     }
   ],
   "mcp_entries": [
@@ -669,7 +689,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "dbc83089a28c1397d423d5bc3f2faa6139f3c723643a7ca387a8028e7e98fb43",
+    "sha256": "6b6cc36edbf75952f4cff430095ec3f24ce1ca17ef7a2df9bf04fd1744fdc2cd",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1230,12 +1250,28 @@
         "kind": "git-subtree",
         "version": "commit-d8078ffb7df9",
         "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7"
+      },
+      {
+        "name": "radix-label-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-c86dc05ec93f",
+        "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a"
+      },
+      {
+        "name": "radix-select-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-c86dc05ec93f",
+        "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "29159e561b928913f99d21f226c359bd61d1d95e1362ebb0b155f868a938c5b4",
+    "sha256": "beb7bfe6f24356acebc924620c535899f22fd0919f5cd5822e43ef35de444206",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -1836,6 +1872,14 @@
         "kind": "git-file-selection",
         "version": "commit-b185ac5bc627",
         "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5"
+      },
+      {
+        "name": "khronos-pbr-neutral-shader-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-180b1a7bddec",
+        "commit": "180b1a7bddec33f73fe41712a2963cc3ad8e5547"
       }
     ]
   }

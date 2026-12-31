@@ -31,3 +31,21 @@ Apache-2.0 and BSD-3-Clause are permissive, but are isolated here by policy. Cop
 | Cloud-assisted game ideation or asset generation beyond local workflows | [Ludo CLI](https://github.com/Ludo-AI/ludo-cli), [existing BYOK connector templates](../connectors/) | Evaluate service through official publisher channels under service terms and separately licensed outputs; Historical MIT Ludo CLI v0.1.10 is pinned as an inert Gitlink, plus current skill and published OpenAPI references; the current full CLI, codecs, assets and runtime remain held. Do not install the skill or invoke the documented API from this admission. No cloud calls, credentials, installation or cost without explicit authorization. |
 
 The conditions are capability-based routing judgments, not performance benchmarks or a declaration that one project universally outperforms another. For every other held component (including unqualified DCC Buddy bridges and model runtimes), consult the admission register before making an execution recommendation. Preserve the existing feature freeze and license gate.
+
+## Upstream clarification window and independent alternatives
+
+Owner-approved on December 30, 2026. Calendar-day milestones use the original request date (Eastern time); no response is a hold, not implicit permission. Review/prepare one owner-approved follow-up at day 7; defer blocked material at day 14; mark indefinitely deferred at day 30 if unanswered. Reopen on sufficient provenance evidence. Do not wait to qualify independent alternatives.
+
+| Request | Day 7 (review) | Day 14 (defer if unresolved) | Day 30 (indefinite deferral) |
+|---|---|---|---|
+| [Sculta #1001](https://github.com/wrong-nebula/sculta/issues/1001) | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
+| [Vecto3d #43](https://github.com/lakshaybhushan/vecto3d/issues/43) | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
+| [GameFactory #121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
+
+| Blocked capability | Independent source route | Boundary |
+|---|---|---|
+| Vecto3d shared UI | [Radix Primitives label and select](https://github.com/radix-ui/primitives/tree/c86dc05ec93f24ef1a1475d551124abd7335365a/packages/react) | Complete MIT source subtrees, six files, for accessible form controls; not branded icons or complete UI replacement. Slider held for cited ISC implementation without exact LICENSE. React and Radix dependencies require separate qualification. |
+| GameFactory tonemapping | [Khronos PBR Neutral GLSL](https://github.com/KhronosGroup/ToneMapping/blob/180b1a7bddec33f73fe41712a2963cc3ad8e5547/PBR_Neutral/pbrNeutral.glsl) | Isolated Apache-2.0 shader source; not UE FilmToneMap parity, fluid simulation, screen effects or VAT. Linear Rec. 709 input/output; engine port and visual tests are not qualified. |
+| Sculta clearance | [JSCAD](https://github.com/jscad/OpenJSCAD.org/tree/c0c34d0e6db988acb19b00fd7eef389c9cfbced9/packages/modeling/src/operations/expansions) | MIT root reviewed; geometry expansion/offset candidate, source admission held pending precise derivative attribution review. Not ISO fit classes, certified tolerances or manufacturer profiles. |
+
+All routes remain source-reference or evaluation-only. No adoption of restrictive source, runtime installation, replacement implementation, public follow-up or feature expansion authorized by this record.
