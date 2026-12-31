@@ -542,6 +542,36 @@
       "license_sha256": "9e434653b48fba3fd01dfc442bdb399d70eada1ff3368cfa4fe170535cb99d5d",
       "last_commit_date": "2023-12-24",
       "integration": "Historical six-file Unity 2D compute shader scope; no samples or runtime."
+    },
+    {
+      "name": "smclib-statistical-tolerance-source",
+      "url": "https://github.com/jaroslsv/smclib",
+      "commit": "695764a9da3883d68ffcd4a142c2d711239beeb6",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "46757a742b057515807eb77187f890773bf1be454ed4a1b2c19ffa20b9e11ce3",
+      "last_commit_date": "2026-12-12",
+      "integration": "Four-file Monte Carlo uncertainty and bore/pin/sleeve clearance scope; Python 3.14, NumPy/SciPy/Matplotlib unqualified; no execution."
+    },
+    {
+      "name": "kiri-moto-print-configuration-source",
+      "url": "https://github.com/GridSpace/grid-apps",
+      "commit": "d138275bbe9d4e4030d8cb8b2dcf66607da9295a",
+      "license": "MIT scoped source only",
+      "license_file": "license.md",
+      "license_sha256": "192fd42ad203e43b1b870ae7e2c2fe2b2a7842ac93c530d61d54099408727c9b",
+      "last_commit_date": "2026-05-24",
+      "integration": "Four-file generic print settings and user-supplied profile conversion source; excludes manufacturer/device library, slicer and printer runtime."
+    },
+    {
+      "name": "jeantimex-fluid-webgpu-2d-sph-shaders",
+      "url": "https://github.com/jeantimex/fluid",
+      "commit": "9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "b62b466a38090344abc482c27ba1c02556524437b86e053c5ffe10c2f47c81fc",
+      "last_commit_date": "2026-04-16",
+      "integration": "Eleven 2D WGSL shader files only; excludes 3D FLIP, FXAA and runtime. Historical Lague attribution retained."
     }
   ],
   "mcp_entries": [
@@ -739,7 +769,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "2829cf01da91c75038b9236b5e802fbb05052d762180318c1eaa22e9e8b91641",
+    "sha256": "1a60ba5bb787f4c2426feb85534ca47cfbe0697d3e18caebdd9861cd4477d556",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1356,6 +1386,30 @@
         "kind": "git-subtree",
         "version": "commit-2713e8a14fa7",
         "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2"
+      },
+      {
+        "name": "smclib-statistical-tolerance-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-695764a9da38",
+        "commit": "695764a9da3883d68ffcd4a142c2d711239beeb6"
+      },
+      {
+        "name": "kiri-moto-print-configuration-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d138275bbe9d",
+        "commit": "d138275bbe9d4e4030d8cb8b2dcf66607da9295a"
+      },
+      {
+        "name": "jeantimex-fluid-webgpu-2d-sph-shaders",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9daf3ae2add7",
+        "commit": "9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f"
       }
     ]
   },

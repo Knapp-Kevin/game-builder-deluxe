@@ -13409,6 +13409,216 @@
           "git_blob": "099f5fff747494377d8b280473c47dcf1feb716b"
         }
       }
+    },
+    {
+      "name": "smclib-statistical-tolerance-source",
+      "version": "commit-695764a9da38",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/jaroslsv/smclib",
+      "commit": "695764a9da3883d68ffcd4a142c2d711239beeb6",
+      "source_path": "src/smclib",
+      "tree_sha": "45525ca35d4caf6a89290f8a2ea01695fe6087ba",
+      "files": {
+        "src/smclib/__init__.py": {
+          "sha256": "5e12a379c5cdf400bea859cfcea94a079b12a8ce5421758d3d34301f756b29aa",
+          "git_blob": "8c1d81dd62f3823c51d821b3a0fb1a385cbafeda"
+        },
+        "src/smclib/bore_pin_sleeve_pattern.py": {
+          "sha256": "568ac955823c34253d6433f12ec2895cce6ea2d834f2ebbcc258a4435d7bef64",
+          "git_blob": "b82f66e77cdc980130cea10fa45f6c2370488ac5"
+        },
+        "src/smclib/developers_sandbox.py": {
+          "sha256": "d8d6bb906e6031edc76e95518c296716dd961536df8554bf9c72ae748b2a237f",
+          "git_blob": "9287b0173b9902f4540c393b8728eca73c34a742"
+        },
+        "src/smclib/smclib.py": {
+          "sha256": "e6483182f508f60b0b27c3a31f508e38d14aa753ca892bf910a7629197d5571e",
+          "git_blob": "50741f38106478d3735844c1dec315150a694511"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "46757a742b057515807eb77187f890773bf1be454ed4a1b2c19ffa20b9e11ce3"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ba6336264dfc9a2ce0a65570cc936cb790411d2593dd3260925923393e394ada",
+          "git_blob": "773f453d41534931b73e02054366a9610ab30a85"
+        },
+        "pyproject.toml": {
+          "sha256": "81f559101da5d7072ce763ac98ac74479dd8df5a77aa0deca19d165b43841913",
+          "git_blob": "1dae50ec6b729bdd3aa42bb8322932c90e0a750d"
+        }
+      }
+    },
+    {
+      "name": "kiri-moto-print-configuration-source",
+      "version": "commit-d138275bbe9d",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/GridSpace/grid-apps",
+      "commit": "d138275bbe9d4e4030d8cb8b2dcf66607da9295a",
+      "source_path": "src/kiri/app/conf",
+      "tree_sha": "ff8f5d490a0814a065f94c9df8e88dc8f824efb2",
+      "files": {
+        "src/kiri/app/conf/defaults.js": {
+          "sha256": "9786b04d9c7f4db3b30314c45efda966b371ea06cc9650809dc6338ef373604e",
+          "git_blob": "eeadb37e317570ec33d044cc469b0e57c4cfbaba"
+        },
+        "src/kiri/app/conf/dialog.js": {
+          "sha256": "295b0a18680727678c494332534017c5f6ccfc0256de8145467c83626aa71b03",
+          "git_blob": "ab716689472b18ddd04deaf896abd4910d40085c"
+        },
+        "src/kiri/app/conf/manager.js": {
+          "sha256": "e8d9420a8ff1d74599ec4305c8cf5fbdf264e5b3b1275afd09bad0269494fc8d",
+          "git_blob": "cdc8f9100eb60dffd9b3b2956c33fcdf3c64c8cf"
+        },
+        "src/kiri/app/conf/settings.js": {
+          "sha256": "bd75a1ae2c55304334ede90a64a4185e5244b47a40c9ae11b9eb0fdc825da3cc",
+          "git_blob": "dadf0782c8e00bbf9991af885455f3f9bd21f8f1"
+        }
+      },
+      "licenses": [
+        {
+          "path": "license.md",
+          "sha256": "192fd42ad203e43b1b870ae7e2c2fe2b2a7842ac93c530d61d54099408727c9b"
+        }
+      ],
+      "provenance_context": {
+        "readme.md": {
+          "sha256": "a3b39d6e592e7792624160b96a5cf0fcab8a88146031962919bee424a3df9489",
+          "git_blob": "1d76e329f7a718a0e9a07443d6a65529c5f97c91"
+        },
+        "package.json": {
+          "sha256": "fcf32e6ae49fae130d0d2d5d02621280edc0731e5cca80750b28ebc5ec6d1032",
+          "git_blob": "337edac4a1aba00a48481b50f092a1d20d886f39"
+        }
+      }
+    },
+    {
+      "name": "jeantimex-fluid-webgpu-2d-sph-shaders",
+      "version": "commit-9daf3ae2add7",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/jeantimex/fluid",
+      "commit": "9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f",
+      "source_path": "src/sph/2d/webgpu/shaders",
+      "tree_sha": "f5c2241b2e6e67ec5e09ca428dc93a89c9aad36d",
+      "files": {
+        "src/sph/2d/webgpu/shaders/density.wgsl": {
+          "sha256": "d3966aab9872cd80b0df3b66033964d9a511058559858f66917f98b1ce4c27a8",
+          "git_blob": "a63cfea7e6ad26642adc2c134d3a251a64345451"
+        },
+        "src/sph/2d/webgpu/shaders/external_forces.wgsl": {
+          "sha256": "be3c4d8e38b3fc23937fae979f1a3b1ef89d77c89a6c9474a7e3a576861bd0f0",
+          "git_blob": "929a80d3effcc2d87655cb1b5f1394d342adb784"
+        },
+        "src/sph/2d/webgpu/shaders/hash.wgsl": {
+          "sha256": "dee2efb1be6398ac9d8783f032573d8f6fe41251c7bf9c87d0fe4ee5afc1dcf9",
+          "git_blob": "38ae478277ca845e964f678b14a48c97c8fc7ae3"
+        },
+        "src/sph/2d/webgpu/shaders/integrate.wgsl": {
+          "sha256": "85930d76d20bfa65e0ec191226f2bdf52164a2ce2720b41dc3c58a19283a8ced",
+          "git_blob": "e8ba6ea04480f129c033f2a5f9b2d9a4a737f643"
+        },
+        "src/sph/2d/webgpu/shaders/line.wgsl": {
+          "sha256": "e48939fbfa1099c12330b536ef789ddaf22741bd7baab2b041d07f70a832d2ac",
+          "git_blob": "69f1bf2c54aa0c59af289a672fc988f2b5f83c4f"
+        },
+        "src/sph/2d/webgpu/shaders/particle.wgsl": {
+          "sha256": "2c0fd3edc505c6b56e58a06e09b869811f0ee7993fd8351a59e8f8adf8d4d917",
+          "git_blob": "e7d226c3d2b6d2035ea4cb3019cd32323c3732b0"
+        },
+        "src/sph/2d/webgpu/shaders/pressure.wgsl": {
+          "sha256": "09d5fa51764e42875932f3f32bdc1329d849d4af79307de1ec9abd2867243a21",
+          "git_blob": "1053eda07f6cc0faba2321fa34eaa10d17d75f05"
+        },
+        "src/sph/2d/webgpu/shaders/scatter.wgsl": {
+          "sha256": "c14025c52f80f7eaf22201aa0948c7a3ab03fc09f3197ec75640f5d2728e24f0",
+          "git_blob": "58db94657d576b4df88a0502ffab9dfdba81200d"
+        },
+        "src/sph/2d/webgpu/shaders/sort.wgsl": {
+          "sha256": "58efe74a2ddd3c44104c75e7294211285868f5a9677b8accf880a7abfedf1234",
+          "git_blob": "e63071b6dc0e618d1e727da9d9f8a1af242c7f49"
+        },
+        "src/sph/2d/webgpu/shaders/spatial_offsets.wgsl": {
+          "sha256": "821affb5d6d6f40d6552d0e3a95aa73158539b4c4702719e2b811da8e57a6d84",
+          "git_blob": "14e7a3d8ee1d1f505dbc254f6d1fdd38a1bb01b3"
+        },
+        "src/sph/2d/webgpu/shaders/viscosity.wgsl": {
+          "sha256": "d7e0f81bfb2c8c353ca11875c5ef4efa8bcb24eba8d7a6f5f77427dae1c6d46d",
+          "git_blob": "deca46081a822feeca47279f751184612a10797d"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "b62b466a38090344abc482c27ba1c02556524437b86e053c5ffe10c2f47c81fc"
+        },
+        {
+          "path": "upstream/SebLague/Fluid-Sim/LICENSE",
+          "sha256": "9e434653b48fba3fd01dfc442bdb399d70eada1ff3368cfa4fe170535cb99d5d",
+          "repository": "https://github.com/SebLague/Fluid-Sim",
+          "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2"
+        },
+        {
+          "path": "upstream/dli/fluid/LICENSE",
+          "sha256": "ea23c60d44803af81c7d05fb4fe035afd9d3d6988041b7248ab72acc9b9c6ed7",
+          "repository": "https://github.com/dli/fluid",
+          "commit": "ac3ee551ee33caaf4c0aa38da21e2be5562fd5ab"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "48870976e633c4885a52460c53966f2b2beccd71590efc4236816a4e5c569717",
+          "git_blob": "6e1103a8eff7dbd1505ec44d9d0b5d23d7c34434"
+        },
+        "package.json": {
+          "sha256": "1d3d49cdc49b2be93fe009be7411a2afb276a5e28b0f342625ac97ea1a51706a",
+          "git_blob": "98362d273f0c473764f1c7c4fd62b4ff5f6e2039"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/SebLague/Fluid-Sim",
+          "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+          "files": {
+            "Assets/Scripts/Sim 2D/Compute/SpatialHash.hlsl": {
+              "sha256": "b7ee24c735b94e5a3b52bb919436092cfcc1382bb8e490970f58a663ef3d43b4",
+              "git_blob": "8ad8614ac4f177e36c2c177338dbdda6d41ec9a3"
+            },
+            "Assets/Scripts/Sim 2D/Compute/FluidSim2D.compute": {
+              "sha256": "9fc56c5bf292347c09c413add334a6f62daa3608ba96c9406a74d73f61457bd4",
+              "git_blob": "aedbbb1386ee6abdd2cfe5f0306cfed9fae12807"
+            },
+            "Assets/Scripts/Sim 2D/Compute/FluidMaths2D.hlsl": {
+              "sha256": "1dbbc0795f7a66b9e42350a786deed837ead170509a8a98cb4877803ad632403",
+              "git_blob": "97f6c07af0b4a205538f2d9bf2227dd32351629f"
+            }
+          },
+          "license_note": "Historical MIT 2D SPH comparator: hash constants, density and pressure/viscosity structures; retain exact notice."
+        },
+        {
+          "repository": "https://github.com/dli/fluid",
+          "commit": "ac3ee551ee33caaf4c0aa38da21e2be5562fd5ab",
+          "files": {
+            "README.md": {
+              "sha256": "64c004cb54f326e800edbcb3308fb1c2f6667f47c553a50e9d94083aa77a6eec",
+              "git_blob": "701b4a693bf8cdda04bd462124a0598e20dc20a4"
+            }
+          },
+          "license_note": "Repository credits David Li generally for WebGL simulation; exact root MIT notice retained for attribution only. David Li shader subtree including FXAA is NOT admitted; no FXAA or 3D FLIP in selected 2D scope."
+        }
+      ]
     }
   ]
 }

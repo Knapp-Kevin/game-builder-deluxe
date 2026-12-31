@@ -351,3 +351,19 @@ See [exact admission boundaries](docs/COMPONENT_ADMISSION.md#independent-alterna
 | [jeantimex/fluid](https://github.com/jeantimex/fluid/tree/9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f) | 2026-04-16 | Exact MIT LICENSE.txt, wider shader review not completed; held | WebGPU |
 
 Star snapshots not observed for all sources; no inferred figures. Additional web-screened candidates with no exact license audit (including GPL-labeled GPU-Fluid-Experiments and unlicensed-labeled fluidwebgl) were not selected. See [scoped admission evidence](docs/COMPONENT_ADMISSION.md#jscad-provenance-resolution-and-targeted-vfx-alternatives-2026-12-30).
+
+## Independent CAD tolerance, print profile and fluid alternatives (2026-12-30)
+
+| Repository and exact revision | Reviewed commit date | Exact license / disposition | Runtime prerequisites (not qualified) |
+|---|---|---|---|
+| [smclib](https://github.com/jaroslsv/smclib/tree/695764a9da3883d68ffcd4a142c2d711239beeb6) | 2026-12-12 | MIT LICENSE; four-file source-only pin | Python 3.14+, NumPy, SciPy, Matplotlib |
+| [Kiri:Moto](https://github.com/GridSpace/grid-apps/tree/d138275bbe9d4e4030d8cb8b2dcf66607da9295a) | 2026-07-26 | MIT license.md; four-file source-only pin, no vendor/device library | Browser/JS application dependencies |
+| [jeantimex/fluid](https://github.com/jeantimex/fluid/tree/9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f) | 2026-04-16 | MIT LICENSE.txt; 11-file 2D WGSL pin, exact historical Lague and David Li notices | WebGPU host, buffers/dispatch |
+| [CADCLAW](https://github.com/sunnyday-technologies/CADCLAW/tree/7cb3e35f3976fb420301560330cc3c717d6dcda3) | 2026-12-26 | MIT LICENSE; held broad package/material/tolerance provenance | Python/CAD libraries |
+| [tolstack](https://github.com/juw12/tolstack/tree/8adb7c19093cc0e510fab77c4e2069a119e835eb) | 2026-12-24 | MIT LICENSE; held flat fits/data boundary | Python |
+| [EasyStackup](https://github.com/robertdosa/EasyStackup/tree/007cef8b02e2a367bb10b5f37d5064d2fde27462) | 2026-09-07 | MIT LICENSE; held ISO 286 table provenance | Python |
+| [Mechanical Tolerance Analyzer](https://github.com/Henrik-Thorwaldsson/mechanical-tolerance-analyzer/tree/590a7f61fcf04043852bef0668b49f317db668e4) | 2026-08-16 | MIT LICENSE; held flat ISO 13920/2768/286 source | Google Sheets/Apps Script |
+| [toljax](https://github.com/Lulzx/toljax/tree/d23618b63c1f6e850195e2068fcdbb118e74d448) | 2026-10-30 | MIT LICENSE; held ASME-derived method provenance review | Python/JAX |
+| [glsl-fxaa](https://github.com/mattdesl/glsl-fxaa/tree/6cf589554e182fc50ef8ec962e4550184cf4c940) | 2015-10-23 | MIT LICENSE.md; comparator only, earlier Geeks3D/Ronacher rights unresolved | WebGL/GLSL |
+
+Stars not observed for these exact candidates; none inferred. All admissions are complete inert source-directory references (not Gitlinks or installed packages). See [admission evidence](docs/COMPONENT_ADMISSION.md#independent-tolerance-print-configuration-and-2d-fluid-alternatives-2026-12-30).

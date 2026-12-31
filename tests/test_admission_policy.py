@@ -290,6 +290,29 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(len(entries["webgpu-sph-simulation-source"]["upstream_provenance"]), 1)
         self.assertFalse(any("fxaa" in p.lower() for name in expected for p in entries[name]["files"]))
 
+    def test_cad_print_and_fluid_alternatives_are_bounded(self):
+        entries = {e["name"]: e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]}
+        expected = {
+            "smclib-statistical-tolerance-source": ("src/smclib", 4),
+            "kiri-moto-print-configuration-source": ("src/kiri/app/conf", 4),
+            "jeantimex-fluid-webgpu-2d-sph-shaders": ("src/sph/2d/webgpu/shaders", 11),
+        }
+        for name, (path, count) in expected.items():
+            entry = entries[name]
+            self.assertEqual((entry["kind"], entry["license"]), ("git-subtree", "MIT"))
+            self.assertEqual(entry["source_path"], path)
+            self.assertEqual(len(entry["files"]), count)
+            self.assertTrue(entry["source_only"])
+            self.assertFalse(entry["runtime_enabled"])
+            self.assertTrue(all(p.startswith(path + "/") for p in entry["files"]))
+            self.assertNotIn("excluded_files", entry)
+        fluid = entries["jeantimex-fluid-webgpu-2d-sph-shaders"]
+        self.assertEqual(len(fluid["upstream_provenance"]), 2)
+        self.assertTrue(all(p.endswith(".wgsl") and "fxaa" not in p.lower()
+                            for p in fluid["files"]))
+        self.assertFalse(any(e["repository"] == "https://github.com/dli/fluid"
+                             for e in entries.values()))
+
     def test_sculta_additional_scopes_are_complete_and_inert(self):
         packages = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
         entries = {e["source_path"]: e for e in packages if e["name"].startswith("sculta-")}
