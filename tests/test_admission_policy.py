@@ -255,7 +255,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         unique_files = len({path for e in gamefactory for path in e["files"]})
         expected = (f"{mit_links} MIT Gitlinks in `external/`, {apache_links} isolated Apache-2.0 Gitlinks, "
                     f"{len(mit)} scoped MIT source/package references, and {len(isolated)} isolated Apache-2.0 source references: "
-                    f"{sum(map(len, (kokoro, chatterbox, sonic, khronos, libfluid, gamefactory)))} earlier scopes ("
+                    f"{sum(map(len, (kokoro, chatterbox, sonic, khronos, libfluid, gamefactory)))} earlier scopes "
                     f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift, {len(khronos)} Khronos shader, {len(libfluid)} libfluid and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
         readme = (ROOT / "README.md").read_text()
         self.assertIn(expected, readme, "Update the README inventory alongside any source admission")
