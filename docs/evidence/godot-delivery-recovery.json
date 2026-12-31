@@ -1,0 +1,469 @@
+{
+  "baseline_commit": "b65d41750215f78fc42665d6f952a083c63852b1",
+  "engine_bytes": 138918352,
+  "engine_sha256": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "helper_sha256": "12f912c3f3681fb07f164b75689b0a17903bc8dbff71212b89d7e42d3a8ebb2d",
+  "host": {
+    "affinity_count": 9,
+    "cgroup": {},
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "dev_input_present": false,
+    "display_present": false,
+    "logical_cpus_visible": 9,
+    "machine": "x86_64",
+    "system": "Linux"
+  },
+  "negative_export": {
+    "artifact_rejected": true,
+    "error": "Executable \"pck\" section not found",
+    "exit": 1
+  },
+  "objcopy": "GNU objcopy (GNU Binutils for Debian) 2.44",
+  "official_release_template": "NOT_RUN",
+  "official_template_reason": "Official matching Linux release template not available in this host; no download",
+  "packages": [
+    {
+      "bytes": 138924488,
+      "custom_template_sha256": "3ba58915cb2f350357f02d297f975055491ca9040f30265ff5063191fd211614",
+      "embedded_pck_bytes": 6056,
+      "embedded_pck_offset": 138918432,
+      "embedded_pck_sha256": "ba5d98ece805f58c058a7bc8756b57d8098f4830017622cc2bf7a0b9a1abb763",
+      "export_exit": 0,
+      "launch": "PLAYTEST PASS",
+      "sha256": "63e7ec736eee6c11ddc23a9a125dcfb16a138f0e1b4cff2f16243426a413f421",
+      "sidecar_count": 0,
+      "source": {
+        "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "main.tscn": "85631bef47b8eed389c84c81e595eab1c83842abd2f0d0a89e412462390dbf00",
+        "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      }
+    },
+    {
+      "bytes": 138924488,
+      "custom_template_sha256": "3ba58915cb2f350357f02d297f975055491ca9040f30265ff5063191fd211614",
+      "embedded_pck_bytes": 6056,
+      "embedded_pck_offset": 138918432,
+      "embedded_pck_sha256": "ba5d98ece805f58c058a7bc8756b57d8098f4830017622cc2bf7a0b9a1abb763",
+      "export_exit": 0,
+      "launch": "PLAYTEST PASS",
+      "sha256": "63e7ec736eee6c11ddc23a9a125dcfb16a138f0e1b4cff2f16243426a413f421",
+      "sidecar_count": 0,
+      "source": {
+        "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "main.tscn": "85631bef47b8eed389c84c81e595eab1c83842abd2f0d0a89e412462390dbf00",
+        "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      }
+    }
+  ],
+  "physical_playtest": "NOT_RUN",
+  "recovery_runs": [
+    {
+      "interruptions": [
+        {
+          "kill_exit": -9,
+          "loaded": {
+            "continued": {
+              "version": 1,
+              "won": false,
+              "x": 650.0,
+              "y": 270.0
+            },
+            "restored": {
+              "source": "primary.json",
+              "state": {
+                "version": 1,
+                "won": true,
+                "x": 770.0,
+                "y": 270.0
+              }
+            }
+          },
+          "prior_primary_unchanged": true,
+          "stage": "before",
+          "staging_file_present": true
+        },
+        {
+          "kill_exit": -9,
+          "loaded": {
+            "continued": {
+              "version": 1,
+              "won": false,
+              "x": 530.0,
+              "y": 270.0
+            },
+            "restored": {
+              "source": "primary.json",
+              "state": {
+                "version": 1,
+                "won": false,
+                "x": 650.0,
+                "y": 270.0
+              }
+            }
+          },
+          "prior_primary_unchanged": false,
+          "stage": "after",
+          "staging_file_present": false
+        }
+      ],
+      "malformed": [
+        {
+          "backup_unchanged": true,
+          "case": "truncated",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "unknown_schema",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "out_of_bounds",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "wrong_type",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "inconsistent_goal",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "extra_field",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "oversized",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "missing_primary",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "both_invalid",
+          "input_unchanged": true,
+          "result": {
+            "source": "initial",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 100.0,
+              "y": 270.0
+            }
+          }
+        }
+      ],
+      "restored": {
+        "continued": {
+          "version": 1,
+          "won": false,
+          "x": 650.0,
+          "y": 270.0
+        },
+        "restored": {
+          "source": "primary.json",
+          "state": {
+            "version": 1,
+            "won": true,
+            "x": 770.0,
+            "y": 270.0
+          }
+        }
+      },
+      "saved": {
+        "version": 1,
+        "won": true,
+        "x": 770.0,
+        "y": 270.0
+      }
+    },
+    {
+      "interruptions": [
+        {
+          "kill_exit": -9,
+          "loaded": {
+            "continued": {
+              "version": 1,
+              "won": false,
+              "x": 650.0,
+              "y": 270.0
+            },
+            "restored": {
+              "source": "primary.json",
+              "state": {
+                "version": 1,
+                "won": true,
+                "x": 770.0,
+                "y": 270.0
+              }
+            }
+          },
+          "prior_primary_unchanged": true,
+          "stage": "before",
+          "staging_file_present": true
+        },
+        {
+          "kill_exit": -9,
+          "loaded": {
+            "continued": {
+              "version": 1,
+              "won": false,
+              "x": 530.0,
+              "y": 270.0
+            },
+            "restored": {
+              "source": "primary.json",
+              "state": {
+                "version": 1,
+                "won": false,
+                "x": 650.0,
+                "y": 270.0
+              }
+            }
+          },
+          "prior_primary_unchanged": false,
+          "stage": "after",
+          "staging_file_present": false
+        }
+      ],
+      "malformed": [
+        {
+          "backup_unchanged": true,
+          "case": "truncated",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "unknown_schema",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "out_of_bounds",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "wrong_type",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "inconsistent_goal",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "extra_field",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "oversized",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "missing_primary",
+          "input_unchanged": true,
+          "result": {
+            "source": "backup.json",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 340.0,
+              "y": 270.0
+            }
+          }
+        },
+        {
+          "backup_unchanged": true,
+          "case": "both_invalid",
+          "input_unchanged": true,
+          "result": {
+            "source": "initial",
+            "state": {
+              "version": 1,
+              "won": false,
+              "x": 100.0,
+              "y": 270.0
+            }
+          }
+        }
+      ],
+      "restored": {
+        "continued": {
+          "version": 1,
+          "won": false,
+          "x": 650.0,
+          "y": 270.0
+        },
+        "restored": {
+          "source": "primary.json",
+          "state": {
+            "version": 1,
+            "won": true,
+            "x": 770.0,
+            "y": 270.0
+          }
+        }
+      },
+      "saved": {
+        "version": 1,
+        "won": true,
+        "x": 770.0,
+        "y": 270.0
+      }
+    }
+  ],
+  "reproducer_sha256": "bc94e5087dcc31a7d8bc4a1be357e64337a9ffd0c720e45136706b34a2138163"
+}
