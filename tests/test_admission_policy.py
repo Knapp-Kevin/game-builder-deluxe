@@ -181,11 +181,37 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(len(trellis["licenses"]), 3)
 
 
+    def test_lifecycle_source_scopes_are_inert_and_bounded(self):
+        mit = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
+        isolated = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())["packages"]
+        expected = {
+            "mesa-event-simulation": 2, "mesa-discrete-space-selection": 8,
+            "phantom-camera-cinematic-resources": 19, "motion-canvas-flow": 15,
+            "motion-canvas-threading": 12, "tweenjs-v25-source": 11,
+            "godot-demo-recorder-source": 19, "opentelemetry-js-trace-api": 25,
+            "opentelemetry-js-metrics-api": 5, "c2pa-rs-asset-provenance-selection": 5,
+            "monomod-mod-interop": 3,
+        }
+        scopes = {e["name"]: e for e in mit + isolated if e["name"] in expected}
+        self.assertEqual({n: len(e["files"]) for n, e in scopes.items()}, expected)
+        for e in scopes.values():
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertEqual(scopes["tweenjs-v25-source"]["commit"],
+                         "eb07dd2012862269e652129230a71baa4d3608ae")
+        self.assertIn("mesa/discrete_space/grid.py", scopes["mesa-discrete-space-selection"]["excluded_files"])
+        c2pa = scopes["c2pa-rs-asset-provenance-selection"]
+        self.assertEqual(c2pa["isolation"], "external-process-only")
+        self.assertEqual(set(c2pa["files"]), {"sdk/src/assertions/" + p + ".rs" for p in
+                         ("asset_reference", "asset_types", "external_reference", "asset_binding",
+                          "assertion_metadata")})
+        self.assertTrue({"LICENSE-MIT", "LICENSE-APACHE"} <= {x["path"] for x in c2pa["licenses"]})
+
     def test_selected_tree_requires_complete_partition_and_exclusions(self):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 26)
+        self.assertEqual(len(selections), 28)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
