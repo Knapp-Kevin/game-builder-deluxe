@@ -492,6 +492,56 @@
       "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "last_commit_date": "2026-10-06",
       "integration": "Isolated one-file GLSL selection with complete five-file PBR_Neutral partition; independently authored tone-mapping alternative, not UE material or visual parity. No LUT, documentation, configuration, generator or runtime admitted."
+    },
+    {
+      "name": "jscad-expansions",
+      "url": "https://github.com/jscad/OpenJSCAD.org",
+      "commit": "c0c34d0e6db988acb19b00fd7eef389c9cfbced9",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "bf0a7136796ab8f4573a7a77783d7dfebca4d35a595f0ad160d70a855d4c0cbb",
+      "last_commit_date": "2026-12-27",
+      "integration": "17-file expansion/offset scope; historical CSG attribution verified; no tolerance tables/profiles."
+    },
+    {
+      "name": "vatbaker",
+      "url": "https://github.com/fuqunaga/VatBaker",
+      "commit": "9c5f1ca35200557d45df855f60e7b89105cbb7e2",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "de937563d45cc2e52536e0fdc1697f0131ef163ac91809f3f0c214c094b8f485",
+      "last_commit_date": "2025-03-03",
+      "integration": "Six-file shader scope; Unity include external, no sample models/textures."
+    },
+    {
+      "name": "godot-screen-shaders",
+      "url": "https://github.com/godotengine/godot-demo-projects",
+      "commit": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "0339177149b474f7ff676d32218ecb3a8f2538955610023c3769763720d09e4c",
+      "last_commit_date": "2026-12-11",
+      "integration": "22-file shader scope (11 shaders and UID sidecars), no demo art/project."
+    },
+    {
+      "name": "webgpu-sph",
+      "url": "https://github.com/MehdiSaffar/webgpu-sph",
+      "commit": "2fa3c0dfac5022becca64c43733ece47f9130c52",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "469162ebe06673e0528c0817f4937235b4029688fd042b5cf1ef44e480d11bd8",
+      "last_commit_date": "2024-04-18",
+      "integration": "Two-file SPH driver and WGSL; historical Lague MIT notice retained; no dependencies."
+    },
+    {
+      "name": "seb-fluid-sim",
+      "url": "https://github.com/SebLague/Fluid-Sim",
+      "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9e434653b48fba3fd01dfc442bdb399d70eada1ff3368cfa4fe170535cb99d5d",
+      "last_commit_date": "2023-12-24",
+      "integration": "Historical six-file Unity 2D compute shader scope; no samples or runtime."
     }
   ],
   "mcp_entries": [
@@ -689,7 +739,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "6b6cc36edbf75952f4cff430095ec3f24ce1ca17ef7a2df9bf04fd1744fdc2cd",
+    "sha256": "2829cf01da91c75038b9236b5e802fbb05052d762180318c1eaa22e9e8b91641",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1266,6 +1316,46 @@
         "kind": "git-subtree",
         "version": "commit-c86dc05ec93f",
         "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a"
+      },
+      {
+        "name": "jscad-expansions-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-c0c34d0e6db9",
+        "commit": "c0c34d0e6db988acb19b00fd7eef389c9cfbced9"
+      },
+      {
+        "name": "vatbaker-unity-shader-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9c5f1ca35200",
+        "commit": "9c5f1ca35200557d45df855f60e7b89105cbb7e2"
+      },
+      {
+        "name": "godot-screen-effects-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-64e8cd6dd149",
+        "commit": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e"
+      },
+      {
+        "name": "webgpu-sph-simulation-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-2fa3c0dfac50",
+        "commit": "2fa3c0dfac5022becca64c43733ece47f9130c52"
+      },
+      {
+        "name": "seb-fluid-unity-2d-compute-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-2713e8a14fa7",
+        "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2"
       }
     ]
   },
