@@ -2,9 +2,12 @@
 
 ![Game Builder Deluxe: a tile grid, a 3D cube and connected pipeline nodes](docs/assets/banner.svg)
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-2d947f)](LICENSE)
+[![Root license: MIT](https://img.shields.io/badge/root%20license-MIT-2d947f)](LICENSE)
+[![Engine targets: 6](https://img.shields.io/badge/engine%20targets-6-478cbf)](#choose-an-engine)
 [![Engine starters: 8](https://img.shields.io/badge/engine%20starters-8-478cbf)](#choose-an-engine)
-[![Engine targets: 6](https://img.shields.io/badge/engine%20targets-6-2d947f)](#choose-an-engine)
+[![Bounded headless smoke-tested targets: 4 of 6](https://img.shields.io/badge/headless%20smoke%20targets-4%20of%206-2d947f)](docs/ENGINE_STARTERS.md)
+[![Source references: 238](https://img.shields.io/badge/source%20references-238-478cbf)](#component-inventory)
+[![Security reporting: private](https://img.shields.io/badge/security%20reporting-private-478cbf)](SECURITY.md)
 
 Building a game with AI often means juggling disconnected art tools, 3D editors, game engines and agent instructions. Each handoff creates another opportunity for incompatible assets, broken builds or unclear licensing.
 
