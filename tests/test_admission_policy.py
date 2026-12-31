@@ -300,8 +300,8 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(len(w["licenses"]), 2)
         self.assertEqual(len(w["upstream_provenance"]), 1)
         for name, paths, exclusions in [
-            ("libfluid-mac-grid-source-selection", {"src/mac_grid.cpp"}, 17),
-            ("libfluid-mac-grid-header-selection", {"include/fluid/mac_grid.h", "include/fluid/data_structures/grid.h"}, 30),
+            ("libfluid-mac-grid-source-selection", {"src/mac_grid.cpp", "src/simulation.cpp"}, 16),
+            ("libfluid-mac-grid-header-selection", {"include/fluid/mac_grid.h", "include/fluid/data_structures/grid.h", "include/fluid/simulation.h", "include/fluid/data_structures/source.h", "include/fluid/data_structures/space_hashing.h"}, 27),
         ]:
             e = isolated[name]
             self.assertEqual((e["kind"], e["license"], e["isolation"]),
@@ -312,8 +312,17 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertFalse(e["runtime_enabled"])
         self.assertTrue(w["source_only"])
         self.assertFalse(w["runtime_enabled"])
-        self.assertFalse(any(e["repository"] in {"https://github.com/jamportz/Trinity", "https://github.com/Wumpf/blub"}
-                             for e in mit.values()))
+        self.assertFalse(any(e["repository"] == "https://github.com/jamportz/Trinity" for e in mit.values()))
+        blub = [e for e in mit.values() if e["repository"] == "https://github.com/Wumpf/blub"]
+        self.assertEqual(len(blub), 1)
+        self.assertEqual(set(blub[0]["files"]), {"shader/voxelize/conservative_hull.vert", "shader/voxelize/conservative_hull.frag"})
+        self.assertTrue(blub[0]["source_only"])
+        self.assertFalse(blub[0]["runtime_enabled"])
+        solver = isolated["libfluid-mac-grid-source-selection"]
+        self.assertEqual(len(solver["upstream_provenance"]), 1)
+        self.assertEqual(len(solver["licenses"]), 2)
+        self.assertIn("src/pressure_solver.cpp", solver["excluded_files"])
+        self.assertIn("src/mesher.cpp", solver["excluded_files"])
 
     def test_independent_3d_fluid_scopes_exclude_fxaa_and_runtime(self):
         entries = {e["name"]: e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]}
