@@ -59,3 +59,7 @@ See [remaining-gap priorities and bounded input/data-pack evidence](NORTH_STAR_Q
 ## Godot PCK, input/restart and performance follow-up (2026-12-31)
 
 See [Godot closure qualification](GODOT_CLOSURE_QUALIFICATION.md): measured unassigned node-ID drift, one serialization-only metadata fix, byte-identical clean PCKs and launch, bounded synthetic input/restart and original seeded headless physics/navigation workload baselines. Historical negative evidence preserved. Physical-device, persistent checkpoint, target frame-time, native platform-executable and complete game acceptance remain open. No new runtime or upstream source admission.
+
+## Godot delivery and state recovery (2026-12-31)
+
+See [delivery and recovery qualification](GODOT_DELIVERY_RECOVERY.md): original isolated JSON checkpoint and malformed-state fallback, process interruption before/after atomic rename, and reproducible single-file Linux x86-64 custom-template export. Physical-device review, production save integration, official release-template, clean-machine, release/signing and full-game acceptance remain open. No production changes, binary redistribution or source admission.

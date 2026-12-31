@@ -218,3 +218,53 @@ class ReadmeInventoryTests(unittest.TestCase):
                 self.assertEqual(w["p95_us"], ordered[113])
                 self.assertEqual(w["p99_us"], ordered[118])
                 self.assertGreater(w["queries_per_second"], 0)
+
+    def test_godot_delivery_recovery_evidence_boundaries(self):
+        import hashlib
+        e = json.loads((ROOT / "docs/evidence/godot-delivery-recovery.json").read_text())
+        for field, script in [("reproducer_sha256", "reproduce_godot_delivery_recovery.py"),
+                              ("helper_sha256", "reproduce_godot_closure.py")]:
+            self.assertEqual(e[field], hashlib.sha256((ROOT / "tests" / script).read_bytes()).hexdigest())
+        self.assertEqual(e["physical_playtest"], "NOT_RUN")
+        self.assertEqual(e["official_release_template"], "NOT_RUN")
+        self.assertFalse(e["host"]["dev_input_present"])
+        self.assertFalse(e["host"]["display_present"])
+        self.assertNotEqual(e["negative_export"]["exit"], 0)
+        self.assertTrue(e["negative_export"]["artifact_rejected"])
+        self.assertEqual(len(e["packages"]), 2)
+        self.assertEqual(*e["packages"])
+        package = e["packages"][0]
+        self.assertEqual(package["export_exit"], 0)
+        self.assertEqual(package["launch"], "PLAYTEST PASS")
+        self.assertEqual(package["sidecar_count"], 0)
+        self.assertGreater(package["embedded_pck_offset"], 0)
+        self.assertGreater(package["embedded_pck_bytes"], 0)
+        self.assertLessEqual(package["embedded_pck_offset"] + package["embedded_pck_bytes"], package["bytes"])
+        self.assertRegex(package["sha256"], r"^[0-9a-f]{64}$")
+        self.assertNotEqual(package["custom_template_sha256"], e["engine_sha256"])
+        self.assertEqual(len(e["recovery_runs"]), 2)
+        self.assertEqual(*e["recovery_runs"])
+        state = e["recovery_runs"][0]
+        self.assertEqual(state["saved"], {"version": 1, "x": 770, "y": 270, "won": True})
+        self.assertEqual(state["restored"]["restored"]["state"], state["saved"])
+        self.assertEqual(state["restored"]["continued"]["x"], 650)
+        before, after = state["interruptions"]
+        self.assertEqual([before["stage"], after["stage"]], ["before", "after"])
+        self.assertTrue(before["prior_primary_unchanged"])
+        self.assertFalse(after["prior_primary_unchanged"])
+        self.assertTrue(before["staging_file_present"])
+        self.assertFalse(after["staging_file_present"])
+        self.assertEqual(before["loaded"]["restored"]["state"], state["saved"])
+        self.assertEqual(after["loaded"]["restored"]["state"], state["restored"]["continued"])
+        self.assertLess(before["kill_exit"], 0)
+        self.assertLess(after["kill_exit"], 0)
+        self.assertEqual(len(state["malformed"]), 9)
+        self.assertEqual([m["case"] for m in state["malformed"]],
+                         ["truncated", "unknown_schema", "out_of_bounds", "wrong_type",
+                          "inconsistent_goal", "extra_field", "oversized", "missing_primary", "both_invalid"])
+        for row in state["malformed"]:
+            self.assertTrue(row["input_unchanged"])
+            self.assertTrue(row["backup_unchanged"])
+            self.assertEqual(row["result"]["source"],
+                             "initial" if row["case"] == "both_invalid" else "backup.json")
+            self.assertEqual(row["result"]["state"]["x"], 100 if row["case"] == "both_invalid" else 340)
