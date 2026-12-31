@@ -20,7 +20,8 @@ class ReadmeInventoryTests(unittest.TestCase):
                  and "passed" in item["qualification"].lower()
                  and "execution pending" not in item["qualification"].lower()}
         mit = len(json.loads((ROOT / manifest["source_package_lock"]["path"]).read_text())["packages"])
-        isolated = len(json.loads((ROOT / manifest["isolated_source_package_lock"]["path"]).read_text())["packages"])
+        isolated_entries = json.loads((ROOT / manifest["isolated_source_package_lock"]["path"]).read_text())["packages"]
+        isolated = len(isolated_entries)
         links = manifest["submodules"]
         mit_links = sum(x["license"] == "MIT" for x in links)
         isolated_links = len(links) - mit_links
@@ -37,7 +38,8 @@ class ReadmeInventoryTests(unittest.TestCase):
             f"{mit_links} MIT Gitlinks",
             f"{isolated_links} isolated Apache-2.0 Gitlinks",
             f"{mit} scoped MIT source/package references",
-            f"{isolated} isolated Apache-2.0 source references",
+            f"{sum(e['license'] == 'Apache-2.0' for e in isolated_entries)} isolated Apache-2.0 source references",
+            f"{sum(e['license'] == 'BSD-3-Clause' for e in isolated_entries)} isolated BSD-3-Clause source reference",
         ):
             self.assertIn(fragment, readme)
         self.assertIn("[![Security reporting: private]", badges)
