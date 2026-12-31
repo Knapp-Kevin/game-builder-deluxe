@@ -67,3 +67,15 @@ All routes remain source-reference or evaluation-only. No adoption of restrictiv
 **Owner-directed fluid provenance deferral (December 31, 2026):** Trinity PRNG, Blub pressure/screenspace/volume shaders, remaining libfluid solver/mesher, jeantimex 3D FLIP and FXAA remain held. Existing admitted scopes and the GameFactory clarification calendar remain unchanged; reopen on new credible evidence. No follow-up posted.
 
 **Skill distillation reference:** [Resource2Skill Blender domain](https://github.com/microsoft/Resource2Skill/tree/1d562f932f65a7fe7ecfc40f946ad97b4b4dc866/domains/blender) offers metadata, selection and distillation patterns. All 11 files are locked MIT source-only; do not invoke its direct in-process bpy arbitrary-code server or ingest generated skills/media. Existing external Blender runtime boundaries remain mandatory.
+
+## Targeted lifecycle discovery referrals (2026-12-31)
+
+| Capability | Source | Disposition |
+|---|---|---|
+| Narrative state and branching dialogue | [Ink](https://github.com/inkle/ink/tree/4011b8c0a01828c61dd2331613c1038a3a5f294b/ink-engine-runtime) | 35-file MIT source lock; compiler/runtime and engine bindings external and unqualified. |
+| Original character, narrative consistency, first-run quality | [Skillz](https://github.com/Knapp-Kevin/skillz/tree/994c1d3ca0a1d207b29026a148b175ae70f14434/skills/authored) | Three exact package-local MIT references, no automatic skill loading, execution or feedback. |
+| Structured level definitions | [LDtk](https://github.com/deepnight/ldtk/tree/2b7b5512f2f88fa281cb6492debbb26ead7838d4/src/electron.renderer/data/def) | Seven MIT source files; full editor and assets external. |
+| Navigation / native prototyping | [Recast](https://github.com/recastnavigation/recastnavigation), [raylib](https://github.com/raysan5/raylib) | Zlib outside strict bundling allowlist. Consult official source and acquisition routes independently if appropriate; no install, source admission or runtime certification. |
+| Native audio | [miniaudio](https://github.com/mackron/miniaudio) | Unlicense/MIT-0 outside current allowlist. Official external evaluation only. |
+
+Other new root-license-screened leads are in the research matrix. No feature work, runtime activation or license exceptions.
