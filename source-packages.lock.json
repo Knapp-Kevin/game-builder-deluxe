@@ -21903,6 +21903,669 @@
           "git_blob": "fc9e7477930721254f7f1dabd7d9901820651cd8"
         }
       }
+    },
+    {
+      "name": "gamefxai-animation-retarget-source",
+      "version": "commit-5aeda9f079b6",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/GameFXAI/reverse-animate-anything",
+      "commit": "5aeda9f079b69ca29a35e393e7db809dea974b2b",
+      "source_path": "src/retarget",
+      "tree_sha": "1f7cc2a19f2650e7908a172fabe385f76670ce55",
+      "files": {
+        "src/retarget/calibrate.js": {
+          "sha256": "d5566e85f9c141ca635bb6361dd98633a9f78754bbc86c45ffc8c0587677a63e",
+          "git_blob": "4d41887896d2645020d8f501e560a8622e4047b9",
+          "mode": "100644"
+        },
+        "src/retarget/dragon_retarget.js": {
+          "sha256": "d6129a9747a341f359e5808c41a55bb1328ac734961f9956f006de1da79fe439",
+          "git_blob": "2d296e112d3f26e7ed0c797c13b87d25dc54fb67",
+          "mode": "100644"
+        },
+        "src/retarget/export_glb.js": {
+          "sha256": "5675cf7d25988c266b1e3166127d8c5dda4b33eadd8bfe90e67d476652810ce1",
+          "git_blob": "6065d3796de00aa55c8782a985fef18db7e10c27",
+          "mode": "100644"
+        },
+        "src/retarget/ik.js": {
+          "sha256": "cd27048235b16756a4f9fdb9650439f93d7e07e3596fb7e29e8fac8a5727611c",
+          "git_blob": "d6d4fdaa4d1681d79c1077f6884d5ef917df431c",
+          "mode": "100644"
+        },
+        "src/retarget/mapping.js": {
+          "sha256": "eaddbb60e83e593006da689f2aee9f16e7e659e517b7d5c2016a2da7a714ab54",
+          "git_blob": "328309c289e7e60fe23798dc344a36caf1a224e6",
+          "mode": "100644"
+        },
+        "src/retarget/plant_chain.js": {
+          "sha256": "141b08c2c987b647e15c1146c497387394b665fa8efcf575d7ffe9d3cb4f137c",
+          "git_blob": "efe07665e34ad3154638d59b409212f580830c6a",
+          "mode": "100644"
+        },
+        "src/retarget/pose_constraints.js": {
+          "sha256": "d35b0b7a167275e5ca90e5a980e5e057f8f850e169d4dc20c2613c42ce70c679",
+          "git_blob": "6ebce20791a136fa0a000df6649c5680cf35070b",
+          "mode": "100644"
+        },
+        "src/retarget/reference_views.js": {
+          "sha256": "68573f5e908b91e985525207909708857736f5243ec9e40069902a398e652b24",
+          "git_blob": "6e3e6b30cd5a3dabce62e7ac3c958ba2dfe9e99f",
+          "mode": "100644"
+        },
+        "src/retarget/refine_motion.js": {
+          "sha256": "e1f8b6f936ff899e97779385660433a058d8ba61d99d326dea19d1c69c5dba78",
+          "git_blob": "3194393d13fc7b8e12db3884ae5c6133c263390d",
+          "mode": "100644"
+        },
+        "src/retarget/retargeter.js": {
+          "sha256": "44aa9d8b3f225c60d4a38f85ac296a5b95b0a4edc26eed04eb9ad4bf6dcea3d2",
+          "git_blob": "84b19756a1ee27e96b966a2bbfc4aa675924eec4",
+          "mode": "100644"
+        },
+        "src/retarget/rig_inspect.js": {
+          "sha256": "6a4b736587300b54194ceecb662c7dae4fd13355b036e879aab11d4216729bc1",
+          "git_blob": "805644faca5a4c6d3649f39461d9f827dd679295",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c361ae04c487097fb792d910121ebda341a9309dd77faf335c85a25a9b79bad9"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "be939566a24a91be798a83509561ae5243054803e773de979dd21d9be3d47de1",
+          "git_blob": "6b0956c9c9269ca3a97c3f464cbdce4b6c8a9c2e"
+        }
+      }
+    },
+    {
+      "name": "yarnspinner-saliency",
+      "version": "commit-be40c83ca038",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "source_path": "YarnSpinner/Saliency",
+      "tree_sha": "0ef76296f6382f7245d41c8d6264891f4f55cf02",
+      "files": {
+        "YarnSpinner/Saliency/BestLeastRecentlyViewedSaliencyStrategy.cs": {
+          "sha256": "1d07df0b963e1f304368008d2c00e418cba62a0e00808f33958b87912fb2514d",
+          "git_blob": "f87fc6f6e5c530fd46a6d44d4067882cacca0db5",
+          "mode": "100644"
+        },
+        "YarnSpinner/Saliency/BestSaliencyStrategy.cs": {
+          "sha256": "66ab879adf634539e93124f53e37f47759381c4ace7576066fc61bf3fdbcfe13",
+          "git_blob": "5caedee48bb0abeebd96a5e316a605fe865e23e5",
+          "mode": "100644"
+        },
+        "YarnSpinner/Saliency/ContentSaliencyOption.cs": {
+          "sha256": "9422644d23ce689317634046c45ebd69e91785f2089aed7c523cc5eb43f327bc",
+          "git_blob": "b8512ff3a0dd0ce0b76870a2883abe3d3fe4eb13",
+          "mode": "100644"
+        },
+        "YarnSpinner/Saliency/FirstSaliencyStrategy.cs": {
+          "sha256": "c843f3d191ad16f5419bc09c73cedd7a913678ecef78dba75f1afec658641d45",
+          "git_blob": "83c36b97aed7e0f6ec0c410ab8be3ff3e9372c0e",
+          "mode": "100644"
+        },
+        "YarnSpinner/Saliency/IContentSaliencyStrategy.cs": {
+          "sha256": "c33566b2716b449af0c509a2a553c799a518b5b981af21cb2f632a3783907e45",
+          "git_blob": "af0e434c3b4b322378d53c6d2de6215ef24ea4e4",
+          "mode": "100644"
+        },
+        "YarnSpinner/Saliency/RandomBestLeastRecentlyViewedSaliencyStrategy.cs": {
+          "sha256": "dd284dbc1265bc71bac12d3f9443601d6952a46be17f38c9fa9486b1d7b4f7e3",
+          "git_blob": "5747b10c41c1d64d08482947165910fca5fa8727",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb"
+        },
+        {
+          "path": "YarnSpinner/Saliency/BestLeastRecentlyViewedSaliencyStrategy.cs#L1-L2",
+          "sha256": "85c907ec8b19f27b65542794efa7ac5b3b57f395d4f812e9887f7085700fbbcc"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "201c434f3c402127f5e56060f68d5e8fb874ff555951117e87cf29cc2aa01224",
+          "git_blob": "9dadf9d84711b3beaa08a003fa9352858cc1225d"
+        }
+      }
+    },
+    {
+      "name": "yarnspinner-types",
+      "version": "commit-be40c83ca038",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "source_path": "YarnSpinner/Types",
+      "tree_sha": "cbcb324f2f6e4129af0a41c1babf158e8e3b2055",
+      "files": {
+        "YarnSpinner/Types/AnyType.cs": {
+          "sha256": "4070e58af18467d226834f4c4a5c1f1b7d3d7bffbbaab1e3bab65f56c3991c24",
+          "git_blob": "8ce385a783498c2298a2118c149c85d5fefb192a",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/BooleanType.cs": {
+          "sha256": "84697d40642f6db7a8ff08302476ef1e1de7849f2483780e9d5d77e78c3819e2",
+          "git_blob": "f3be19a6f3402ae8f2050f9186eac88762ac875e",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/EnumType.cs": {
+          "sha256": "94476da8df0710b0cdb12498fbf4d8d00ec8343f751081269ced75b4b32cd362",
+          "git_blob": "94ff75ff0930e76db63ce32975e8f0256ba1caf3",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/ErrorType.cs": {
+          "sha256": "cd0ad715f223bc081d033509a64e6b9edfb7246e9bdab1cdbbbfdb291a05fad4",
+          "git_blob": "236ebc760259010df93fa84ef6e4d938389d0989",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/ForwardDeclaredType.cs": {
+          "sha256": "cee7f50475105c6b0c096b8924cf7e6429a0b3176b03e98599ae429e6711ff5a",
+          "git_blob": "b0789e9ac2692610afa5c0129be49c091d03dcb0",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/FunctionType.cs": {
+          "sha256": "724db3be4b1d0ce1b07cd80c122fb93d2a30abbd8eddb57fb2545a7ace05187c",
+          "git_blob": "9704ad6f4ef9170e90d8a4e6fa3ea9f7ca68f15b",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/IType.cs": {
+          "sha256": "42f25d981af287b61b1a5f204661259a7949335823c4becc0a029b036735d5b4",
+          "git_blob": "2a8924c86628530a0ab7fe7e2fb39237fec82726",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/NumberType.cs": {
+          "sha256": "e1a96b412d699b8bc4f4dbc6e09be761fd13004ede3e821d0ba46592b47329d6",
+          "git_blob": "d68c0ea961c264a2421f34d3511cd10e95a051f6",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/StringType.cs": {
+          "sha256": "787cd32c712c1f9b8331e87bf927246b8a56c709df11549c72640973d3772f23",
+          "git_blob": "264f1ac80b313e324b9928af4045844bc4c4ded2",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/TypeBase.cs": {
+          "sha256": "c346fd28cfdbad68913fffd8efb6fe1112f5a4d1552fbd12e23be8dde6261a3b",
+          "git_blob": "6a68254e013547f6a6ce390dcb68e19c6910deb6",
+          "mode": "100644"
+        },
+        "YarnSpinner/Types/Types.cs": {
+          "sha256": "a6cabbe10e635e81408209275b393df6e4b2e5aa3d094269f27a58acd7b94f92",
+          "git_blob": "6f2316c411c30e10538ed244e53ef14de926a607",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb"
+        },
+        {
+          "path": "YarnSpinner/Types/AnyType.cs#L1-L2",
+          "sha256": "85c907ec8b19f27b65542794efa7ac5b3b57f395d4f812e9887f7085700fbbcc"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "201c434f3c402127f5e56060f68d5e8fb874ff555951117e87cf29cc2aa01224",
+          "git_blob": "9dadf9d84711b3beaa08a003fa9352858cc1225d"
+        }
+      }
+    },
+    {
+      "name": "yarnspinner-markup",
+      "version": "commit-be40c83ca038",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "source_path": "YarnSpinner/YarnSpinner.Markup",
+      "tree_sha": "b3dfe982c176320c4c20d7815df8210cab47b779",
+      "files": {
+        "YarnSpinner/YarnSpinner.Markup/IAttributeMarkerProcessor.cs": {
+          "sha256": "389cd76bf81007fda31aae35d09d6645a2fb2a4c7b4183e4800cf27d4665ae57",
+          "git_blob": "37fdff25845d3ad8b183faaffed170b6a85de392",
+          "mode": "100644"
+        },
+        "YarnSpinner/YarnSpinner.Markup/LineParser.cs": {
+          "sha256": "a6d0bff31e84a63329d3d68209e9afad2bebc35a09fc5fe4c409884a8a984dab",
+          "git_blob": "b8235513c459d069a1602734bd0c83b23bf539cc",
+          "mode": "100644"
+        },
+        "YarnSpinner/YarnSpinner.Markup/MarkupParseException.cs": {
+          "sha256": "eda3fe7972da3fac63a6ac279958b81461f33c398d006eb1186527a6018d2394",
+          "git_blob": "98299af70e917b73c4000b2fddbb88f59c35ebe6",
+          "mode": "100644"
+        },
+        "YarnSpinner/YarnSpinner.Markup/MarkupParseResult.cs": {
+          "sha256": "744f203e97f758f6a88f114caf4c723a99d80a08d7204142ce8c88d0b79de637",
+          "git_blob": "aaa115ce8e8f60aa45295de01391e2bdc4a9e6f4",
+          "mode": "100644"
+        },
+        "YarnSpinner/YarnSpinner.Markup/MarkupValueType.cs": {
+          "sha256": "2262948fda4eab1fe072bd14191c70c58b7979eccbaeff0143811c7e3ee71b74",
+          "git_blob": "b4544f0d670b2811e28be306551ff665f56cf70c",
+          "mode": "100644"
+        },
+        "YarnSpinner/YarnSpinner.Markup/TagType.cs": {
+          "sha256": "6bedabdf41075ee0b1e5908ac50661b9d4c5c257b8feda96a2fddc30f5aa6e13",
+          "git_blob": "e2345b057e5f0d650e12ca55439e1099894fbfd5",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb"
+        },
+        {
+          "path": "YarnSpinner/YarnSpinner.Markup/IAttributeMarkerProcessor.cs#L1-L2",
+          "sha256": "85c907ec8b19f27b65542794efa7ac5b3b57f395d4f812e9887f7085700fbbcc"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "201c434f3c402127f5e56060f68d5e8fb874ff555951117e87cf29cc2aa01224",
+          "git_blob": "9dadf9d84711b3beaa08a003fa9352858cc1225d"
+        }
+      }
+    },
+    {
+      "name": "yarnspinner-control-flow-analysis",
+      "version": "commit-be40c83ca038",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "source_path": "YarnSpinner.Compiler/Analysis",
+      "tree_sha": "757c5a0da2646e4c35d57da2a53d456858cdc8c7",
+      "files": {
+        "YarnSpinner.Compiler/Analysis/BasicBlock.cs": {
+          "sha256": "ab3c663500bef5f1bd86d5186f585f984b4857ddf00ceae758e8976f43b669bd",
+          "git_blob": "76e746b38546e6a574d75e5dc9ccf34f63883f9d",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Analysis/InstructionCollectionExtensions.cs": {
+          "sha256": "04af8370f20ba870de2af36cd01950d7b54da136019bd82419f8f16abf2bed73",
+          "git_blob": "eb16dd4311c596f8875726e89b9259b250d4dc0d",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb"
+        },
+        {
+          "path": "YarnSpinner.Compiler/Analysis/BasicBlock.cs#L1-L2",
+          "sha256": "85c907ec8b19f27b65542794efa7ac5b3b57f395d4f812e9887f7085700fbbcc"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "201c434f3c402127f5e56060f68d5e8fb874ff555951117e87cf29cc2aa01224",
+          "git_blob": "9dadf9d84711b3beaa08a003fa9352858cc1225d"
+        }
+      }
+    },
+    {
+      "name": "yarnspinner-compiler-visitors",
+      "version": "commit-be40c83ca038",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/YarnSpinnerTool/YarnSpinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "source_path": "YarnSpinner.Compiler/Visitors",
+      "tree_sha": "8310a39c8de2d2d649e0b46f93352548af9dda5c",
+      "files": {
+        "YarnSpinner.Compiler/Visitors/CodeGenerationVisitor.cs": {
+          "sha256": "96c96ab3bf46865e1e8dcecd0a00caac4e489ad2f4ee798fd2067340ea224e4e",
+          "git_blob": "a95a9e1b2b4270484e252cd2a467892870be0f5e",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/LastLineBeforeOptionsVisitor.cs": {
+          "sha256": "4d1cf7916fad7b3552d3535fd1d7777f1f076ece588f2e4aed907df192d7c1e8",
+          "git_blob": "f6cf8e016a5e7eed46a6afcab81ab292671058c8",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/LiteralValueVisitor.cs": {
+          "sha256": "b12a53854b1c8fbb0c8a67ec9c7274330b235cd9eef73546c5a1cd0de3c9ce65",
+          "git_blob": "40c55649117ec314c6e55f5002f2886f31bec59e",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/NodeGroupVisitor.cs": {
+          "sha256": "4a8379b059c78ac3afa2ad52b49b9f0b25de17812dde4c0f758d210ed6bceeba",
+          "git_blob": "aa3b257396bcd65b02de6b84f2addb686b51cd28",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/NodeMetadataVisitor.cs": {
+          "sha256": "6b7a2e3490ebb4c62b36168d05d7d7dad2a0e0cd248062c7ccc27bd5f4c2b8be",
+          "git_blob": "81e0abc3ec2e988f0f4f5e8961c1cebbd9e7d4d5",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/NodeTrackingVisitor.cs": {
+          "sha256": "4dc0cab2422a7d4efcd9bf55e131654db53f1dfd6c032799c189b789f98f8aa4",
+          "git_blob": "d6c2fe86cae20c067cf3d71b5d06618fa06efba3",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/PreviewFeatureVisitor.cs": {
+          "sha256": "3f71d0d8a8f23805987d700ae172a912dd561279372ede25a027f5e70a73b8ee",
+          "git_blob": "984ef6bf48c740251689bfa8e868d95509e31ff5",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/StringTableGeneratorVisitor.cs": {
+          "sha256": "2a67b5780bed8a90f88061e67a04e6d4ae97cd8586296b0b5a57b59e88b4561b",
+          "git_blob": "0c193f4d496a769bd4df0d7204eae4e2e1d20829",
+          "mode": "100644"
+        },
+        "YarnSpinner.Compiler/Visitors/UserDefinedTypesListener.cs": {
+          "sha256": "ce154abaeab221b75bd4098719e94df2a33eec86d1199790ed5098ca8437523c",
+          "git_blob": "c34705431d886910adb66836c97263cfae68e20a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "11ccf106992986cf9ca496c0d9c7038ceba5460678465d29e81f9e41dae491eb"
+        },
+        {
+          "path": "YarnSpinner.Compiler/Visitors/CodeGenerationVisitor.cs#L1-L2",
+          "sha256": "85c907ec8b19f27b65542794efa7ac5b3b57f395d4f812e9887f7085700fbbcc"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "201c434f3c402127f5e56060f68d5e8fb874ff555951117e87cf29cc2aa01224",
+          "git_blob": "9dadf9d84711b3beaa08a003fa9352858cc1225d"
+        }
+      }
+    },
+    {
+      "name": "terrain3d-tools",
+      "version": "commit-2d1bf6272afe",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/TokisanGames/Terrain3D",
+      "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922",
+      "source_path": "project/addons/terrain_3d/tools",
+      "tree_sha": "1712c378f8f4e606262ff009c614f358bd95cb3f",
+      "files": {
+        "project/addons/terrain_3d/tools/importer.gd": {
+          "sha256": "755e4dfc54aa3664e66da1d761a99b3cac184049644f0f99741b275a2219f61e",
+          "git_blob": "779d293db66578b2d5b784c42a2960230ab78a10",
+          "mode": "100644"
+        },
+        "project/addons/terrain_3d/tools/importer.gd.uid": {
+          "sha256": "ff18e81083bea723ccddb164c08b13d6b0b918f086d5a0e080a72653adf24f13",
+          "git_blob": "7a59538bb0b0877cc7cb8c2bee4d1f787c702a51",
+          "mode": "100644"
+        },
+        "project/addons/terrain_3d/tools/importer.tscn": {
+          "sha256": "c357e98de6472917e5b047fd5c7aeefb3c8ea9a141ba6c9cb1e637ac8024ee1e",
+          "git_blob": "4bc43c38d4df91dd8089d36799167c55aeeda826",
+          "mode": "100644"
+        },
+        "project/addons/terrain_3d/tools/region_mover.gd": {
+          "sha256": "7a9c399d8a68f71d1709b6daa551021cc515ebd5d4edeb071bf3cdf818ef5e76",
+          "git_blob": "40987db0820426bd648ba28fd3172e16c27f8fec",
+          "mode": "100644"
+        },
+        "project/addons/terrain_3d/tools/region_mover.gd.uid": {
+          "sha256": "40cade8b3cee60ed48254ba9e73eabdd599408264d68194e886f7e53ed7dcb9d",
+          "git_blob": "0c9b4e5459b313ec6c5108b986b914591c16e1df",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "f7ecc09ce65c97828130728072c5a6ed3cc185d3bf0436e51a15828ad9ceca7c"
+        },
+        {
+          "path": "project/addons/terrain_3d/tools/importer.gd#L1-L1",
+          "sha256": "ec184923a96b29078a9d560dc2a7a3130ad05beab1e181278cbee5104ed7da5c"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7363c83730920dc7963d02cfcb8e211ceca12bb91b145e37e3fe9bf40b03120c",
+          "git_blob": "86e9e00444a934f88a0ae82ac70f1a4bd052f90e"
+        }
+      }
+    },
+    {
+      "name": "terrain3d-utils",
+      "version": "commit-2d1bf6272afe",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/TokisanGames/Terrain3D",
+      "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922",
+      "source_path": "project/addons/terrain_3d/utils",
+      "tree_sha": "3dedfdcf4e69ac78e5c9d1ee6b45f6a660b6f9d0",
+      "files": {
+        "project/addons/terrain_3d/utils/terrain_3d_objects.gd": {
+          "sha256": "a1e04ad8bda68f49c8700193c4818337f3565e7bcdb34947364518f7f32a5dd3",
+          "git_blob": "ec6ea73d50125b8b02c20889c4008118e72a3776",
+          "mode": "100644"
+        },
+        "project/addons/terrain_3d/utils/terrain_3d_objects.gd.uid": {
+          "sha256": "da82247c282269dae5cb783fafc4b6c918b3f47a63889cdb8e724bc17183de91",
+          "git_blob": "3a1e873767dd135856cddd9f06a417c7a759ac2a",
+          "mode": "100644"
+        },
+        "project/addons/terrain_3d/utils/transform_changed_notifier.gd": {
+          "sha256": "ee5e098a23e116fe2f1fcfbc663456038b5f3c13921669029a89c2a0f18f9b23",
+          "git_blob": "f936be45e75fdcb63ec322df19d0724cba512ea8",
+          "mode": "100644"
+        },
+        "project/addons/terrain_3d/utils/transform_changed_notifier.gd.uid": {
+          "sha256": "dc17da28dd55d788a1bacb727a5cfccad7ecb39708b547e268886041c7a28376",
+          "git_blob": "fc43825eaf3eb69b2012939bbddfaa5014f1dd35",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "f7ecc09ce65c97828130728072c5a6ed3cc185d3bf0436e51a15828ad9ceca7c"
+        },
+        {
+          "path": "project/addons/terrain_3d/utils/terrain_3d_objects.gd#L1-L1",
+          "sha256": "ec184923a96b29078a9d560dc2a7a3130ad05beab1e181278cbee5104ed7da5c"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7363c83730920dc7963d02cfcb8e211ceca12bb91b145e37e3fe9bf40b03120c",
+          "git_blob": "86e9e00444a934f88a0ae82ac70f1a4bd052f90e"
+        }
+      }
+    },
+    {
+      "name": "godot-voxel-simple-generation",
+      "version": "commit-6e520932e288",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Zylann/godot_voxel",
+      "commit": "6e520932e288a6e255eca977fb2a580351f0acf3",
+      "source_path": "generators/simple",
+      "tree_sha": "ec94e2abfcb3f37fbbcb87abb8432eac5239a496",
+      "files": {
+        "generators/simple/voxel_generator_flat.cpp": {
+          "sha256": "49177b2743858f0bab3f714a5471a70cbcd904c637363ae93c6095652cd39769",
+          "git_blob": "d896692b6d906d9da6a5d9cd414fe58b151b3268",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_flat.h": {
+          "sha256": "d3bc0a1df15da25d1f018dbb0bdbd167007c5c246b55e84fb052e3ee43420ba2",
+          "git_blob": "b995a4de63f0be04959805a0422007da65a37d0f",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_heightmap.cpp": {
+          "sha256": "1522431e8060e65d1c059d710247a51028c3d6b7b69374fdc960cb85ff89b8e7",
+          "git_blob": "5947e9781b84d11cd12715c6cb8dab1fbcba32d0",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_heightmap.h": {
+          "sha256": "9b3f26b8fe2fbd286c3853bd0f6b93ae50e1400def6ecf08a45bc7066eb50e05",
+          "git_blob": "cfb7b36401c188eabd699331e42561fd0fc794a2",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_image.cpp": {
+          "sha256": "dad05da66a50311236e8c46e559115a69011cd3abe1023a46ba76d19ef77519f",
+          "git_blob": "a510173e42c2431d1d3136673f495b3446942103",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_image.h": {
+          "sha256": "db2ee29a6b729d0e0efd8147db2c5da507faf85f9340673b35646221e314d8f6",
+          "git_blob": "540494cb0fbbfdaf71d587f837450a36c1ba07c5",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_noise.cpp": {
+          "sha256": "f65f6a439b279b2296d377001c2ed3a4fc8bdcf6e7f6565f0b336d17ec81dfab",
+          "git_blob": "43c792153a4098604d96eed1ab8e63645f6cfef8",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_noise.h": {
+          "sha256": "f744ca72f8d1d6d2ef89ab41385e5b395bfbdc9b4a95c1366b55cafd4ecb5869",
+          "git_blob": "2c9417fe45c3e40f1d8f7d20c7689ebb0bd3624b",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_noise_2d.cpp": {
+          "sha256": "9e7f36b873c995378f34de9ef66d6638fce50e04f6b43c2cea3401c4c59557f7",
+          "git_blob": "24d10141dd8e190fa9ddc652a958a0fec17c7ef8",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_noise_2d.h": {
+          "sha256": "cfe45a43815c1a7e9ad0df2caa7aeac920eaad48757586d7daa2bd891f371693",
+          "git_blob": "19e28b21b13bb197fde16d48cc6af998ae1b92ff",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_waves.cpp": {
+          "sha256": "f917fd76b58542512ae7624b3ad882b5cf561856be04ae767d54380914c86a22",
+          "git_blob": "cdafcc6a8ec78c49c3a3000491d1d597ae784f50",
+          "mode": "100644"
+        },
+        "generators/simple/voxel_generator_waves.h": {
+          "sha256": "7f71de0aa62e6e74d79794e0e655a0d6e986a7ec3ed2a373b0bcdb93dbc574e1",
+          "git_blob": "63c2556756b4dd11f3b280d8c4a4821df9cdd79e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "3a1f742145830b5702fe9e7aa2566c5896012a88fb3f70a00d6fd64e9cc203ee"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "88d7d20c75461a11e419e2bbd5bdbc9b2cd4f1fd690a2855cee026c9717ed56c",
+          "git_blob": "b8eba3d282381d282a9ca0719461a35eea4396cf"
+        }
+      }
+    },
+    {
+      "name": "godot-voxel-multipass-generation",
+      "version": "commit-6e520932e288",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Zylann/godot_voxel",
+      "commit": "6e520932e288a6e255eca977fb2a580351f0acf3",
+      "source_path": "generators/multipass",
+      "tree_sha": "4c0038c3c8400fc0cd84674a91ca35acb9ae130d",
+      "files": {
+        "generators/multipass/generate_block_multipass_cb_task.cpp": {
+          "sha256": "b9878a8e681bea7f118f8eed478643d9af16aa2bd3efcd01e45f7794345ebfd3",
+          "git_blob": "451adad71fcf5afe421007757b2ae34b01df626b",
+          "mode": "100644"
+        },
+        "generators/multipass/generate_block_multipass_cb_task.h": {
+          "sha256": "96c7ebc5916374b3f8d44e553f0e65f9c8a47093b0698644a01c75002ddd7600",
+          "git_blob": "9a22a95e043c24c54d5a2fa8b1a415a4392ad77d",
+          "mode": "100644"
+        },
+        "generators/multipass/generate_column_multipass_task.cpp": {
+          "sha256": "6399c61a56cd3288976667e65e387e73e40924118a461078510621b13e5eba04",
+          "git_blob": "4b00cce6cc40af2b8ec4311017e0bc4c9b2a33f0",
+          "mode": "100644"
+        },
+        "generators/multipass/generate_column_multipass_task.h": {
+          "sha256": "e8b71bd5d4031c804c59283297177360f68aee8a9e0d4d12a84459096ad43c7c",
+          "git_blob": "ec6fc32d7bb506c0e1fd24b0fe95de8c717a3b67",
+          "mode": "100644"
+        },
+        "generators/multipass/voxel_generator_multipass_cb.cpp": {
+          "sha256": "6c4cdc15c743f434ea5cfe033da136ccddbeb2f9c87142423b7f56fdfef35700",
+          "git_blob": "db0c8cfe1e1eac8b31a98bb6b434337bf21e3287",
+          "mode": "100644"
+        },
+        "generators/multipass/voxel_generator_multipass_cb.h": {
+          "sha256": "d1b1b09a7a3afa7a5ee477e3dfc2660170aa7f738ca4ee81c63608794f3c10cc",
+          "git_blob": "1f261c12981a9a786b209d6ebee27878f4dae6de",
+          "mode": "100644"
+        },
+        "generators/multipass/voxel_generator_multipass_cb_structs.h": {
+          "sha256": "109699ddf6365e00555c0dafc1d2e176be6bb4f0dc680bba4fb1957562af11af",
+          "git_blob": "63de4c875206369554321972aa9047665b001caf",
+          "mode": "100644"
+        },
+        "generators/multipass/voxel_tool_multipass_generator.cpp": {
+          "sha256": "4a1ad7f87c5da02bac168c5999a82e22ec24fd2042009a1f2c227c85138eee4b",
+          "git_blob": "0e7a7839d7a95eaba9d7c5f11869cc7565786b57",
+          "mode": "100644"
+        },
+        "generators/multipass/voxel_tool_multipass_generator.h": {
+          "sha256": "67bf59300f09d2513420085c0031b7bfa1edb0d21d0c230fb0f3524e9eea9863",
+          "git_blob": "bc9c0da22eec3af3e5c4d963c80a6ee4023b1de3",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "3a1f742145830b5702fe9e7aa2566c5896012a88fb3f70a00d6fd64e9cc203ee"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "88d7d20c75461a11e419e2bbd5bdbc9b2cd4f1fd690a2855cee026c9717ed56c",
+          "git_blob": "b8eba3d282381d282a9ca0719461a35eea4396cf"
+        }
+      }
     }
   ]
 }
