@@ -274,6 +274,22 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertTrue(entry["source_only"])
             self.assertFalse(entry["runtime_enabled"])
 
+    def test_targeted_vfx_and_geometry_alternatives_are_complete_and_inert(self):
+        entries = {e["name"]: e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]}
+        expected = {"jscad-expansions-source": 17, "vatbaker-unity-shader-source": 6,
+                    "godot-screen-effects-source": 22, "webgpu-sph-simulation-source": 2,
+                    "seb-fluid-unity-2d-compute-source": 6}
+        for name, count in expected.items():
+            e = entries[name]
+            self.assertEqual(e["kind"], "git-subtree")
+            self.assertEqual(e["license"], "MIT")
+            self.assertEqual(len(e["files"]), count)
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertEqual(len(entries["jscad-expansions-source"]["upstream_provenance"]), 2)
+        self.assertEqual(len(entries["webgpu-sph-simulation-source"]["upstream_provenance"]), 1)
+        self.assertFalse(any("fxaa" in p.lower() for name in expected for p in entries[name]["files"]))
+
     def test_sculta_additional_scopes_are_complete_and_inert(self):
         packages = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
         entries = {e["source_path"]: e for e in packages if e["name"].startswith("sculta-")}

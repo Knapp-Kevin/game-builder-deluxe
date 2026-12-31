@@ -335,3 +335,19 @@ Only capability gaps from the existing backlog; no broader discovery.
 | [simple-linear-scale](https://github.com/tmcw-up-for-adoption/simple-linear-scale/tree/29d243115b2d8a9ece0c1b24e2a3de7ea294b7b2) | Not observed / 2015-08-24 | ISC declared, no exact LICENSE file | Derivative comparator only; excluded. |
 
 See [exact admission boundaries](docs/COMPONENT_ADMISSION.md#independent-alternatives-and-clarification-window-2026-12-30).
+
+## Geometry attribution and independent shader sources (2026-12-30)
+
+| Repository / revision | Last commit | License and disposition | Prerequisites |
+|---|---|---|---|
+| [JSCAD](https://github.com/jscad/OpenJSCAD.org/tree/c0c34d0e6db988acb19b00fd7eef389c9cfbced9) | 2026-12-27 | MIT; 17-file pinned source scope, CSG comparator notices | Node/JSCAD modeling dependencies unqualified |
+| [Historical JSCAD CSG](https://github.com/jscad/csg.js/tree/054604309613a40b500f040169b8cd8ed9413343) (~220 stars) | 2019-06-21 | Exact MIT LICENSE; historical attribution only | Not installed |
+| [Original CSG](https://github.com/evanw/csg.js/tree/a8512afbac3cf503195870f7ef11c0a32f36c6d4) (~1.9k stars) | 2012-08-19 | Exact MIT LICENSE; original-author attribution only | Not installed |
+| [VatBaker](https://github.com/fuqunaga/VatBaker/tree/9c5f1ca35200557d45df855f60e7b89105cbb7e2) | 2025-03-03 | Exact MIT package/root, separately licensed example asset excluded; 6-file pin | Unity 2021.3 and separately supplied VAT textures |
+| [Godot demos](https://github.com/godotengine/godot-demo-projects/tree/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e) | 2026-12-11 | Exact MIT LICENSE.md; 22-file screen-shader pin | Godot, separate texture rights |
+| [WebGPU SPH](https://github.com/MehdiSaffar/webgpu-sph/tree/2fa3c0dfac5022becca64c43733ece47f9130c52) (1 star snapshot) | 2024-04-18 | Exact MIT and historical Lague MIT notices; 2-file pin | WebGPU, supporting simulation dependencies |
+| [Sebastian Lague Fluid-Sim](https://github.com/SebLague/Fluid-Sim/tree/2713e8a14fa7e38f0c2e027075c92ee2eeee53f2) (~1.3k stars repository snapshot) | 2023-12-24 reviewed revision | Exact MIT; 6-file pin | Unity 2022.3, GPU and separate dispatch/buffers |
+| [David Li Fluid](https://github.com/dli/fluid/tree/ac3ee551ee33caaf4c0aa38da21e2be5562fd5ab) | 2016-06-29 | Exact MIT root, unidentified FXAA origin; held | WebGL |
+| [jeantimex/fluid](https://github.com/jeantimex/fluid/tree/9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f) | 2026-04-16 | Exact MIT LICENSE.txt, wider shader review not completed; held | WebGPU |
+
+Star snapshots not observed for all sources; no inferred figures. Additional web-screened candidates with no exact license audit (including GPL-labeled GPU-Fluid-Experiments and unlicensed-labeled fluidwebgl) were not selected. See [scoped admission evidence](docs/COMPONENT_ADMISSION.md#jscad-provenance-resolution-and-targeted-vfx-alternatives-2026-12-30).

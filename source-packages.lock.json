@@ -12982,6 +12982,433 @@
           "git_blob": "c233ebbdc3b7e52280f9012e6574e2daffa6d454"
         }
       }
+    },
+    {
+      "name": "jscad-expansions-source",
+      "version": "commit-c0c34d0e6db9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/jscad/OpenJSCAD.org",
+      "commit": "c0c34d0e6db988acb19b00fd7eef389c9cfbced9",
+      "source_path": "packages/modeling/src/operations/expansions",
+      "tree_sha": "ac747df8e1847c87129005c7e0599737b016333b",
+      "files": {
+        "packages/modeling/src/operations/expansions/expand.d.ts": {
+          "sha256": "65e6039aa6cf963fb49ce7b32e432a6db445acc488df9248a3dd98309cb3d3e6",
+          "git_blob": "2ba83bb197fb4094373eafaf664d8ec2959ed92a"
+        },
+        "packages/modeling/src/operations/expansions/expand.js": {
+          "sha256": "993cb07f95b6b41f9af1b99ab0b3a64e4f7825d3ea281a05001f74d5c9f2f2f8",
+          "git_blob": "fbf587464db4a394835fd1e3530b5ad605b04963"
+        },
+        "packages/modeling/src/operations/expansions/expand.test.js": {
+          "sha256": "ddc06ed65a0cdcd96db311de53a8f2c186fc075ec785fea272a57688844e6043",
+          "git_blob": "8ba42792ccedbd20125374de40bf7a1a206a964b"
+        },
+        "packages/modeling/src/operations/expansions/expandGeom2.js": {
+          "sha256": "a657e727d4440f0e92569015237de146efcc2ad2c494f325aff3403d37585f5c",
+          "git_blob": "21bf9c6961693465538c2b8a723d910d20cf5dcd"
+        },
+        "packages/modeling/src/operations/expansions/expandGeom3.js": {
+          "sha256": "bba40e429fb90b685c86cb252706989215b833bec3e76b8c5cccfd478cd39d5b",
+          "git_blob": "02e8eac5efecd4e03b8ab6c18f7f8cc92e76068e"
+        },
+        "packages/modeling/src/operations/expansions/expandGeom3.test.js": {
+          "sha256": "4737477ac7d904e841c1c0103cac4e4cceafbbc9f78d31f34d464f3adb4f6e19",
+          "git_blob": "a410781848e6b1a0db57207c99177fad2b50f966"
+        },
+        "packages/modeling/src/operations/expansions/expandPath2.js": {
+          "sha256": "7addfee0f460e2ef0016fd426f652ba0af647bdd9922c88de10f9b5cc5c02093",
+          "git_blob": "51a63e1a4fdfddd490c727ffc669473b50bff91b"
+        },
+        "packages/modeling/src/operations/expansions/expandShell.js": {
+          "sha256": "fa4866ba0ddfe47171b4be69db43cb9188685e83449483d2de78bde1e05524e5",
+          "git_blob": "a31a7d12cf48fc21fd081ec676337255898cbc9d"
+        },
+        "packages/modeling/src/operations/expansions/extrudePolygon.js": {
+          "sha256": "00f2c852c413df6680efc77d4a8b047c2ce9a631f8f25087b1e6eb3c19309239",
+          "git_blob": "958662129618f9b11418dc5700f43e8016451e67"
+        },
+        "packages/modeling/src/operations/expansions/index.d.ts": {
+          "sha256": "a71010382e09deae20098cb7a073db92fb24e2cee0341b2f4cbdd15ce136219f",
+          "git_blob": "973ca237d4f7eccf5a5d38ac0888255da11ba40f"
+        },
+        "packages/modeling/src/operations/expansions/index.js": {
+          "sha256": "691836fa2b4bacc76c4bc466fd3af33b55455f17ef4c0c0a65ce3b616c41157a",
+          "git_blob": "9514309699074030ec60866f36f25826e5304756"
+        },
+        "packages/modeling/src/operations/expansions/offset.d.ts": {
+          "sha256": "564871e379544e4cb8a1a43d22b06380982d28b785d6e0a9a407fa6721e9593f",
+          "git_blob": "245423bb2a00ddd1a9d87827f56c2aa8c67963a5"
+        },
+        "packages/modeling/src/operations/expansions/offset.js": {
+          "sha256": "26c9e6141ff743ccc4c6ee08bba26b86d8dbbc52226674681bc1eadc5b1b003f",
+          "git_blob": "cf03d281fe938cb7097ea1fadeb31969a14cea79"
+        },
+        "packages/modeling/src/operations/expansions/offset.test.js": {
+          "sha256": "5c71d675a0e6d1be0c55733e8a28ce104d7924af5ee90ee14b28676bdac90b93",
+          "git_blob": "b25d76aabc630b9f5111f9203a5ca00e4c21ee1e"
+        },
+        "packages/modeling/src/operations/expansions/offsetFromPoints.js": {
+          "sha256": "412afe478d8e61bc3d4a5630cbf992f19065db70162085890cfe4098bc8e7470",
+          "git_blob": "c8c030e8958dece676f324e6cdd3990bd0df4686"
+        },
+        "packages/modeling/src/operations/expansions/offsetGeom2.js": {
+          "sha256": "ce2b0aed7dadabc9364ff6da702e24f783abfe01bea407ddf0a28523ff227309",
+          "git_blob": "96e8f94485f5bcdefdc4e972f600430e4af2c2f9"
+        },
+        "packages/modeling/src/operations/expansions/offsetPath2.js": {
+          "sha256": "6d43cb220d8a8f97e437c795200456896b60fc38efd5708902b95daed76ad73d",
+          "git_blob": "ae73f6320ed5aa3f05f8f13402bb9bfe63dee6fe"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "bf0a7136796ab8f4573a7a77783d7dfebca4d35a595f0ad160d70a855d4c0cbb"
+        },
+        {
+          "path": "upstream/jscad/csg.js/LICENSE",
+          "sha256": "0b15407a98475d07f516c953db4f72ebfb353529ba5531eb4e79aaa55b217afe",
+          "repository": "https://github.com/jscad/csg.js",
+          "commit": "054604309613a40b500f040169b8cd8ed9413343"
+        },
+        {
+          "path": "upstream/evanw/csg.js/LICENSE",
+          "sha256": "c67f1e0d14a17441c37fdb59341449e09cfab741d6cf159d2996d14477b060eb",
+          "repository": "https://github.com/evanw/csg.js",
+          "commit": "a8512afbac3cf503195870f7ef11c0a32f36c6d4"
+        }
+      ],
+      "provenance_context": {
+        "packages/modeling/README.md": {
+          "sha256": "d7cdd37f31f923b676a17ff399f2d79edab13e3cd630679fa5eb5c4a5a2fd11d",
+          "git_blob": "3fbfdd2b9650935e97d4e5261acf61c4f691bfc9"
+        },
+        "packages/modeling/package.json": {
+          "sha256": "23ebe00712b46babc6589cd589bc8c2dfc69539aedb2a01e002890c8f3b71530",
+          "git_blob": "61e3940ae2cbddb6c0ec8beefa91a01e8e7de52d"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/jscad/csg.js",
+          "commit": "054604309613a40b500f040169b8cd8ed9413343",
+          "files": {
+            "src/api/ops-expandContract.js": {
+              "sha256": "3fc609ecc2405506d875c73fdd691c52d774fe4ceb66b248de4a2775c8f1c3fa",
+              "git_blob": "f72c950f30e58430a30333664cd5d3055f471ac7"
+            },
+            "src/core/math/Polygon3.js": {
+              "sha256": "f5090eec18edc3dbc13644322076d4540257d58415f69a23678875f7e88363e9",
+              "git_blob": "e259588652665d9ac6123068e642ea0ad9361b74"
+            },
+            "README.md": {
+              "sha256": "02affbb335e64f0d83bfdca04908ae64a42f2378d90312837d358e9e1ec132ee",
+              "git_blob": "a3c4b149e21f93bb07ce79886bb999fab7a53fbd"
+            },
+            "csg.js": {
+              "sha256": "8ad6d0ea06d007325caf0d7bfc5d4c09274d2e753f30f6d9220830f93842efd8",
+              "git_blob": "02ce6446e5ea8339c79a6a8e65b65a58e9d7119b"
+            }
+          },
+          "license_note": "Historical expanded-shell construction, distinctive face/edge/corner comments and polygon extrusion correspond to current source; historical author header retained."
+        },
+        {
+          "repository": "https://github.com/evanw/csg.js",
+          "commit": "a8512afbac3cf503195870f7ef11c0a32f36c6d4",
+          "files": {
+            "csg.js": {
+              "sha256": "3e0055252407536964b9a12ad793b6475a9d53c59b088e93794d91f45d4adfcd",
+              "git_blob": "17b7a2f15ab99dab891b4acd34bd2870e94eeaf0"
+            }
+          },
+          "license_note": "Original CSG identified by historical JSCAD header; preserve exact MIT license, not a claim direct copy into each expansion file."
+        }
+      ]
+    },
+    {
+      "name": "vatbaker-unity-shader-source",
+      "version": "commit-9c5f1ca35200",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/fuqunaga/VatBaker",
+      "commit": "9c5f1ca35200557d45df855f60e7b89105cbb7e2",
+      "source_path": "Packages/ga.fuquna.vatbaker/Shader",
+      "tree_sha": "5396c28eb9224036bdde2068d62c28e583640a06",
+      "files": {
+        "Packages/ga.fuquna.vatbaker/Shader/Vat.hlsl": {
+          "sha256": "9967781c389b8abfbc274aa322a177b25e24f1a07fd5dae2a370d5f9ddf618de",
+          "git_blob": "d1d17c44c7239d2b0d8a464dd528e691d8b79bdb"
+        },
+        "Packages/ga.fuquna.vatbaker/Shader/Vat.hlsl.meta": {
+          "sha256": "6a50a9d8d1cd381012c21c30d774af9d9be22c22bb803dc0b56db9458e3bbd36",
+          "git_blob": "c3f158856d4b0509fa191d451277df4be8b1cf09"
+        },
+        "Packages/ga.fuquna.vatbaker/Shader/VatSurfaceStandard.shader": {
+          "sha256": "5e79a8a4fc49c53807db0969ccd1f04449daa44523d383036a05ae7067f499b1",
+          "git_blob": "e2ca378072e104110691128d501a62402b2fdea7"
+        },
+        "Packages/ga.fuquna.vatbaker/Shader/VatSurfaceStandard.shader.meta": {
+          "sha256": "6c1788565aaf40bf9ffbc48d0f0403e28f7830b57dfba87e78cadbc289c49ffa",
+          "git_blob": "5627f34ab5917e8b819ebfb381515062f528beb2"
+        },
+        "Packages/ga.fuquna.vatbaker/Shader/VatUnlit.shader": {
+          "sha256": "f306432f3469375a7c362b35b0f32ce17fda6c3562bff0ee0e217d9d062726de",
+          "git_blob": "6957380f0642dd2f3cc42788edac985998d07f55"
+        },
+        "Packages/ga.fuquna.vatbaker/Shader/VatUnlit.shader.meta": {
+          "sha256": "1169d78a631dc16a9099daf8cfb9d22d015676a59eec5e6e84a324eb388686bb",
+          "git_blob": "2ea39cb0231cb07e5643f76fe015203646ffbf36"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "de937563d45cc2e52536e0fdc1697f0131ef163ac91809f3f0c214c094b8f485",
+          "trailing_newline": false
+        },
+        {
+          "path": "Packages/ga.fuquna.vatbaker/LICENSE.md",
+          "sha256": "5127e5c914be91c8ef008914ee26937c73243fc6d5ad35d439b3126ff44dbf6b",
+          "trailing_newline": false
+        }
+      ],
+      "provenance_context": {
+        "Packages/ga.fuquna.vatbaker/package.json": {
+          "sha256": "b869cb0baa56b3afbb18923a4a5032b2800f142ed2f8d8238190d3586047ce0a",
+          "git_blob": "268f57c232aaae0fdd3b75aaadb74180c923335a"
+        }
+      }
+    },
+    {
+      "name": "godot-screen-effects-source",
+      "version": "commit-64e8cd6dd149",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/godotengine/godot-demo-projects",
+      "commit": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e",
+      "source_path": "2d/screen_space_shaders/shaders",
+      "tree_sha": "c01e12e2ed2f344dceb6d9548ab0aade2c0a29d2",
+      "files": {
+        "2d/screen_space_shaders/shaders/BCS.gdshader": {
+          "sha256": "d16b1455a72efe8d3fb81b2bed595f884df10582dfb223adda4d17a416906dca",
+          "git_blob": "a2c2506ebd7beff375d1023f63a7649b111e3440"
+        },
+        "2d/screen_space_shaders/shaders/BCS.gdshader.uid": {
+          "sha256": "2e4eb653a6c446c8514490c56bdbe2a73eb516f405c5ed0953619cfb278c465a",
+          "git_blob": "9c0dedbd9f1d847b69eb719b238d572da1fce7ac"
+        },
+        "2d/screen_space_shaders/shaders/blur.gdshader": {
+          "sha256": "98fd45705f50430bd475919b5bad1aea3807c89171229b8c382ae2962237f734",
+          "git_blob": "70f7988dd36f2a9ee8ba3699dcd876e098109bbb"
+        },
+        "2d/screen_space_shaders/shaders/blur.gdshader.uid": {
+          "sha256": "400aeffc0a2deba6541705c87b32a71e90564a0df9e6c8bfa204de96bfd95ce7",
+          "git_blob": "7c80b342d483835b181a30e03c0998554e86a21c"
+        },
+        "2d/screen_space_shaders/shaders/contrasted.gdshader": {
+          "sha256": "9d392c6dfbe49fa5b63f0c0666a024a33a4df332a4c18e54f8fec49827cc826b",
+          "git_blob": "e1513fc78c45820fdc8eaa0e024ddf1ac2653a44"
+        },
+        "2d/screen_space_shaders/shaders/contrasted.gdshader.uid": {
+          "sha256": "34bdc79bf50cdd9c5c485468eeb31d47fc7b1253ac3e236a1977619ed7886cb0",
+          "git_blob": "96d84b72321d1d4da386119fa94cdf0b113f0eb5"
+        },
+        "2d/screen_space_shaders/shaders/mirage.gdshader": {
+          "sha256": "412601f0b591da3127ad90ae3f009c7ff65499de0e83e4439e59c42da9cc04dd",
+          "git_blob": "6fdea4e53f5914b177ded8d5887b03131d6137c9"
+        },
+        "2d/screen_space_shaders/shaders/mirage.gdshader.uid": {
+          "sha256": "7abeaabbc5838b46e2e7c671ae5a0dce054bf9d07406f16b716a2aec8f18b7c6",
+          "git_blob": "3a3e4c7d9def1a1e5a4f7ced4c490979849ff605"
+        },
+        "2d/screen_space_shaders/shaders/negative.gdshader": {
+          "sha256": "2f3eec8e15254a593e46e31998cdc23622e594bfd8acf5c0f355d775b4092d4c",
+          "git_blob": "757d15ae68a6ee864f2844208669763fac3751f2"
+        },
+        "2d/screen_space_shaders/shaders/negative.gdshader.uid": {
+          "sha256": "14b4dc9388ab1488ef1e9786018e82fa0829cd7bf6a15383d09a8aaaf2e648de",
+          "git_blob": "ac9fc8cda88453bb397eddcb62af1ba129b9e923"
+        },
+        "2d/screen_space_shaders/shaders/normalized.gdshader": {
+          "sha256": "7a9205ecd874a54c240037e46065ff24de472f14c3cb912edeb5bdd459a78f6b",
+          "git_blob": "254b482b772a36d4387fc5eed20fdb0e5d96473f"
+        },
+        "2d/screen_space_shaders/shaders/normalized.gdshader.uid": {
+          "sha256": "47a5d0f1ed363518148f20586a98565475ef08600c8ceeca0f763a6ad17229b2",
+          "git_blob": "4bb1a3a09a0d75cfeddd59b275f6fb032c801e9f"
+        },
+        "2d/screen_space_shaders/shaders/old_film.gdshader": {
+          "sha256": "05e144adb0a8ecf563e61599aa0630998e99604736f4925bdfbfe515e9c6792a",
+          "git_blob": "d7c0ae8b7eabaa68c51a9275b5fdcd620075f4c0"
+        },
+        "2d/screen_space_shaders/shaders/old_film.gdshader.uid": {
+          "sha256": "0bd248cb1a2bbd1839b4add85fcd5c7013eb964183aed0c0efff5b9bb3259d65",
+          "git_blob": "89f2f9bd65e6d2b42c6d7bc9f99706e57a360b75"
+        },
+        "2d/screen_space_shaders/shaders/pixelize.gdshader": {
+          "sha256": "5c97088068a2acf02a83b8eb0c3a8a52e006d86a5d4681de7d866dd627e6ab31",
+          "git_blob": "9a70123d2287214c9c6308a87baa4eae234ed9ee"
+        },
+        "2d/screen_space_shaders/shaders/pixelize.gdshader.uid": {
+          "sha256": "2e7c5ae68458061d2974326fa603020371a131eb0e5f39a6eea64cd01cfc0d6c",
+          "git_blob": "61c23e4e58d28ced0491c06045851b7b71ff4797"
+        },
+        "2d/screen_space_shaders/shaders/sepia.gdshader": {
+          "sha256": "74079cafbcfa275cb181cac3fd28055e68d5659e1dee07bfc72e2b0ab28651dc",
+          "git_blob": "4ca4403f20cd12d22698560ee6ccee5ac5653afc"
+        },
+        "2d/screen_space_shaders/shaders/sepia.gdshader.uid": {
+          "sha256": "52c0eb15733daf4818019e84240c11216c8b87dede6b8b9922886351f6183064",
+          "git_blob": "5dad2a0405171902251effb2d03638db324821e6"
+        },
+        "2d/screen_space_shaders/shaders/vignette.gdshader": {
+          "sha256": "ac718ecf120804cdc574df4d016e7e0d0f2425d8a1d2183ed873166544a47fb3",
+          "git_blob": "ae90296644f4d797e9c133ca1c28c74139abd95f"
+        },
+        "2d/screen_space_shaders/shaders/vignette.gdshader.uid": {
+          "sha256": "f64b750b5b28297cf99e0b9b543ac30c6a47a20b99984cab00425643bfd8043f",
+          "git_blob": "3cbf22c242f579afb9a889d8726b900ec90de1ae"
+        },
+        "2d/screen_space_shaders/shaders/whirl.gdshader": {
+          "sha256": "a6c2c0d7132a778fbcfbfc7598f6abfafb4b66858a6b07e22ffe94919e90ce19",
+          "git_blob": "bf42bbd1b399c006cfde04c5b4490db9c378f004"
+        },
+        "2d/screen_space_shaders/shaders/whirl.gdshader.uid": {
+          "sha256": "7d36b6ec456decb389b7bd7b8da3ea7198c55d2c05fbfe68fa4f9090e8e249ed",
+          "git_blob": "09b338ac575f6cb1c25b76291120237b6349a2ea"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "0339177149b474f7ff676d32218ecb3a8f2538955610023c3769763720d09e4c"
+        }
+      ],
+      "provenance_context": {
+        "2d/screen_space_shaders/README.md": {
+          "sha256": "4654d7d3436c672f4b814e60ce3c345e2ba0268afa5dae435ce0948fd9972ace",
+          "git_blob": "51bf80222ec2be5dcb0d0593221abbc1ea7b69ee"
+        }
+      }
+    },
+    {
+      "name": "webgpu-sph-simulation-source",
+      "version": "commit-2fa3c0dfac50",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/MehdiSaffar/webgpu-sph",
+      "commit": "2fa3c0dfac5022becca64c43733ece47f9130c52",
+      "source_path": "src/lib/GPUSimulation",
+      "tree_sha": "60add8244b9269156b04d6c20007c91bc450aaed",
+      "files": {
+        "src/lib/GPUSimulation/GPUSimulation.ts": {
+          "sha256": "50aa76625793cfd413f4603f416ba91150f7aac0bfb55c3162826395c88761b7",
+          "git_blob": "f3269a5b51df71eebd27878b70449c3a5c8de1dd"
+        },
+        "src/lib/GPUSimulation/simulation.wgsl": {
+          "sha256": "a29f6cc582035e31ec41e8f193a8989fb8907f5fd115e60cae1291b2b30ecc7a",
+          "git_blob": "5f0896c02035cc5dcbadf7b21754a33893072434"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "469162ebe06673e0528c0817f4937235b4029688fd042b5cf1ef44e480d11bd8"
+        },
+        {
+          "path": "upstream/SebLague/Fluid-Sim/LICENSE",
+          "sha256": "9e434653b48fba3fd01dfc442bdb399d70eada1ff3368cfa4fe170535cb99d5d",
+          "repository": "https://github.com/SebLague/Fluid-Sim",
+          "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "e5e67ba91344d1c41f6b51d91886ec5d190cdda512fa4eeb37ca68589c21d56c",
+          "git_blob": "badd7f097be5a5a09b6e13ca9b2492eab0af10d5"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/SebLague/Fluid-Sim",
+          "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+          "files": {
+            "Assets/Scripts/Sim 2D/Compute/SpatialHash.hlsl": {
+              "sha256": "b7ee24c735b94e5a3b52bb919436092cfcc1382bb8e490970f58a663ef3d43b4",
+              "git_blob": "8ad8614ac4f177e36c2c177338dbdda6d41ec9a3"
+            },
+            "Assets/Scripts/Sim 2D/Compute/FluidSim2D.compute": {
+              "sha256": "9fc56c5bf292347c09c413add334a6f62daa3608ba96c9406a74d73f61457bd4",
+              "git_blob": "aedbbb1386ee6abdd2cfe5f0306cfed9fae12807"
+            },
+            "Assets/Scripts/Sim 2D/Compute/FluidMaths2D.hlsl": {
+              "sha256": "1dbbc0795f7a66b9e42350a786deed837ead170509a8a98cb4877803ad632403",
+              "git_blob": "97f6c07af0b4a205538f2d9bf2227dd32351629f"
+            }
+          },
+          "license_note": "Pre-April-2024 MIT comparator: hash constants 15823 and 9737333, two-density neighbor lookup and pressure/viscosity structure correspond; preserve both MIT notices."
+        }
+      ]
+    },
+    {
+      "name": "seb-fluid-unity-2d-compute-source",
+      "version": "commit-2713e8a14fa7",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/SebLague/Fluid-Sim",
+      "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+      "source_path": "Assets/Scripts/Sim 2D/Compute",
+      "tree_sha": "0a5f479f32cc4d50ca44eaa28e0feae156fac824",
+      "files": {
+        "Assets/Scripts/Sim 2D/Compute/FluidMaths2D.hlsl": {
+          "sha256": "1dbbc0795f7a66b9e42350a786deed837ead170509a8a98cb4877803ad632403",
+          "git_blob": "97f6c07af0b4a205538f2d9bf2227dd32351629f"
+        },
+        "Assets/Scripts/Sim 2D/Compute/FluidMaths2D.hlsl.meta": {
+          "sha256": "0ee1dabc4784013b7ae1c0602f082c1296048b3a58d19f0f265ec18ac6904243",
+          "git_blob": "94168f779e298012a6249bbf76119efb35ec3069"
+        },
+        "Assets/Scripts/Sim 2D/Compute/FluidSim2D.compute": {
+          "sha256": "9fc56c5bf292347c09c413add334a6f62daa3608ba96c9406a74d73f61457bd4",
+          "git_blob": "aedbbb1386ee6abdd2cfe5f0306cfed9fae12807"
+        },
+        "Assets/Scripts/Sim 2D/Compute/FluidSim2D.compute.meta": {
+          "sha256": "d285dee57e87a86997545e97ff171a3b051e839a024fe18fffefae4b0e658f19",
+          "git_blob": "4cb19496383fcdf47c432fc341435c36c0076309"
+        },
+        "Assets/Scripts/Sim 2D/Compute/SpatialHash.hlsl": {
+          "sha256": "b7ee24c735b94e5a3b52bb919436092cfcc1382bb8e490970f58a663ef3d43b4",
+          "git_blob": "8ad8614ac4f177e36c2c177338dbdda6d41ec9a3"
+        },
+        "Assets/Scripts/Sim 2D/Compute/SpatialHash.hlsl.meta": {
+          "sha256": "6f2fac24e7e316f80f7bf11eedcc1c21de7742fd2e09cf69b42dd3ce78e9afae",
+          "git_blob": "31039901f6a39fda1539eb1fd5dcc325590a81fa"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9e434653b48fba3fd01dfc442bdb399d70eada1ff3368cfa4fe170535cb99d5d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "04bb6536302225bb9b7b9d9fdbd27733e7b4ce280f582539a71548576428006d",
+          "git_blob": "099f5fff747494377d8b280473c47dcf1feb716b"
+        }
+      }
     }
   ]
 }
