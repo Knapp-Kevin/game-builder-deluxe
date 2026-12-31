@@ -6,7 +6,7 @@ The orchestrator supports six distinct engine/runtime targets with eight origina
 
 | Engine / source | Admission | Evidence | Remaining |
 |---|---|---|---|
-| Godot 4 | Three original templates | 3/3 headless playtests; original 2D Godot 4.8 PCK byte reproducibility, engine-injected keyboard/controller and fresh restart ([evidence](GODOT_CLOSURE_QUALIFICATION.md)) | Visual/human/physical-device review, production persistence and official release executable; [diagnostic recovery and custom Linux executable](GODOT_DELIVERY_RECOVERY.md) passed separately |
+| Godot 4 | Three original templates | 3/3 headless playtests; original 2D Godot 4.8 PCK byte reproducibility, engine-injected keyboard/controller and fresh restart ([evidence](GODOT_CLOSURE_QUALIFICATION.md)); [official Godot 4.8 Linux x86-64 2D release packaging and integrated CPU performance](GODOT_RELEASE_PERFORMANCE.md) | Visual/human/physical-device review, production persistence, clean-machine and other platforms |
 | Unity 6 | Original C# project and editor scene creation command | Original batch build and standalone smoke harness; runner unit tests | Installed-editor execution and visual Play Mode |
 | Unreal Engine 5.6 | Original C++ module, game/editor targets and default GameMode | Original UBT, map and standalone game harness; runner unit tests | Installed-editor execution, visual PIE and packaging |
 | Bevy 0.18.1 | Original Rust source | `rustc --edition 2024 --test src/lib.rs`: 2/2 rule tests; real headless ECS smoke and graphical cargo check | Visual rendering and physical input |

@@ -268,3 +268,88 @@ class ReadmeInventoryTests(unittest.TestCase):
             self.assertEqual(row["result"]["source"],
                              "initial" if row["case"] == "both_invalid" else "backup.json")
             self.assertEqual(row["result"]["state"]["x"], 100 if row["case"] == "both_invalid" else 340)
+
+    def test_godot_verified_official_release_evidence(self):
+        import hashlib
+        e = json.loads((ROOT / "docs/evidence/godot-official-release.json").read_text())
+        for field, script in [("reproducer_sha256", "reproduce_godot_official_release.py"),
+                              ("helper_sha256", "reproduce_godot_closure.py")]:
+            self.assertEqual(e[field], hashlib.sha256((ROOT / "tests" / script).read_bytes()).hexdigest())
+        self.assertEqual(e["godot"], e["template_version"])
+        self.assertEqual(e["archive_version"], "4.8.stable")
+        self.assertEqual(e["archive_size"], 1351038273)
+        self.assertEqual(e["archive_sha256"], "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78")
+        self.assertEqual(len(e["archive_sha512"]), 128)
+        self.assertEqual(e["member"], "templates/linux_release.x86_64")
+        self.assertEqual(e["target"], "linux-x86_64")
+        self.assertNotEqual(e["template_sha256"], e["editor_sha256"])
+        self.assertEqual(e["template_bytes"], 75827976)
+        self.assertTrue(e["raw_executable_identical"])
+        self.assertEqual(len(e["runs"]), 2)
+        self.assertEqual(*e["runs"])
+        r = e["runs"][0]
+        self.assertEqual(r["executable_bytes"], 75834024)
+        self.assertEqual(r["embedded_pck_offset"], e["template_bytes"])
+        self.assertEqual(r["embedded_pck_offset"] + r["embedded_pck_bytes"], r["executable_bytes"])
+        self.assertEqual(r["executable_sha256"], "19d1395af9b97e741250d1856f5ff3e90470582547c403197ae9624b10bff1f1")
+        self.assertEqual(r["export_exit"], 0)
+        self.assertEqual(r["launch"], "PLAYTEST PASS")
+        self.assertEqual(r["sidecar_count"], 0)
+        for key in ("clean_machine", "distribution", "physical_playtest"):
+            self.assertEqual(e[key], "NOT_RUN")
+        self.assertIn("docs/GODOT_RELEASE_PERFORMANCE.md", (ROOT / "README.md").read_text())
+        self.assertIn("docs/ACTIVE_BUILD_READINESS.md", (ROOT / "README.md").read_text())
+
+    def test_godot_integrated_gameplay_baseline_preserves_outliers(self):
+        import hashlib
+        import math
+        e = json.loads((ROOT / "docs/evidence/godot-gameplay-baseline.json").read_text())
+        official = json.loads((ROOT / "docs/evidence/godot-official-release.json").read_text())
+        for field, script in [("reproducer_sha256", "reproduce_godot_gameplay_baseline.py"),
+                              ("helper_sha256", "reproduce_godot_closure.py")]:
+            self.assertEqual(e[field], hashlib.sha256((ROOT / "tests" / script).read_bytes()).hexdigest())
+        self.assertEqual(e["godot"], official["godot"])
+        self.assertEqual(e["engine_sha256"], official["editor_sha256"])
+        self.assertEqual(e["rendered_frame_time"], "NOT_RUN")
+        self.assertEqual(e["physical_playtest"], "NOT_RUN")
+        self.assertEqual(e["target_hardware_budget"], "NOT_ESTABLISHED")
+        self.assertEqual(e["logical_tick_hz"], 60)
+        self.assertEqual([group["agents"] for group in e["runs"]], [32, 128])
+        total_ticks = total_rays = total_paths = misses = 0
+        traces = []
+        for group, blocked, moves, points in zip(e["runs"], (1872, 7031), (11484, 45780), (4205, 16645)):
+            self.assertTrue(group["deterministic_counts_and_trace"])
+            runs = group["repetitions"]
+            self.assertEqual(len(runs), 3)
+            self.assertEqual(len({r["trace_sha256"] for r in runs}), 1)
+            traces.append(runs[0]["trace_sha256"])
+            for r in runs:
+                self.assertEqual(r["source"], official["runs"][0]["source"])
+                self.assertEqual(r["agents"], group["agents"])
+                self.assertEqual(r["warmup_ticks"], 60)
+                self.assertEqual(r["measured_ticks"], 360)
+                self.assertEqual(r["obstacles"], 42)
+                self.assertEqual(r["repath_period"], 24)
+                self.assertEqual(r["rays"], group["agents"] * 360)
+                self.assertEqual(r["repaths"], group["agents"] * 15)
+                self.assertEqual(r["blocked_rays"], blocked)
+                self.assertEqual(r["actor_moves"], moves)
+                self.assertEqual(r["path_points"], points)
+                self.assertEqual(r["goal_ticks"], 21)
+                self.assertEqual(r["final_player"], [100, 270, False])
+                self.assertGreaterEqual(r["static_memory_peak_bytes"], r["static_memory_bytes"])
+                for samples, stats in [("script_us", "script_stats"), ("headless_frame_interval_us", "headless_frame_interval_stats")]:
+                    ordered = sorted(r[samples])
+                    self.assertEqual(len(ordered), 360)
+                    actual = r[stats]
+                    self.assertEqual(actual["min_us"], ordered[0])
+                    self.assertEqual(actual["max_us"], ordered[-1])
+                    for pct in (50, 95, 99):
+                        self.assertEqual(actual[f"p{pct}_us"], ordered[math.ceil(pct*len(ordered)/100)-1])
+                    self.assertEqual(actual["over_60hz_tick_budget"], sum(x > 1e6/60 for x in ordered))
+                misses += r["script_stats"]["over_60hz_tick_budget"]
+                total_ticks += r["measured_ticks"]
+                total_rays += r["rays"]
+                total_paths += r["repaths"]
+        self.assertNotEqual(*traces)
+        self.assertEqual((total_ticks,total_rays,total_paths,misses), (2160,172800,7200,3))
