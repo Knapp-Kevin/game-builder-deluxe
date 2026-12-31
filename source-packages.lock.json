@@ -13769,6 +13769,87 @@
           "git_blob": "0e9ee1eb6f929d84881dc0467926c7f82193c4ec"
         }
       }
+    },
+    {
+      "name": "waterball-mls-mpm-source",
+      "version": "commit-94130dced92b",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/matsuoka-601/WaterBall",
+      "commit": "94130dced92b083ece104ff8fbaf559949d86635",
+      "source_path": "mls-mpm",
+      "tree_sha": "731ae9737ff4a60f0f31e8e1e03b7d2188bda475",
+      "files": {
+        "mls-mpm/clearGrid.wgsl": {
+          "sha256": "1172df2658a54341198d9abcb419c092f8b5a3df8413d36da863b383e5dfaf34",
+          "git_blob": "8c154a645ac0134b3a0d478be469ed62c57dda79"
+        },
+        "mls-mpm/copyPosition.wgsl": {
+          "sha256": "927ad344cf762f1dcad2909fb9edc2cefd39c1e9cebbfb5b3a45064cba91ae39",
+          "git_blob": "8fe19961e7e06b05a6b92886def1aceb72137db7"
+        },
+        "mls-mpm/g2p.wgsl": {
+          "sha256": "08f0399b7c35b684a7e1db5cad440a2c4ea6eb3a597d6ffa1b9f233332a91aac",
+          "git_blob": "6fc3fcaef8f564d24c76ef310a623dceca4f004f"
+        },
+        "mls-mpm/mls-mpm.ts": {
+          "sha256": "d62d2de79a675fce698f70525e9018110e2a9909cafcf0cb19ad8a8f02c7503c",
+          "git_blob": "dd08a303fce312f1ecc64069696dbe6a1355961f"
+        },
+        "mls-mpm/p2g_1.wgsl": {
+          "sha256": "6990931f5e53db85aef4df839bbf619df54ff8d64215316511e1cbf55d95a97f",
+          "git_blob": "66f5eab53a43991a8ca58b10cb877f96b892def6"
+        },
+        "mls-mpm/p2g_2.wgsl": {
+          "sha256": "c7a1c300b6d6b4e54edf8b31d1ed760efe76fdd385945e6eb0204d287e675196",
+          "git_blob": "527948e6c493180fa555231b15ac78d493b89ca7"
+        },
+        "mls-mpm/spawnParticles.wgsl": {
+          "sha256": "a31b15d3a527b97dd57497519a73b6e431bd9bb040cf1a15d7c94ccf0d0b187b",
+          "git_blob": "0793fdd8aa12691adedb8e13cb4e0765948e8055"
+        },
+        "mls-mpm/updateGrid.wgsl": {
+          "sha256": "dce069801d8398d856dc91b78bccb79413469b213311c1ce389147b63b81efa5",
+          "git_blob": "a6e1787503b95efa75b11834193136155e3a7ed5"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "7f265ec09ad9301c68f559b816866b1d4c826a958d25e8e214c5e3a28735a64e"
+        },
+        {
+          "path": "upstream/nialltl/incremental_mpm/LICENSE",
+          "sha256": "ba5890ffb3abfcf33a2974ed5532ea2d8db80aa942969ad49abfb280968e62c9",
+          "repository": "https://github.com/nialltl/incremental_mpm",
+          "commit": "2c4659230ec1added189913da11ed67f182f5b4d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "96106c1df0e366ada033325995c047192a73d1eb5437998120c303e4fed82b0a",
+          "git_blob": "db361c2991fb1f7f15d8128f1027f2dff9e6da2e"
+        },
+        "package.json": {
+          "sha256": "0189e216b8c615a319e18dbeac78975552568284e38ad50d4325038d11e22eb9",
+          "git_blob": "a7a52dbffea7fe575ceaf578861b2061873ab346"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/nialltl/incremental_mpm",
+          "commit": "2c4659230ec1added189913da11ed67f182f5b4d",
+          "files": {
+            "Assets/3. MLS_MPM_Fluid_Multithreaded/MLS_MPM_Fluid_Multithreaded.cs": {
+              "sha256": "d1fee285294df0bc38cb0db1c92dc84a7552cc101f99f676197f79909891d591",
+              "git_blob": "2794e84a813b3e2c1eba34eb617653f5b18e1da4"
+            }
+          },
+          "license_note": "Guide explicitly links this MIT example. Matching quadratic weights, density/volume, pressure clamp, viscosity strain and eq_16_term_0 momentum scatter structure; WaterBall extends 2D C# to 3D WGSL. Retain exact original MIT notice."
+        }
+      ]
     }
   ]
 }

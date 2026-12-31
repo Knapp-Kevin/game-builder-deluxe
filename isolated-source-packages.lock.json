@@ -15503,6 +15503,322 @@
           "git_blob": "4a727ea70405f89eddad9f7a3c94e4e5f2234e26"
         }
       }
+    },
+    {
+      "name": "libfluid-mac-grid-source-selection",
+      "version": "commit-cb78d82a34b3",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/lukedan/libfluid",
+      "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8",
+      "source_path": "src",
+      "tree_sha": "65a810bfa7e13e10a8a371f139f9f0619b1f620f",
+      "files": {
+        "src/mac_grid.cpp": {
+          "sha256": "d1cedc0ad198ea5661892b500ee004d5da8ca36b72cfb5b2446dd77270b956dd",
+          "git_blob": "d714ca700c57c0f1aa8e9e2bfa35fb3e8404c841",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "src/data_structures/obstacle.cpp": {
+          "mode": "100644",
+          "git_blob": "26199aa67018a6f28aa00b01d7ff459f62a95cea",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/data_structures/point_cloud.cpp": {
+          "mode": "100644",
+          "git_blob": "f664412fa18e0e39ade2882302c07d176fc93393",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/math/intersection.cpp": {
+          "mode": "100644",
+          "git_blob": "440f8b7550e9a0ad911fd6ff08c323821340d51c",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/math/warping.cpp": {
+          "mode": "100644",
+          "git_blob": "7070589fb28463a683e39952884dd256290d483e",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/mesher.cpp": {
+          "mode": "100644",
+          "git_blob": "8eb2611e83118e6c5760c454ae6b02041b0fb7a4",
+          "reason": "Paul Bourke marching-cubes tables provenance unresolved"
+        },
+        "src/pressure_solver.cpp": {
+          "mode": "100644",
+          "git_blob": "d379661ffbc14f5b7a76ffc5fcca798580e80301",
+          "reason": "Pressure solver provenance: GridFluidSim3D Zlib comparator outside allowlist"
+        },
+        "src/renderer/aabb_tree.cpp": {
+          "mode": "100644",
+          "git_blob": "7bd0a17b8af95268c099a9f0a548605d7a6c1df1",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/bidirectional_path_tracer.cpp": {
+          "mode": "100644",
+          "git_blob": "3206feda57a763c791a7b57fb5522c600b5d9612",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/bsdf.cpp": {
+          "mode": "100644",
+          "git_blob": "427c5218b6d60113a43023d4bf37f14638cf9936",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/camera.cpp": {
+          "mode": "100644",
+          "git_blob": "b65f6e817c436dd59282674d35286f39b1ccf68d",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/fresnel.cpp": {
+          "mode": "100644",
+          "git_blob": "32072eba06e52757caa107fc18bf9cb6e437c4b5",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/material.cpp": {
+          "mode": "100644",
+          "git_blob": "5ccfd7e58f300c3c4620e7d1a79156ec93a4cffa",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/path_tracer.cpp": {
+          "mode": "100644",
+          "git_blob": "f527292dfbd21042cdecc8c4ee3c4558e3a45425",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/primitive.cpp": {
+          "mode": "100644",
+          "git_blob": "43a06aa704dd5b866f8e10f5f897fd4f5daf364d",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/renderer/scene.cpp": {
+          "mode": "100644",
+          "git_blob": "8011709c1679bd24653c36f16930a0e8d19cdf6d",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "src/simulation.cpp": {
+          "mode": "100644",
+          "git_blob": "c715b668432b39b0829eb60f1650412764785e46",
+          "reason": "Shiokaze derivative source provenance unresolved"
+        },
+        "src/voxelizer.cpp": {
+          "mode": "100644",
+          "git_blob": "a844fe519ffa9bb852c3d18ee220e34638789dc2",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        }
+      },
+      "provenance_context": {
+        "README.md": {
+          "sha256": "39895c0cb221eff3bc8e7a8face19e3322548b4ea0fb62c1183728b7e9f09ffb",
+          "git_blob": "9fa9dbdb085a6b3ab56e8bcc75f05238e5e152a5"
+        },
+        ".gitmodules": {
+          "sha256": "7e8f90508c892563ecaa748a8a2566043bf880e3cf7fd469e356b12b3d3d1c7c",
+          "git_blob": "7024beadb958b78c7bf2a86bdd19cdb79166d65f"
+        }
+      }
+    },
+    {
+      "name": "libfluid-mac-grid-header-selection",
+      "version": "commit-cb78d82a34b3",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/lukedan/libfluid",
+      "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8",
+      "source_path": "include/fluid",
+      "tree_sha": "c1477b25c39c64926a8859951d3a7451a80ccb67",
+      "files": {
+        "include/fluid/data_structures/grid.h": {
+          "sha256": "80ea96109bbc0b3021af8c003d3678acd0bdcc46a1bf47c277651b907b784a0f",
+          "git_blob": "7102ca99aca25b806b7ae521a602c80b7943d4b1",
+          "mode": "100644"
+        },
+        "include/fluid/mac_grid.h": {
+          "sha256": "8b669638c8eeb5dc3e91a574187aa5987835fcb944c5a2bce87a045729565aca",
+          "git_blob": "ab61be896d2a958a0716ddc8c1242a2ab85ef302",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "include/fluid/data_structures/aab.h": {
+          "mode": "100644",
+          "git_blob": "283f688bc95227f7db858ab3710ed1494be4bc81",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/data_structures/mesh.h": {
+          "mode": "100644",
+          "git_blob": "5b21733bb83ad2a9bd8d65f5df559dd9acb27697",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/data_structures/obstacle.h": {
+          "mode": "100644",
+          "git_blob": "e8786d14b0e0a11828ec38ff0373c3598002db77",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/data_structures/point_cloud.h": {
+          "mode": "100644",
+          "git_blob": "e071c44f658e86e16947be0cc90824d77ffad896",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/data_structures/short_vec.h": {
+          "mode": "100644",
+          "git_blob": "193a40f8b10e31741b34edc1df20d4cee7ad7009",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/data_structures/source.h": {
+          "mode": "100644",
+          "git_blob": "8bc865dae3fb19ca59e28f1840a755f535d4b6d7",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/data_structures/space_hashing.h": {
+          "mode": "100644",
+          "git_blob": "736e05068c9487f92895be3db98cc613ef1d052d",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/math/constants.h": {
+          "mode": "100644",
+          "git_blob": "76fac5bdac37b6f38a29dc8b4af4f2a88117b7fa",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/math/intersection.h": {
+          "mode": "100644",
+          "git_blob": "c787c98fd49489f9dae18362d42312c7a340d682",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/math/mat.h": {
+          "mode": "100644",
+          "git_blob": "c453678640c6b4328ccdc29d90879a19088f1e9a",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/math/vec.h": {
+          "mode": "100644",
+          "git_blob": "2a053fc5d1991d6afa4d7d48763f1a3e8f68fce8",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/math/vec_simd.h": {
+          "mode": "100644",
+          "git_blob": "b384d7e135cd035edb22af6e729afc76d95d45b9",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/math/warping.h": {
+          "mode": "100644",
+          "git_blob": "15926897e1439578298cf0bb5aaa8aadac946281",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/mesher.h": {
+          "mode": "100644",
+          "git_blob": "27ffb82313819ad0cb0e8177fc166e7821b6bc44",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/misc.h": {
+          "mode": "100644",
+          "git_blob": "8d29e83ab7603a16bb3cb5a87c8d86b8d43692a3",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/pressure_solver.h": {
+          "mode": "100644",
+          "git_blob": "2ffa72cb7852945509b09ce86c23d306a3162737",
+          "reason": "Pressure solver provenance: GridFluidSim3D Zlib comparator outside allowlist"
+        },
+        "include/fluid/renderer/aabb_tree.h": {
+          "mode": "100644",
+          "git_blob": "c3d0f0b32f8859f92135d0ac2454867fbd6d42af",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/bidirectional_path_tracer.h": {
+          "mode": "100644",
+          "git_blob": "817927f6754c077d249bb849919e5b869f045865",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/bsdf.h": {
+          "mode": "100644",
+          "git_blob": "0b9a68ccc60a7b1f711e60a0726e52f9945e90e1",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/camera.h": {
+          "mode": "100644",
+          "git_blob": "c7e630514d10772b5ab876d7e1308b6aa4c3c008",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/common.h": {
+          "mode": "100644",
+          "git_blob": "1f3589be3a0f876532263325678fc99e0c29f40d",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/fresnel.h": {
+          "mode": "100644",
+          "git_blob": "5474b7251e7312658a9f528812dce823751c0430",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/material.h": {
+          "mode": "100644",
+          "git_blob": "5c7db7396cf8aad7dd9f2cdfea2915f1a5b3f65e",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/path_tracer.h": {
+          "mode": "100644",
+          "git_blob": "5a115278c3780754b2b31a5f69aee34058cfc1d8",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/primitive.h": {
+          "mode": "100644",
+          "git_blob": "5963d463ca47dc574f358f9bf41fa7e7d47c829f",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/rendering.h": {
+          "mode": "100644",
+          "git_blob": "47a0f07bc5b416a3b173dce57a2f3ff891ea8623",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/scene.h": {
+          "mode": "100644",
+          "git_blob": "9264d9cffa5bdac988d347185689afdf8869c151",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/renderer/spectrum.h": {
+          "mode": "100644",
+          "git_blob": "036113ec8a8e0080c6eddcc3a1450d855fbc2289",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/simulation.h": {
+          "mode": "100644",
+          "git_blob": "d8ec5c14366d0a2eae9cfa4c4436b84fdf63af2f",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        },
+        "include/fluid/voxelizer.h": {
+          "mode": "100644",
+          "git_blob": "3fb58302048e82357ba46e6b43e737a63fc0a5a5",
+          "reason": "Outside bounded MAC grid data structure/interpolation scope; dependencies and other source not admitted"
+        }
+      },
+      "provenance_context": {
+        "README.md": {
+          "sha256": "39895c0cb221eff3bc8e7a8face19e3322548b4ea0fb62c1183728b7e9f09ffb",
+          "git_blob": "9fa9dbdb085a6b3ab56e8bcc75f05238e5e152a5"
+        },
+        ".gitmodules": {
+          "sha256": "7e8f90508c892563ecaa748a8a2566043bf880e3cf7fd469e356b12b3d3d1c7c",
+          "git_blob": "7024beadb958b78c7bf2a86bdd19cdb79166d65f"
+        }
+      }
     }
   ]
 }
