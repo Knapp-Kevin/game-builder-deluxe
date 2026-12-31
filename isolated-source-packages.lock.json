@@ -16929,6 +16929,556 @@
         }
       },
       "isolation": "external-process-only"
+    },
+    {
+      "name": "mesa-event-simulation",
+      "version": "commit-cb125b5fee58",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/projectmesa/mesa",
+      "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8",
+      "source_path": "mesa/time",
+      "tree_sha": "fd52eba5c06d465d1883e94559b012285756aa9a",
+      "files": {
+        "mesa/time/__init__.py": {
+          "sha256": "5bbf4f0a02be5c9ff6ede525049fb4e1c7d3b07474496881d95bea5b019ea983",
+          "git_blob": "62ddeba15cb3237cb9726b72737a2587ad318727",
+          "mode": "100644"
+        },
+        "mesa/time/events.py": {
+          "sha256": "3683cb95f7082345b9bbc03e4196d5e96b19390c29cf12af77e415bc89ae91bd",
+          "git_blob": "0b5a68bf6174a7c0a5366e4e5ec43da87feb7b5d",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "19bb16a0ad105afd49c99ff17abdacfa336296fd11b5697ed14aed94900d1cf8"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "fd5b656a327b05102f58658271d5786281cb9bc22446a23b0846f8d04d1fcd9d",
+          "git_blob": "091a8d48d5673287de3d85afba316221afd26482"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "mesa-discrete-space-selection",
+      "version": "commit-cb125b5fee58",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/projectmesa/mesa",
+      "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8",
+      "source_path": "mesa/discrete_space",
+      "tree_sha": "ad39f3e0b7f07507d609bbc7dbd69d77bf17b91e",
+      "files": {
+        "mesa/discrete_space/__init__.py": {
+          "sha256": "42d89b1edb5e82a068230e088f0cd2bc8fb20dddd38ff7c6ba9a308181171404",
+          "git_blob": "e70091b642bf45aa613bbc61dca689b0295db03f",
+          "mode": "100644"
+        },
+        "mesa/discrete_space/cell.py": {
+          "sha256": "fb28caf0b41b6178d379794549d013cda0be66b0860dc70b996011a8ee221c81",
+          "git_blob": "bfc98b9dc2aa9cf42cf7f954bf3d33d11d9d82a9",
+          "mode": "100644"
+        },
+        "mesa/discrete_space/cell_agent.py": {
+          "sha256": "404667fc56328f45464515cab8c627c308ae65aa67f41b0444e82813eb37bb7d",
+          "git_blob": "0268da8a5f5df75dc70c8722ac847205840eae83",
+          "mode": "100644"
+        },
+        "mesa/discrete_space/cell_collection.py": {
+          "sha256": "0bb15bff3d924f03f69066f91541a964752c14bd7fe02c04f27041f94621370b",
+          "git_blob": "a8461cf6c6d4a9f1285b95dccead635d0fff178c",
+          "mode": "100644"
+        },
+        "mesa/discrete_space/discrete_space.py": {
+          "sha256": "012d0f6495f6eb93d996af931a11f89ba337660b682402ea69d1e8356affd514",
+          "git_blob": "46cbb55250e078f7b549e4af296525cac8aa23e3",
+          "mode": "100644"
+        },
+        "mesa/discrete_space/network.py": {
+          "sha256": "5fab23a43e38ba15737e2df425456f6db1e3f6e14ccf559a5a6d9af18a2f6f06",
+          "git_blob": "ad3306778b783244fa9a599562546d38b7097032",
+          "mode": "100644"
+        },
+        "mesa/discrete_space/property_layers.py": {
+          "sha256": "99c73b5ca304b68272d29284ccfc4c0b19f5f5c7b16e00d0d183270bdcb93253",
+          "git_blob": "9490231b47739a0e3b6c1e9d575e9aee78155421",
+          "mode": "100644"
+        },
+        "mesa/discrete_space/voronoi.py": {
+          "sha256": "2c05b46a6c786d22b49e7a170db89ad65d79c86b422e399a8f449cfc8bebf6de",
+          "git_blob": "f93829bc5c26ca0a45323fe81c21d1187bede9ae",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "19bb16a0ad105afd49c99ff17abdacfa336296fd11b5697ed14aed94900d1cf8"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "fd5b656a327b05102f58658271d5786281cb9bc22446a23b0846f8d04d1fcd9d",
+          "git_blob": "091a8d48d5673287de3d85afba316221afd26482"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "mesa/discrete_space/grid.py": {
+          "git_blob": "c44d9c93e06bc63ed9199cc34b21492a1f5f5e40",
+          "mode": "100644",
+          "reason": "External hex-grid and Agents.jl heuristic attribution requires independent clearance"
+        }
+      }
+    },
+    {
+      "name": "opentelemetry-js-trace-api",
+      "version": "commit-a1964c49a33c",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/open-telemetry/opentelemetry-js",
+      "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f",
+      "source_path": "api/src/trace",
+      "tree_sha": "2a7466ed22557b5cf3a95e11aca5e0e6decc4ad6",
+      "files": {
+        "api/src/trace/NonRecordingSpan.ts": {
+          "sha256": "efae034bb3ee582ee71b6ff7681e6a3f9965299fbdd354ffe960faaf0670c8b4",
+          "git_blob": "0c5d7fe59ddd7def7f3dc1e4336c1614348e373b",
+          "mode": "100644"
+        },
+        "api/src/trace/NoopTracer.ts": {
+          "sha256": "a2f8b1ecd73b937d8189fbfb52aac5dee2bba64f6538e0217c64a4025340ea62",
+          "git_blob": "b29ed5327d1c58ed1b4b2719f8843dbbab83a7c9",
+          "mode": "100644"
+        },
+        "api/src/trace/NoopTracerProvider.ts": {
+          "sha256": "27b4e3ab70de099533d7adf9628b587eaa36a64cbf00f07a9d0ab8e2aa94d456",
+          "git_blob": "01f2c7bc4e804ae6834580607a6774ec4f1a824c",
+          "mode": "100644"
+        },
+        "api/src/trace/ProxyTracer.ts": {
+          "sha256": "b54a24b509853f61108f6a14fe550ac6ccce7c2456facee4d69ce15124f7d51f",
+          "git_blob": "f63cbc3c03de6f554ab24f54242cb12b10de7e4b",
+          "mode": "100644"
+        },
+        "api/src/trace/ProxyTracerProvider.ts": {
+          "sha256": "0450bf84045313d520b24a198da32877025a6736482bda8a0d4721efccbfb9ae",
+          "git_blob": "11e5e88e7e9761450271aa14bb8a495f1764e1eb",
+          "mode": "100644"
+        },
+        "api/src/trace/Sampler.ts": {
+          "sha256": "7ae67e7fc0a502c92f7a36adf6b22a12791336b0625f90b5bdc889195a9964c4",
+          "git_blob": "e73e2c73a20efc6fd924760462cb463946139549",
+          "mode": "100644"
+        },
+        "api/src/trace/SamplingResult.ts": {
+          "sha256": "9cb52c9565484487977b0db2ec4997b79f4eae54eedca544d7511ef7852ff448",
+          "git_blob": "9ef6468568ef04bc1d993db41e77c5fc56a33925",
+          "mode": "100644"
+        },
+        "api/src/trace/SpanOptions.ts": {
+          "sha256": "2da75a74141e31e0238a22f92c32eb2175b73b0b16f7f7287432b090f7f9bbfe",
+          "git_blob": "802654da54bf0aa81405928b7fd07da86cdd3f69",
+          "mode": "100644"
+        },
+        "api/src/trace/attributes.ts": {
+          "sha256": "f8160ee5cc0ba7313d21941e09681c3e4f7d60730b0890d32ccc45a91e8ca582",
+          "git_blob": "8a8e1c63806774d330f2752cbf1cf414e84d6cbe",
+          "mode": "100644"
+        },
+        "api/src/trace/context-utils.ts": {
+          "sha256": "22433a7535f20f0166363c5f8c8a48b6ca557c126335937d787a6115f49f862a",
+          "git_blob": "d880a2998653b8054c7f55df7d03b52c6eaea8a2",
+          "mode": "100644"
+        },
+        "api/src/trace/internal/tracestate-impl.ts": {
+          "sha256": "16b3c5b918ac3d2d48f6837bdc9b5d39151e031efb58b2c5189e85ebc0185e1b",
+          "git_blob": "7b253fd833eb7f3b9e26b89451020d6fe5f8bd5a",
+          "mode": "100644"
+        },
+        "api/src/trace/internal/tracestate-validators.ts": {
+          "sha256": "d31e8a7c2ac2b2bbd3de25314e2ef5a27d57bb24c90158572d21d1013638cdf2",
+          "git_blob": "0867fc62ef782417dd5d3bfd687bfecfafff5591",
+          "mode": "100644"
+        },
+        "api/src/trace/internal/utils.ts": {
+          "sha256": "a37e11a5010b10594347e5a7f3c1c589481bb38d6dc2c10f3b13d3470bd54fe5",
+          "git_blob": "7ecbac4304d4508325ca277845f2973abcecb3b6",
+          "mode": "100644"
+        },
+        "api/src/trace/invalid-span-constants.ts": {
+          "sha256": "dea31adaf33e0acc5945bd918d24f81ddbc5e05ff620feffce24ccd5eb3603bb",
+          "git_blob": "449dbe8cb83237771ce2e819cdbadbb422f4051c",
+          "mode": "100644"
+        },
+        "api/src/trace/link.ts": {
+          "sha256": "709fd077ba71138ee43668172f3ab4e4d1278ba21091c91739f5d8ab5f949563",
+          "git_blob": "335a55bf3f7f2e4576a789a23090865eb4a1f03e",
+          "mode": "100644"
+        },
+        "api/src/trace/span.ts": {
+          "sha256": "22535999f7d9a95342604bb8b1e832227187e096dd054281a1af69a07f20f886",
+          "git_blob": "5d5ee58a893b33f86b0298488693b7f5be3875b0",
+          "mode": "100644"
+        },
+        "api/src/trace/span_context.ts": {
+          "sha256": "8863f0af37d19a17b54e8c03642741b328d2bea67f248053123361f341091da8",
+          "git_blob": "ceeff3c7d3874829a05a335f23d52d30df0f0827",
+          "mode": "100644"
+        },
+        "api/src/trace/span_kind.ts": {
+          "sha256": "793b0e19883bdfafcd976cab9189a38b3ef9fe7398e05f7fb9a33769cbc493a1",
+          "git_blob": "16e4348e348b2e795aa03aa9e53cea2d68aa2069",
+          "mode": "100644"
+        },
+        "api/src/trace/spancontext-utils.ts": {
+          "sha256": "5c5c2c967cb7f17f3a5b157f862ddfa3c6e514da74ab66fe0ad22ef465d980d3",
+          "git_blob": "f9fb55f6634e3f1cbba161c216e3e783ee45694e",
+          "mode": "100644"
+        },
+        "api/src/trace/status.ts": {
+          "sha256": "9db077f14296ee97211f4a6c4cafbcd847353f8b5e82d2708614d19240176ab6",
+          "git_blob": "c50836c7acba6fceca3d590276a214703b694a8b",
+          "mode": "100644"
+        },
+        "api/src/trace/trace_flags.ts": {
+          "sha256": "73e9b3677bd848c0b846d0e47964d87e4cf01e5399026585462bc7d2cb00b844",
+          "git_blob": "39d1ab7d83e1add71d98a0a94ed7f5a8d65d01b3",
+          "mode": "100644"
+        },
+        "api/src/trace/trace_state.ts": {
+          "sha256": "3c457988e5bb43832210bb7259a2c45b11c6fd0b2641da51743ff033c6413270",
+          "git_blob": "4dc3c28ef34845841ec096152b73946437c76b55",
+          "mode": "100644"
+        },
+        "api/src/trace/tracer.ts": {
+          "sha256": "736da558c53f95d895af23a411c514238886fdb2068541e0b32caf75890a8a42",
+          "git_blob": "64a95fa284c120a36b6a40a6baa96d1c3a100ad0",
+          "mode": "100644"
+        },
+        "api/src/trace/tracer_options.ts": {
+          "sha256": "7cc85a58b79fc768d7abc88a2ad00487de58903e76e1d89530b1cd24d3d68854",
+          "git_blob": "7ffec06ff8892a8a532f25bb87892109f3514110",
+          "mode": "100644"
+        },
+        "api/src/trace/tracer_provider.ts": {
+          "sha256": "8fe31318bd918129dfff7509ec2e36459a1528b136e1a6368966a13299af96fb",
+          "git_blob": "a867dd7f89cd4186a9f142defb701b1181dca3e0",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "api/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "api/src/trace/NonRecordingSpan.ts#L1-L4",
+          "sha256": "3fea76b4b419e38fbbf42cd473df09880854aadcbd8f3c640c903b0e5395b8da"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "970b9e916328b81f97b82d48067a85b6ab84dd5b9ddade362b3b8d6956123343",
+          "git_blob": "7781e0d986f4552d08f2255f0a667ff1f18e882c"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "opentelemetry-js-metrics-api",
+      "version": "commit-a1964c49a33c",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/open-telemetry/opentelemetry-js",
+      "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f",
+      "source_path": "api/src/metrics",
+      "tree_sha": "377bd9367e92bd7a2252198fc15e5d5b71c55f5d",
+      "files": {
+        "api/src/metrics/Meter.ts": {
+          "sha256": "2775a86cdfa9158e2317055a901fbd4257a5c13c3784c3bda26d5c7a0b77d215",
+          "git_blob": "71e43efd9915ed18a9f7ef6a0834c6ba2b3eccae",
+          "mode": "100644"
+        },
+        "api/src/metrics/MeterProvider.ts": {
+          "sha256": "41be452b6aa017a21f7f5adbb64bb6dc8128e0c71753c49399796df52d1f40d9",
+          "git_blob": "b5b071b6795c91b01b2199ba64063c1f7db4a6e2",
+          "mode": "100644"
+        },
+        "api/src/metrics/Metric.ts": {
+          "sha256": "3b51783898919355742efa83f349fe3ae67a62aeba0f5af200789024a4ee0446",
+          "git_blob": "b2e1c9f30d13520a60665acd096e17362c1227cb",
+          "mode": "100644"
+        },
+        "api/src/metrics/NoopMeter.ts": {
+          "sha256": "051adb6acec19a9d2a7fcf71d970cc299bfa45a0f30aa3a3ed43f0fa32dd72ca",
+          "git_blob": "9fe7adc8fea8d3439c10c049dc947f58803fd6fc",
+          "mode": "100644"
+        },
+        "api/src/metrics/NoopMeterProvider.ts": {
+          "sha256": "91184c8f88e967e37b983fc57b45b922863940e831dd10a36ff8f1048e2ba485",
+          "git_blob": "450e3b20c2362952b604d4e51e18f1bd680dbf5a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "api/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "api/src/metrics/Meter.ts#L1-L4",
+          "sha256": "3fea76b4b419e38fbbf42cd473df09880854aadcbd8f3c640c903b0e5395b8da"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "970b9e916328b81f97b82d48067a85b6ab84dd5b9ddade362b3b8d6956123343",
+          "git_blob": "7781e0d986f4552d08f2255f0a667ff1f18e882c"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "c2pa-rs-asset-provenance-selection",
+      "version": "commit-f7f8d6884f09",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/contentauth/c2pa-rs",
+      "commit": "f7f8d6884f09ce95b4a0fccf617463d7d5b639c5",
+      "source_path": "sdk/src/assertions",
+      "tree_sha": "db1fadfacce146eeaeddf36c7ec8688875a5a34e",
+      "files": {
+        "sdk/src/assertions/assertion_metadata.rs": {
+          "sha256": "0e186d7aab96c3880dc93ecf6b94518b5628b08206e3541f98508b1cc10f6212",
+          "git_blob": "a72a71af0d63e9f000b4370e0da28532a8909cab",
+          "mode": "100644"
+        },
+        "sdk/src/assertions/asset_binding.rs": {
+          "sha256": "419393027b21a5976092a5e4b29aeb672bd2d18668aca5a8c6e47dbeb9b20ba8",
+          "git_blob": "e045cbbde8dc92089d84dd54a8a1d0c6eb946a58",
+          "mode": "100644"
+        },
+        "sdk/src/assertions/asset_reference.rs": {
+          "sha256": "54bd1452541f547f180c527b1f7334d1278528472c090e14d981fc7969c46bf3",
+          "git_blob": "8efbc21cfa44ba84bd8982fcceffe45dcb2fafd5",
+          "mode": "100644"
+        },
+        "sdk/src/assertions/asset_types.rs": {
+          "sha256": "c3a3048ecf45786b190d4b923e75fa5b1de13f6b60bba5651d323a4a38c6916b",
+          "git_blob": "c2a790e907f0281fcd986ac8c915136dd383b47b",
+          "mode": "100644"
+        },
+        "sdk/src/assertions/external_reference.rs": {
+          "sha256": "a9018a83abbd331904a5ac456532b68fa2292ce260f60c9b6a530c6d67ec8c82",
+          "git_blob": "f3261b154cd4569625a32bec6398f442d7f9a617",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "86bdd5dafab77451044b6fd6d2efab23e3410ce658eb097f04c04f4f54aed62f"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "89375a50de90d2dcaa04406086da832ad452ebcaf6ab402ef3d51b8401a67c71"
+        },
+        {
+          "path": "sdk/src/assertions/assertion_metadata.rs#L1-L12",
+          "sha256": "d1b63175f38fbe0d5eb73fcfa25c26f9c959df4e73b7a3bc48213bf14e5975cb"
+        },
+        {
+          "path": "sdk/src/assertions/asset_binding.rs#L1-L12",
+          "sha256": "34f16b387c6b8955d44498493b882ae1901c630cf9526ba1e6e8c50d4337401e"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "6d94e21827ef33ba6469847d4f9603265624b3f4895e2b0472e586ff6a500e00",
+          "git_blob": "95ac00ff693bcae6cf8d788146ab4e53103fb8df"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "sdk/src/assertions/actions.rs": {
+          "git_blob": "34b614751a0909180ed5340a01c210804af5454d",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/bmff_hash/asset_io_binding.rs": {
+          "git_blob": "bfd586aa285da5919d9312b84171b72a4897a0aa",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/bmff_hash/asset_io_parser.rs": {
+          "git_blob": "40f1e6636118d2bf0b2df4eee9d67b02bf13acce",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/bmff_hash/asset_io_verification.rs": {
+          "git_blob": "0d88210dca2f948da2a5aeccacdc334fe351ea97",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/bmff_hash/legacy_parser.rs": {
+          "git_blob": "00f6c0ef2d5fe6fede0c0880476b028ae83a9f70",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/bmff_hash/mod.rs": {
+          "git_blob": "15aa6d568c07de230176339599417589e1a289f6",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/bmff_hash/parser_parity_tests.rs": {
+          "git_blob": "7c54306917d1ec91a29b608fef73979331c4741d",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/box_hash.rs": {
+          "git_blob": "6be44a78a95dc2e69a1d231715e07fe99ba85b56",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/box_hash_asset_io.rs": {
+          "git_blob": "32d47514d30769ee008e13f64341586d253fb3df",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/certificate_status.rs": {
+          "git_blob": "c099a05615cc07a28285ea9b313342d18934090d",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/cloud_data.rs": {
+          "git_blob": "4b59c536afd59e00323f2a2d4abde1096d156a3c",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/collection_hash.rs": {
+          "git_blob": "ddc710f48a52e9bc767e0739c5c66288820f61cb",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/creative_work.rs": {
+          "git_blob": "641a9c0d069bf801eaeef1be456cba432882b4ee",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/data_hash.rs": {
+          "git_blob": "e1ee288d8f95e6c371e712409898e8c2dbdf6aed",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/data_hash_asset_io.rs": {
+          "git_blob": "4f0f522041644dfc5b00d439378f2e6aefd9c931",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/embedded_data.rs": {
+          "git_blob": "d4dcffa80d837ee01eab7df6a9a3f9f10a63b043",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/exif.rs": {
+          "git_blob": "1839f44fbe102b568b21ea9c301f80d72e6af859",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/ingredient.rs": {
+          "git_blob": "f01d31a4e7a25fa6fe134c73bd45c9db4fa046c4",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/labels.rs": {
+          "git_blob": "e767a2ff2fc6fce746571a1739d9c811714f598f",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/metadata.rs": {
+          "git_blob": "6ae4358f7ac4b68af3cb73ef0dcde10490cd83d6",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/mod.rs": {
+          "git_blob": "97527cf8c453fccbf9d89856c80093daf2e87e79",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/region_of_interest.rs": {
+          "git_blob": "08251eb16df0883d86f1a2a33f5348c1effe8f35",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/schema_org.rs": {
+          "git_blob": "a2a884189e8d10e646866b4a17ed7e72bdc0ab7d",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/soft_binding.rs": {
+          "git_blob": "ccb8134252ee812c618023053223f1cc5c55dec0",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/thumbnail.rs": {
+          "git_blob": "1fcd713872a81d733f9e168690688dadf6fc2153",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/timestamp.rs": {
+          "git_blob": "6fee4ec3228a83320e364669eb86dc44e25c86e8",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/user.rs": {
+          "git_blob": "06cf2331c9309f9c9a950999505b8a396d4be734",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/user_cbor.rs": {
+          "git_blob": "bf919a94d95e00674822d50959c32267754e2042",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        },
+        "sdk/src/assertions/uuid_assertion.rs": {
+          "git_blob": "d7e704f89e54e06b77543629f453ed587fe9451c",
+          "mode": "100644",
+          "reason": "Outside bounded asset provenance metadata/reference scope; embedded examples, other assertion or cryptographic provenance not qualified"
+        }
+      }
     }
   ]
 }

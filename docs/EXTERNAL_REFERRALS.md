@@ -126,3 +126,16 @@ Exact pins and source bounds in the research matrix and admission records.
 | UI and profiling | [Yoga](https://github.com/facebook/yoga), [Tracy](https://github.com/wolfpld/tracy) | MIT layout core and isolated BSD-3-Clause instrumentation headers; standalone native dependency/security review required. |
 
 See research matrix and admission register for exact pins and exclusions.
+
+## Lifecycle and asset provenance routes (2026-12-31)
+
+| Capability | Official upstream | Boundary |
+|---|---|---|
+| Balance, progression and economy experimentation | [Mesa](https://github.com/projectmesa/mesa) | Isolated Apache event and discrete-space references; game-specific economic and progression model still needs design and qualification. |
+| Cinematic sequencing and tweening | [Phantom Camera](https://github.com/ramokz/phantom-camera), [Motion Canvas](https://github.com/motion-canvas/motion-canvas), [Tween.js](https://github.com/tweenjs/tween.js) | MIT resource and orchestration sources; Tween.js v25 source only; separate upstream licensing and runtime qualification for later source and engine integration. |
+| Mod interoperability | [MonoMod](https://github.com/MonoMod/MonoMod), [Godot Mod Loader](https://github.com/GodotModding/godot-mod-loader), [Harmony](https://github.com/pardeike/Harmony), [HarmonyX](https://github.com/BepInEx/HarmonyX), [mod.io SDK](https://github.com/modio/modio-sdk) | MonoMod attributes/reflection only admitted. Other routes require independent acquisition under their own terms and separate review; never automatically run untrusted mods, patch processes or contact hosted APIs. |
+| Gameplay replay | [Godot Demo Recorder](https://github.com/jfmherokiller/godot-demo-recorder) | MIT source-only recording and state trace; no deterministic gameplay acceptance. |
+| Telemetry | [OpenTelemetry JS](https://github.com/open-telemetry/opentelemetry-js) | Isolated Apache API references; no instrumentation deployment, collection or export. |
+| Asset provenance | [C2PA Rust SDK](https://github.com/contentauth/c2pa-rs) | Isolated dual-grant Apache/MIT selection; trust, signing, validation and input media remain separate. |
+
+See research matrix and admission register for exact pins and exclusions.

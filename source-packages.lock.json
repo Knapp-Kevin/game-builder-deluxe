@@ -21344,6 +21344,565 @@
           "git_blob": "04e646e528516a601be2103bbfb4f17a35636f61"
         }
       }
+    },
+    {
+      "name": "phantom-camera-cinematic-resources",
+      "version": "commit-83f3b1a78046",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "source_path": "addons/phantom_camera/scripts/resources",
+      "tree_sha": "2c493a98b6d911fcc2f5a21020b99f8bc1109a46",
+      "files": {
+        "addons/phantom_camera/scripts/resources/Camera3DResource.cs": {
+          "sha256": "aa25e45460c476115e53f222ed42e8f40154bf05bc882f694c5669232e0c6ac7",
+          "git_blob": "54ad0988914b8e4ea1e71989a3ce7186b61b4521",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/Camera3DResource.cs.uid": {
+          "sha256": "68a59cb85babbe067d73e1b3c3bc25d67f8520d227a45e9b7e7566794036b342",
+          "git_blob": "d66b43eac6301eee22095a129a906351bc759c91",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/PhantomCameraNoise2D.cs": {
+          "sha256": "64df81b9a69b23c93c30bca269b4eb6f6b0bbe08c6cca981475b66ddd18c1654",
+          "git_blob": "f19d44500476a6b7ef29582ff6ffbcacb1c18955",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/PhantomCameraNoise2D.cs.uid": {
+          "sha256": "62b45b82db30092447a3fcbd415be7a5e729a9e3cfd18bd9b76d8fac0eafdded",
+          "git_blob": "16ddb84cefe16362f316d1d15d43f4d30dd944cb",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/PhantomCameraNoise3D.cs": {
+          "sha256": "f7d6fda031d8d1972bce2663d60dea4ccf862fd439d41e1f99d5065d1c60700d",
+          "git_blob": "0c1a3cecadb5552a9eab2bc3cbe7940d8ce51f61",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/PhantomCameraNoise3D.cs.uid": {
+          "sha256": "bb12177159a3508caf3fe73217a140031b40ed107d3465d991d36e3006c07f00",
+          "git_blob": "53d184f46cf1e65c08f63367940b4a42d3979f73",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/PhantomCameraTween.cs": {
+          "sha256": "9be8f8c4d50ff8b59ea994b1bec7ac94eebc3c5750605d3b4a9ed6a2038f8c58",
+          "git_blob": "500e1656ff1379b2752956a5a98c48d8ffbe847c",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/PhantomCameraTween.cs.uid": {
+          "sha256": "a829baf9ddbc40b26c905a9d87217460d9fe774c6ae874682c087e00ef430b86",
+          "git_blob": "dd50ead96b9fc5ea27ce0db9351b6a2195077a12",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/TweenDirectorResource.cs": {
+          "sha256": "76ff6f0a4b0a370a49deee5e71025750287a6fa05677375df8619be2dcbd1572",
+          "git_blob": "d0852bb60aae746021c809bc1acecdf344a46151",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/camera_3d_resource.gd": {
+          "sha256": "961c5c78eb10128180f5ec715b0895e7b15aa30377808f8bf431247c61c4c7aa",
+          "git_blob": "f547675d87ab83d271d1d5f330ef149fc06fa6ef",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/camera_3d_resource.gd.uid": {
+          "sha256": "717adcd7c70800076465d400728ca6588479f2833432cc1318508919ff3e6ef7",
+          "git_blob": "e8378eb5586aefa2c25047ea610764ea783ab549",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd": {
+          "sha256": "1a7710fef7952f9c15ae96b737149483b71b5567d3a3cf47545998ca1fc3f1d3",
+          "git_blob": "82a80038ec7a2ea9f4ece1248525e8c8910625fd",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd.uid": {
+          "sha256": "71bdf48572da81a44ab7c3d3b6f6941f16019b12f8f95d94bfadf43d9f304c8f",
+          "git_blob": "45ae480cd0353ca4af81d606fadd4e0329691ff7",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd": {
+          "sha256": "4dcfcb0223503c36c67a410cec9e66dfb280f4f4f28eadb2370ec574da755fdc",
+          "git_blob": "6f0be09d9fcc291c942c62071cbfa16def93a2c2",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/phantom_camera_noise_3d.gd.uid": {
+          "sha256": "2a0773de5012f0448f93d81a8dba1e76a849c65adde0f73912d058f0a090e2a2",
+          "git_blob": "42a0694f4ca70000db274e8d8034b9a13a6659ec",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/tween_director_resource.gd": {
+          "sha256": "387d9fe273707e497c756b8b5900d5722da9dc6ffb9aaecfc517c4280efe21ec",
+          "git_blob": "80872cef240d0c7ea7252f107be22b15a7c554d7",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/tween_director_resource.gd.uid": {
+          "sha256": "ab61775f1e3813f5c54043197d5e7652ed8d0af01d6e59fe84e4b682333deb04",
+          "git_blob": "f16e6ab7c73736ff0c25deb12684d67b8fd51820",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/tween_resource.gd": {
+          "sha256": "79690d35585e656a8777977c80e0667f67fa9e58d3dec6dba3d47570b78852f0",
+          "git_blob": "0a3b46f86531cca4dd210d349bb8929b9b0a1660",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/resources/tween_resource.gd.uid": {
+          "sha256": "f0af9728a7274bffa3fc811c4797ce41d429e7806262929cc78b24d38c616d64",
+          "git_blob": "a0f2cf17b61abc4b0f35282c741b3a2a8b6df32f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        },
+        {
+          "path": "addons/phantom_camera/LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "94ca8556c5d98047f6bbde1d3f1bc49d066a3e1933a48e01fbf7302c0e2f4d54",
+          "git_blob": "db5ef335ad7df3eb92c3896bf39c6bae030f9828"
+        }
+      }
+    },
+    {
+      "name": "motion-canvas-flow",
+      "version": "commit-7b91435c301d",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/motion-canvas/motion-canvas",
+      "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "source_path": "packages/core/src/flow",
+      "tree_sha": "80ac1582210add09d83b7f7a2dc1254f87ae4f15",
+      "files": {
+        "packages/core/src/flow/__logs__/infinite-loop.md": {
+          "sha256": "6f44de0208a6c17e1eb5ab083cba47997064cf99df6501c9af32926d37c7e9ad",
+          "git_blob": "e0b9f9c5f9afec9da8d737271dca24dac7df1e4b",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/all.ts": {
+          "sha256": "b2b49258158fc1f09c9e8fbba2aad22de8834c600abeda3c52b8e37a549e5b38",
+          "git_blob": "929537e8d8b5510992835e695f8506827468ce87",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/any.ts": {
+          "sha256": "8a01b268fdfa8ea571a2016bdf1607cac2124b1d164650e82241841b3b280733",
+          "git_blob": "cf689efef2b0260e84d54cded41171bb89913fe0",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/chain.ts": {
+          "sha256": "ba15383a3bc83f3a5a3af268b3dae6306b24d79593c1225e8229bd6467f96473",
+          "git_blob": "631fd93e9de8f44400f995894dce3190f7a51ee1",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/delay.ts": {
+          "sha256": "91ab500dbdc71148065a8358410983a959c22db5298fc2b51000c71223220969",
+          "git_blob": "12c31f4fd7680b05e2d1e217c3f0bfa1ceaa6462",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/every.ts": {
+          "sha256": "5eff0aa3ed641bea94f33ef1c5d507ff64b5e931576d36bd6db9f632057898fd",
+          "git_blob": "8cd8d0e087732070ac8f7850cff012aaa583266f",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/index.ts": {
+          "sha256": "5ef0ce51665e455dd4fd42929aac72bc4c54f0f2a89798ae9ed68fe79503e18c",
+          "git_blob": "d4cb1a385e4aa8c99e26d524132ce8fa15151054",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/loop.ts": {
+          "sha256": "e146dd015070e9606e05f5b1e43916b6ec6bd9732f8cab9447eab18c72debd1d",
+          "git_blob": "8bacd43de69c2ff895ea7000ae17c338f2897027",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/loopFor.ts": {
+          "sha256": "d592ac3276f2b23ea1984ad134c81022b95b308eadb77aef30a5386b2bdaf306",
+          "git_blob": "24691d3b4c36ebdc2ebb5cef6650e3a6f06b19c0",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/loopUntil.ts": {
+          "sha256": "d0a3ecc544f164d6956313274bf003b83ef8e7b1398d524effb620798925373a",
+          "git_blob": "276e5091c89047b352884307aed6f4ca8cb1c709",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/noop.ts": {
+          "sha256": "a9973f28b25ebd48e1d535b694afc563795b3be04743a0d5c80f285c4b4b683c",
+          "git_blob": "20072e26b89101647f05feef6f6f534c3bd43af7",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/run.ts": {
+          "sha256": "1521321cb35fe58932055014463f8cf05c8a272ad48e5a3f9cd065bf6877dd77",
+          "git_blob": "a180614d164b6a37bebf8f721cb328b71465aac0",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/scheduling.test.ts": {
+          "sha256": "bc9567189c8231155db00d094050c66a21c3a331b53f5a92dc3dc9beed9b49f7",
+          "git_blob": "10fcbe132273f6df7fca0596702897be4f5ed860",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/scheduling.ts": {
+          "sha256": "7dc9f34890f8ab6dd353850b0003734acc33a6283035ba449237784ea4cf4f56",
+          "git_blob": "a73c38f2762066414184da6d79d3170efd9f9269",
+          "mode": "100644"
+        },
+        "packages/core/src/flow/sequence.ts": {
+          "sha256": "f216624486771a9f8f776a8a661378a8ac4a4a9870790bc188bbebb3b1ff312b",
+          "git_blob": "853e6bcea82ba8842409f3747bb619f40b542052",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "b3f12201916c5d478263cd210cf17f3d0c007d03bd574e0b77cac6307953068e"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "9895daa20be79849a312b5cb5b9ed36db2d1a6dfe9731b5e53a67b222abe9cd9",
+          "git_blob": "446c8db1aa77f01ddea44d0ff89ed42aa03cd54b"
+        }
+      }
+    },
+    {
+      "name": "motion-canvas-threading",
+      "version": "commit-7b91435c301d",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/motion-canvas/motion-canvas",
+      "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "source_path": "packages/core/src/threading",
+      "tree_sha": "5a9a45c6a1cd565c9ef9e9ee75495a3d5653fde9",
+      "files": {
+        "packages/core/src/threading/Thread.ts": {
+          "sha256": "f0a8ca971c7d965d1e50a9300e6ebf81cf028e764361b8aea86c1b094a9a6c38",
+          "git_blob": "ba129f3f083c2a6f617a5a971f12813ca2a8bf14",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/ThreadGenerator.ts": {
+          "sha256": "3f914185a7946cb62492a322f7dcda33fc7498bcf6ab606db783babb9beda99c",
+          "git_blob": "7827c0fbbfaf231b58186e50e58f8e83b691a8bb",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/__logs__/reused-generator.md": {
+          "sha256": "9342663adf7b566b07678bbfac037a43b6c797b6dcefe4e27c501478c0d035c1",
+          "git_blob": "5d9549d1167f208954fed8d55db36483a0f9eeb5",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/cancel.test.ts": {
+          "sha256": "175eae10f7461348658a152a2952599dc20370e7e2cbbbf07c3b722f2da4037b",
+          "git_blob": "74b2e689e1e4fbf48cc4ec30f3944f24d29566be",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/cancel.ts": {
+          "sha256": "433c386e6408f4a501d8cec0d8f280f6036648a938f52b263d600fe56b69b88d",
+          "git_blob": "3ab534d747fbba7271d454f798c8bcdee650b58a",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/index.ts": {
+          "sha256": "9fbaa7ae24a972289e53eb35cbccd682b84a9439bca8d972b401ad58ca9eee15",
+          "git_blob": "c45c010ba34a8e484d5af4460dbf3a85014386c0",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/join.test.ts": {
+          "sha256": "b24643b519471037d10f1a35c440ff5a0d166cecd50f3ce3498b31cc1df19334",
+          "git_blob": "b4ce1ba84af97994ac989d9802ebcfe5c35aeb5b",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/join.ts": {
+          "sha256": "44870ebc16f80609edaa3c23866dd57a9a412b9abaf9eacc5a94ad9ebfdcc6c8",
+          "git_blob": "7194d267f3559cfa8f8cbc7fd80b4d7b1a31ebc3",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/names.ts": {
+          "sha256": "d4cd5c6d230fca7818fb1d9d961b2ce71a0e5cd269cbb2b64e0140d83036a9c4",
+          "git_blob": "21d989713cb0f994bf4422c1621a741a42090440",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/spawn.ts": {
+          "sha256": "1c13edb7950f5ca1e8f44b41f928d7b040bdb6d9da2faac733841bc1167bf939",
+          "git_blob": "1d770fc12dd00116d2548562866c86030b3e3c83",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/threads.test.ts": {
+          "sha256": "ce7520511b8dc2267b0df16257f2fd185c741c258a4fa32e163ed92f41c8ffc8",
+          "git_blob": "1405b1ad0b9eaa8b97761fd411f79a65afd1a001",
+          "mode": "100644"
+        },
+        "packages/core/src/threading/threads.ts": {
+          "sha256": "7c0f63c91eee74de5ee57e79a402a8d3af0f0fad677cd1ba209f3d233308c7c5",
+          "git_blob": "d93f8d69b0a24c393cad7ca618eef2d245354afb",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "b3f12201916c5d478263cd210cf17f3d0c007d03bd574e0b77cac6307953068e"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "9895daa20be79849a312b5cb5b9ed36db2d1a6dfe9731b5e53a67b222abe9cd9",
+          "git_blob": "446c8db1aa77f01ddea44d0ff89ed42aa03cd54b"
+        }
+      }
+    },
+    {
+      "name": "tweenjs-v25-source",
+      "version": "commit-eb07dd201286",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/tweenjs/tween.js",
+      "commit": "eb07dd2012862269e652129230a71baa4d3608ae",
+      "source_path": "src",
+      "tree_sha": "3b836c102a52f4591107caf9545e3efbd0875664",
+      "files": {
+        "src/Easing.ts": {
+          "sha256": "329f46b0e433e7ddb5e93fc606f935e6143ef564b8586c5054a6a47938710dcc",
+          "git_blob": "e9ed93bc12d3d66a9e4e0bf59dfda00507aab840",
+          "mode": "100644"
+        },
+        "src/Group.ts": {
+          "sha256": "ec300f22fceb7eb829b50e9059b82592d95c68fc8143e462267d486f44d8e640",
+          "git_blob": "1fbae2a79544cdb0354cfb906a04434457c96027",
+          "mode": "100644"
+        },
+        "src/Index.ts": {
+          "sha256": "cc0400846d982395120a36c159325ec63a622bca8a1c4f97222f991a70fe9ef4",
+          "git_blob": "3755cd97bc1d7730be621001b10ba9497b6cd730",
+          "mode": "100644"
+        },
+        "src/Interpolation.ts": {
+          "sha256": "165178150195b04ab1ca2710e88c4cd14f686d26f2e7715978bcc22bf2c7c27f",
+          "git_blob": "d1b801e5b70663c659ea98876716aa2775c0147b",
+          "mode": "100644"
+        },
+        "src/Now.ts": {
+          "sha256": "e442e5da2c42098688c3ddd16a8c4dd687325c8ace939e57db5b259f07de6da7",
+          "git_blob": "9b51feeb42f9f34d88f0e0b74ccdf79a5e3ec307",
+          "mode": "100644"
+        },
+        "src/Sequence.ts": {
+          "sha256": "4f183cbef97ab181de35a3c3e8869942dd55879b9b3c7ef48c67ffd20636cc87",
+          "git_blob": "a66c6aab34f55d6fae0cee3da90cc07bb08e123e",
+          "mode": "100644"
+        },
+        "src/Tween.ts": {
+          "sha256": "f1ff3952f1bcd15044f802e57671ad4f4ba95babf42aa8e8ad32fef5b6b87142",
+          "git_blob": "fed7745ea3163cf5ae9c5509026e8db89b29d756",
+          "mode": "100644"
+        },
+        "src/Version.ts": {
+          "sha256": "c1b9865da2f885d46075c65e72aad4c00a10cb4845f815881aa98e50becaad08",
+          "git_blob": "741344665d0e56424160b6a2b1db4eee65c9596d",
+          "mode": "100644"
+        },
+        "src/mainGroup.ts": {
+          "sha256": "616460ad0e6d0519c56a2c94800ff0ed43e8550b8bdc18cc691aa3b28f9982c0",
+          "git_blob": "eb6c1597154befecf2b03571257981160b8816f2",
+          "mode": "100644"
+        },
+        "src/test-performance-now-fake.ts": {
+          "sha256": "41aa3c40a4357d845f703dbc93d7c0edd89d368131f9bf954db1723ba6704bba",
+          "git_blob": "014fd6990af14c2279d9e84b5829a9035682d979",
+          "mode": "100644"
+        },
+        "src/tests.ts": {
+          "sha256": "eee0025066ee01d8560074665978fac3b6b414d75f710437690a1bff3fe712c8",
+          "git_blob": "43d0202eb80749f50b59c8f5d34f8f5774f45b2a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c95fecd88f2709bfc34e4d1f1ccc36d17048990e6ba26c283cfecdef0432936b"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "abcf8482c6d4f12e50fb1f0ef4dd6bb2d8692cd076683427c08ffecd7600e370",
+          "git_blob": "c881f7615dfd65bca4cddbfad66b74983cf8c5f4"
+        }
+      }
+    },
+    {
+      "name": "godot-demo-recorder-source",
+      "version": "commit-e2a342167bdf",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/jfmherokiller/godot-demo-recorder",
+      "commit": "e2a342167bdf783df47413f49b0c05707df20c40",
+      "source_path": "addons/demo_recorder",
+      "tree_sha": "1fff45f9be181ecb7df74502af5f99cf5b773601",
+      "files": {
+        "addons/demo_recorder/LICENSE": {
+          "sha256": "5cf145cb774a01febbd90428f74af8906e47d365936ea7e7b30617059fe3b6c9",
+          "git_blob": "82d5fb886b9621763ca193b1a2d50a4f732ea906",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/README.md": {
+          "sha256": "7f14af8a40241e481a041cb548e9314dd05ca5d17df1beee0ef220825d8980cf",
+          "git_blob": "e32205675c6cf3b1e5d598057a64fb3cf60172c0",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/demo_file.gd": {
+          "sha256": "74d9a475840635eeca5eb60d981871390f9a370915e5bc3baf7b102bb94b1408",
+          "git_blob": "575909d51df696300e33ddcaec2ac049b09a3ee0",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/demo_file.gd.uid": {
+          "sha256": "6952ef277d1f10f87d8670b6947bebb9aaed95045cf6bf7ff124116adf8dc66d",
+          "git_blob": "a65cad81ca49acb9833727d49b883a40538f3864",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/demo_recorder.gd": {
+          "sha256": "9f37a4c4145ad7f9cd6952dde1334c1699eeb25a2d039b4cfd7043455d24370d",
+          "git_blob": "69d71da89bc0f4ab76585e67ac132b1c7cd265fd",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/demo_recorder.gd.uid": {
+          "sha256": "c8bd6d72cfcd325f602530efc090a72429d5d14afb2c6d1d3fe7e4660624a885",
+          "git_blob": "fff92063293df1a79a59a69280d82e31c76aa421",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/event_codec.gd": {
+          "sha256": "385bcf463025ed07813f9b14c70a2ec4c217530d85f93346e952fe27f2009187",
+          "git_blob": "e5bb9bac5f6461029b42638390ca607e9ff5533a",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/event_codec.gd.uid": {
+          "sha256": "77ebd2a5e8b357bc7f9d6ba7edbe99141ff3dba118e0d633b1e38df32e70540c",
+          "git_blob": "40a1a85adaa5226d9d2606853ad39f7cbf919e7f",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/overlay.gd": {
+          "sha256": "136bf25b88c46e863fc7784517237b3a3cc6151776347ca297cc452e76d10029",
+          "git_blob": "fb12b08021a5e2fba0a61d7ea1a149c60a888a11",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/overlay.gd.uid": {
+          "sha256": "3bf329077df54b3cac07bd52a882f0fd5d69b4ae9a9f43270d24b2748290b545",
+          "git_blob": "ba4ee93e162907fd5b6fcb519e7cbb689efd4feb",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/plugin.cfg": {
+          "sha256": "7b6f496cc466ad9b1caacd285c54babdb36af75434192fa5cc7885d5285b43c5",
+          "git_blob": "45989d8f22620e9e994e50e8a14eacedd1b47391",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/plugin.gd": {
+          "sha256": "d64bbe35b35412e009622f1fc07521c6b49991fa02f458ca7158c88277411e33",
+          "git_blob": "8326e033ebac2b296a1e19412c01cd892d2ad7c9",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/plugin.gd.uid": {
+          "sha256": "638579ece9e1ec0d9b41a9498a1d2caaa001da9e1a4eea83e2f339b53cd41551",
+          "git_blob": "ebe2c07b18111393ca50799cb3369890f354346d",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/settings.gd": {
+          "sha256": "e9d62a884b808709a66f873e95850db1e63aa705f1a4d1d3e80aa1528f95f316",
+          "git_blob": "834ebf7f751fb21d694c61b2560956b5f17314e0",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/settings.gd.uid": {
+          "sha256": "8f89522c896a0fa43226008765a33c56e51b93b7c6e584784d521e68bcf8683e",
+          "git_blob": "7f0829ef67ca46a57d8988b552f3cab0cd4baedd",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/tools/.gdignore": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/tools/gddemo.py": {
+          "sha256": "5bd1752977551e7886dce867de86fd456ad45a85543d6e7fe8400679607c514c",
+          "git_blob": "5d6ff8c2c8abb70648f826da2eb329dfd8d3de7b",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/watch_list.gd": {
+          "sha256": "70dda9190f7ac92ab4e186d33516c94c460b512f00c706946593de337149b000",
+          "git_blob": "73baec1817df9b62c33be5d17421943713a215b0",
+          "mode": "100644"
+        },
+        "addons/demo_recorder/watch_list.gd.uid": {
+          "sha256": "ff5950621af0d86215dfa68f5cd1023de6ff789b0b6cd02a379300f1e219f557",
+          "git_blob": "11acb51fe52cc1e22599fb559a55b48cc6a71c5c",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "5cf145cb774a01febbd90428f74af8906e47d365936ea7e7b30617059fe3b6c9"
+        },
+        {
+          "path": "addons/demo_recorder/LICENSE",
+          "sha256": "5cf145cb774a01febbd90428f74af8906e47d365936ea7e7b30617059fe3b6c9"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7f14af8a40241e481a041cb548e9314dd05ca5d17df1beee0ef220825d8980cf",
+          "git_blob": "e32205675c6cf3b1e5d598057a64fb3cf60172c0"
+        }
+      }
+    },
+    {
+      "name": "monomod-mod-interop",
+      "version": "commit-c2060542a3b8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/MonoMod/MonoMod",
+      "commit": "c2060542a3b8034f4f7492fca2df7cbe90a0eba7",
+      "source_path": "src/MonoMod.Utils/ModInterop",
+      "tree_sha": "e5c8c8e648ab592d98d8c7bdadd06a26ed03220a",
+      "files": {
+        "src/MonoMod.Utils/ModInterop/ModExportName.cs": {
+          "sha256": "d3dbd50f4cbda52ed4253e63d22476fcdf171a629ecfffbde224411d60e0669f",
+          "git_blob": "d8cf2087d68ce648b35f091af1203d742f15a0e3",
+          "mode": "100644"
+        },
+        "src/MonoMod.Utils/ModInterop/ModImportName.cs": {
+          "sha256": "ea1627dcf08c4c82c72141aa0cb3b74d18b0357d209cbe1b48767180f8210ece",
+          "git_blob": "b653d9f62a43c4eed728bf68f90796c16bcca60e",
+          "mode": "100644"
+        },
+        "src/MonoMod.Utils/ModInterop/ModInteropManager.cs": {
+          "sha256": "53b1a2f8de1e9de7dbcec7d87cf3236d6bc500ff9d99c0c271e820e0cb19170e",
+          "git_blob": "99ec86ad4e9b6a0cbf97b27b886066eccad55228",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "0b64833222e3c6a426ad29362d26334619fe02eaf2b89ea9c37805521896c920"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "e31128150a8f57f970b92c78ea7776acd030ead441ed013208e5493727ff363e",
+          "git_blob": "fc9e7477930721254f7f1dabd7d9901820651cd8"
+        }
+      }
     }
   ]
 }

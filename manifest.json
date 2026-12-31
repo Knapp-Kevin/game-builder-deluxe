@@ -1622,6 +1622,116 @@
       "license_sha256": "27ab6b51e57f7e263a6e953d9c8984cd26e69d2f7606bde81e4b3048acf30732",
       "last_commit_date": "2026-12-31",
       "integration": "CPU and GPU profiling instrumentation API headers; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "mesa-event-simulation",
+      "url": "https://github.com/projectmesa/mesa",
+      "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-12-31",
+      "integration": "Discrete event simulation for hypothetical economy and progression experiments; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "mesa-discrete-space-selection",
+      "url": "https://github.com/projectmesa/mesa",
+      "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-12-31",
+      "integration": "Agent-based discrete-space simulation building blocks; grid excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "phantom-camera-cinematic-resources",
+      "url": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2",
+      "last_commit_date": "2026-12-06",
+      "integration": "Camera tween director, camera and noise resource definitions; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "motion-canvas-flow",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "b3f12201916c5d478263cd210cf17f3d0c007d03bd574e0b77cac6307953068e",
+      "last_commit_date": "2026-07-02",
+      "integration": "Timeline sequencing and generator-driven scheduling reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "motion-canvas-threading",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "b3f12201916c5d478263cd210cf17f3d0c007d03bd574e0b77cac6307953068e",
+      "last_commit_date": "2026-07-02",
+      "integration": "Timeline sequencing and generator-driven scheduling reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tweenjs-v25-source",
+      "url": "https://github.com/tweenjs/tween.js",
+      "commit": "eb07dd2012862269e652129230a71baa4d3608ae",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c95fecd88f2709bfc34e4d1f1ccc36d17048990e6ba26c283cfecdef0432936b",
+      "last_commit_date": "2024-07-25",
+      "integration": "Tween.js v25.0.0 interpolation, easing and tween groups; later source held; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "godot-demo-recorder-source",
+      "url": "https://github.com/jfmherokiller/godot-demo-recorder",
+      "commit": "e2a342167bdf783df47413f49b0c05707df20c40",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "5cf145cb774a01febbd90428f74af8906e47d365936ea7e7b30617059fe3b6c9",
+      "last_commit_date": "2026-10-25",
+      "integration": "Godot 4 tick-input recording, playback, state trace and desync analysis; no plugin execution; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "opentelemetry-js-trace-api",
+      "url": "https://github.com/open-telemetry/opentelemetry-js",
+      "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "last_commit_date": "2026-12-22",
+      "integration": "Telemetry trace interfaces and no-op implementations; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "opentelemetry-js-metrics-api",
+      "url": "https://github.com/open-telemetry/opentelemetry-js",
+      "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "last_commit_date": "2026-12-22",
+      "integration": "Telemetry metrics interfaces and no-op implementations; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "c2pa-rs-asset-provenance-selection",
+      "url": "https://github.com/contentauth/c2pa-rs",
+      "commit": "f7f8d6884f09ce95b4a0fccf617463d7d5b639c5",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE-APACHE",
+      "license_sha256": "86bdd5dafab77451044b6fd6d2efab23e3410ce658eb097f04c04f4f54aed62f",
+      "last_commit_date": "2026-12-23",
+      "integration": "Dual-licensed asset-reference and assertion metadata definitions; Apache grant selected in isolation; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "monomod-mod-interop",
+      "url": "https://github.com/MonoMod/MonoMod",
+      "commit": "c2060542a3b8034f4f7492fca2df7cbe90a0eba7",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "0b64833222e3c6a426ad29362d26334619fe02eaf2b89ea9c37805521896c920",
+      "last_commit_date": "2026-12-25",
+      "integration": "Managed mod interoperability attributes and reflection registration source; no loading or patch execution; inert source reference only, dependencies and runtime excluded."
     }
   ],
   "mcp_entries": [
@@ -1819,7 +1929,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "9441a649987de5143820af683f21fc27b4c54ff59a9fb234c7d18de9c41168a2",
+    "sha256": "14090f2f8f04a1fcc27e467b597b9dee2efaf35d1a7cdc817922a9151e47d82e",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -3220,12 +3330,60 @@
         "kind": "git-subtree",
         "version": "commit-62721f25844f",
         "commit": "62721f25844f01a5a3a62c3b140096aa21223f4f"
+      },
+      {
+        "name": "phantom-camera-cinematic-resources",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-83f3b1a78046",
+        "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f"
+      },
+      {
+        "name": "motion-canvas-flow",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-7b91435c301d",
+        "commit": "7b91435c301d530351dcf5ebb91dd139c002e405"
+      },
+      {
+        "name": "motion-canvas-threading",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-7b91435c301d",
+        "commit": "7b91435c301d530351dcf5ebb91dd139c002e405"
+      },
+      {
+        "name": "tweenjs-v25-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-eb07dd201286",
+        "commit": "eb07dd2012862269e652129230a71baa4d3608ae"
+      },
+      {
+        "name": "godot-demo-recorder-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-e2a342167bdf",
+        "commit": "e2a342167bdf783df47413f49b0c05707df20c40"
+      },
+      {
+        "name": "monomod-mod-interop",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-c2060542a3b8",
+        "commit": "c2060542a3b8034f4f7492fca2df7cbe90a0eba7"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "d981b9eade317aa9ee6cd33a0fe4d07e3a4268c5ddb5232e7a2c46345338cfce",
+    "sha256": "065a2924b57f7417b602119da69d7db772c6bc0bfb8b326df50fc1f8c41652e9",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -3930,6 +4088,46 @@
         "kind": "git-subtree",
         "version": "commit-929fbd318a19",
         "commit": "929fbd318a19dfa67bb975d76d262abfd9203cee"
+      },
+      {
+        "name": "mesa-event-simulation",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-cb125b5fee58",
+        "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8"
+      },
+      {
+        "name": "mesa-discrete-space-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-cb125b5fee58",
+        "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8"
+      },
+      {
+        "name": "opentelemetry-js-trace-api",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-a1964c49a33c",
+        "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f"
+      },
+      {
+        "name": "opentelemetry-js-metrics-api",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-a1964c49a33c",
+        "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f"
+      },
+      {
+        "name": "c2pa-rs-asset-provenance-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-f7f8d6884f09",
+        "commit": "f7f8d6884f09ce95b4a0fccf617463d7d5b639c5"
       }
     ]
   }
