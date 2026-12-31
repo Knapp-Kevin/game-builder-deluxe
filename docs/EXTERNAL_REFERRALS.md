@@ -151,3 +151,15 @@ See research matrix and admission register for exact pins and exclusions.
 | Performance benchmarks | [Google Benchmark](https://github.com/google/benchmark), [nanobench](https://github.com/martinus/nanobench) | Isolated Apache-2.0 public API and bounded measurement source; nanobench external attribution held. No measured result or deployed benchmark runner. |
 
 See research matrix and admission register for exact pins and exclusions.
+
+## Facial motion, navigation, environment, spatial audio and texture routes (2026-12-31)
+
+| Capability | Upstream | Boundary |
+|---|---|---|
+| Facial expressions and lip sync | [Three-VRM](https://github.com/pixiv/three-vrm), [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync), [TalkingHead](https://github.com/met4citizen/TalkingHead) | MIT scoped expression/gaze and mouth-shape/timing/export code only; no avatars, models, clips or speech recognizer. TalkingHead attribution unresolved. |
+| Navmeshes and crowds | [Recast Navigation JS](https://github.com/isaac-mason/recast-navigation-js), [RVO2](https://github.com/snape/RVO2), [Recast Navigation](https://github.com/recastnavigation/recastnavigation) | MIT wrapper and isolated Apache crowd sources; Zlib native Recast externally licensed, mixed CC-BY-SA header excluded. No WASM/native runtime. |
+| Lighting, volumetric parameters and weather | [TCA Weather System](https://github.com/kS222138/TCA_Weather_System), [Filament](https://github.com/google/filament), [Sky3D](https://github.com/TokisanGames/Sky3D), [postprocessing](https://github.com/pmndrs/postprocessing) | MIT controllers/resources and isolated Apache fog/IBL source, no raymarch shaders or verified weather/lighting output. Sky3D attribution and Zlib postprocessing held. |
+| Spatial audio and procedural SFX | [Resonance Audio](https://github.com/resonance-audio/resonance-audio), [jfxr](https://github.com/ttencate/jfxr), [ZzFX](https://github.com/KilledByAPixel/ZzFX), [jsfxr](https://github.com/chr15m/jsfxr) | Isolated Apache spatial graph and BSD-3-Clause procedural parameter/WAV helpers; sound renderer and PRNG held, no audio assets or sound output. ZzFX and Unlicense jsfxr external routes only. |
+| Baking and texture tooling | [Filament cmgen](https://github.com/google/filament/tree/main/tools/cmgen), [DirectXTex](https://github.com/microsoft/DirectXTex), [Basis Universal](https://github.com/BinomialLLC/basis_universal), [xatlas](https://github.com/jpcy/xatlas), [FidelityFX CACAO](https://github.com/GPUOpen-Effects/FidelityFX-CACAO) | Isolated Apache IBL CLI and texture containers plus MIT texture loaders; full PBR/AO texture baking, compression runtimes and unresolved shader/UV provenance held. |
+
+See research matrix and admission register for exact pins and exclusions.

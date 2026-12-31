@@ -22566,6 +22566,1265 @@
           "git_blob": "b8eba3d282381d282a9ca0719461a35eea4396cf"
         }
       }
+    },
+    {
+      "name": "three-vrm-expressions-source",
+      "version": "commit-d381848d37a6",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/pixiv/three-vrm",
+      "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648",
+      "source_path": "packages/three-vrm-core/src/expressions",
+      "tree_sha": "0a2c2ef2c0a7b0a40735586745e0c5132c4482b8",
+      "files": {
+        "packages/three-vrm-core/src/expressions/VRMExpression.ts": {
+          "sha256": "9b2ddc70e36ce53ab81dd26fb3177a8a0364fdcb3e222e45e7062f53613818c1",
+          "git_blob": "acadd3c4dcf80a996ead0e1b90da65f62620f708",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionBind.ts": {
+          "sha256": "a269ee064f2dfb828a756f5db384cc871f01d3b3bbe9f2879123b5d0285671e8",
+          "git_blob": "2fef019960755ac92a273c24a3cf87fa16fcf7c1",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionLoaderPlugin.ts": {
+          "sha256": "c805db940574d73a16dc8d82d2df959867a15ee1b653f0941f2a13b8cfb66102",
+          "git_blob": "4b976bf761862722b3aa48f0cf46101ea756e3f5",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionLoaderPluginOptions.ts": {
+          "sha256": "d33aa931c751c0e9b00e1d09534d4013b54f72407fdb9734b5b41a203e9f589c",
+          "git_blob": "0da56ca5b8e628832209ef9abd87854b8579977b",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionManager.ts": {
+          "sha256": "14cdf525cd8da03e050df173148d1403e967863be3b6d139aece07e9916c2a46",
+          "git_blob": "4fbfa28db9929a5baf0b420cb2b1d52d1d376f7a",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionMaterialColorBind.ts": {
+          "sha256": "eff524a907b32076c5eec565fc9dc78b61397ba195a5662315f2e21461e22a1d",
+          "git_blob": "34b866c4c531e9ca7268aff35948eed373f962e3",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionMaterialColorType.ts": {
+          "sha256": "b159424dfdfdf3e36b85368045af5ef18aec52d1cf6baf08a65c9c3e567307fd",
+          "git_blob": "855be4acb5ebf95398dab2e1d72b992da79d1960",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionMorphTargetBind.ts": {
+          "sha256": "c29a24c69eeeaf902925057428bcb6f68ed4919ef94c4285b058a7045b985bef",
+          "git_blob": "52b927c5b7ca03da6775d7d83d1d8c7e546bc0c2",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionOverrideType.ts": {
+          "sha256": "2987502b95406bb4039d1ac5665f22e72c1761949206e3c78f9d73cfd7af8a40",
+          "git_blob": "cef0050e0bb473aed4515c888143fe7dd716a89f",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionPresetName.ts": {
+          "sha256": "eb89baae3918c29562beabf0deff55e4db47c9b54a599f08c8ecf70c54ebd927",
+          "git_blob": "59a7eaf3614633ba56bf084dc633dbc5dcd0a72a",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/VRMExpressionTextureTransformBind.ts": {
+          "sha256": "77b74ff86d6cf2bb1b1ad8b8407d3641ee94ca324c3f84dd0e82574d249bfe9a",
+          "git_blob": "09e683f99ff9c8558ca636a23f9ccf85e7b98a33",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/index.ts": {
+          "sha256": "814e7c50158978d72083489be62445e163becad62df35bf786925dba3091750f",
+          "git_blob": "b894c1b0451f5754249dbb404ef3662199fedbf8",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/tests/VRMExpression.test.ts": {
+          "sha256": "37ecb25751a7e8d165a1a3fa53821c2686fc13cb4a9673a3a44613b353112ea7",
+          "git_blob": "1ed1f3feb664c9408b5942ccc69ffeff07a0e25f",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/expressions/tests/VRMExpressionManager.test.ts": {
+          "sha256": "afd4ffa2850de0ca25810f91a6f7aa2c27f19c01d076621d7f87250aa49087ad",
+          "git_blob": "4317578c66cbfd44965605f23368130047c165f3",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "279ec82987aec7e72ecb9850bb704a87e352d577bc7581454c30f3551a88ea92"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "13d330dae87407ecc021dea354924cfe996feb6fd5e748e8251fd73b2cb14c00",
+          "git_blob": "c1627cb0220cc00ab4f99db628cd9bf487bd3417"
+        }
+      }
+    },
+    {
+      "name": "three-vrm-lookat-source",
+      "version": "commit-d381848d37a6",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/pixiv/three-vrm",
+      "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648",
+      "source_path": "packages/three-vrm-core/src/lookAt",
+      "tree_sha": "7ef1cf81ed5844f753ec264dbc23945b3d2ad33d",
+      "files": {
+        "packages/three-vrm-core/src/lookAt/VRMLookAt.ts": {
+          "sha256": "e83c3cc9e66b81af455f843b36d20307f5412ce0e7f01b853d99b1bc62aa9403",
+          "git_blob": "ae9a445606c65ec3240e35cd4eb1c649c71f0ac8",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/VRMLookAtApplier.ts": {
+          "sha256": "5291fbc0653dbc400f415c92878b9815a0a5717ad42a920bfd462c27a5be5ebe",
+          "git_blob": "5da835c221b9b5f1aa1e68295f3495a052c46812",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/VRMLookAtBoneApplier.ts": {
+          "sha256": "9c8893667006802635ba64a1d2b9bf0b304254b4cb41987753c386411b8a890c",
+          "git_blob": "8bf9fa16aaa9e8e018e6154aca9707a1faaac196",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/VRMLookAtExpressionApplier.ts": {
+          "sha256": "757895ddf7d4978bb6067fec939285a21d4b233061aecec1a554554c499f44be",
+          "git_blob": "7c7b3bea9a89dd1a727f8ed9ed20c0773150307d",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/VRMLookAtLoaderPlugin.ts": {
+          "sha256": "71ab097cb007bc63d6feccd3a08bf2e5e6e1590303b5c3c824a604083d7fab9d",
+          "git_blob": "619ce8cee42480eb048b3e062a0d50438a36ced3",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/VRMLookAtLoaderPluginOptions.ts": {
+          "sha256": "0b1aad91d5bdbe5245d563b4a3a7115895c6021f3b4184089abb5e11c9374feb",
+          "git_blob": "563d765ee622f102331076878028799ecca18601",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/VRMLookAtRangeMap.ts": {
+          "sha256": "ba4a69c89ead7b6f4de03fc4ef2809485d67e0390c32245a279adcb59eeec0db",
+          "git_blob": "ee33db799dea751fecbe2fc011c72529ed336ea1",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/VRMLookAtTypeName.ts": {
+          "sha256": "80e0b8d1077e6c74597d1ee98f04ff3335f93d047a3fef5d45634e2c9578d443",
+          "git_blob": "cdf3431d7474ef24aa0e402b6b9cb442fd50d05b",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/helpers/VRMLookAtHelper.ts": {
+          "sha256": "39f28c3d9bd3cd729f7361b157fe2a261106c4988a5f7291f8048e35283a8f57",
+          "git_blob": "c08b530f85c524b09a22ebefca43954a811925a7",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/helpers/index.ts": {
+          "sha256": "dc2e79a0abfdc24537c3f2a38363a2b55685d7cf54621620893683f1f337eeff",
+          "git_blob": "e1aa11a124d20728da6587bf18bc6f9972e345af",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/helpers/utils/FanBufferGeometry.ts": {
+          "sha256": "bc40cf9243bbbe1ea54d0a66f4fa5424d9fe757c8e3e3fc743ba88e1f240ad1d",
+          "git_blob": "79e3905f775163ebbcbb0350aee38f7a7821384c",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/helpers/utils/LineAndSphereBufferGeometry.ts": {
+          "sha256": "f1c61a9bc197bf262aa083206ab3bcc9aeb9a75d7e4e7c9c8878cad485cc8d3e",
+          "git_blob": "4b0397f0fb3d0ac9e7c7c2d706fc42e0e8574895",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/index.ts": {
+          "sha256": "4b21d5eb71ea6f49f8d2e25d98b54ccc6983418b6ad10e3d2bd5dc7a388c5bbc",
+          "git_blob": "bf9458da044c4da5485e41296dee9056a8b9a39b",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/tests/VRMLookAt.test.ts": {
+          "sha256": "fdc9a62e27074932f3bf6f7098b3ec3babbc1f23a881b27b6ac801f19b4c269a",
+          "git_blob": "e3d2132e51743fedc542e9423ff0c7b154b873db",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/tests/VRMLookAtBoneApplier.test.ts": {
+          "sha256": "6ac4e733fceb6a654fd52891b92ab6d149831a6bbc4b232e83cb8c6aa3f1eb20",
+          "git_blob": "a249ca9168235faa78e3a0b941b073d32a232343",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/utils/calcAzimuthAltitude.ts": {
+          "sha256": "757eff5386aa4b1a60e87a3bfab8076aa83fc4e7cb8d2b30ae7d25e55a6ca2e4",
+          "git_blob": "ff53bff7199730391633ddd0255fc8ebc7da33b3",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/utils/sanitizeAngle.ts": {
+          "sha256": "9b5bc31edacb696c6adeb80a97bed9d06ad13da61ee3cf683de59c9120d33daf",
+          "git_blob": "4299e8fffd08752460c5536d49cf57f5e8d18d92",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/utils/tests/calcAzimuthAltitude.test.ts": {
+          "sha256": "84102fef62981103218436c5746ac09b7a3361992b3cae95fdc6ca29468f361f",
+          "git_blob": "134cac9b8a19393cb5bd45836fe2c77ec25f87d4",
+          "mode": "100644"
+        },
+        "packages/three-vrm-core/src/lookAt/utils/tests/sanitizeAngle.test.ts": {
+          "sha256": "2239281f8a997e9394cdfefc703d201f1a9e5469201060a9ff6609ca623f567d",
+          "git_blob": "cd807b74b7c66c333afb9787a496507b719b7605",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "279ec82987aec7e72ecb9850bb704a87e352d577bc7581454c30f3551a88ea92"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "13d330dae87407ecc021dea354924cfe996feb6fd5e748e8251fd73b2cb14c00",
+          "git_blob": "c1627cb0220cc00ab4f99db628cd9bf487bd3417"
+        }
+      }
+    },
+    {
+      "name": "rhubarb-lipsync-core",
+      "version": "commit-db4fcbfa0c51",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "source_path": "rhubarb/src/core",
+      "tree_sha": "f01b51ad392c20cfee6912c980da0446c6a8550f",
+      "files": {
+        "rhubarb/src/core/app-info.cpp.in": {
+          "sha256": "3c2360ca29c27d7963aef6677c0ea0095606545629b6e8f5bf0a37a639777680",
+          "git_blob": "163672824406388733d5d417d2934ce1bbbfdde8",
+          "mode": "100644"
+        },
+        "rhubarb/src/core/app-info.h": {
+          "sha256": "c610f438890b83e5818c52015841d9f8e297e8fd03fc92815bbd114079512b6d",
+          "git_blob": "79d3892bbf81b136063e5fcb4490ddcc6f27e006",
+          "mode": "100644"
+        },
+        "rhubarb/src/core/phone.cpp": {
+          "sha256": "7dafc4301aafc999ef12ce78d0da209566f3d6bae7b38669ac238afbcad9aa69",
+          "git_blob": "9e93f053d2698526b5de1236aec1aa5105d84e6f",
+          "mode": "100644"
+        },
+        "rhubarb/src/core/phone.h": {
+          "sha256": "10cf9e1c0df2db407cd015da2ed68161801603d97fe26bab14b079d7e1051abb",
+          "git_blob": "f5ded221f60fdbd1bce745860fc93ec00355b02c",
+          "mode": "100644"
+        },
+        "rhubarb/src/core/shape.cpp": {
+          "sha256": "2244a213662e41ff02ba3a8b4b0901354657a47f8827a9829dceee9ace3e5bda",
+          "git_blob": "cbc111b8f75a7b6baeab26f458dd252e9f5f67f9",
+          "mode": "100644"
+        },
+        "rhubarb/src/core/shape.h": {
+          "sha256": "2218ad5aacd2f69ce210c908e61da09009daf01fd53535d1ff4c39f110a2fc5e",
+          "git_blob": "883027c92e3a42e405141fbad9a78ba47dfad75d",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "4ec8796afe096d89fee41af250bc32204195fac3deeed561dd8be4092610faf4"
+        }
+      ],
+      "provenance_context": {
+        "README.adoc": {
+          "sha256": "5a72cdfe52dcaf116887a9ae87d65d1112134312bacd9ef3b783c08256a921d4",
+          "git_blob": "320fec3c4f01a086d1a4df20dc35435d2588aa6b"
+        }
+      }
+    },
+    {
+      "name": "rhubarb-lipsync-animation",
+      "version": "commit-db4fcbfa0c51",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "source_path": "rhubarb/src/animation",
+      "tree_sha": "e6cd9dbbb47ecb2c51f29e7bf833a2894e542a28",
+      "files": {
+        "rhubarb/src/animation/animation-rules.cpp": {
+          "sha256": "1cc05f26fd582d96bdd0c52592a1a3c5a0c1292e0662e7b489d67e2adc6c040b",
+          "git_blob": "2f4b555a2a34074076addad98f532aa5ec2b8c2d",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/animation-rules.h": {
+          "sha256": "69206fdb3a9333448b194d17430faa3203595df1ea3a44af129f331cc172a9ac",
+          "git_blob": "4f209f08fab4489e3034bf75c21a2bbfab4f61de",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/mouth-animation.cpp": {
+          "sha256": "9ab8d13f8ad53ad8c0e03c97d4ddf308b39dfca02e1f31cd2331b8309d361a2e",
+          "git_blob": "fdc1bf45e147381dd404c950494d84108db503f4",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/mouth-animation.h": {
+          "sha256": "1a624edb593e165a1a0edcca315da8d5bb517d90cddbfbc2cac472fa8e2d7bfe",
+          "git_blob": "013ed21e01c057ca283c7951809c7ccc5ddc5534",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/pause-animation.cpp": {
+          "sha256": "4c4614a1a0cb5ab68e4eb2b8ed87f059c1d61e983ab6516553c8da91724e2781",
+          "git_blob": "28e5677ebd7419395eb85ff78b2f90679a747497",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/pause-animation.h": {
+          "sha256": "440a71fdd6f1b64dd538b7ec95c723f4067338efa25f520457b1ce8d17b4b919",
+          "git_blob": "9569db45b1e30541a9d5059a224af072e8e62a09",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/rough-animation.cpp": {
+          "sha256": "43ff54e2a74986bf8f2af618548425887fc76c3f22d6462f33444469df1d221e",
+          "git_blob": "c3340c9bb3eb6aa23b858be98df7abfd45de43ee",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/rough-animation.h": {
+          "sha256": "4c14a5c3982646b1505b3f75ed101a9177827326c10818bf6b381ddce560e4a8",
+          "git_blob": "102cd3344a26509bb0d1d38a68b6e6ed9d325701",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/shape-rule.cpp": {
+          "sha256": "d34594c96cf3d4d253a4b720ce2cf2798571f92cf48cfd93452d90fba216fd74",
+          "git_blob": "8b13390842967515f5513cbd19d13cec5a28d01e",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/shape-rule.h": {
+          "sha256": "cd56f3c001d2bdef92bb6405ac587f2dc063177d3daecbc2a3fde342c92d8233",
+          "git_blob": "65412f5d9ac6f64867edba26f0bb81714ed4cacc",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/static-segments.cpp": {
+          "sha256": "2d894d6029d5340902b0af1643f7564c75fa92597f83b580486355d80db6429d",
+          "git_blob": "784ce917a59ae03a1803c272dcecabbafa12476d",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/static-segments.h": {
+          "sha256": "d3b0d5360e047e02ee01ac58573ee6e183346276fb25e5f6139a7848b338188a",
+          "git_blob": "864f53e27ce3bbbe46c1ab5ffa6fc06a3f0853a2",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/target-shape-set.cpp": {
+          "sha256": "17674f0ca46d8be8d2762910a378a90fa4242a1e0a5f55a3b1d40512401a3886",
+          "git_blob": "37d12d0c6e2c6bf89fe6780dc7d1440d62568369",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/target-shape-set.h": {
+          "sha256": "3fa87aec82a4b984f5b6d3bef842e28cdc360024d7cbe8b9348728601d4f547f",
+          "git_blob": "2fbc41306486b3e35801692dea2bba9138bd51f2",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/timing-optimization.cpp": {
+          "sha256": "fcd5607b6a6daf58cd36ca3e944cedfc25b89a5171f74552edef885585ffffb7",
+          "git_blob": "8fc80af8e482636d97196e3bc5c523254991da5e",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/timing-optimization.h": {
+          "sha256": "31a141a5a6567b6e9ddd3dab36c438302c992752bf3dd6ac4bec655d1745046f",
+          "git_blob": "9fb654cec6760b3f63928ebf62d97cc2f61bf62c",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/tweening.cpp": {
+          "sha256": "a601ca8c6d4dba169b8e440c780f1cc780adebe68c0481c188dcfc41fd866c61",
+          "git_blob": "c6efa4b4f8f8636cde95d51200648c436fdb0439",
+          "mode": "100644"
+        },
+        "rhubarb/src/animation/tweening.h": {
+          "sha256": "e69cfc241ca709f4c00f54f5d9b54cb638974e6768305147d7266066369ee8fb",
+          "git_blob": "d0e1f371b84149bb243f27cb19b55c81b0af8aaa",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "4ec8796afe096d89fee41af250bc32204195fac3deeed561dd8be4092610faf4"
+        }
+      ],
+      "provenance_context": {
+        "README.adoc": {
+          "sha256": "5a72cdfe52dcaf116887a9ae87d65d1112134312bacd9ef3b783c08256a921d4",
+          "git_blob": "320fec3c4f01a086d1a4df20dc35435d2588aa6b"
+        }
+      }
+    },
+    {
+      "name": "rhubarb-lipsync-exporters",
+      "version": "commit-db4fcbfa0c51",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "source_path": "rhubarb/src/exporters",
+      "tree_sha": "160a52eeb6ad48d003a8a1728e0768892e7f437a",
+      "files": {
+        "rhubarb/src/exporters/dat-exporter.cpp": {
+          "sha256": "1fd559bdf99966a5caa95575e6830fb45b5ce8609d392d6ae4eba1eaf42d85d2",
+          "git_blob": "7358399e54e73db13c6a1f443bf638101bb4b87e",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/dat-exporter.h": {
+          "sha256": "df036a38962056e90d10194c8db381d4343f55d663b834361306bf25df88e3f5",
+          "git_blob": "4bdc50d128cca9618cc08d6336fd55d1ced2f980",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/exporter-tools.cpp": {
+          "sha256": "68165fd00db87d7f5a84ac6c6a2a424c6d26cfea5ce89b60e9f9aa7b366f016d",
+          "git_blob": "ade4926de55fd0bd2fc14d85e2cca8d52c835076",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/exporter-tools.h": {
+          "sha256": "1fdc75c940fe24630a7bdb6d7a25c96e85f92255369f98a99f32fce6ce20ce1b",
+          "git_blob": "fcc11a40d08431d123f2ef2048802ae0df048014",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/exporter.h": {
+          "sha256": "1047de20282afdc7004ac071808dde604558fa76495b0f073ac6e090ec8631f7",
+          "git_blob": "e03de07fc18da594e72161c854a2dcb40502319a",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/json-exporter.cpp": {
+          "sha256": "dcc4483996fa9813ec33ea225c5989a7679eec14146c7573f4535b48f706d608",
+          "git_blob": "89c99636ad21934ed72f286f3876c5d8b7f17b10",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/json-exporter.h": {
+          "sha256": "a2019e0de0b30b229c883f3fc7db862c097f68fecd70341c0a47253cc849f819",
+          "git_blob": "2bfed39f95f390646641da0db04f34030bf79fb3",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/tsv-exporter.cpp": {
+          "sha256": "181391ee4c2eeee690c5519adb7013cd3953a1821b1835c8ee666788c3433ed7",
+          "git_blob": "50d92bdf3b6c55a692e632a57b7ab3288384aa4b",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/tsv-exporter.h": {
+          "sha256": "d2be77d172cf75fd7ad8dc0b8e91c3722748a0edd8f022f3adb7459264a6efda",
+          "git_blob": "e32711ace31e4c211e9eba114cfff2f623eb5850",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/xml-exporter.cpp": {
+          "sha256": "571b978e4013466f832f2567aa3f1f210b5093e7ba27f5b2c9f5f3f570d6f10a",
+          "git_blob": "60e87bcc15a003689f43d8ddf9aea171139e6aee",
+          "mode": "100644"
+        },
+        "rhubarb/src/exporters/xml-exporter.h": {
+          "sha256": "1e620464478f63a7b5fea0d2356a02785640ae74ff6733d2c60686b39864c411",
+          "git_blob": "77203ed334357e2afd48fd9f7125ed06537ec832",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "4ec8796afe096d89fee41af250bc32204195fac3deeed561dd8be4092610faf4"
+        }
+      ],
+      "provenance_context": {
+        "README.adoc": {
+          "sha256": "5a72cdfe52dcaf116887a9ae87d65d1112134312bacd9ef3b783c08256a921d4",
+          "git_blob": "320fec3c4f01a086d1a4df20dc35435d2588aa6b"
+        }
+      }
+    },
+    {
+      "name": "recast-js-core-source",
+      "version": "commit-8a2ece9f8b49",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "source_path": "packages/recast-navigation-core/src",
+      "tree_sha": "9f2ef37d2a9b5ede98fc17c05a7d515af93e48bd",
+      "files": {
+        "packages/recast-navigation-core/src/arrays.ts": {
+          "sha256": "774e87c824b69a0b76e2270671b3da6bdf55dd41b487a4fd7270a31e84322582",
+          "git_blob": "acbc97e218af540d4ef6c9448729705f80608ad7",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/crowd.ts": {
+          "sha256": "cf58cde488d1252f0b8e66c80da67de47aad30487dc32dc2be4d284436dfa786",
+          "git_blob": "759f502fa8e3803950680234ce93ea3f65288688",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/debug-drawer-utils.ts": {
+          "sha256": "86f97b4651d459552d3391854811272820ccd58e6edeb9192e247d928066d857",
+          "git_blob": "75c6540da6bd0326b73be4224a12ba2f93cfd074",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/detour.ts": {
+          "sha256": "844c7ebf7282a4b78fe73ca3cb93e81ff7a945e67e51b7fa1f22ef05aba912d0",
+          "git_blob": "6e9cf424da1bb6758a52bf08473f2014e71d4466",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/index.ts": {
+          "sha256": "fb71ed2ae3bb679abbb1709c563074b71239f7c6b70e446aa7dd3a820ef9a4c3",
+          "git_blob": "9b3b3fce6a0fc7b0eb55a04d22a20d62ee7ce289",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/nav-mesh-query.ts": {
+          "sha256": "cc562993cf4e44e9d63d44719552683c59d62e5c0c4fb314c1865e0dba1a1bfa",
+          "git_blob": "36807d62e93d29ee05cefeca853d0770f45101d4",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/nav-mesh.ts": {
+          "sha256": "524e208e5831ced4b9ff58e33b8b7c84d2fde72c30caba64b568668d8ea038b1",
+          "git_blob": "574c5af6b1f974d9a2894e7aa1887f879e3a2d14",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/random.ts": {
+          "sha256": "f1b98d97fdb8f6e90cf15c7c63dd8d84d3ec03c1b56a7e9d7312ad04392e7b1c",
+          "git_blob": "daec568caf04af416421414677e60cc0c4c34aab",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/raw-module.ts": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/raw.ts": {
+          "sha256": "833f79e03830e948d5638aadf054d3442377404f0c70e49b220b86740f23a2e0",
+          "git_blob": "bb7a88e06ffb1d09adb96d4e6daf5d3e6536ceaa",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/recast.ts": {
+          "sha256": "28a8ed971e60e63f66afed32b43fb6d68863bcab1e04d352fc481db97f409d75",
+          "git_blob": "d22cce8b19c74a61a9945b3dd5159974532d139c",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/serdes/export.ts": {
+          "sha256": "8c2a61bc5230ca9d622d4ba4805026ed445f36a22398fe5d04cb1a67f046b53e",
+          "git_blob": "dff088e6ebe3cf9f36e96e8c7fcf54f8c36ffe3b",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/serdes/import.ts": {
+          "sha256": "26663fc6d780c40e990a151b4b28ff17a2c0f85ddfd72589f056dd21a53ba130",
+          "git_blob": "ab2aa570a4ff1eef587d77728d48f2e7056076a8",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/serdes/index.ts": {
+          "sha256": "628c7ec158f1552ad06d86f77648b4739a363cca79a34a3ec061497de9c65d33",
+          "git_blob": "8b3b672c19a561b4d06027c8974f28f280d3934b",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/tile-cache.ts": {
+          "sha256": "fd6f5e648c00c121778a80b654de39bfa9aa60c1a2140d4c2bad13c24eb54cd8",
+          "git_blob": "1171e61ec8f6b3228435d4a71c4a2e83d3648f17",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/types.ts": {
+          "sha256": "b785237f6d641c954b9e008c3a45b50ccc182f66e48b1c7900bd8f3170d645f1",
+          "git_blob": "3794d9f8de38ddbf1bb433bfe0c15cfa067beeb8",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-core/src/utils.ts": {
+          "sha256": "8c0ccfa2e2ffbe597fbc74d576c4149fe46e57c7b49527f1f9b40883d92f2cef",
+          "git_blob": "eacb612beb5dd8caef0aabca53fe5babbf3cc2c7",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162"
+        },
+        {
+          "path": "packages/recast-navigation-core/LICENSE",
+          "sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "cc0c4d0c5024e612cb45e65d59b442c6dd35b015bea898dde045b61e6ba0a8a7",
+          "git_blob": "c26ce815bf577d70679de275741fa852aa9ce047"
+        }
+      }
+    },
+    {
+      "name": "recast-js-generators-source",
+      "version": "commit-8a2ece9f8b49",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "source_path": "packages/recast-navigation-generators/src",
+      "tree_sha": "ccc6cc8602c96710580c699983da7ffd0fad37c1",
+      "files": {
+        "packages/recast-navigation-generators/src/generators/common.ts": {
+          "sha256": "f6b683f985560c3d1fe9e7a614b8de3de0371eb68f81d0e711c2398a4e9a496f",
+          "git_blob": "990a904fd0aafda46664ec6f323c1e5c91c238fa",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-generators/src/generators/generate-solo-nav-mesh.ts": {
+          "sha256": "7addba75dd90e08506ff12293ebc4753a36273060a5ad39a737904c9092f6f6c",
+          "git_blob": "a7b0270fe2ce7c10bfcc89128034c265eb602033",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-generators/src/generators/generate-tile-cache.ts": {
+          "sha256": "f3e7cfe6bd25d2d9eaf1f170f98cf9ee2d44913e3fa5ff650d578a085dfc7399",
+          "git_blob": "6883d78a0946248c648a0a46eeda54dcab9ee71c",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-generators/src/generators/generate-tiled-nav-mesh.ts": {
+          "sha256": "01d0996b88fbd3b2da2a871f9746bd2f46a8d0fdfcf028793b9a667800d9b6d2",
+          "git_blob": "8b226f84fb826769261977f3202a8bcd55a8ba15",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-generators/src/generators/index.ts": {
+          "sha256": "f84230a749a3573ec926e46f3bf2964a6bc5a1275e5268c60fffe743abe7dc34",
+          "git_blob": "0f9ca0e48c90fe141e3ffb227792e2e6cd354763",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-generators/src/generators/merge-positions-and-indices.ts": {
+          "sha256": "d449cf015fba0f25a5af635cbdc85515447528ea00171b731e70c701dd936613",
+          "git_blob": "9e6bf251ee955208b13e019e00b6e1356bc9b734",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-generators/src/index.ts": {
+          "sha256": "fa9aa03b98eba0b4ce03a28da373c2dc728b7c28d6f1657ded9167915a79762f",
+          "git_blob": "cb82623fae054fead270229a5078f5a69e96f9b0",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-generators/src/types.ts": {
+          "sha256": "b785237f6d641c954b9e008c3a45b50ccc182f66e48b1c7900bd8f3170d645f1",
+          "git_blob": "3794d9f8de38ddbf1bb433bfe0c15cfa067beeb8",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162"
+        },
+        {
+          "path": "packages/recast-navigation-generators/LICENSE",
+          "sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "cc0c4d0c5024e612cb45e65d59b442c6dd35b015bea898dde045b61e6ba0a8a7",
+          "git_blob": "c26ce815bf577d70679de275741fa852aa9ce047"
+        }
+      }
+    },
+    {
+      "name": "recast-js-three-source",
+      "version": "commit-8a2ece9f8b49",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "source_path": "packages/recast-navigation-three/src",
+      "tree_sha": "44c49147d5bd55a793a28b1aaf6b3564803e1d19",
+      "files": {
+        "packages/recast-navigation-three/src/debug/debug-drawer.ts": {
+          "sha256": "f9ddeaba652598a2fc52941daa3710a0a0004384aadd849836997320d32260fe",
+          "git_blob": "2b1d26f994dee4efc4d2e96f1eaea0db0e01c420",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/debug/index.ts": {
+          "sha256": "e8e47e3acab133fa9d59085c3e6d2e5119b23f27c8c9ea969190d9b5918a33c5",
+          "git_blob": "5d2f9f7ec0ca034d5830a7c6829841290cacbbb7",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/helpers/crowd-helper.ts": {
+          "sha256": "9f2c755af567a73439792a8b88d24c999767c9c6b535b756c24e02fe053918c2",
+          "git_blob": "91a05626cb4807282dc53aa06c8b5a418e41182d",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/helpers/index.ts": {
+          "sha256": "3a5b0355ab21ba144fb4d2e4c55a7b7323b950665a5ee221809a69291ab6ab07",
+          "git_blob": "ddf584fe851135bec26ea641dbf1f00b4d9f6b2d",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/helpers/nav-mesh-helper.ts": {
+          "sha256": "63a859ce486f9314833054cb71ebf2ae2a7c62ecbdb7152740ad3933389269ad",
+          "git_blob": "8e1ac614a5a23d3d296f96bd86cd4184998e2ed1",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/helpers/tile-cache-helper.ts": {
+          "sha256": "94005db2e9d0ce4d342644c2bdd3bfba2dbf5f676bed747b8fba120d42f3d374",
+          "git_blob": "cf3327b88558c604574779c2be6894dd7e126616",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/index.ts": {
+          "sha256": "bb12b25d42a3988c8a62a9cd1378ebfc7a81aec471971091aee72b50ee86e58d",
+          "git_blob": "ee9464917a82f63bd787de660a6c3d0efff0f920",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/utils/generators.ts": {
+          "sha256": "22511551f3e41f30f9611d8ca2213e807c36fa753bdcb32702f80ec285550b44",
+          "git_blob": "f7c7b9e5eccfa125f8c0215deac2fffc9d9f81bf",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/utils/get-positions-and-indices.ts": {
+          "sha256": "40e6044a8a13a060922252bb93abf4db4a209939a2f2d26b394ea796a3935a4c",
+          "git_blob": "4cd14ddf87047f6c79c23534765d616334f4c732",
+          "mode": "100644"
+        },
+        "packages/recast-navigation-three/src/utils/index.ts": {
+          "sha256": "cd6ed6151acd086be4d40319efcc63e50230ebb411abc0b869832009695fec1a",
+          "git_blob": "728a64f4053f51eb1a321621916b3d32027a079d",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162"
+        },
+        {
+          "path": "packages/recast-navigation-three/LICENSE",
+          "sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "cc0c4d0c5024e612cb45e65d59b442c6dd35b015bea898dde045b61e6ba0a8a7",
+          "git_blob": "c26ce815bf577d70679de275741fa852aa9ce047"
+        }
+      }
+    },
+    {
+      "name": "tca-weather-scripts",
+      "version": "commit-42e9d4f5d56c",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "source_path": "addons/TCA_Weather_System/scripts",
+      "tree_sha": "785095941e6b6fb37be8584d1abc139d37019cb4",
+      "files": {
+        "addons/TCA_Weather_System/scripts/EnvironmentManager.gd": {
+          "sha256": "deb429379ace66b0cf603e784d997ab4cfcd6a40713acfcaf4205ecc72a34e90",
+          "git_blob": "7676cbf1c61fe990b873008dff54a1d860e3ee16",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/EnvironmentManager.gd.uid": {
+          "sha256": "380739c9915944c250442a7e56901680373bd2f3ae38082ffe178015fb2434ab",
+          "git_blob": "861854cc1524b92a9de6b51de7c0c5142759f01b",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/PrecipitationResource.gd": {
+          "sha256": "923b9b2bdd586959c8ad13266f17ba950560aef40dc2e2994ce14368ce5a68d4",
+          "git_blob": "d1d159f43c67838517449096b3ce15723e2152bd",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/PrecipitationResource.gd.uid": {
+          "sha256": "f4ca97aa5460eb72b0cbe8510ad0d2ed4db02d97d8e746fd1489d24c000b9bd4",
+          "git_blob": "5c77b1c1914be792dd023e47b300261346f72bc5",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/SeasonResource.gd": {
+          "sha256": "47c64bc42a80049de113773c4d7d0d5caa58ccb3cb261db001fcaa4c8c4be678",
+          "git_blob": "fef33e480330dca9799887460e1a54819b1dffa6",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/SeasonResource.gd.uid": {
+          "sha256": "1ca043a6668e3e59ca14db9fa0c473ec05fac55950b6c8afb62c0bd2c9baf7a4",
+          "git_blob": "3aafb909456dd233a2c3c7b375f8596389a25995",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/SkyColourResource.gd": {
+          "sha256": "d977aeb746cfc183c77b53c96c57b674ac072bbc1a35cef88e838fc8056a10ce",
+          "git_blob": "cb625688685bea530f8c7a848c52bddb60c66a26",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/SkyColourResource.gd.uid": {
+          "sha256": "2ae80d7888490f01bfcf17328fc691d40c3b259a1aea61141804afa1ee28095a",
+          "git_blob": "27643f9897f5c968228cf8217a1d2dc419714099",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/VegetationWindDriver.gd": {
+          "sha256": "d38e2b0a665a4cff9e561af9dbb2538a779cdfe0e93754caa8ebcc18f2864cd7",
+          "git_blob": "1bd6d925e0096127dc3a0875c7a46a0e3a3f6cb0",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/VegetationWindDriver.gd.uid": {
+          "sha256": "38b13a8fc4a3a7c72f2f4fb07700d1fc9b46d0654de3a63bc47c889f539ac059",
+          "git_blob": "264f7bf066bef5c372626eb362233b8dd8a3ee2c",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherController.gd": {
+          "sha256": "bad1835d3fbdc96460ee7bc4fc2cdce2c5bf1c84a15e5ecab236dc0b689b718a",
+          "git_blob": "66e7a6b8d7423e99f3ea4097d97a1f5ca6b9fbff",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherController.gd.uid": {
+          "sha256": "ce86a72f09a8c665dfd25da2251e7252a317e25e5c8daa505a6689a1930c2f7d",
+          "git_blob": "b183d6eb80e2cb35d387a4f837f8b88f27a1eba5",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherOccurrenceResource.gd": {
+          "sha256": "5e5439290bca07876e0423ec480a586db05cef5ef69565d476e9c92251df803b",
+          "git_blob": "f9b91615006862629dd9709ecf8146ffcbd881da",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherOccurrenceResource.gd.uid": {
+          "sha256": "7d5423ad88e1258bb6e887a78a06624677e4c9a29927cafc3faeb551e08fee2d",
+          "git_blob": "9b9f020417ed674478bbaa6bed27421a7ae517f0",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherResource.gd": {
+          "sha256": "6f4fd6d359afd5dc186e88889d5eb61a9242366545df935310a91305f0f46769",
+          "git_blob": "fa42c1886371f47aea652da20ef5211a5c8c3c57",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherResource.gd.uid": {
+          "sha256": "745b0704fadbcd6bd52e47b5d1d46a1fc8471d0a284fe8aa327aa1c3510b8504",
+          "git_blob": "ad195b7908b4676e8d59791c9cb00cf467779464",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherSystem.gd": {
+          "sha256": "b7b310da2d7a7100f31af97179bee27fd51cd92f52279c7117d2023cf0cae646",
+          "git_blob": "e6fd800f024675b3a34a2a351f8be84560d84e20",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherSystem.gd.uid": {
+          "sha256": "469308fb6ddcb2cb431f32605e4fe7dc1d4112633b3502f78bd38884da0d4fca",
+          "git_blob": "8138693080213642e2154887428663d64f30d67b",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherTransition.gd": {
+          "sha256": "ed9b3e7208fd0ab4824f1bd23bf6e2a5bef694b45662a0228614be0955ae0d77",
+          "git_blob": "3985275716e651424bd3f980c1d90b9fc7e6a3e0",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WeatherTransition.gd.uid": {
+          "sha256": "5110f5a07b6d9494b3fe1b2b8f61b46cc08a664b80db65a025c2691478afc068",
+          "git_blob": "293645d26cbcd7fa308e07873ea9c8b77c0136ab",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WetnessController.gd": {
+          "sha256": "bfef4f48881a77442b7d01d79b70a8f5557bc39b8a35bb4cda42fd6736ae31b2",
+          "git_blob": "68819a951c92e99357c954066a2156e8b0b7ec69",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/WetnessController.gd.uid": {
+          "sha256": "b8b858dd93999c37f225f34f5610091f5f0f7b7f603b4d67da4fd0a9144f02ae",
+          "git_blob": "05047fa4ec4396534c5229b5cdc6605695e7ac09",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/cloud_driver.gd": {
+          "sha256": "3a0c0b94e18f45a8f86649c6da27273fc6c31545c016665dd9880efcf01b48f4",
+          "git_blob": "ba0d0f7a72efa31ae3add528f91cafb8e2c36d18",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/cloud_driver.gd.uid": {
+          "sha256": "260b0ac69617eced52ad48ff3a996b8e4bc863f6ca52cc5b47b457536f16853a",
+          "git_blob": "d1069688841cdb5d86fd7b8a4e31bedcfa0fa74b",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/performance_controller.gd": {
+          "sha256": "a6295661b7bb7b19b287c6d631b552f7ac141c79e28d3cd5233a8a0bfccecc3a",
+          "git_blob": "defaec6a623c7aea5b4dd40b8f3f2369dcf6daa8",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/performance_controller.gd.uid": {
+          "sha256": "ed7a42f292da4caf3479c29d52da85b097bc49f93f1f4784b3721149300c9df5",
+          "git_blob": "67a642ba69ebad4b520e5c78f566394558a8263f",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/quality_preset.gd": {
+          "sha256": "7243232aab187b2fb8db1c76cb689b3b0809b8352702f78b6e7b2ed56fc344c1",
+          "git_blob": "e08b57e7418ff163eea2b576cc0bad45fb8d6ad8",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/quality_preset.gd.uid": {
+          "sha256": "c62b3e4762fb321ddfaafbf186ecc7d4f75e330cb4ecf8f8222107a749ce8c7e",
+          "git_blob": "a9c0d075a684765a85d8777eae7f32cf594dee96",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/rain_particles.gd": {
+          "sha256": "b93d89334c6b6712ca304447b99900a8b875787c55d5fa3de1ea90b1d445b8e4",
+          "git_blob": "d7e7ccab42e164a4991ab284976ca967d7c74dbd",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/rain_particles.gd.uid": {
+          "sha256": "6ceeee9fb971887331b70ebe7d8cb58cdc92fd32a08760c9b9c32d6b04fda843",
+          "git_blob": "df921942a4870acfbcb34945d36fabbcf005622b",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/snow_particles.gd": {
+          "sha256": "5c31a7a386be157899caa5c463a85e24f900018f3805582a207566775f5e5b1b",
+          "git_blob": "9769a5bdd581d9896da7897245b5ce82bd1998ed",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/snow_particles.gd.uid": {
+          "sha256": "dd49c845e5749c190ba9a867fdc9816291709360c53687cf90ca53b01e2d143d",
+          "git_blob": "29582c48ca0328620dc34258e0bcad580f2c9dfd",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/weather_forecast.gd": {
+          "sha256": "759902325bcb7c990880d22902a26ec1e5dd735a038100e69cfc90bb258c372d",
+          "git_blob": "020d357707be863376ace2e4b45c80f057e52186",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/weather_forecast.gd.uid": {
+          "sha256": "7214709db6ce083f011b072b357e790b8ca60fbea96a040710fc9027946ac60a",
+          "git_blob": "b660115eea0752e47f1da203865852f1ef160cdb",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/weather_system.gd": {
+          "sha256": "34bbf9c11b1ff25c4c97bebad6f74860149a16bd191fff106551422833dddf33",
+          "git_blob": "20059cb50023faa684d5307cfafb8bdefbe16619",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/weather_system.gd.uid": {
+          "sha256": "8ac8d6edfa7dc52dfa86bcfb2de1b674130bec6656d4db3933294a4807dd05f1",
+          "git_blob": "01e36fc5ad98341a0b2b51117a4909283b2660ca",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/weather_transition.gd": {
+          "sha256": "8ac40b07e6513dbabed612f55f5d34781bf4393d54125822b7cb561c9f7f475a",
+          "git_blob": "938332e37a0a1c02240f8261c0cde7173987fd2a",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/weather_transition.gd.uid": {
+          "sha256": "8a4aad0b563cc0764c9fda6541382006d97c586a3bc08ec4d2803de9bacfea45",
+          "git_blob": "bc13a3b009fa3a86014ef57c1e7075420af07acc",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/wind_controller.gd": {
+          "sha256": "50149e59cb98ffca5675d6384d4efce548c05af2f5d29bb80c42408eaf1bc661",
+          "git_blob": "60b2f84c3f612c8cc450e93a2ca9638d27219644",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/scripts/wind_controller.gd.uid": {
+          "sha256": "9ca248c38474d29e5b5fa620da69b06c4b1d3de89963adc9cd9cff1559e3559a",
+          "git_blob": "4d77e6886386c39ddbec5454b98653f17bdc3b7b",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "f14afb88e2e685745e11725edb489222379235fd07dc1fbeff43dafeda9b63a3",
+          "git_blob": "a0adcfa0da31cc4eddd5d8bcf31a88fec20c8615"
+        }
+      }
+    },
+    {
+      "name": "tca-weather-weather",
+      "version": "commit-42e9d4f5d56c",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "source_path": "addons/TCA_Weather_System/weather",
+      "tree_sha": "cd0ec0073968ee8d7b03d03a9f1678f6789d6fda",
+      "files": {
+        "addons/TCA_Weather_System/weather/clouded.tres": {
+          "sha256": "425a5121eae53bbb14ce0c13743eac8989ba4f423dc879f4adafbceb4d7e799b",
+          "git_blob": "201da399289fb89acccc649e9e7fa3069b40d190",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/weather/fine.tres": {
+          "sha256": "077801eed9300c9ac99efc2e281e25240dec48dd8a872d73644a4e41028ad933",
+          "git_blob": "a0e64282b9a0c465483634ed75b4f428df6fceca",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/weather/heavy_rain.tres": {
+          "sha256": "18ff770eee525ce5146278c19f13c50736fc6291e7bb612ecad4988ed7f8ca34",
+          "git_blob": "2490cb3cfd8574fed376c593c4e8266bd3852f5e",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/weather/heavy_snow.tres": {
+          "sha256": "3a959cc391c74d526b896debb96fcb760a6be023ed9867bb3228ffc1d4e789be",
+          "git_blob": "cac8527f6cae06c58e70f9c886999e7242165a88",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/weather/rain.tres": {
+          "sha256": "99a039a808b3ac497137f831efab38a880048b71cbe3e544597c5b672caf8a2b",
+          "git_blob": "32ffa070ad37b00a3aedb1ada34d627882003478",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/weather/snow.tres": {
+          "sha256": "81547fc3fb256617305337d7a115cc6ae14778319c66b5509d5b8330213d824f",
+          "git_blob": "1684ee6c577580fdacf1a78caa6236ef7f19c5a9",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "f14afb88e2e685745e11725edb489222379235fd07dc1fbeff43dafeda9b63a3",
+          "git_blob": "a0adcfa0da31cc4eddd5d8bcf31a88fec20c8615"
+        }
+      }
+    },
+    {
+      "name": "tca-weather-precipitation",
+      "version": "commit-42e9d4f5d56c",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "source_path": "addons/TCA_Weather_System/precipitation",
+      "tree_sha": "d370db30415b0cc6dccfacb8c051406766d6366a",
+      "files": {
+        "addons/TCA_Weather_System/precipitation/heavy_rain.tres": {
+          "sha256": "549a54da4137b2bf4f61dd80f69aaba688f29f6839a5b7cb889c23268334d55e",
+          "git_blob": "b99cefd500ffcdb55de6c1c5d9396ea5a70ff4eb",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/precipitation/heavy_snow.tres": {
+          "sha256": "caf6078042df7247bc92657127f6d0d1fbd4dc56fd2158b79cae5f354af8708e",
+          "git_blob": "637f8f6f12919c60696a8b1c41978fd4448ed3b6",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/precipitation/rain.tres": {
+          "sha256": "7331f0842e14dff7548e8b7c58b8dfa0678d2f03e86bf415cb18d4d988ee2559",
+          "git_blob": "d59e4600262c2d6254db5dc21276c03691fc8539",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/precipitation/snow.tres": {
+          "sha256": "ec5ed9db7b7f2253be1a267e243c6765bc2ebd127e1e1889697cb68b9b9e138e",
+          "git_blob": "b5cb168eea309eb6a727b64f7018151c2697398e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "f14afb88e2e685745e11725edb489222379235fd07dc1fbeff43dafeda9b63a3",
+          "git_blob": "a0adcfa0da31cc4eddd5d8bcf31a88fec20c8615"
+        }
+      }
+    },
+    {
+      "name": "tca-weather-seasons",
+      "version": "commit-42e9d4f5d56c",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "source_path": "addons/TCA_Weather_System/seasons",
+      "tree_sha": "797fa3b17134053a09f665db03697316613889d3",
+      "files": {
+        "addons/TCA_Weather_System/seasons/summer.tres": {
+          "sha256": "76fe020e964a1e98855d2962b4c209074e8ccf8a6c0444b666398e4755be10d5",
+          "git_blob": "312610065eec57563bf157d76da81a4b73dc9fb3",
+          "mode": "100644"
+        },
+        "addons/TCA_Weather_System/seasons/winter.tres": {
+          "sha256": "c8b87c240d952764149face8b3f1847f98bbfa2eab93100b301be1c562c8b2c8",
+          "git_blob": "9cedbbe55be6af8e8c86e0257973a6857c42fa45",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "f14afb88e2e685745e11725edb489222379235fd07dc1fbeff43dafeda9b63a3",
+          "git_blob": "a0adcfa0da31cc4eddd5d8bcf31a88fec20c8615"
+        }
+      }
+    },
+    {
+      "name": "directxtex-ddstextureloader",
+      "version": "commit-297b7979cc79",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/microsoft/DirectXTex",
+      "commit": "297b7979cc797f846720f7064fa36e15b77c87aa",
+      "source_path": "DDSTextureLoader",
+      "tree_sha": "1b3a45d0103ae7df1edb39049be07ce8121a0c63",
+      "files": {
+        "DDSTextureLoader/DDSTextureLoader11.cpp": {
+          "sha256": "de66535fe2de9d55cc6b8622ab6f9dd02c837d71045b4e6a6d65f1095d085985",
+          "git_blob": "b70122c1c53d279d465de6a04398a42f791fb28a",
+          "mode": "100644"
+        },
+        "DDSTextureLoader/DDSTextureLoader11.h": {
+          "sha256": "ffb41249dbfc4626e26aad21bd371bdac8d5dd0dc2d36e8e036bc8518ccf6d43",
+          "git_blob": "e631f7ff7a7a257a87bee2a5db18f00a96b3810b",
+          "mode": "100644"
+        },
+        "DDSTextureLoader/DDSTextureLoader12.cpp": {
+          "sha256": "563edefe06c2d6762adbcd08ad38d78a89480a550012b4bd79881024e973cd15",
+          "git_blob": "26aecbb367ec6b4fb5b31aa0ae47493b30671fe7",
+          "mode": "100644"
+        },
+        "DDSTextureLoader/DDSTextureLoader12.h": {
+          "sha256": "10061017ed58375e5369fbe545d33c0172de7ba599dee23981a68998dff9bf46",
+          "git_blob": "325e40679c2b52ed6bed46e7487a2d2c08d0663f",
+          "mode": "100644"
+        },
+        "DDSTextureLoader/DDSTextureLoader9.cpp": {
+          "sha256": "9e2955b7b05ef5f46711816051290c1b973b1496ae983689aca7a1cbb9b5ee90",
+          "git_blob": "af272a34b853ed5334b881831ecd1c0315219b94",
+          "mode": "100644"
+        },
+        "DDSTextureLoader/DDSTextureLoader9.h": {
+          "sha256": "2ed3dd65b70b492c8beafaef5e4deeab992fb91191217a1e6ea408e62f44e88e",
+          "git_blob": "b53c53c983cba85249fe00e911bdabfeb9d5b8c2",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        },
+        {
+          "path": "DDSTextureLoader/DDSTextureLoader11.cpp#L1-L11",
+          "sha256": "ec55e94cbfef06f1e99c5e77bc69819a8191e1c73e2e386aa524859ffc509f1e"
+        },
+        {
+          "path": "DDSTextureLoader/DDSTextureLoader11.h#L1-L11",
+          "sha256": "c95de5530811f844b023d3d74b079ac357aad670b25e44f8c8bc8cb63462a6b6"
+        },
+        {
+          "path": "DDSTextureLoader/DDSTextureLoader12.cpp#L1-L11",
+          "sha256": "3cc40d5b0173e41dc6b2faf5ff3261741867a52bd35bbb1972be294c3e19aadf"
+        },
+        {
+          "path": "DDSTextureLoader/DDSTextureLoader12.h#L1-L11",
+          "sha256": "efd05124420d12b2468cc47f1538bb43118da9878547bd9f73e2ed2732582675"
+        },
+        {
+          "path": "DDSTextureLoader/DDSTextureLoader9.cpp#L1-L11",
+          "sha256": "59be9c4ced1a6aa98f64f2efd1ccfd6222762a6afb9421a8ec3d0e38f3c0bd01"
+        },
+        {
+          "path": "DDSTextureLoader/DDSTextureLoader9.h#L1-L11",
+          "sha256": "152059e7e19120cd5a53030a06043393d292b9f40f79822480ea74d2bb3d4b59"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "db63567af01f97e0102bc28b7f14d211b6fa9106a6a4ee2cd0c0431b0735073c",
+          "git_blob": "b99463d39b4e6c570205a670ae92408609f0f67f"
+        }
+      }
+    },
+    {
+      "name": "directxtex-wictextureloader",
+      "version": "commit-297b7979cc79",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/microsoft/DirectXTex",
+      "commit": "297b7979cc797f846720f7064fa36e15b77c87aa",
+      "source_path": "WICTextureLoader",
+      "tree_sha": "105a968a725cff7ac5923f12a4301e716fab0529",
+      "files": {
+        "WICTextureLoader/WICTextureLoader11.cpp": {
+          "sha256": "bd0cedaa00f2213f2faf87c071aecde0e95128dc60880e40e5899dba8d03d849",
+          "git_blob": "581c25b69ebf3d6ff5ad38c2cf915e71f7403f87",
+          "mode": "100644"
+        },
+        "WICTextureLoader/WICTextureLoader11.h": {
+          "sha256": "87b5be659697ff1f8dcedc5d17a228f90a62e8cf5e82dfdcf2276486568e6115",
+          "git_blob": "e2d9b1d45d8a89b68782151248a2524b9b2dc927",
+          "mode": "100644"
+        },
+        "WICTextureLoader/WICTextureLoader12.cpp": {
+          "sha256": "8f33b536a83273344eadb0af5790905d259c9127a16a7801ad8717d8805ae9d3",
+          "git_blob": "e349ff0dab9baa8530c4087a0d662256dde8753c",
+          "mode": "100644"
+        },
+        "WICTextureLoader/WICTextureLoader12.h": {
+          "sha256": "d81c70d6d9cea51236af79c64d50c80f8138f6206e438bce99a09f96944a11ef",
+          "git_blob": "eb7243b20c038ec8ad4b0e9167e5609500efae93",
+          "mode": "100644"
+        },
+        "WICTextureLoader/WICTextureLoader9.cpp": {
+          "sha256": "276a58b606027ac1a7f7e1143e5de1e85de45b7352d2e66418315d452c871773",
+          "git_blob": "08a7c78a89ab8bc568ca7a46f5b4b6ac2ddc0530",
+          "mode": "100644"
+        },
+        "WICTextureLoader/WICTextureLoader9.h": {
+          "sha256": "ee24ba1d6c0551dbb688a0874733caf82a74a5f18587f7f4f08053b0b01e649b",
+          "git_blob": "1d7a659a4767c04fed59773294419a7037116e66",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        },
+        {
+          "path": "WICTextureLoader/WICTextureLoader11.cpp#L1-L18",
+          "sha256": "5f660256d845a3aaaeca92da869ef7eb100c388f0f114e66b249da145aac6573"
+        },
+        {
+          "path": "WICTextureLoader/WICTextureLoader11.h#L1-L18",
+          "sha256": "8a2dd316b710fb753e7e0238b4dff8b144d354b5007f4626fdef9f2b2d0a302c"
+        },
+        {
+          "path": "WICTextureLoader/WICTextureLoader12.cpp#L1-L15",
+          "sha256": "e5d6de166a36a64aaa6cb07b2fdd1d7da64e482f730010199a9c3e9cd4b3d216"
+        },
+        {
+          "path": "WICTextureLoader/WICTextureLoader12.h#L1-L15",
+          "sha256": "243a299b7eab8bfb52ad488228f31ee049bbe25fefbeba94b4fbc83b2169714e"
+        },
+        {
+          "path": "WICTextureLoader/WICTextureLoader9.cpp#L1-L14",
+          "sha256": "69fe1603888de616a722b0b4eeabe35db0c917962eeda0ae2e60d37375ca3900"
+        },
+        {
+          "path": "WICTextureLoader/WICTextureLoader9.h#L1-L15",
+          "sha256": "be362b543e8a9e2dedf4a8b1ad1cf426563094cd85669161550791a0e50ccca3"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "db63567af01f97e0102bc28b7f14d211b6fa9106a6a4ee2cd0c0431b0735073c",
+          "git_blob": "b99463d39b4e6c570205a670ae92408609f0f67f"
+        }
+      }
     }
   ]
 }

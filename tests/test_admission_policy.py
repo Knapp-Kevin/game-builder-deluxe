@@ -234,11 +234,30 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertIn("src/complexity.cc", benchmark["excluded_files"])
         self.assertIn("src/cycleclock.h", benchmark["excluded_files"])
 
+    def test_facial_environment_audio_and_texture_scopes_are_inert(self):
+        mit = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
+        isolated = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())["packages"]
+        expected = {'three-vrm-expressions-source': 14, 'three-vrm-lookat-source': 19, 'rhubarb-lipsync-core': 6, 'rhubarb-lipsync-animation': 18, 'rhubarb-lipsync-exporters': 11, 'recast-js-core-source': 17, 'recast-js-generators-source': 8, 'recast-js-three-source': 10, 'rvo2-crowd-simulation-selection': 16, 'tca-weather-scripts': 40, 'tca-weather-weather': 6, 'tca-weather-precipitation': 4, 'tca-weather-seasons': 2, 'resonance-audio-api': 4, 'resonance-audio-graph': 47, 'resonance-audio-config': 3, 'jfxr-sfx-parameter-selection': 4, 'directxtex-ddstextureloader': 6, 'directxtex-wictextureloader': 6, 'basis-universal-dotnet-texture-files': 6, 'basis-universal-rust-texture-files': 5, 'filament-ibl-headers': 6, 'filament-cmgen-baking-source': 3, 'filament-fog-material-source': 3, 'filament-cubemap-source-selection': 3}
+        scopes = {e["name"]: e for e in mit + isolated if e["name"] in expected}
+        self.assertEqual({n: len(e["files"]) for n, e in scopes.items()}, expected)
+        for e in scopes.values():
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+            if e["license"] != "MIT":
+                self.assertEqual(e["isolation"], "external-process-only")
+        self.assertEqual(set(scopes["rvo2-crowd-simulation-selection"]["excluded_files"]), {"src/RVO.h"})
+        self.assertEqual(set(scopes["jfxr-sfx-parameter-selection"]["excluded_files"]),
+                         {"lib/src/synth.js", "lib/src/random.js"})
+        self.assertEqual(set(scopes["filament-cubemap-source-selection"]["excluded_files"]),
+                         {"libs/ibl/src/CubemapIBL.cpp", "libs/ibl/src/CubemapSH.cpp",
+                          "libs/ibl/src/CubemapUtils.cpp"})
+        self.assertIn("rust/LICENSE", {x["path"] for x in scopes["basis-universal-rust-texture-files"]["licenses"]})
+
     def test_selected_tree_requires_complete_partition_and_exclusions(self):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 30)
+        self.assertEqual(len(selections), 33)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)

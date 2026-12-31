@@ -1882,6 +1882,256 @@
       "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "last_commit_date": "2026-12-22",
       "integration": "Native benchmark registration, execution, counters, reporting and statistics source reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "three-vrm-expressions-source",
+      "url": "https://github.com/pixiv/three-vrm",
+      "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "279ec82987aec7e72ecb9850bb704a87e352d577bc7581454c30f3551a88ea92",
+      "last_commit_date": "2026-12-22",
+      "integration": "VRM avatar expression, blendshape binding and gaze control source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "three-vrm-lookat-source",
+      "url": "https://github.com/pixiv/three-vrm",
+      "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "279ec82987aec7e72ecb9850bb704a87e352d577bc7581454c30f3551a88ea92",
+      "last_commit_date": "2026-12-22",
+      "integration": "VRM avatar expression, blendshape binding and gaze control source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "rhubarb-lipsync-core",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "4ec8796afe096d89fee41af250bc32204195fac3deeed561dd8be4092610faf4",
+      "last_commit_date": "2026-12-30",
+      "integration": "Mouth-shape identifiers, timing/animation and lip-sync data export; recognizer/assets excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "rhubarb-lipsync-animation",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "4ec8796afe096d89fee41af250bc32204195fac3deeed561dd8be4092610faf4",
+      "last_commit_date": "2026-12-30",
+      "integration": "Mouth-shape identifiers, timing/animation and lip-sync data export; recognizer/assets excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "rhubarb-lipsync-exporters",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "4ec8796afe096d89fee41af250bc32204195fac3deeed561dd8be4092610faf4",
+      "last_commit_date": "2026-12-30",
+      "integration": "Mouth-shape identifiers, timing/animation and lip-sync data export; recognizer/assets excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "recast-js-core-source",
+      "url": "https://github.com/isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162",
+      "last_commit_date": "2026-10-30",
+      "integration": "MIT JavaScript navmesh, crowd, generation or Three.js wrappers; Zlib native Recast/WASM excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "recast-js-generators-source",
+      "url": "https://github.com/isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162",
+      "last_commit_date": "2026-10-30",
+      "integration": "MIT JavaScript navmesh, crowd, generation or Three.js wrappers; Zlib native Recast/WASM excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "recast-js-three-source",
+      "url": "https://github.com/isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "319340bb218c8a01bf041dc8f6f2390f176d7c332920695b0774b972b4e99162",
+      "last_commit_date": "2026-10-30",
+      "integration": "MIT JavaScript navmesh, crowd, generation or Three.js wrappers; Zlib native Recast/WASM excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "rvo2-crowd-simulation-selection",
+      "url": "https://github.com/snape/RVO2",
+      "commit": "9f741bbed308086f835abc9c3d44c612798a9962",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-12-21",
+      "integration": "Reciprocal velocity obstacle crowd simulation source; CC-BY-SA header excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tca-weather-scripts",
+      "url": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d",
+      "last_commit_date": "2026-04-24",
+      "integration": "Weather transitions, day/night lighting, fog/cloud parameters and precipitation/season configuration; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tca-weather-weather",
+      "url": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d",
+      "last_commit_date": "2026-04-24",
+      "integration": "Weather transitions, day/night lighting, fog/cloud parameters and precipitation/season configuration; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tca-weather-precipitation",
+      "url": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d",
+      "last_commit_date": "2026-04-24",
+      "integration": "Weather transitions, day/night lighting, fog/cloud parameters and precipitation/season configuration; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tca-weather-seasons",
+      "url": "https://github.com/kS222138/TCA_Weather_System",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c3a5b6b5ea2fff7de8527e378cf0343b97c9681005c3f4b8ec544e378721f02d",
+      "last_commit_date": "2026-04-24",
+      "integration": "Weather transitions, day/night lighting, fog/cloud parameters and precipitation/season configuration; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "resonance-audio-api",
+      "url": "https://github.com/resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2022-09-08",
+      "integration": "Spatial audio graph, binaural rendering and room/source configuration reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "resonance-audio-graph",
+      "url": "https://github.com/resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2022-09-08",
+      "integration": "Spatial audio graph, binaural rendering and room/source configuration reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "resonance-audio-config",
+      "url": "https://github.com/resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2022-09-08",
+      "integration": "Spatial audio graph, binaural rendering and room/source configuration reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "jfxr-sfx-parameter-selection",
+      "url": "https://github.com/ttencate/jfxr",
+      "commit": "e971e4c183beddaff3abcebb77f2eaae17a2b83b",
+      "license": "BSD-3-Clause scoped source only",
+      "license_file": "lib/LICENSE",
+      "license_sha256": "04bbb09359ddf49c7f93cbb10721ce87434220406b34d3a420f2efe788114225",
+      "last_commit_date": "2026-07-08",
+      "integration": "Procedural SFX parameter presets, sound descriptions and WAV helpers; renderer and PRNG excluded; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "directxtex-ddstextureloader",
+      "url": "https://github.com/microsoft/DirectXTex",
+      "commit": "297b7979cc797f846720f7064fa36e15b77c87aa",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "last_commit_date": "2026-12-29",
+      "integration": "Texture loading/format handling source, native Windows APIs remain external; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "directxtex-wictextureloader",
+      "url": "https://github.com/microsoft/DirectXTex",
+      "commit": "297b7979cc797f846720f7064fa36e15b77c87aa",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "last_commit_date": "2026-12-29",
+      "integration": "Texture loading/format handling source, native Windows APIs remain external; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "basis-universal-dotnet-texture-files",
+      "url": "https://github.com/BinomialLLC/basis_universal",
+      "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-12-31",
+      "integration": "Texture container IO (DDS/ASTC/KTX2), internal Rust/C# source only; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "basis-universal-rust-texture-files",
+      "url": "https://github.com/BinomialLLC/basis_universal",
+      "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-12-31",
+      "integration": "Texture container IO (DDS/ASTC/KTX2), internal Rust/C# source only; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "filament-ibl-headers",
+      "url": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1",
+      "last_commit_date": "2026-12-31",
+      "integration": "Image-based lighting precomputation/baking and fog material wiring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "filament-cmgen-baking-source",
+      "url": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1",
+      "last_commit_date": "2026-12-31",
+      "integration": "Image-based lighting precomputation/baking and fog material wiring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "filament-fog-material-source",
+      "url": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1",
+      "last_commit_date": "2026-12-31",
+      "integration": "Image-based lighting precomputation/baking and fog material wiring reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "filament-cubemap-source-selection",
+      "url": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1",
+      "last_commit_date": "2026-12-31",
+      "integration": "Cubemap/image storage and utility interface implementation reference; inert source reference only, dependencies and runtime excluded."
     }
   ],
   "mcp_entries": [
@@ -2079,7 +2329,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "8d1a2e43399539277e4b046582a9bfe5cb8c204d7801868b90099b4c11ed1317",
+    "sha256": "9d442452afff0cf4ef6ed21221784af5499e8c45c41438fb72ee1cbb9a3d0aef",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -3608,12 +3858,124 @@
         "kind": "git-subtree",
         "version": "commit-6e520932e288",
         "commit": "6e520932e288a6e255eca977fb2a580351f0acf3"
+      },
+      {
+        "name": "three-vrm-expressions-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d381848d37a6",
+        "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648"
+      },
+      {
+        "name": "three-vrm-lookat-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-d381848d37a6",
+        "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648"
+      },
+      {
+        "name": "rhubarb-lipsync-core",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-db4fcbfa0c51",
+        "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e"
+      },
+      {
+        "name": "rhubarb-lipsync-animation",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-db4fcbfa0c51",
+        "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e"
+      },
+      {
+        "name": "rhubarb-lipsync-exporters",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-db4fcbfa0c51",
+        "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e"
+      },
+      {
+        "name": "recast-js-core-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-8a2ece9f8b49",
+        "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3"
+      },
+      {
+        "name": "recast-js-generators-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-8a2ece9f8b49",
+        "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3"
+      },
+      {
+        "name": "recast-js-three-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-8a2ece9f8b49",
+        "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3"
+      },
+      {
+        "name": "tca-weather-scripts",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-42e9d4f5d56c",
+        "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8"
+      },
+      {
+        "name": "tca-weather-weather",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-42e9d4f5d56c",
+        "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8"
+      },
+      {
+        "name": "tca-weather-precipitation",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-42e9d4f5d56c",
+        "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8"
+      },
+      {
+        "name": "tca-weather-seasons",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-42e9d4f5d56c",
+        "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8"
+      },
+      {
+        "name": "directxtex-ddstextureloader",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-297b7979cc79",
+        "commit": "297b7979cc797f846720f7064fa36e15b77c87aa"
+      },
+      {
+        "name": "directxtex-wictextureloader",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-297b7979cc79",
+        "commit": "297b7979cc797f846720f7064fa36e15b77c87aa"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "2a8a50fa003c886e9d46c5041eca3b9a0ae882fb16bae7f2cf51d13567fe870c",
+    "sha256": "a6856a84cb7e7b0ef18ed885641964bbffefa85734a146ae3081d2ad623bc724",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -4398,6 +4760,94 @@
         "kind": "git-file-selection",
         "version": "commit-44fe2bc08fd9",
         "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc"
+      },
+      {
+        "name": "rvo2-crowd-simulation-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-9f741bbed308",
+        "commit": "9f741bbed308086f835abc9c3d44c612798a9962"
+      },
+      {
+        "name": "resonance-audio-api",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4556a46afd4f",
+        "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29"
+      },
+      {
+        "name": "resonance-audio-graph",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4556a46afd4f",
+        "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29"
+      },
+      {
+        "name": "resonance-audio-config",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4556a46afd4f",
+        "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29"
+      },
+      {
+        "name": "jfxr-sfx-parameter-selection",
+        "license": "BSD-3-Clause",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-e971e4c183be",
+        "commit": "e971e4c183beddaff3abcebb77f2eaae17a2b83b"
+      },
+      {
+        "name": "basis-universal-dotnet-texture-files",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-6f430afa7d14",
+        "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae"
+      },
+      {
+        "name": "basis-universal-rust-texture-files",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-6f430afa7d14",
+        "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae"
+      },
+      {
+        "name": "filament-ibl-headers",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-a4914a507090",
+        "commit": "a4914a5070904c74e0aab13a362794c17785d307"
+      },
+      {
+        "name": "filament-cmgen-baking-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-a4914a507090",
+        "commit": "a4914a5070904c74e0aab13a362794c17785d307"
+      },
+      {
+        "name": "filament-fog-material-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-a4914a507090",
+        "commit": "a4914a5070904c74e0aab13a362794c17785d307"
+      },
+      {
+        "name": "filament-cubemap-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-a4914a507090",
+        "commit": "a4914a5070904c74e0aab13a362794c17785d307"
       }
     ]
   }
