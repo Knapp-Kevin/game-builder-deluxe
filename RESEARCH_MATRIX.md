@@ -583,3 +583,22 @@ Exact Git pins and controlling grants inspected; star counts not re-observed.
 | [aobaker](https://github.com/prideout/aobaker/tree/e4bcfd0916c2432441b32a4644864c20401f76db) | `e4bcfd0916c2432441b32a4644864c20401f76db` / 2019-04-23 | No controlling root LICENSE located | **Held:** AO texture baker source and bundled dependencies unqualified. |
 | [tuxalin/atmosphere](https://github.com/tuxalin/atmosphere) | Unverified | Clone unavailable; no verified grant | No admission. |
 | [jfxr/jfxr](https://github.com/jfxr/jfxr) | Unverified | Clone unavailable; no verified grant | Correct candidate ttencate/jfxr qualified in part. |
+
+## North Star capability audit follow-up (2026-12-31)
+
+Star counts not re-observed. Source-only references, no runtime enabled.
+
+| Candidate / exact pin | License | Scope / prerequisite for future runtime |
+|---|---|---|
+| [harmony-public-patching-source](https://github.com/pardeike/Harmony/tree/77d29f71fcc6196027879702b83e9449224ffc1a) | MIT, exact notices preserved | Harmony/Public (15 files); upstream dependencies and host independently reviewed before execution. |
+| [harmonyx-patching-interface-source](https://github.com/BepInEx/HarmonyX/tree/217cc408cc3909ee67c727a2d782bede84f6c2b1) | MIT, exact notices preserved | Harmony/Public/Patching (5 files); upstream dependencies and host independently reviewed before execution. |
+| [univrm-runtime-control-rig](https://github.com/vrm-c/UniVRM/tree/0c9d3359e661af860938ec250eec79a0ac92df46) | MIT, exact notices preserved | Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig (6 files); upstream dependencies and host independently reviewed before execution. |
+| [phantom-camera-core-source](https://github.com/ramokz/phantom-camera/tree/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f) | MIT, exact notices preserved | addons/phantom_camera/scripts/phantom_camera (23 files); upstream dependencies and host independently reviewed before execution. |
+| [phantom-camera-host-source](https://github.com/ramokz/phantom-camera/tree/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f) | MIT, exact notices preserved | addons/phantom_camera/scripts/phantom_camera_host (4 files); upstream dependencies and host independently reviewed before execution. |
+| [phantom-camera-managers-source](https://github.com/ramokz/phantom-camera/tree/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f) | MIT, exact notices preserved | addons/phantom_camera/scripts/managers (4 files); upstream dependencies and host independently reviewed before execution. |
+| [tonejs-oscillator-source](https://github.com/Tonejs/Tone.js/tree/bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4) | MIT, exact notices preserved | Tone/source/oscillator (19 files); upstream dependencies and host independently reviewed before execution. |
+| [tonejs-envelope-source](https://github.com/Tonejs/Tone.js/tree/bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4) | MIT, exact notices preserved | Tone/component/envelope (6 files); upstream dependencies and host independently reviewed before execution. |
+| [Godot historical comparator](https://github.com/godotengine/godot/tree/51991e20143a39e9ef0107163eaf283ca0a761ea) | MIT LICENSE.txt and camera file header | Attribution reference only; no engine source admission. |
+
+See [complete registry crosswalk](docs/CAPABILITY_COVERAGE.md).
+| [PolyBake](https://github.com/metarex21/PolyBake/tree/7336c32216efb5e171825a9db991bb84fc4dbee4) | MIT exact root LICENSE | Held: standalone root Python source alongside archive; no complete bounded subtree admitted under existing policy. Blender external prerequisite. |

@@ -146,7 +146,8 @@ def audit():
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     config = configparser.ConfigParser()
     config.read(ROOT / ".gitmodules", encoding="utf-8")
-    notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
+    # Preserve upstream LF/CRLF bytes; text-mode reads normalize CRLF before digest checks.
+    notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes().decode("utf-8")
     failures = []
     gitlinks = {}
     proc = subprocess.run(["git", "ls-tree", "-r", "HEAD"], cwd=ROOT, text=True, capture_output=True)

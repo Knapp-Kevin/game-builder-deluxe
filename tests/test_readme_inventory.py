@@ -44,3 +44,26 @@ class ReadmeInventoryTests(unittest.TestCase):
             self.assertIn(fragment, readme)
         self.assertIn("[![Security reporting: private]", badges)
         self.assertIn("GitHub private vulnerability reporting", (ROOT / "SECURITY.md").read_text())
+
+    def test_capability_crosswalk_is_exact_registry_projection(self):
+        from collections import Counter
+        manifest = json.loads((ROOT / "manifest.json").read_text())
+        data = json.loads((ROOT / "docs/evidence/capability-coverage.json").read_text())
+        refs = data["references"]
+        expected = []
+        for entry in manifest["submodules"]:
+            expected.append(("gitlink", entry["name"], entry["url"], entry["commit"], entry["license"], entry["path"]))
+        for key in ("source_package_lock", "isolated_source_package_lock"):
+            lock = json.loads((ROOT / manifest[key]["path"]).read_text())
+            for entry in lock["packages"]:
+                expected.append(("source-scope", entry["name"], entry["repository"], entry["commit"], entry["license"], entry["source_path"]))
+        def normalize(url):
+            return url.split("github.com/")[1].removesuffix(".git").lower()
+        self.assertCountEqual(
+            [(k, n, normalize(r), c, l, p) for k, n, r, c, l, p in expected],
+            [(r["kind"], r["name"], r["repository"], r["commit"], r["license"], r["source_path"]) for r in refs])
+        self.assertEqual(Counter(r["domain"] for r in refs),
+                         {d["name"]: d["references"] for d in data["domains"]})
+        readme = (ROOT / "README.md").read_text()
+        self.assertIn(f"all {len(refs)} references from {len({r['repository'] for r in refs})} upstream repositories to {len(data['domains'])} lifecycle domains", readme)
+        self.assertIn("docs/CAPABILITY_COVERAGE.md", readme)
