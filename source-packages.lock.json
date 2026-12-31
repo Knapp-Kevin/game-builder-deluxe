@@ -12800,6 +12800,112 @@
           "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
         }
       ]
+    },
+    {
+      "name": "sculta-print-regression-source",
+      "version": "commit-36d0cfe89252",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "source_path": "crates/sculta-print/tests",
+      "tree_sha": "89b135c6dff59646c6ceeb008f0b31df36a051c3",
+      "files": {
+        "crates/sculta-print/tests/cli_and_mcp.rs": {
+          "sha256": "7785bf402d4c760f5048d7b8464d9b8d193101b5a4baef1be961ff7456404211",
+          "git_blob": "9519635e8f5b83a206506c1f418ebac42d968e46"
+        },
+        "crates/sculta-print/tests/library_pipeline.rs": {
+          "sha256": "57450e9d3c8c9e08e3716d09dc07aa4b17f8a75c6fd389a0f5ed919b6c1aabb0",
+          "git_blob": "bd1974a5ba57806bf62a9e95b04d75a2cbb723dd"
+        },
+        "crates/sculta-print/tests/placement_spec_calibration.rs": {
+          "sha256": "c6df7e93e52f0760a70104ff16022fe4de59faa65e8649eed22e5129c1de9282",
+          "git_blob": "ebc435001584035cb61f59699897f9439fbaf38a"
+        },
+        "crates/sculta-print/tests/repeatable_results.rs": {
+          "sha256": "ff474cd7b8deb4b4d501a09bf14b0894d4d6ec87f4d376c9211b452f0ba89626",
+          "git_blob": "26a38cc986b4830e194936dd796e8a2218216455"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "975e156b77c19283c36cc6ba576e31269ee5d3dcb79c3a8a2eb3aec6d9512675"
+        }
+      ]
+    },
+    {
+      "name": "vecto3d-styles-source",
+      "version": "commit-d8078ffb7df9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "source_path": "styles",
+      "tree_sha": "8ec68625e0b0e9b77563cc57b31dbe85adda085d",
+      "files": {
+        "styles/globals.css": {
+          "sha256": "061700ba8fd904206beed641a682cdf72c4a330c3848419b29dc47779c427c7b",
+          "git_blob": "b9d6ffa10d477894f2492b8552a718f24b459ed2"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4"
+        },
+        {
+          "path": "upstream/shadcn-ui/ui/LICENSE.md",
+          "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+          "repository": "https://github.com/shadcn-ui/ui",
+          "commit": "84ec2f60790781ec7daaa72b54dc588bef207a20"
+        },
+        {
+          "path": "upstream/magicuidesign/magicui/LICENSE.md",
+          "sha256": "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba",
+          "repository": "https://github.com/magicuidesign/magicui",
+          "commit": "36c1270d6bd2c0b46104db9cd95402d81fbd5ffc"
+        }
+      ],
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/shadcn-ui/ui",
+          "commit": "84ec2f60790781ec7daaa72b54dc588bef207a20",
+          "files": {
+            "apps/www/public/r/colors/neutral.json": {
+              "sha256": "7831454fcbf7f83b8463af23b9904bbc78f134a738dd0e574ab147af5a060779",
+              "git_blob": "56267dfb4a85409050f0a8aeb4760efd3523fc29"
+            },
+            "apps/v4/app/globals.css": {
+              "sha256": "f9a5464fe4258ed0566c1f23bc3d158d9a3ccf15ae8e4a2ef003beeb5473f316",
+              "git_blob": "53a84b31477f1c97a76c11554c58fbd24d108aba"
+            }
+          },
+          "license_note": "All 32 light and 31 dark neutral theme entries match corresponding CSS declarations at this earlier MIT revision; template structure also corroborated by upstream globals.css. Vecto3d components.json declares shadcn new-york."
+        },
+        {
+          "repository": "https://github.com/magicuidesign/magicui",
+          "commit": "36c1270d6bd2c0b46104db9cd95402d81fbd5ffc",
+          "files": {
+            "public/r/rainbow-button.json": {
+              "sha256": "b81832754bc3e07020d6bf9432c1da93bdebea23c88765c025809c1525fc0858",
+              "git_blob": "b02f0db80978930a6435071a1bc8cb2d9c3b745d"
+            }
+          },
+          "license_note": "Exact rainbow animation declaration, five light color values and both keyframe positions match historical MIT registry; code references only, no assets or dependencies."
+        }
+      ],
+      "provenance_context": {
+        "components.json": {
+          "sha256": "7009d01e5a26c0ec2d4f4910f99d3c2177afff3868535be246d9698aa2f4860e",
+          "git_blob": "749d482264fe7b339eaf53d2bcdb34bfb668c561"
+        }
+      }
     }
   ]
 }

@@ -300,3 +300,15 @@ No new star observations; existing runtime prerequisites unchanged. See [scope e
 | [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing Apache-2.0 pin | Two original Godot helper/documentation files in fully partitioned selection. 69 scopes / 1006 unique files. Shader ports, externally recovered game examples and other third-party provenance held. Issue #121 unanswered. |
 
 Existing runtime prerequisites and star observations unchanged. See [scope evidence](docs/COMPONENT_ADMISSION.md#independent-geometry-assembly-and-original-engine-helper-source-2026-12-30).
+
+## Targeted CAD, print, UI and shader provenance (2026-12-30)
+
+| Candidate | Reviewed revision | Disposition |
+|---|---|---|
+| [Sculta](https://github.com/wrong-nebula/sculta/tree/36d0cfe89252ebdfd3bd8918f3783af2e897d275) | Existing MIT pin; pre-table revision `b5822a0` also inspected | Four-file print regression subtree admitted; CAD source/test tables and print profiles/implementation held. |
+| [Vecto3d](https://github.com/lakshaybhushan/vecto3d/tree/d8078ffb7df9e03c32bad0c58f6dad743b0bafd7) | Existing MIT pin | Stylesheet subtree admitted with exact MIT derivative notices; shared UI held. |
+| [shadcn/ui](https://github.com/shadcn-ui/ui/tree/84ec2f60790781ec7daaa72b54dc588bef207a20) | Historical comparator | Exact MIT LICENSE.md SHA-256 `1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f`; all 63 mode-specific neutral declarations matched. Attribution only, not a new component or dependency. |
+| [Magic UI](https://github.com/magicuidesign/magicui/tree/36c1270d6bd2c0b46104db9cd95402d81fbd5ffc) | Historical comparator | Exact MIT LICENSE.md SHA-256 `0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba`; rainbow animation/variables matched. Attribution only, not a new component or dependency. |
+| [GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A/tree/b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5) | Existing Apache-2.0 pin | Shader provenance unresolved; no source promotion. Issue #121 unanswered. |
+
+Existing star observations and runtime prerequisites unchanged. See [detailed evidence](docs/COMPONENT_ADMISSION.md#cad-print-ui-and-shader-provenance-resolution-2026-12-30).
