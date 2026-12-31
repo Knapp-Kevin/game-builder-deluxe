@@ -13619,6 +13619,156 @@
           "license_note": "Repository credits David Li generally for WebGL simulation; exact root MIT notice retained for attribution only. David Li shader subtree including FXAA is NOT admitted; no FXAA or 3D FLIP in selected 2D scope."
         }
       ]
+    },
+    {
+      "name": "seb-fluid-unity-3d-compute-source",
+      "version": "commit-2713e8a14fa7",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/SebLague/Fluid-Sim",
+      "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+      "source_path": "Assets/Scripts/Sim 3D/Compute",
+      "tree_sha": "b449eb6d20e29cd11dea2b62b8da2087db7ea852",
+      "files": {
+        "Assets/Scripts/Sim 3D/Compute/FluidMaths3D.hlsl": {
+          "sha256": "a4cdcef5546911fb72e4deb09e9c2d2606372a616a99de8fb2fffa844907e353",
+          "git_blob": "88c892d0abdd8f1bdf8ea5d10cf7cdd235d57a54"
+        },
+        "Assets/Scripts/Sim 3D/Compute/FluidMaths3D.hlsl.meta": {
+          "sha256": "1e7397a5477a8cc8b4c358dadcef269466abb7ddca38228f4604e05efafce15d",
+          "git_blob": "2cdceacd4954db4dd732ef127af6794476c91ce6"
+        },
+        "Assets/Scripts/Sim 3D/Compute/FluidSim3D.compute": {
+          "sha256": "f9261f45216a0856ca7a6fca42c3f1f3f394e46b90f747d29a034a993c9257b7",
+          "git_blob": "9f5f44b3c7a3d36aacbf31134dc12cd7935337f3"
+        },
+        "Assets/Scripts/Sim 3D/Compute/FluidSim3D.compute.meta": {
+          "sha256": "e294a8418cc0c8996f9fc51a04eaeb00c2399a8b92a6fe6bc4fd2b719eeef401",
+          "git_blob": "97758e29a11cc8d4dd0022537ab0b3d0a00df058"
+        },
+        "Assets/Scripts/Sim 3D/Compute/SpatialHash3D.hlsl": {
+          "sha256": "eb3cc6a0150d5b846daabdcbc30d27f207973654c335eeb6b1cf69c2004d80b7",
+          "git_blob": "3299e27a6132b7f86cdc70234006acf0a937361b"
+        },
+        "Assets/Scripts/Sim 3D/Compute/SpatialHash3D.hlsl.meta": {
+          "sha256": "9edef441f6085c28aad36514ef4a31a3775d305f741937dcafaaa4d0bff2ba52",
+          "git_blob": "b0e79b7a6e54c909f918064325b6eadd44db5c55"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9e434653b48fba3fd01dfc442bdb399d70eada1ff3368cfa4fe170535cb99d5d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "04bb6536302225bb9b7b9d9fdbd27733e7b4ce280f582539a71548576428006d",
+          "git_blob": "099f5fff747494377d8b280473c47dcf1feb716b"
+        }
+      }
+    },
+    {
+      "name": "harri665-mpm-opengl-shaders",
+      "version": "commit-c8db8260fbb9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/harri665/MPM",
+      "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89",
+      "source_path": "gl/shaders",
+      "tree_sha": "1a4223c31155adf8bb0ae8e9f7475adf9fa229e4",
+      "files": {
+        "gl/shaders/clear.comp": {
+          "sha256": "7c750a0f17d2dfc67d5934f9714538cfc40a7bc52d8e5b0040572c326114b380",
+          "git_blob": "38598a3c49cd4949d136848417e3925a52e43fef"
+        },
+        "gl/shaders/g2p.comp": {
+          "sha256": "447026be567a9962d4985a7e46f35327f8fd5029fe1e1dd7155a76021c81402f",
+          "git_blob": "f05ed50f62c7cb79b49bf715ad43c732916a6832"
+        },
+        "gl/shaders/grid_update.comp": {
+          "sha256": "2c77cb1371cc65aca4a5befe901d972e84543081cb9a296fcb7f54789ff83f36",
+          "git_blob": "2f71aef9cfc1b08efffd2c93f6e8cfdc23872173"
+        },
+        "gl/shaders/p2g.comp": {
+          "sha256": "22f529b9ce58b0351b1937c90b0b459e3c49be5e6bb81f3b1cae265812111dc9",
+          "git_blob": "4fcb227548c6c536ad508eb53805d8689494f01f"
+        },
+        "gl/shaders/sphere.frag": {
+          "sha256": "3d8cba5766a7bcc90e560beddecbab585bd683784e4829cf20d3cf89cc99fd97",
+          "git_blob": "c846d9aebe75a9943975c12e02f6238c02380068"
+        },
+        "gl/shaders/sphere.vert": {
+          "sha256": "c911ab60d8e38d02c557a7fc3c864cab2f3edbac956d94a0a29819371ab32254",
+          "git_blob": "c5df70cb3e1a5e5970384b5b8fe176d16bb52710"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "20f27f251e0c5d26638dbb60f3868f54af36b34e832b68abcf179f8af8aae1b0"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "46c97cb5ce26c958f46cb188c75d541a1b387fd95008122a8cce0cca256e773f",
+          "git_blob": "0e9ee1eb6f929d84881dc0467926c7f82193c4ec"
+        }
+      }
+    },
+    {
+      "name": "harri665-mpm-webgpu-shaders",
+      "version": "commit-c8db8260fbb9",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/harri665/MPM",
+      "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89",
+      "source_path": "webgpu/shaders",
+      "tree_sha": "309b5e637b0a2429959f830b07c7604fe25bcb29",
+      "files": {
+        "webgpu/shaders/clear.wgsl": {
+          "sha256": "f0d7b14c542723510271fd58608819988df8984950ad5132ea9cfa3efbe46ff4",
+          "git_blob": "e0c7be18819482b9f18e75f618d769e28bc0344e"
+        },
+        "webgpu/shaders/g2p.wgsl": {
+          "sha256": "489e638c519c7c078c5daf6019c1bbf86bfce262035df0c09a15d20a05a4753e",
+          "git_blob": "1392949a5ffa730101941aa5b77565eabfe119bc"
+        },
+        "webgpu/shaders/grid_update.wgsl": {
+          "sha256": "9aef54b15ab3805482cfa0121cb1ada199649ca36a0b87c4676cf2de1da2c172",
+          "git_blob": "88cec5c929824a64f995332cb1687df66754d084"
+        },
+        "webgpu/shaders/lines.wgsl": {
+          "sha256": "15695887996e43d987dfb603d81a0d64740793dec07ea4097520957d6cced81f",
+          "git_blob": "32b4a3be694ab78fc940a65c47e42cb006211e38"
+        },
+        "webgpu/shaders/p2g.wgsl": {
+          "sha256": "5bc70cf5fdf83f7748dcd20141fd28af5932acbaefcdf64fb7390f2f4bca4355",
+          "git_blob": "6271740d2ab9711376a02fc1dcea30373855cb99"
+        },
+        "webgpu/shaders/render.wgsl": {
+          "sha256": "6aaf05e990a3e75d4ae674dc3cf288c1e465b0e04709085b209d8d7fe51172f5",
+          "git_blob": "88e73a7686085f3583e36b52ab66697480c51d19"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "20f27f251e0c5d26638dbb60f3868f54af36b34e832b68abcf179f8af8aae1b0"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "46c97cb5ce26c958f46cb188c75d541a1b387fd95008122a8cce0cca256e773f",
+          "git_blob": "0e9ee1eb6f929d84881dc0467926c7f82193c4ec"
+        }
+      }
     }
   ]
 }
