@@ -1,0 +1,3124 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-31",
+  "classification": "One primary domain per registry reference by upstream repository; cross-domain capabilities not double-counted. Not an operational coverage score.",
+  "domains": [
+    {
+      "name": "Workflow and agent skills",
+      "references": 81
+    },
+    {
+      "name": "2D art and layout",
+      "references": 30
+    },
+    {
+      "name": "3D geometry, CAD and asset preparation",
+      "references": 41
+    },
+    {
+      "name": "Engine control",
+      "references": 15
+    },
+    {
+      "name": "Animation and cinematics",
+      "references": 18
+    },
+    {
+      "name": "Narrative and quests",
+      "references": 10
+    },
+    {
+      "name": "Gameplay systems and economy",
+      "references": 18
+    },
+    {
+      "name": "NPC intelligence and navigation",
+      "references": 13
+    },
+    {
+      "name": "World and terrain",
+      "references": 16
+    },
+    {
+      "name": "Physics, destruction and VFX",
+      "references": 17
+    },
+    {
+      "name": "Rendering, material and textures",
+      "references": 15
+    },
+    {
+      "name": "Audio, speech and SFX",
+      "references": 21
+    },
+    {
+      "name": "UI, accessibility and localization",
+      "references": 6
+    },
+    {
+      "name": "Networking and modding",
+      "references": 15
+    },
+    {
+      "name": "QA, replay and measurement",
+      "references": 18
+    },
+    {
+      "name": "Delivery and provenance",
+      "references": 5
+    }
+  ],
+  "references": [
+    {
+      "name": "agent-sprite-forge",
+      "kind": "gitlink",
+      "repository": "0x0funky/agent-sprite-forge",
+      "commit": "b04eff2879d7197150dc0cc62ced638d3f0ddeb8",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "external/agent-sprite-forge"
+    },
+    {
+      "name": "aseprite-mcp",
+      "kind": "gitlink",
+      "repository": "diivi/aseprite-mcp",
+      "commit": "a7cda6ae73e288007df83e0b100248b26dc57d3f",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "external/aseprite-mcp"
+    },
+    {
+      "name": "godot-mcp",
+      "kind": "gitlink",
+      "repository": "coding-solo/godot-mcp",
+      "commit": "1209744fad78f3998f98c7394fd0f6ef50da5281",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "external/godot-mcp"
+    },
+    {
+      "name": "scenario-skills",
+      "kind": "gitlink",
+      "repository": "scenario-labs/skills",
+      "commit": "97d5988ceb54d6d29fce919bb1e3b199cd93c7f8",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "external/scenario-skills"
+    },
+    {
+      "name": "blender-skills",
+      "kind": "gitlink",
+      "repository": "arjun988/blender-skills",
+      "commit": "7867ac6d76b274f6b7fce65d53d996e4aed3ef2c",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "external/blender-skills"
+    },
+    {
+      "name": "blender-open-mcp",
+      "kind": "gitlink",
+      "repository": "dhakalnirajan/blender-open-mcp",
+      "commit": "30338db3b69d73dfdffb4768771e8356d3160360",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "external/blender-open-mcp"
+    },
+    {
+      "name": "bevy-buddy",
+      "kind": "gitlink",
+      "repository": "blackjack200/mcp-bevy-buddy",
+      "commit": "3d15fab741fad184b321070e0f2cab5110e0910f",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "external/bevy-buddy"
+    },
+    {
+      "name": "threejs-devtools-mcp",
+      "kind": "gitlink",
+      "repository": "dmitriygolub/threejs-devtools-mcp",
+      "commit": "8151443ce29226096edac93d251ceff481111de0",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "external/threejs-devtools-mcp"
+    },
+    {
+      "name": "unreal-engine-skills",
+      "kind": "gitlink",
+      "repository": "epicgames/unreal-engine-skills-for-claude-code-plugin",
+      "commit": "0e27bde2b55c5d3f6948532f4296aaa3654d8f4b",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "external/unreal-engine-skills"
+    },
+    {
+      "name": "godot-skills",
+      "kind": "gitlink",
+      "repository": "vl4dt/godot-skills",
+      "commit": "1ae280d35f2cc3931d4d8eb63f4bac82d6acf4a0",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "external/godot-skills"
+    },
+    {
+      "name": "narrative-skills",
+      "kind": "gitlink",
+      "repository": "bladecoder/narrative-skills",
+      "commit": "c0948f7970178b72bb9561030372e75d303d37b3",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "external/narrative-skills"
+    },
+    {
+      "name": "game-web3d-skills",
+      "kind": "gitlink",
+      "repository": "j4flmao/agent-skills",
+      "commit": "982203e52afe0b726a7847599a8bfb293890e0c5",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "external/game-web3d-skills"
+    },
+    {
+      "name": "agent-game-forge",
+      "kind": "gitlink",
+      "repository": "0x0funky/agent-game-forge",
+      "commit": "96c8e15e450fc6fa4c96c60d1ddef41b0df43276",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "isolated/agent-game-forge"
+    },
+    {
+      "name": "dcc-mcp-core",
+      "kind": "gitlink",
+      "repository": "dcc-mcp/dcc-mcp-core",
+      "commit": "adabad4fb64d983d52b4f148147497351354633d",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "external/dcc-mcp-core"
+    },
+    {
+      "name": "dcc-mcp-blender",
+      "kind": "gitlink",
+      "repository": "dcc-mcp/dcc-mcp-blender",
+      "commit": "11c2e462f31ad8b4a9ec5aaaba5e3aa05f4e5ef9",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "external/dcc-mcp-blender"
+    },
+    {
+      "name": "awesome-gamedev-agent-skills",
+      "kind": "gitlink",
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "68622882bc0f969b304558928321a5f8c09c86a3",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "isolated/awesome-gamedev-agent-skills"
+    },
+    {
+      "name": "ludo-cli",
+      "kind": "gitlink",
+      "repository": "ludo-ai/ludo-cli",
+      "commit": "fbe6961f592826e3e61685a24568fbdaf58ee3cb",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "external/ludo-cli"
+    },
+    {
+      "name": "dcc-mcp-unity-wheel",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-unity",
+      "commit": "e089a6b1b6ba264554625bfbad1add78c845e5e8",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "src/dcc_mcp_unity"
+    },
+    {
+      "name": "sculta-api",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "python"
+    },
+    {
+      "name": "pixelorama-gdgifexporter",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "addons/gdgifexporter"
+    },
+    {
+      "name": "dcc-mcp-unreal-native-source",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "unreal/plugin/Source"
+    },
+    {
+      "name": "dcc-mcp-blender-wheel",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-blender",
+      "commit": "f4321fd9d0174adcbc05eaf6822b606e6a70d5af",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "src/dcc_mcp_blender"
+    },
+    {
+      "name": "coplay-unity-server-wheel",
+      "kind": "source-scope",
+      "repository": "coplaydev/unity-mcp",
+      "commit": "a2918e7255010d5dfa7ce0dfc149f4411635f228",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "Server/src"
+    },
+    {
+      "name": "dcc-mcp-core-python-source",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-core",
+      "commit": "5e4466b6043b48a3f61ebb24681da6574445ec80",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "python/dcc_mcp_core"
+    },
+    {
+      "name": "dcc-mcp-unreal-actors-source",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-actors"
+    },
+    {
+      "name": "dcc-mcp-unreal-assets-source",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-assets"
+    },
+    {
+      "name": "dcc-mcp-unreal-level-source",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-level"
+    },
+    {
+      "name": "dcc-mcp-unreal-pie-source",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-pie"
+    },
+    {
+      "name": "dcc-mcp-unreal-playtest-agent-source",
+      "kind": "source-scope",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "313058415cd82a65e6dc459b306e7efcf1fe99ae",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "src/dcc_mcp_unreal/skills/unreal-playtest-agent"
+    },
+    {
+      "name": "sculta-mcp",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-mcp"
+    },
+    {
+      "name": "sculta-cli",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-cli"
+    },
+    {
+      "name": "sculta-lang",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-lang"
+    },
+    {
+      "name": "sculta-core-rust-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-core/src"
+    },
+    {
+      "name": "unity-agent-client-editor-source",
+      "kind": "source-scope",
+      "repository": "nuskey8/unityagentclient",
+      "commit": "e1ae59b57256c40958811a6e03e6c5cd6bac0f07",
+      "license": "MIT",
+      "domain": "Engine control",
+      "source_path": "Assets/UnityAgentClient"
+    },
+    {
+      "name": "godsvg-source",
+      "kind": "source-scope",
+      "repository": "mewpurpur/godsvg",
+      "commit": "53bda45eceead3cd810c869e7f1df030441173cc",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src"
+    },
+    {
+      "name": "vecto3d-library-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "lib"
+    },
+    {
+      "name": "trellis2-ovoxel-python-source",
+      "kind": "source-scope",
+      "repository": "microsoft/trellis.2",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "o-voxel/o_voxel"
+    },
+    {
+      "name": "trellis2-ovoxel-native-source",
+      "kind": "source-scope",
+      "repository": "microsoft/trellis.2",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "o-voxel/src"
+    },
+    {
+      "name": "chatterbox-t3",
+      "kind": "source-scope",
+      "repository": "resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/chatterbox/models/t3"
+    },
+    {
+      "name": "chatterbox-s3tokenizer",
+      "kind": "source-scope",
+      "repository": "resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/chatterbox/models/s3tokenizer"
+    },
+    {
+      "name": "chatterbox-tokenizers",
+      "kind": "source-scope",
+      "repository": "resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/chatterbox/models/tokenizers"
+    },
+    {
+      "name": "trellis2-model-source",
+      "kind": "source-scope",
+      "repository": "microsoft/trellis.2",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "trellis2"
+    },
+    {
+      "name": "chatterbox-voice-encoder-source",
+      "kind": "source-scope",
+      "repository": "resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/chatterbox/models/voice_encoder"
+    },
+    {
+      "name": "trellis2-ovoxel-examples-source",
+      "kind": "source-scope",
+      "repository": "microsoft/trellis.2",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "o-voxel/examples"
+    },
+    {
+      "name": "pixelorama-palette-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/Palette"
+    },
+    {
+      "name": "pixelorama-cel-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/Classes/Cels"
+    },
+    {
+      "name": "pixelorama-layer-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/Classes/Layers"
+    },
+    {
+      "name": "pixelorama-utility-tools-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/Tools/UtilityTools"
+    },
+    {
+      "name": "pixelorama-3d-tools-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/Tools/3DTools"
+    },
+    {
+      "name": "pixelorama-timeline-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/Timeline"
+    },
+    {
+      "name": "pixelorama-canvas-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/Canvas"
+    },
+    {
+      "name": "pixelorama-canvas-preview-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/CanvasPreviewContainer"
+    },
+    {
+      "name": "pixelorama-perspective-editor-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/PerspectiveEditor"
+    },
+    {
+      "name": "pixelorama-reference-images-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/ReferenceImages"
+    },
+    {
+      "name": "pixelorama-recorder-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/Recorder"
+    },
+    {
+      "name": "pixelorama-color-picker-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/ColorPickers"
+    },
+    {
+      "name": "pixelorama-editor-controls-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/Nodes"
+    },
+    {
+      "name": "pixelorama-brush-pattern-buttons-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/Buttons"
+    },
+    {
+      "name": "pixelorama-global-tool-options-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/GlobalToolOptions"
+    },
+    {
+      "name": "pixelorama-tools-panel-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/ToolsPanel"
+    },
+    {
+      "name": "pixelorama-image-effect-dialogs-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/Dialogs/ImageEffects"
+    },
+    {
+      "name": "pixelorama-dialog-helpers-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/Dialogs/HelperScripts"
+    },
+    {
+      "name": "pixelorama-rotation-shaders-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/Shaders/Effects/Rotation"
+    },
+    {
+      "name": "vecto3d-controls-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "components/controls"
+    },
+    {
+      "name": "vecto3d-edit-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "components/edit"
+    },
+    {
+      "name": "vecto3d-previews-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "components/previews"
+    },
+    {
+      "name": "vecto3d-forms-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "components/forms"
+    },
+    {
+      "name": "vecto3d-hooks-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "hooks"
+    },
+    {
+      "name": "ludo-cli-skill-source",
+      "kind": "source-scope",
+      "repository": "ludo-ai/ludo-cli",
+      "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "skills/ludo"
+    },
+    {
+      "name": "ludo-cli-openapi-source",
+      "kind": "source-scope",
+      "repository": "ludo-ai/ludo-cli",
+      "commit": "1746cf5f53dc32cdd4a7dd27fa43e617135bbe83",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "spec"
+    },
+    {
+      "name": "pixelorama-preferences-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/Preferences"
+    },
+    {
+      "name": "pixelorama-top-menu-source",
+      "kind": "source-scope",
+      "repository": "orama-interactive/pixelorama",
+      "commit": "f6ea1d2ec4a82f9d6c6f0835140dba0f165cb7fa",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/UI/TopMenuContainer"
+    },
+    {
+      "name": "chatterbox-finetune-test-source",
+      "kind": "source-scope",
+      "repository": "resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "tests"
+    },
+    {
+      "name": "sculta-wasm-rust-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-wasm/src"
+    },
+    {
+      "name": "sculta-core-benchmark-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-core/examples"
+    },
+    {
+      "name": "sculta-grammar-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "grammar"
+    },
+    {
+      "name": "sculta-skill-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "skills/sculta"
+    },
+    {
+      "name": "vecto3d-editor-page-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "app/edit"
+    },
+    {
+      "name": "vecto3d-layouts-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "components/layouts"
+    },
+    {
+      "name": "sculta-fem-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-fem"
+    },
+    {
+      "name": "sculta-sheet-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-sheet"
+    },
+    {
+      "name": "sculta-server-rust-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-server/src"
+    },
+    {
+      "name": "sculta-goal-planner-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "examples/goal-planner"
+    },
+    {
+      "name": "sculta-rigid-stack-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "examples/rigid-stack"
+    },
+    {
+      "name": "vecto3d-recording-modal-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "components/modals"
+    },
+    {
+      "name": "sculta-print-regression-source",
+      "kind": "source-scope",
+      "repository": "wrong-nebula/sculta",
+      "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "crates/sculta-print/tests"
+    },
+    {
+      "name": "vecto3d-styles-source",
+      "kind": "source-scope",
+      "repository": "lakshaybhushan/vecto3d",
+      "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "styles"
+    },
+    {
+      "name": "radix-label-source",
+      "kind": "source-scope",
+      "repository": "radix-ui/primitives",
+      "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a",
+      "license": "MIT",
+      "domain": "UI, accessibility and localization",
+      "source_path": "packages/react/label/src"
+    },
+    {
+      "name": "radix-select-source",
+      "kind": "source-scope",
+      "repository": "radix-ui/primitives",
+      "commit": "c86dc05ec93f24ef1a1475d551124abd7335365a",
+      "license": "MIT",
+      "domain": "UI, accessibility and localization",
+      "source_path": "packages/react/select/src"
+    },
+    {
+      "name": "jscad-expansions-source",
+      "kind": "source-scope",
+      "repository": "jscad/openjscad.org",
+      "commit": "c0c34d0e6db988acb19b00fd7eef389c9cfbced9",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "packages/modeling/src/operations/expansions"
+    },
+    {
+      "name": "vatbaker-unity-shader-source",
+      "kind": "source-scope",
+      "repository": "fuqunaga/vatbaker",
+      "commit": "9c5f1ca35200557d45df855f60e7b89105cbb7e2",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "Packages/ga.fuquna.vatbaker/Shader"
+    },
+    {
+      "name": "godot-screen-effects-source",
+      "kind": "source-scope",
+      "repository": "godotengine/godot-demo-projects",
+      "commit": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "2d/screen_space_shaders/shaders"
+    },
+    {
+      "name": "webgpu-sph-simulation-source",
+      "kind": "source-scope",
+      "repository": "mehdisaffar/webgpu-sph",
+      "commit": "2fa3c0dfac5022becca64c43733ece47f9130c52",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "src/lib/GPUSimulation"
+    },
+    {
+      "name": "seb-fluid-unity-2d-compute-source",
+      "kind": "source-scope",
+      "repository": "seblague/fluid-sim",
+      "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "Assets/Scripts/Sim 2D/Compute"
+    },
+    {
+      "name": "smclib-statistical-tolerance-source",
+      "kind": "source-scope",
+      "repository": "jaroslsv/smclib",
+      "commit": "695764a9da3883d68ffcd4a142c2d711239beeb6",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "src/smclib"
+    },
+    {
+      "name": "kiri-moto-print-configuration-source",
+      "kind": "source-scope",
+      "repository": "gridspace/grid-apps",
+      "commit": "d138275bbe9d4e4030d8cb8b2dcf66607da9295a",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "src/kiri/app/conf"
+    },
+    {
+      "name": "jeantimex-fluid-webgpu-2d-sph-shaders",
+      "kind": "source-scope",
+      "repository": "jeantimex/fluid",
+      "commit": "9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "src/sph/2d/webgpu/shaders"
+    },
+    {
+      "name": "seb-fluid-unity-3d-compute-source",
+      "kind": "source-scope",
+      "repository": "seblague/fluid-sim",
+      "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "Assets/Scripts/Sim 3D/Compute"
+    },
+    {
+      "name": "harri665-mpm-opengl-shaders",
+      "kind": "source-scope",
+      "repository": "harri665/mpm",
+      "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "gl/shaders"
+    },
+    {
+      "name": "harri665-mpm-webgpu-shaders",
+      "kind": "source-scope",
+      "repository": "harri665/mpm",
+      "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "webgpu/shaders"
+    },
+    {
+      "name": "waterball-mls-mpm-source",
+      "kind": "source-scope",
+      "repository": "matsuoka-601/waterball",
+      "commit": "94130dced92b083ece104ff8fbaf559949d86635",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "mls-mpm"
+    },
+    {
+      "name": "blub-conservative-voxelization-shaders",
+      "kind": "source-scope",
+      "repository": "wumpf/blub",
+      "commit": "939f346cf3a8e2173834d46fe6979ae42a0d4cc2",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "shader/voxelize"
+    },
+    {
+      "name": "resource2skill-blender-domain",
+      "kind": "source-scope",
+      "repository": "microsoft/resource2skill",
+      "commit": "1d562f932f65a7fe7ecfc40f946ad97b4b4dc866",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "domains/blender"
+    },
+    {
+      "name": "ink-narrative-runtime-source",
+      "kind": "source-scope",
+      "repository": "inkle/ink",
+      "commit": "4011b8c0a01828c61dd2331613c1038a3a5f294b",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "ink-engine-runtime"
+    },
+    {
+      "name": "skillz-character-motivation-interview",
+      "kind": "source-scope",
+      "repository": "knapp-kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "skills/authored/character-motivation-interview"
+    },
+    {
+      "name": "skillz-narrative-scene-gap-audit",
+      "kind": "source-scope",
+      "repository": "knapp-kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "skills/authored/narrative-scene-gap-audit"
+    },
+    {
+      "name": "skillz-first-run-experience-validator",
+      "kind": "source-scope",
+      "repository": "knapp-kevin/skillz",
+      "commit": "994c1d3ca0a1d207b29026a148b175ae70f14434",
+      "license": "MIT",
+      "domain": "Workflow and agent skills",
+      "source_path": "skills/authored/first-run-experience-validator"
+    },
+    {
+      "name": "ldtk-level-definition-source",
+      "kind": "source-scope",
+      "repository": "deepnight/ldtk",
+      "commit": "2b7b5512f2f88fa281cb6492debbb26ead7838d4",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src/electron.renderer/data/def"
+    },
+    {
+      "name": "ozz-current-animation-headers",
+      "kind": "source-scope",
+      "repository": "guillaumeblanc/ozz-animation",
+      "commit": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "include/ozz/animation/runtime"
+    },
+    {
+      "name": "ozz-080-animation-source",
+      "kind": "source-scope",
+      "repository": "guillaumeblanc/ozz-animation",
+      "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "src/animation/runtime"
+    },
+    {
+      "name": "ozz-080-animation-headers",
+      "kind": "source-scope",
+      "repository": "guillaumeblanc/ozz-animation",
+      "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "include/ozz/animation/runtime"
+    },
+    {
+      "name": "jolt-rigid-body-source",
+      "kind": "source-scope",
+      "repository": "jrouwe/joltphysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "Jolt/Physics/Body"
+    },
+    {
+      "name": "jolt-character-controller-source",
+      "kind": "source-scope",
+      "repository": "jrouwe/joltphysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "Jolt/Physics/Character"
+    },
+    {
+      "name": "jolt-broadphase-source",
+      "kind": "source-scope",
+      "repository": "jrouwe/joltphysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "license": "MIT",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "Jolt/Physics/Collision/BroadPhase"
+    },
+    {
+      "name": "llamacpp-simple-chat-reference",
+      "kind": "source-scope",
+      "repository": "ggml-org/llama.cpp",
+      "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "examples/simple-chat"
+    },
+    {
+      "name": "llamacpp-grammar-reference",
+      "kind": "source-scope",
+      "repository": "ggml-org/llama.cpp",
+      "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "grammars"
+    },
+    {
+      "name": "easystar-grid-navigation-source",
+      "kind": "source-scope",
+      "repository": "prettymuchbryce/easystarjs",
+      "commit": "10615147add3af46f76a5d86ee7b7e7bebf83ac5",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "src"
+    },
+    {
+      "name": "gltf-transform-asset-io",
+      "kind": "source-scope",
+      "repository": "donmccurdy/gltf-transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "packages/core/src/io"
+    },
+    {
+      "name": "gltf-transform-asset-properties",
+      "kind": "source-scope",
+      "repository": "donmccurdy/gltf-transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "packages/core/src/properties"
+    },
+    {
+      "name": "gltf-transform-meshopt-wrapper",
+      "kind": "source-scope",
+      "repository": "donmccurdy/gltf-transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "packages/extensions/src/ext-meshopt-compression"
+    },
+    {
+      "name": "gltf-transform-mesh-quantization",
+      "kind": "source-scope",
+      "repository": "donmccurdy/gltf-transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "packages/extensions/src/khr-mesh-quantization"
+    },
+    {
+      "name": "gltf-transform-mesh-instancing",
+      "kind": "source-scope",
+      "repository": "donmccurdy/gltf-transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "license": "MIT",
+      "domain": "3D geometry, CAD and asset preparation",
+      "source_path": "packages/extensions/src/ext-mesh-gpu-instancing"
+    },
+    {
+      "name": "beehave-behavior-nodes",
+      "kind": "source-scope",
+      "repository": "bitbrain/beehave",
+      "commit": "fe589153fa780a3f88989578ceb5f539afffb7c2",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "addons/beehave/nodes"
+    },
+    {
+      "name": "limboai-behavior-tasks",
+      "kind": "source-scope",
+      "repository": "limbonaut/limboai",
+      "commit": "fb3ff803e97c0f0fd49f57c9b7ffb1f949f2c048",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "bt/tasks"
+    },
+    {
+      "name": "behaviortree-cpp-source-controls",
+      "kind": "source-scope",
+      "repository": "behaviortree/behaviortree.cpp",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "src/controls"
+    },
+    {
+      "name": "behaviortree-cpp-source-decorators",
+      "kind": "source-scope",
+      "repository": "behaviortree/behaviortree.cpp",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "src/decorators"
+    },
+    {
+      "name": "behaviortree-cpp-header-controls",
+      "kind": "source-scope",
+      "repository": "behaviortree/behaviortree.cpp",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "include/behaviortree_cpp/controls"
+    },
+    {
+      "name": "behaviortree-cpp-header-decorators",
+      "kind": "source-scope",
+      "repository": "behaviortree/behaviortree.cpp",
+      "commit": "4a4d1ca18c2fba690e950ec2ef0a883c49162346",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "include/behaviortree_cpp/decorators"
+    },
+    {
+      "name": "fastnoise-lite-cpp",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "Cpp"
+    },
+    {
+      "name": "fastnoise-lite-csharp",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "CSharp"
+    },
+    {
+      "name": "fastnoise-lite-c",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "C"
+    },
+    {
+      "name": "fastnoise-lite-java",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "Java"
+    },
+    {
+      "name": "fastnoise-lite-glsl",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "GLSL"
+    },
+    {
+      "name": "fastnoise-lite-hlsl",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "HLSL"
+    },
+    {
+      "name": "fastnoise-lite-rust",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "Rust/src"
+    },
+    {
+      "name": "fastnoise-lite-javascript",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "JavaScript/src"
+    },
+    {
+      "name": "fastnoise-lite-haxe",
+      "kind": "source-scope",
+      "repository": "auburn/fastnoiselite",
+      "commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "Haxe"
+    },
+    {
+      "name": "debroglie-wfc",
+      "kind": "source-scope",
+      "repository": "boristhebrave/debroglie",
+      "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "DeBroglie/Wfc"
+    },
+    {
+      "name": "debroglie-topo",
+      "kind": "source-scope",
+      "repository": "boristhebrave/debroglie",
+      "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "DeBroglie/Topo"
+    },
+    {
+      "name": "debroglie-models",
+      "kind": "source-scope",
+      "repository": "boristhebrave/debroglie",
+      "commit": "27b37fa7a54f7c532b52634622f36eddd2a3c7da",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "DeBroglie/Models"
+    },
+    {
+      "name": "colyseus-input",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/core/src/input"
+    },
+    {
+      "name": "colyseus-rooms",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/core/src/rooms"
+    },
+    {
+      "name": "colyseus-matchmaker",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/core/src/matchmaker"
+    },
+    {
+      "name": "colyseus-serializer",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/core/src/serializer"
+    },
+    {
+      "name": "colyseus-ws-transport",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/transport/ws-transport/src"
+    },
+    {
+      "name": "colyseus-testing",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/testing/src"
+    },
+    {
+      "name": "colyseus-loadtest",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/loadtest/src"
+    },
+    {
+      "name": "colyseus-shared-types",
+      "kind": "source-scope",
+      "repository": "colyseus/colyseus",
+      "commit": "0af533733a63f141b77fdfef45ea3376209a6d18",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "packages/shared-types/src"
+    },
+    {
+      "name": "colyseus-schema-encoder",
+      "kind": "source-scope",
+      "repository": "colyseus/schema",
+      "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "src/encoder"
+    },
+    {
+      "name": "colyseus-schema-decoder",
+      "kind": "source-scope",
+      "repository": "colyseus/schema",
+      "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "src/decoder"
+    },
+    {
+      "name": "colyseus-schema-types",
+      "kind": "source-scope",
+      "repository": "colyseus/schema",
+      "commit": "82fffb5c48b0dcb3ec2613773fc822933c6d87b3",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "src/types"
+    },
+    {
+      "name": "enet-network-headers",
+      "kind": "source-scope",
+      "repository": "lsalzman/enet",
+      "commit": "5aa1b688acc939f315307eb5e59df109638dbcdd",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "include/enet"
+    },
+    {
+      "name": "gdunit4-execution",
+      "kind": "source-scope",
+      "repository": "mikeschulze/gdunit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gdUnit4/src/core/execution"
+    },
+    {
+      "name": "gdunit4-runners",
+      "kind": "source-scope",
+      "repository": "mikeschulze/gdunit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gdUnit4/src/core/runners"
+    },
+    {
+      "name": "gdunit4-discovery",
+      "kind": "source-scope",
+      "repository": "mikeschulze/gdunit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gdUnit4/src/core/discovery"
+    },
+    {
+      "name": "gdunit4-parameters",
+      "kind": "source-scope",
+      "repository": "mikeschulze/gdunit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gdUnit4/src/core/parameters"
+    },
+    {
+      "name": "gdunit4-fuzzers",
+      "kind": "source-scope",
+      "repository": "mikeschulze/gdunit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gdUnit4/src/fuzzers"
+    },
+    {
+      "name": "gdunit4-asserts",
+      "kind": "source-scope",
+      "repository": "mikeschulze/gdunit4",
+      "commit": "264f025235efb8e77024795fb555132c32291890",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gdUnit4/src/asserts"
+    },
+    {
+      "name": "gut-cli",
+      "kind": "source-scope",
+      "repository": "bitwes/gut",
+      "commit": "cf45f668709d988346e766afee916d4169a9283b",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gut/cli"
+    },
+    {
+      "name": "gut-double-templates",
+      "kind": "source-scope",
+      "repository": "bitwes/gut",
+      "commit": "cf45f668709d988346e766afee916d4169a9283b",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/gut/double_templates"
+    },
+    {
+      "name": "quest-manager-runtime",
+      "kind": "source-scope",
+      "repository": "rubonnek/quest-manager",
+      "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "addons/rubonnek.quest_manager/runtime"
+    },
+    {
+      "name": "quest-manager-debugger",
+      "kind": "source-scope",
+      "repository": "rubonnek/quest-manager",
+      "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "addons/rubonnek.quest_manager/debugger"
+    },
+    {
+      "name": "ggs-attributes-and-abilities-nodes",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/nodes"
+    },
+    {
+      "name": "ggs-attributes-and-abilities-objects",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/objects"
+    },
+    {
+      "name": "ggs-attributes-and-abilities-resources",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/resources"
+    },
+    {
+      "name": "ggs-attributes-and-abilities-test",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/test"
+    },
+    {
+      "name": "ggs-attributes-and-abilities-debug",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/debug"
+    },
+    {
+      "name": "ggs-attributes-and-abilities-inspector",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/inspector"
+    },
+    {
+      "name": "ggs-inventory-system-nodes",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/nodes"
+    },
+    {
+      "name": "ggs-inventory-system-objects",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/objects"
+    },
+    {
+      "name": "ggs-inventory-system-resources",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/resources"
+    },
+    {
+      "name": "ggs-inventory-system-test",
+      "kind": "source-scope",
+      "repository": "octod/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/test"
+    },
+    {
+      "name": "expressobits-inventory-base",
+      "kind": "source-scope",
+      "repository": "expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "src/base"
+    },
+    {
+      "name": "expressobits-inventory-constraints",
+      "kind": "source-scope",
+      "repository": "expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "src/constraints"
+    },
+    {
+      "name": "expressobits-inventory-core",
+      "kind": "source-scope",
+      "repository": "expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "src/core"
+    },
+    {
+      "name": "expressobits-inventory-craft",
+      "kind": "source-scope",
+      "repository": "expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "src/craft"
+    },
+    {
+      "name": "butler-validate",
+      "kind": "source-scope",
+      "repository": "itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT",
+      "domain": "Delivery and provenance",
+      "source_path": "cmd/validate"
+    },
+    {
+      "name": "butler-mkzip",
+      "kind": "source-scope",
+      "repository": "itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT",
+      "domain": "Delivery and provenance",
+      "source_path": "cmd/mkzip"
+    },
+    {
+      "name": "butler-verify",
+      "kind": "source-scope",
+      "repository": "itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT",
+      "domain": "Delivery and provenance",
+      "source_path": "cmd/verify"
+    },
+    {
+      "name": "butler-repack",
+      "kind": "source-scope",
+      "repository": "itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT",
+      "domain": "Delivery and provenance",
+      "source_path": "cmd/repack"
+    },
+    {
+      "name": "webgl-noise-shader-source",
+      "kind": "source-scope",
+      "repository": "ashima/webgl-noise",
+      "commit": "6abed1e77ed1e18b181627c35f688eb30c9fe75e",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "src"
+    },
+    {
+      "name": "maaack-input-remapping-nodes",
+      "kind": "source-scope",
+      "repository": "maaack/godot-input-remapping",
+      "commit": "8b7a0ca27af8f96aebc294c942e8f368fc43dd62",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/maaacks_input_remapping/base/nodes"
+    },
+    {
+      "name": "savekit-persistence-source",
+      "kind": "source-scope",
+      "repository": "fernforestgames/godot-savekit",
+      "commit": "9ca2dabdfd24712a2ad60b76d0a04e5a981b6e4a",
+      "license": "MIT",
+      "domain": "Gameplay systems and economy",
+      "source_path": "addons/savekit"
+    },
+    {
+      "name": "free-tex-packer-filters",
+      "kind": "source-scope",
+      "repository": "odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "filters"
+    },
+    {
+      "name": "free-tex-packer-math",
+      "kind": "source-scope",
+      "repository": "odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "math"
+    },
+    {
+      "name": "free-tex-packer-utils",
+      "kind": "source-scope",
+      "repository": "odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "utils"
+    },
+    {
+      "name": "rect-packer-skyline-source",
+      "kind": "source-scope",
+      "repository": "kryptan/rect_packer",
+      "commit": "4391696bdcf1ac71bd8f5768735233b282edcb02",
+      "license": "MIT",
+      "domain": "2D art and layout",
+      "source_path": "src"
+    },
+    {
+      "name": "pixijs-sound-htmlaudio",
+      "kind": "source-scope",
+      "repository": "pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/htmlaudio"
+    },
+    {
+      "name": "pixijs-sound-interfaces",
+      "kind": "source-scope",
+      "repository": "pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/interfaces"
+    },
+    {
+      "name": "pixijs-sound-utils",
+      "kind": "source-scope",
+      "repository": "pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/utils"
+    },
+    {
+      "name": "pixijs-sound-webaudio",
+      "kind": "source-scope",
+      "repository": "pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "src/webaudio"
+    },
+    {
+      "name": "yoga-layout-core",
+      "kind": "source-scope",
+      "repository": "facebook/yoga",
+      "commit": "62721f25844f01a5a3a62c3b140096aa21223f4f",
+      "license": "MIT",
+      "domain": "UI, accessibility and localization",
+      "source_path": "yoga"
+    },
+    {
+      "name": "phantom-camera-cinematic-resources",
+      "kind": "source-scope",
+      "repository": "ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "addons/phantom_camera/scripts/resources"
+    },
+    {
+      "name": "motion-canvas-flow",
+      "kind": "source-scope",
+      "repository": "motion-canvas/motion-canvas",
+      "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "packages/core/src/flow"
+    },
+    {
+      "name": "motion-canvas-threading",
+      "kind": "source-scope",
+      "repository": "motion-canvas/motion-canvas",
+      "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "packages/core/src/threading"
+    },
+    {
+      "name": "tweenjs-v25-source",
+      "kind": "source-scope",
+      "repository": "tweenjs/tween.js",
+      "commit": "eb07dd2012862269e652129230a71baa4d3608ae",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "src"
+    },
+    {
+      "name": "godot-demo-recorder-source",
+      "kind": "source-scope",
+      "repository": "jfmherokiller/godot-demo-recorder",
+      "commit": "e2a342167bdf783df47413f49b0c05707df20c40",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "addons/demo_recorder"
+    },
+    {
+      "name": "monomod-mod-interop",
+      "kind": "source-scope",
+      "repository": "monomod/monomod",
+      "commit": "c2060542a3b8034f4f7492fca2df7cbe90a0eba7",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "src/MonoMod.Utils/ModInterop"
+    },
+    {
+      "name": "gamefxai-animation-retarget-source",
+      "kind": "source-scope",
+      "repository": "gamefxai/reverse-animate-anything",
+      "commit": "5aeda9f079b69ca29a35e393e7db809dea974b2b",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "src/retarget"
+    },
+    {
+      "name": "yarnspinner-saliency",
+      "kind": "source-scope",
+      "repository": "yarnspinnertool/yarnspinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "YarnSpinner/Saliency"
+    },
+    {
+      "name": "yarnspinner-types",
+      "kind": "source-scope",
+      "repository": "yarnspinnertool/yarnspinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "YarnSpinner/Types"
+    },
+    {
+      "name": "yarnspinner-markup",
+      "kind": "source-scope",
+      "repository": "yarnspinnertool/yarnspinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "YarnSpinner/YarnSpinner.Markup"
+    },
+    {
+      "name": "yarnspinner-control-flow-analysis",
+      "kind": "source-scope",
+      "repository": "yarnspinnertool/yarnspinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "YarnSpinner.Compiler/Analysis"
+    },
+    {
+      "name": "yarnspinner-compiler-visitors",
+      "kind": "source-scope",
+      "repository": "yarnspinnertool/yarnspinner",
+      "commit": "be40c83ca03812590194fde354d216a44311c0c9",
+      "license": "MIT",
+      "domain": "Narrative and quests",
+      "source_path": "YarnSpinner.Compiler/Visitors"
+    },
+    {
+      "name": "terrain3d-tools",
+      "kind": "source-scope",
+      "repository": "tokisangames/terrain3d",
+      "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "project/addons/terrain_3d/tools"
+    },
+    {
+      "name": "terrain3d-utils",
+      "kind": "source-scope",
+      "repository": "tokisangames/terrain3d",
+      "commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "project/addons/terrain_3d/utils"
+    },
+    {
+      "name": "godot-voxel-simple-generation",
+      "kind": "source-scope",
+      "repository": "zylann/godot_voxel",
+      "commit": "6e520932e288a6e255eca977fb2a580351f0acf3",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "generators/simple"
+    },
+    {
+      "name": "godot-voxel-multipass-generation",
+      "kind": "source-scope",
+      "repository": "zylann/godot_voxel",
+      "commit": "6e520932e288a6e255eca977fb2a580351f0acf3",
+      "license": "MIT",
+      "domain": "World and terrain",
+      "source_path": "generators/multipass"
+    },
+    {
+      "name": "three-vrm-expressions-source",
+      "kind": "source-scope",
+      "repository": "pixiv/three-vrm",
+      "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "packages/three-vrm-core/src/expressions"
+    },
+    {
+      "name": "three-vrm-lookat-source",
+      "kind": "source-scope",
+      "repository": "pixiv/three-vrm",
+      "commit": "d381848d37a6342b9e4b0c1dc94a91e0d0b95648",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "packages/three-vrm-core/src/lookAt"
+    },
+    {
+      "name": "rhubarb-lipsync-core",
+      "kind": "source-scope",
+      "repository": "danielswolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "rhubarb/src/core"
+    },
+    {
+      "name": "rhubarb-lipsync-animation",
+      "kind": "source-scope",
+      "repository": "danielswolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "rhubarb/src/animation"
+    },
+    {
+      "name": "rhubarb-lipsync-exporters",
+      "kind": "source-scope",
+      "repository": "danielswolf/rhubarb-lip-sync",
+      "commit": "db4fcbfa0c515ffff42148a5cce66cb5ab16e96e",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "rhubarb/src/exporters"
+    },
+    {
+      "name": "recast-js-core-source",
+      "kind": "source-scope",
+      "repository": "isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "packages/recast-navigation-core/src"
+    },
+    {
+      "name": "recast-js-generators-source",
+      "kind": "source-scope",
+      "repository": "isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "packages/recast-navigation-generators/src"
+    },
+    {
+      "name": "recast-js-three-source",
+      "kind": "source-scope",
+      "repository": "isaac-mason/recast-navigation-js",
+      "commit": "8a2ece9f8b4947fcb328e17c7ac76c41744021b3",
+      "license": "MIT",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "packages/recast-navigation-three/src"
+    },
+    {
+      "name": "tca-weather-scripts",
+      "kind": "source-scope",
+      "repository": "ks222138/tca_weather_system",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "addons/TCA_Weather_System/scripts"
+    },
+    {
+      "name": "tca-weather-weather",
+      "kind": "source-scope",
+      "repository": "ks222138/tca_weather_system",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "addons/TCA_Weather_System/weather"
+    },
+    {
+      "name": "tca-weather-precipitation",
+      "kind": "source-scope",
+      "repository": "ks222138/tca_weather_system",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "addons/TCA_Weather_System/precipitation"
+    },
+    {
+      "name": "tca-weather-seasons",
+      "kind": "source-scope",
+      "repository": "ks222138/tca_weather_system",
+      "commit": "42e9d4f5d56c1103a75071cf5e83dadf414fd4a8",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "addons/TCA_Weather_System/seasons"
+    },
+    {
+      "name": "directxtex-ddstextureloader",
+      "kind": "source-scope",
+      "repository": "microsoft/directxtex",
+      "commit": "297b7979cc797f846720f7064fa36e15b77c87aa",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "DDSTextureLoader"
+    },
+    {
+      "name": "directxtex-wictextureloader",
+      "kind": "source-scope",
+      "repository": "microsoft/directxtex",
+      "commit": "297b7979cc797f846720f7064fa36e15b77c87aa",
+      "license": "MIT",
+      "domain": "Rendering, material and textures",
+      "source_path": "WICTextureLoader"
+    },
+    {
+      "name": "harmony-public-patching-source",
+      "kind": "source-scope",
+      "repository": "pardeike/harmony",
+      "commit": "77d29f71fcc6196027879702b83e9449224ffc1a",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "Harmony/Public"
+    },
+    {
+      "name": "harmonyx-patching-interface-source",
+      "kind": "source-scope",
+      "repository": "bepinex/harmonyx",
+      "commit": "217cc408cc3909ee67c727a2d782bede84f6c2b1",
+      "license": "MIT",
+      "domain": "Networking and modding",
+      "source_path": "Harmony/Public/Patching"
+    },
+    {
+      "name": "univrm-runtime-control-rig",
+      "kind": "source-scope",
+      "repository": "vrm-c/univrm",
+      "commit": "0c9d3359e661af860938ec250eec79a0ac92df46",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig"
+    },
+    {
+      "name": "phantom-camera-core-source",
+      "kind": "source-scope",
+      "repository": "ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "addons/phantom_camera/scripts/phantom_camera"
+    },
+    {
+      "name": "phantom-camera-host-source",
+      "kind": "source-scope",
+      "repository": "ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "addons/phantom_camera/scripts/phantom_camera_host"
+    },
+    {
+      "name": "phantom-camera-managers-source",
+      "kind": "source-scope",
+      "repository": "ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT",
+      "domain": "Animation and cinematics",
+      "source_path": "addons/phantom_camera/scripts/managers"
+    },
+    {
+      "name": "tonejs-oscillator-source",
+      "kind": "source-scope",
+      "repository": "tonejs/tone.js",
+      "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "Tone/source/oscillator"
+    },
+    {
+      "name": "tonejs-envelope-source",
+      "kind": "source-scope",
+      "repository": "tonejs/tone.js",
+      "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4",
+      "license": "MIT",
+      "domain": "Audio, speech and SFX",
+      "source_path": "Tone/component/envelope"
+    },
+    {
+      "name": "kokoro-python-source",
+      "kind": "source-scope",
+      "repository": "hexgrad/kokoro",
+      "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "kokoro"
+    },
+    {
+      "name": "kokoro-js-source",
+      "kind": "source-scope",
+      "repository": "hexgrad/kokoro",
+      "commit": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "kokoro.js/src"
+    },
+    {
+      "name": "gamefactory-3a-skills",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "agent_skills"
+    },
+    {
+      "name": "gamefactory-3a-pipeline",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "pipeline"
+    },
+    {
+      "name": "gamefactory-3a-common",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "common"
+    },
+    {
+      "name": "gamefactory-3a-engine-common",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/common"
+    },
+    {
+      "name": "gamefactory-3a-blender",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/blender"
+    },
+    {
+      "name": "gamefactory-3a-browser-serving",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/browser_serving"
+    },
+    {
+      "name": "gamefactory-3a-three-js",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/three_js"
+    },
+    {
+      "name": "gamefactory-3a-model-common",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/common"
+    },
+    {
+      "name": "gamefactory-3a-model-audio",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_audio"
+    },
+    {
+      "name": "gamefactory-3a-model-cg-video",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_cg_video"
+    },
+    {
+      "name": "gamefactory-3a-model-image",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_image"
+    },
+    {
+      "name": "gamefactory-3a-model-motion",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_motion"
+    },
+    {
+      "name": "gamefactory-3a-model-reasoning",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/reasoning"
+    },
+    {
+      "name": "gamefactory-3a-model-tools",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/tools"
+    },
+    {
+      "name": "gamefactory-3a-model-unified",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/unified_model"
+    },
+    {
+      "name": "gamefactory-3a-object-edit",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/edit_3d_object"
+    },
+    {
+      "name": "gamefactory-3a-object-templates",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_3d_object/funcs/code/code_asset_templates"
+    },
+    {
+      "name": "gamefactory-3a-object-model",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_3d_object/funcs/model"
+    },
+    {
+      "name": "gamefactory-3a-scene-code",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_3d_scene/funcs/code"
+    },
+    {
+      "name": "gamefactory-3a-scene-model",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_3d_scene/funcs/model"
+    },
+    {
+      "name": "gamefactory-3a-scene-pointcloud",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_3d_scene/funcs/pointcloud_to_mesh"
+    },
+    {
+      "name": "gamefactory-3a-motion-procedural",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_motion/funcs/vibe_motion_utils"
+    },
+    {
+      "name": "gamefactory-3a-operator-audio",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_audio"
+    },
+    {
+      "name": "gamefactory-3a-operator-cg-video",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_cg_video"
+    },
+    {
+      "name": "gamefactory-3a-operator-tpose",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_tpose_image"
+    },
+    {
+      "name": "gamefactory-3a-operator-ui",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_ui"
+    },
+    {
+      "name": "gamefactory-3a-operator-vfx",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_vfx"
+    },
+    {
+      "name": "gamefactory-3a-operator-input",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/process_input"
+    },
+    {
+      "name": "gamefactory-3a-test-harness",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "test/harness"
+    },
+    {
+      "name": "gamefactory-3a-unity-vfx-runtime",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/unity3d/vfx/Runtime"
+    },
+    {
+      "name": "gamefactory-3a-unreal-vfx-plugin",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/vfx/A3GameVFX"
+    },
+    {
+      "name": "gamefactory-3a-unreal-vfx-editor",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/vfx/editor"
+    },
+    {
+      "name": "gamefactory-3a-godot-assets",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/godot/assets"
+    },
+    {
+      "name": "gamefactory-3a-godot-examples",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/godot/examples"
+    },
+    {
+      "name": "gamefactory-3a-godot-playtest",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/godot/playtest"
+    },
+    {
+      "name": "gamefactory-3a-godot-plugin",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/godot/plugin"
+    },
+    {
+      "name": "gamefactory-3a-godot-saves",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/godot/saves"
+    },
+    {
+      "name": "gamefactory-3a-ue5-assets",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/assets"
+    },
+    {
+      "name": "gamefactory-3a-ue5-examples",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/examples"
+    },
+    {
+      "name": "gamefactory-3a-ue5-playtest",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/playtest"
+    },
+    {
+      "name": "gamefactory-3a-ue5-plugin",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/plugin"
+    },
+    {
+      "name": "gamefactory-3a-ue5-saves",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/saves"
+    },
+    {
+      "name": "gamefactory-3a-unity3d-assets",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/unity3d/assets"
+    },
+    {
+      "name": "gamefactory-3a-unity3d-examples",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/unity3d/examples"
+    },
+    {
+      "name": "gamefactory-3a-unity3d-playtest",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/unity3d/playtest"
+    },
+    {
+      "name": "gamefactory-3a-unity3d-saves",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/unity3d/saves"
+    },
+    {
+      "name": "gamefactory-3a-trellis2-code",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_3d_object/trellis_utils/trellis_2_utils/trellis2"
+    },
+    {
+      "name": "gamefactory-3a-ovoxel-python",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/o_voxel"
+    },
+    {
+      "name": "gamefactory-3a-ovoxel-native",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/src"
+    },
+    {
+      "name": "gamefactory-3a-ovoxel-examples",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_3d_object/trellis_utils/trellis_2_utils/o-voxel/examples"
+    },
+    {
+      "name": "gamefactory-3a-godot-vfx-source-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/godot/vfx"
+    },
+    {
+      "name": "gamefactory-3a-unreal-vfx-source-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/ue5/vfx"
+    },
+    {
+      "name": "gamefactory-3a-unity-vfx-source-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters/unity3d/vfx"
+    },
+    {
+      "name": "gamefactory-3a-geometry-code-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_3d_object/funcs/code"
+    },
+    {
+      "name": "gamefactory-3a-motion-utils-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators/gen_motion/funcs"
+    },
+    {
+      "name": "gamefactory-3a-engine-entrypoints-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "engine_adapters"
+    },
+    {
+      "name": "gamefactory-3a-operator-dispatchers-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators"
+    },
+    {
+      "name": "gamefactory-3a-object-model-entrypoints-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_3d_object"
+    },
+    {
+      "name": "gamefactory-3a-regression-source-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "test"
+    },
+    {
+      "name": "gamefactory-3a-scene-audio-web-regression-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "test"
+    },
+    {
+      "name": "gamefactory-3a-asset-catalog-installer-regression-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "test"
+    },
+    {
+      "name": "chatterbox-python-source-selection",
+      "kind": "source-scope",
+      "repository": "resemble-ai/chatterbox",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "."
+    },
+    {
+      "name": "sonic-rift-soundscape-source",
+      "kind": "source-scope",
+      "repository": "knapp-kevin/sonic-rift",
+      "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "this_voice_thing/core/soundscape"
+    },
+    {
+      "name": "sonic-rift-engine-adapters-source",
+      "kind": "source-scope",
+      "repository": "knapp-kevin/sonic-rift",
+      "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "this_voice_thing/engines"
+    },
+    {
+      "name": "sonic-rift-local-api-source",
+      "kind": "source-scope",
+      "repository": "knapp-kevin/sonic-rift",
+      "commit": "ead6098998040a64cf5bc070bda2a2725eb954f8",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "this_voice_thing/integrations"
+    },
+    {
+      "name": "gamefactory-3a-model-initializers-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models/gen_3d_object"
+    },
+    {
+      "name": "gamefactory-3a-operator-helpers-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "operators"
+    },
+    {
+      "name": "gamefactory-3a-remaining-regression-source-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "test"
+    },
+    {
+      "name": "gamefactory-3a-scene-model-registry-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "models"
+    },
+    {
+      "name": "gamefactory-3a-real2sim-geometry-source-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "extensions/real2sim/pipeline"
+    },
+    {
+      "name": "gamefactory-3a-synthetic-humanoid-source-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "scripts/asset_env_setup/gen_motion"
+    },
+    {
+      "name": "gamefactory-3a-engine-cli-wrapper-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "scripts/engine_install"
+    },
+    {
+      "name": "gamefactory-3a-godot-vertical-jump-selection",
+      "kind": "source-scope",
+      "repository": "opendcai/gamefactory-3a",
+      "commit": "b185ac5bc627fb5ebd0d4588a3d39b9c056bd8c5",
+      "license": "Apache-2.0",
+      "domain": "Workflow and agent skills",
+      "source_path": "extensions/exe2code/engine_examples"
+    },
+    {
+      "name": "khronos-pbr-neutral-shader-selection",
+      "kind": "source-scope",
+      "repository": "khronosgroup/tonemapping",
+      "commit": "180b1a7bddec33f73fe41712a2963cc3ad8e5547",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "PBR_Neutral"
+    },
+    {
+      "name": "libfluid-mac-grid-source-selection",
+      "kind": "source-scope",
+      "repository": "lukedan/libfluid",
+      "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8",
+      "license": "Apache-2.0",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "src"
+    },
+    {
+      "name": "libfluid-mac-grid-header-selection",
+      "kind": "source-scope",
+      "repository": "lukedan/libfluid",
+      "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8",
+      "license": "Apache-2.0",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "include/fluid"
+    },
+    {
+      "name": "materialx-core-source",
+      "kind": "source-scope",
+      "repository": "academysoftwarefoundation/materialx",
+      "commit": "174e43a861220ef45e44b6dbfc7bd27c32ddefa9",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "source/MaterialXCore"
+    },
+    {
+      "name": "fluent-bundle-source",
+      "kind": "source-scope",
+      "repository": "projectfluent/fluent.js",
+      "commit": "9a925d2a38b893be735ff4429be8ad62132a204d",
+      "license": "Apache-2.0",
+      "domain": "UI, accessibility and localization",
+      "source_path": "fluent-bundle/src"
+    },
+    {
+      "name": "fluent-syntax-source",
+      "kind": "source-scope",
+      "repository": "projectfluent/fluent.js",
+      "commit": "9a925d2a38b893be735ff4429be8ad62132a204d",
+      "license": "Apache-2.0",
+      "domain": "UI, accessibility and localization",
+      "source_path": "fluent-syntax/src"
+    },
+    {
+      "name": "accesskit-schema-source",
+      "kind": "source-scope",
+      "repository": "accesskit/accesskit",
+      "commit": "e3d1bcfb7e71853f182666d8bd9d8c4cdc0bad63",
+      "license": "Apache-2.0",
+      "domain": "UI, accessibility and localization",
+      "source_path": "accesskit/src"
+    },
+    {
+      "name": "tracery-grammar-source",
+      "kind": "source-scope",
+      "repository": "galaxykate/tracery",
+      "commit": "11db07cb8e3564477de7b9d1eef0b5bb5bd6f391",
+      "license": "Apache-2.0",
+      "domain": "Narrative and quests",
+      "source_path": "js/tracery"
+    },
+    {
+      "name": "gltf-validator-base",
+      "kind": "source-scope",
+      "repository": "khronosgroup/gltf-validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "lib/src/base"
+    },
+    {
+      "name": "gltf-validator-data-access",
+      "kind": "source-scope",
+      "repository": "khronosgroup/gltf-validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "lib/src/data_access"
+    },
+    {
+      "name": "gltf-validator-ext",
+      "kind": "source-scope",
+      "repository": "khronosgroup/gltf-validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "lib/src/ext"
+    },
+    {
+      "name": "gltf-asset-auditor-source-selection",
+      "kind": "source-scope",
+      "repository": "khronosgroup/gltf-asset-auditor",
+      "commit": "9d2ffa82e0f8a78292ae4ca7ac404d9b395f5d1c",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "src"
+    },
+    {
+      "name": "tracy-instrumentation-headers",
+      "kind": "source-scope",
+      "repository": "wolfpld/tracy",
+      "commit": "929fbd318a19dfa67bb975d76d262abfd9203cee",
+      "license": "BSD-3-Clause",
+      "domain": "QA, replay and measurement",
+      "source_path": "public/tracy"
+    },
+    {
+      "name": "mesa-event-simulation",
+      "kind": "source-scope",
+      "repository": "projectmesa/mesa",
+      "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8",
+      "license": "Apache-2.0",
+      "domain": "Gameplay systems and economy",
+      "source_path": "mesa/time"
+    },
+    {
+      "name": "mesa-discrete-space-selection",
+      "kind": "source-scope",
+      "repository": "projectmesa/mesa",
+      "commit": "cb125b5fee58a77f43525eaa16971ea11ab47fc8",
+      "license": "Apache-2.0",
+      "domain": "Gameplay systems and economy",
+      "source_path": "mesa/discrete_space"
+    },
+    {
+      "name": "opentelemetry-js-trace-api",
+      "kind": "source-scope",
+      "repository": "open-telemetry/opentelemetry-js",
+      "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "api/src/trace"
+    },
+    {
+      "name": "opentelemetry-js-metrics-api",
+      "kind": "source-scope",
+      "repository": "open-telemetry/opentelemetry-js",
+      "commit": "a1964c49a33c94bad4b89a8639a805c1a8849e7f",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "api/src/metrics"
+    },
+    {
+      "name": "c2pa-rs-asset-provenance-selection",
+      "kind": "source-scope",
+      "repository": "contentauth/c2pa-rs",
+      "commit": "f7f8d6884f09ce95b4a0fccf617463d7d5b639c5",
+      "license": "Apache-2.0",
+      "domain": "Delivery and provenance",
+      "source_path": "sdk/src/assertions"
+    },
+    {
+      "name": "blast-lowlevel-source",
+      "kind": "source-scope",
+      "repository": "nvidiagameworks/blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "license": "BSD-3-Clause",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "source/sdk/lowlevel"
+    },
+    {
+      "name": "blast-lowlevel-interface",
+      "kind": "source-scope",
+      "repository": "nvidiagameworks/blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "license": "BSD-3-Clause",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "include/lowlevel"
+    },
+    {
+      "name": "blast-fracture-authoring-selection",
+      "kind": "source-scope",
+      "repository": "nvidiagameworks/blast",
+      "commit": "636e7eb43b8d41e44c40eb1b4799bfd027f17ba7",
+      "license": "BSD-3-Clause",
+      "domain": "Physics, destruction and VFX",
+      "source_path": "include/extensions/authoring"
+    },
+    {
+      "name": "google-benchmark-public-headers",
+      "kind": "source-scope",
+      "repository": "google/benchmark",
+      "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "include/benchmark"
+    },
+    {
+      "name": "google-benchmark-measurement-selection",
+      "kind": "source-scope",
+      "repository": "google/benchmark",
+      "commit": "44fe2bc08fd94dc07c531b8aa8c839e49f1314fc",
+      "license": "Apache-2.0",
+      "domain": "QA, replay and measurement",
+      "source_path": "src"
+    },
+    {
+      "name": "rvo2-crowd-simulation-selection",
+      "kind": "source-scope",
+      "repository": "snape/rvo2",
+      "commit": "9f741bbed308086f835abc9c3d44c612798a9962",
+      "license": "Apache-2.0",
+      "domain": "NPC intelligence and navigation",
+      "source_path": "src"
+    },
+    {
+      "name": "resonance-audio-api",
+      "kind": "source-scope",
+      "repository": "resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "resonance_audio/api"
+    },
+    {
+      "name": "resonance-audio-graph",
+      "kind": "source-scope",
+      "repository": "resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "resonance_audio/graph"
+    },
+    {
+      "name": "resonance-audio-config",
+      "kind": "source-scope",
+      "repository": "resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "license": "Apache-2.0",
+      "domain": "Audio, speech and SFX",
+      "source_path": "resonance_audio/config"
+    },
+    {
+      "name": "jfxr-sfx-parameter-selection",
+      "kind": "source-scope",
+      "repository": "ttencate/jfxr",
+      "commit": "e971e4c183beddaff3abcebb77f2eaae17a2b83b",
+      "license": "BSD-3-Clause",
+      "domain": "Audio, speech and SFX",
+      "source_path": "lib/src"
+    },
+    {
+      "name": "basis-universal-dotnet-texture-files",
+      "kind": "source-scope",
+      "repository": "binomialllc/basis_universal",
+      "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "csharp/src/BasisUniversal.TexFiles"
+    },
+    {
+      "name": "basis-universal-rust-texture-files",
+      "kind": "source-scope",
+      "repository": "binomialllc/basis_universal",
+      "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "rust/tex-files/src"
+    },
+    {
+      "name": "filament-ibl-headers",
+      "kind": "source-scope",
+      "repository": "google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "libs/ibl/include/ibl"
+    },
+    {
+      "name": "filament-cmgen-baking-source",
+      "kind": "source-scope",
+      "repository": "google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "tools/cmgen/src"
+    },
+    {
+      "name": "filament-fog-material-source",
+      "kind": "source-scope",
+      "repository": "google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "filament/src/materials/fog"
+    },
+    {
+      "name": "filament-cubemap-source-selection",
+      "kind": "source-scope",
+      "repository": "google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "license": "Apache-2.0",
+      "domain": "Rendering, material and textures",
+      "source_path": "libs/ibl/src"
+    }
+  ]
+}

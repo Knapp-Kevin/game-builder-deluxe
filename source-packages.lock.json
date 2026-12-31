@@ -23825,6 +23825,693 @@
           "git_blob": "b99463d39b4e6c570205a670ae92408609f0f67f"
         }
       }
+    },
+    {
+      "name": "harmony-public-patching-source",
+      "version": "commit-77d29f71fcc6",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/pardeike/Harmony",
+      "commit": "77d29f71fcc6196027879702b83e9449224ffc1a",
+      "source_path": "Harmony/Public",
+      "tree_sha": "6c1a5ff0cfabd09b4b7cc56aec4e864ed6a3299c",
+      "files": {
+        "Harmony/Public/Attributes.cs": {
+          "sha256": "c46f65a2e446bde5b6baf4a15162b409ae944a4bcf792c4a71b0552bba40b729",
+          "git_blob": "9bf0a8f9a1070b3578c407a49cda8daf0091a120",
+          "mode": "100644"
+        },
+        "Harmony/Public/CodeInstruction.cs": {
+          "sha256": "418f3e69051112ce6ae8e1ebba670ef460ec2c31463b53144954cce43ceb5988",
+          "git_blob": "f10b2f882506f54e3a372c38985142446e6fafc5",
+          "mode": "100644"
+        },
+        "Harmony/Public/ExceptionBlock.cs": {
+          "sha256": "23c28a78673e66ec8aea6478deff4f350c1ebee42f6128e96d5bc3030d8702da",
+          "git_blob": "1fbe641bc8f3fbe850ddb9bd6ff20fd055bec5e8",
+          "mode": "100644"
+        },
+        "Harmony/Public/Harmony.cs": {
+          "sha256": "e5944415faee66ed5a427e5324b6224c9f18a8ba7d352a38dd440fbf71853ac9",
+          "git_blob": "44aee789e1c1c4a9b8caf43cf4a3d4d6c64d729b",
+          "mode": "100644"
+        },
+        "Harmony/Public/HarmonyException.cs": {
+          "sha256": "53925b070c9018996fe502b80860d04477475b1ced6062dafe0910a779744c36",
+          "git_blob": "3575cdb5f0ec91b61a076bdf4ac1bacbbdcfd715",
+          "mode": "100644"
+        },
+        "Harmony/Public/HarmonyMethod.cs": {
+          "sha256": "b7649d50f74e3382c2da33461301bfffb9f2d39d42c2d8f73d8e14e1ec858516",
+          "git_blob": "bb6db8d08567078c310f9fa4cba8c1648e3b83c7",
+          "mode": "100644"
+        },
+        "Harmony/Public/InnerMethod.cs": {
+          "sha256": "c4171e3a12b21bd76256fcabdc96fecfd45927c1a0626e4fc087f6ca5064cae1",
+          "git_blob": "3732b310f720e09c2285776f0c6edc71a78c6079",
+          "mode": "100644"
+        },
+        "Harmony/Public/Patch.cs": {
+          "sha256": "70cc12861b03941c5e069bff35e47b866b55d052c07d1ab7b3ccb141e466f538",
+          "git_blob": "f048c603f59c23c4a8edd272ba85cd0fa7c1f618",
+          "mode": "100644"
+        },
+        "Harmony/Public/PatchClassProcessor.cs": {
+          "sha256": "7e4c0e1032298974f40dae6ecc029dd80ce7dd645977376ad190099b6af85221",
+          "git_blob": "61a456672ee6c2ea89d2b57230a060926b87a139",
+          "mode": "100644"
+        },
+        "Harmony/Public/PatchInfo.cs": {
+          "sha256": "2ed6631754f6aef224ce6a65b3881230d867152745118acc5f2c9ec0900a317b",
+          "git_blob": "79053c4328fc844c09c248a8d649b7914a30cef0",
+          "mode": "100644"
+        },
+        "Harmony/Public/PatchProcessor.cs": {
+          "sha256": "87f6e14aa9848e35f655e590707c81c9caee6154c0baa9a617ec365715e9528f",
+          "git_blob": "367fa32d9feb970e97fe909ea84907ffa70b1aa9",
+          "mode": "100644"
+        },
+        "Harmony/Public/Patches.cs": {
+          "sha256": "0a4813896094d8cd8d498a6d6bc4d12711326f2dbccd7f3aa9e394a987f60041",
+          "git_blob": "548d0be971bed55183047f0559ff94dedcebee02",
+          "mode": "100644"
+        },
+        "Harmony/Public/Priority.cs": {
+          "sha256": "df8035146871acd115e92a99882b076ca8935d87eb68e16c7db856974b9a3e9f",
+          "git_blob": "ac37c75ee8b20db5a59b28bf78166bd67e7f307c",
+          "mode": "100644"
+        },
+        "Harmony/Public/ReversePatcher.cs": {
+          "sha256": "ef44fbf66a2ca39e51442f0b04e6f24be1d4ede17563e96ba98f44b1f381bbda",
+          "git_blob": "b647479e4420861dfa83fccd9b3a88e4fce139fe",
+          "mode": "100644"
+        },
+        "Harmony/Public/Transpilers.cs": {
+          "sha256": "2e1063daaa4d491eb6dbb5f2029283e6c322e1a5c13d0222aacd258494299a20",
+          "git_blob": "45e5af4177436c1888766ce1b574f1c65f0b72c7",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "a5883d0c45eb7e176d3d1631220e7f96e958e37064773d40245ae6db560bbd6d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "268f88d6646f4cfcb0f80a76aa036532453c388511ed90156027c53680592ac2",
+          "git_blob": "e0f39c9f0546b29a7f42b1cc442c93bbf4128aee"
+        }
+      }
+    },
+    {
+      "name": "harmonyx-patching-interface-source",
+      "version": "commit-217cc408cc39",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/BepInEx/HarmonyX",
+      "commit": "217cc408cc3909ee67c727a2d782bede84f6c2b1",
+      "source_path": "Harmony/Public/Patching",
+      "tree_sha": "82e9352677f68220cb1895090bb20c39b699b815",
+      "files": {
+        "Harmony/Public/Patching/HarmonyManipulator.cs": {
+          "sha256": "5e6af17bb9292553fbc0e79e221bcc94a3ac152c14f71bff69f61d982a6df432",
+          "git_blob": "fb0f61a51af89ab75fd98120a6adf243c1c548e9",
+          "mode": "100644"
+        },
+        "Harmony/Public/Patching/ManagedMethodPatcher.cs": {
+          "sha256": "5ad51726a5f9f150e86d4393d00058eea8e31b120e325b2a857e640861b49d3d",
+          "git_blob": "5b3ade68bf9e3870b2c255893f38b06517bc8594",
+          "mode": "100644"
+        },
+        "Harmony/Public/Patching/MethodPatcher.cs": {
+          "sha256": "a5fb19a4208134c72bcaff2cdbbc72fc4925bd1d5b5f2ef737db7e37464982da",
+          "git_blob": "de70209864ee54ec8ca96b0c9c9483cc1338591e",
+          "mode": "100644"
+        },
+        "Harmony/Public/Patching/NativeDetourMethodPatcher.cs": {
+          "sha256": "f3cc261e9a8c1e80956e3acd30b10fa50bc0f37e2b257492c3a4403915ed6fa9",
+          "git_blob": "7ac04adf774b991d61f7e9be80c73e71cdaf9027",
+          "mode": "100644"
+        },
+        "Harmony/Public/Patching/PatchManager.cs": {
+          "sha256": "e8435ae0d9b0f06375d1da1bc190d3f01caf5790cbf394f122f84d875dfdd569",
+          "git_blob": "4d0dae6e6540b263165564a9f1c6237247e4786c",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "7e54ab4766ef78637a05fb3454663a66de6bb960dbd4c7088890ed76b0844f36",
+          "trailing_newline": false
+        },
+        {
+          "path": "LICENSE.Harmony",
+          "sha256": "27e65b8adeedd73c2f76088346efa3756a00e4e88cca5ace0c196ce1733ef570",
+          "trailing_newline": false
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "104ba848e4a35b57090903110591a6a253bffd32f14a32b4f29d0e808b41d1a1",
+          "git_blob": "9e03d52e08c6f6bce4110e57da4f5137fa91f347"
+        }
+      }
+    },
+    {
+      "name": "univrm-runtime-control-rig",
+      "version": "commit-0c9d3359e661",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/vrm-c/UniVRM",
+      "commit": "0c9d3359e661af860938ec250eec79a0ac92df46",
+      "source_path": "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig",
+      "tree_sha": "e004990a6a4c805d368b2f80f080fa03e4ba0200",
+      "files": {
+        "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig/ControlRigGenerationOption.cs": {
+          "sha256": "8d7336379e148a3ddec5a8d48641fef98528f7085e0b91580e2b8f6945df05ba",
+          "git_blob": "4268f59d88de76b6b9d3e25026f906ae5065143e",
+          "mode": "100644"
+        },
+        "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig/ControlRigGenerationOption.cs.meta": {
+          "sha256": "433b822916b04b4999a81c5e659b3d9aea84be6ef4db4cee9ee9126887f48220",
+          "git_blob": "f32b7655105b6e5e1b8d88f301776995514ffbce",
+          "mode": "100644"
+        },
+        "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig/Vrm10ControlBone.cs": {
+          "sha256": "a5baf0438c182c302ec274b6edd01c5dc678e65045292d3e09cc27a2885814ca",
+          "git_blob": "80c41055afb971aaa2c462c27465594d70fba224",
+          "mode": "100644"
+        },
+        "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig/Vrm10ControlBone.cs.meta": {
+          "sha256": "ca42586024940160d7c95f5a2fb1ce2a10ce9939427c5f6f6b57ace69e638a81",
+          "git_blob": "35e73e07cf4d046e1185d6ea20ef860a0b2d4733",
+          "mode": "100644"
+        },
+        "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig/Vrm10RuntimeControlRig.cs": {
+          "sha256": "269d40329e29aebee297eb9e5a3e9773c78fae762448e42485243db2bf065fbd",
+          "git_blob": "e98286d123945d52e3b853042ce91a2295f55db5",
+          "mode": "100644"
+        },
+        "Packages/VRM10/Runtime/Components/Vrm10Runtime/ControlRig/Vrm10RuntimeControlRig.cs.meta": {
+          "sha256": "164a9528f36f18510225752698c5b4a0d7b203bcf8caa809496ff1f5b05235a2",
+          "git_blob": "e483510216957235f7694c271134e2605d73b64c",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "5cb01ebb60a7fa1885278a23e7f147f611b44686f772dd78835375365531cfb9",
+          "trailing_newline": false
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ae1a9cee1b40d9b73850b64268eff7a3cb54ea64b4389c1a0702e49c6d64400a",
+          "git_blob": "d997bed71f294cce37d7b92784c70dbafde6bdd4"
+        }
+      }
+    },
+    {
+      "name": "phantom-camera-core-source",
+      "version": "commit-83f3b1a78046",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "source_path": "addons/phantom_camera/scripts/phantom_camera",
+      "tree_sha": "0fbf347c9148a5baefdce09bc9e61032ef9f651c",
+      "files": {
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCamera.cs": {
+          "sha256": "de3bdeabcfc27c53778522c6e572fee4a55c50eae5bed9c366ed7c93d6feafeb",
+          "git_blob": "85b97ea855f97a95193f9f08941b5fa8cedd03f4",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCamera.cs.uid": {
+          "sha256": "c4cfc1b102abda0608f7635cd8cd853b8c35ad0f816c50b50d30b080495dfa74",
+          "git_blob": "856fbdb39a14b230e0a573ce8c81168991418941",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCamera2D.cs": {
+          "sha256": "cfefa4930d739fa0904580236e9d3380c8d8052892c0e2a6f09dc6c21dfc1b6b",
+          "git_blob": "4f1fe708135813572e079649fbf815dfa2331f68",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCamera2D.cs.uid": {
+          "sha256": "3e10552dc13f699f7a67bb392ebc92cbad313e5b831c0ee361f89d0462e77d62",
+          "git_blob": "8cc93f02f0ddb30bd83f482029e87ab6f6569f18",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCamera3D.cs": {
+          "sha256": "dff5cdcab17c6c3f2fc9e618a492651d3bba91915259935d9f6962caa0cb4440",
+          "git_blob": "5c776735e762dd9a5a7a7a88f5ec2e8075438787",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCamera3D.cs.uid": {
+          "sha256": "5f557a437e21735f1068e65adffd372ab40b320ddc200127956172ed36d098ea",
+          "git_blob": "c1f08017f4be096d9794a08ed03ce31d81408383",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter2D.cs": {
+          "sha256": "c5b9c3420cd1ba5fe4c55b8f4e96d0bda6fd620acef70da761d7a6a4f4143560",
+          "git_blob": "4444dadc9b07754342709c68bf37c30a53a9be00",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter2D.cs.uid": {
+          "sha256": "6d20e07dd74e96b8dad8c2916b93358b135e9a512d6acb79b00fd41f8bd41761",
+          "git_blob": "4f35145d8aa22aa73cc78f715135f541b4c3b7b7",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter3D.cs": {
+          "sha256": "82fb87451a2bef040016223a4030287fd5d4126983fe30ff38b612740fd09963",
+          "git_blob": "2821f1fcb7c4cb52154f3bec029c8dd968849424",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCameraNoiseEmitter3D.cs.uid": {
+          "sha256": "a49f5d75b0520ab903b986a5c228d31fe3c89d51a545bcb68d670d1f93a783ba",
+          "git_blob": "bf32a5b860e60c67bc8541d0926400f64e52a0d8",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/PhantomCameraTweenDirector.cs": {
+          "sha256": "348d6d537b0df529e5f10ef2b8d978acf675db0ef775f6fb71523c0498441e22",
+          "git_blob": "5bed9ce080976f8c1afe24ba508a7ce8cebae5a2",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd": {
+          "sha256": "74785db7d63a729b0bdf751bf7fee931ad0c7857ff35ed6aa3c7521cf43573d6",
+          "git_blob": "5130a00a257f7df99168b379ffe68fae818b9d5b",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd.uid": {
+          "sha256": "fcdad6f6c0ebe9bf9780d45eba83234935b578197e43c8d9e1706a0247e4bf61",
+          "git_blob": "66fa7def8feb7ef324bc102b5ed8787c98d1d893",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd": {
+          "sha256": "925735505b21d69048409814725eb70c1283d946bb146d2919fd526d3602baad",
+          "git_blob": "a2a18ac97af2aa0d6139b219fc2a160e85176ed8",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd.uid": {
+          "sha256": "653139d891ca640c82b955ab165ccd57a6a163498b21bd0fbfd37c20475b00ce",
+          "git_blob": "31a2fc9a4df0d7d7897dab3f7e13145dc6e65461",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_constants.gd": {
+          "sha256": "5e14d842e61a30ad644a5cb95bfd748aaf7daf18d12f5603cb4504f0166777f1",
+          "git_blob": "1aaf75c244b42e4eeee2dc832371461e2ba397cb",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_constants.gd.uid": {
+          "sha256": "2eb705c6d0638e60d1320ef74c6cc03a594b1c18f2cee5534e5f8519a786b603",
+          "git_blob": "b1e37894dade5b2c323bda5c8c27499f5fa02f41",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_2d.gd": {
+          "sha256": "6252ea6fdbd549ef6b7f5bc89eb40b1ae6461776af6da63295896a46751a736d",
+          "git_blob": "7306810b7fec607c0b5f03d27c7d4f50627cc87b",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_2d.gd.uid": {
+          "sha256": "5db10721ae5149e779407a63f7ee5f245d32a76a0432f87d8dc138acc78c21e4",
+          "git_blob": "19dbc96bb3750d15b8acc5f2a1234887021d32c3",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_3d.gd": {
+          "sha256": "bce8635889585354184503236378caf9b3d072baac903052ba0d910942af7eab",
+          "git_blob": "cd6c634e1f4b2a17df8b6aca92895c2fb8cbc50a",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_noise_emitter_3d.gd.uid": {
+          "sha256": "6bf955d67b223aec2a6ba65ed93ce6eb85c50093d4ad4f00f4b925ea1e9b5490",
+          "git_blob": "aa7e880114e4ae347a78bc0f5efabdaa54d529e4",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_tween_director.gd": {
+          "sha256": "7762a335e5a520036414903e119ed8ed6b6a8e3e1e5bb31f3f05f0f6c18e1633",
+          "git_blob": "469a35a947146de60eed78478df9331d603627dd",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera/phantom_camera_tween_director.gd.uid": {
+          "sha256": "e68ae24cd5e2785ed750c65ff002b2ec88500e3e0f5916a82047b08aa1d09117",
+          "git_blob": "7879f2bb87beec5f660fb44bc5a2d755901606cc",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        },
+        {
+          "path": "addons/phantom_camera/LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        },
+        {
+          "path": "upstream/godot/LICENSE.txt",
+          "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+          "repository": "https://github.com/godotengine/godot",
+          "commit": "51991e20143a39e9ef0107163eaf283ca0a761ea"
+        },
+        {
+          "path": "upstream/godot/camera_3d.cpp#L1-L27",
+          "sha256": "1e70b7186580a28b60bbb14021d66b6c954648267b9665b207d02a9187be7c23",
+          "repository": "https://github.com/godotengine/godot",
+          "commit": "51991e20143a39e9ef0107163eaf283ca0a761ea"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "94ca8556c5d98047f6bbde1d3f1bc49d066a3e1933a48e01fbf7302c0e2f4d54",
+          "git_blob": "db5ef335ad7df3eb92c3896bf39c6bae030f9828"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/godotengine/godot",
+          "commit": "51991e20143a39e9ef0107163eaf283ca0a761ea",
+          "files": {
+            "scene/3d/camera_3d.cpp": {
+              "git_blob": "c66d9bd2c9a650e32d23670ac782f0e2050ad71e",
+              "sha256": "22bfc35b1ce5639f5128b3f1d4513e57b20c3fa37ebe9383c769cabaf13dd5f8"
+            }
+          },
+          "license_note": "Exact cited camera source: Camera3D::set_cull_mask_value, range check and bitwise layer mask update. Pinned source and root MIT grant retrieved independently, both notices retained. No Godot engine source bundled."
+        }
+      ]
+    },
+    {
+      "name": "phantom-camera-host-source",
+      "version": "commit-83f3b1a78046",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "source_path": "addons/phantom_camera/scripts/phantom_camera_host",
+      "tree_sha": "18b99c41ca4476762d83a3f518c25f2adbf9999c",
+      "files": {
+        "addons/phantom_camera/scripts/phantom_camera_host/PhantomCameraHost.cs": {
+          "sha256": "ebd964ab13e81e8ddfbd5daf87effbcbbd75ab56de8861f1426287943782bf1d",
+          "git_blob": "e905f88f42eb80a562a3888c5ac69e85ba8c19ba",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera_host/PhantomCameraHost.cs.uid": {
+          "sha256": "0bc182a2ef010986bc9d012f9763842b1e73bb175249ce57860718e6b0459e02",
+          "git_blob": "ad4b4f5413fe612d6d06929dec1a188384484c5c",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd": {
+          "sha256": "9d7931c02865d31da8ed8a3eb24d4943b0e3cd46fdc6ccaf6ac6a372b325f8c7",
+          "git_blob": "7e383cc0cdb286087772c805ead296e2656255aa",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd.uid": {
+          "sha256": "fca2e288542b97e4528e818fd330a40a2f636ac0b7827251566fbfee31a7dfbc",
+          "git_blob": "e96433d13214e1acaf2a76908305dfddf817f12c",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        },
+        {
+          "path": "addons/phantom_camera/LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        },
+        {
+          "path": "upstream/godot/LICENSE.txt",
+          "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+          "repository": "https://github.com/godotengine/godot",
+          "commit": "51991e20143a39e9ef0107163eaf283ca0a761ea"
+        },
+        {
+          "path": "upstream/godot/camera_3d.cpp#L1-L27",
+          "sha256": "1e70b7186580a28b60bbb14021d66b6c954648267b9665b207d02a9187be7c23",
+          "repository": "https://github.com/godotengine/godot",
+          "commit": "51991e20143a39e9ef0107163eaf283ca0a761ea"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "94ca8556c5d98047f6bbde1d3f1bc49d066a3e1933a48e01fbf7302c0e2f4d54",
+          "git_blob": "db5ef335ad7df3eb92c3896bf39c6bae030f9828"
+        }
+      },
+      "upstream_provenance": [
+        {
+          "repository": "https://github.com/godotengine/godot",
+          "commit": "51991e20143a39e9ef0107163eaf283ca0a761ea",
+          "files": {
+            "scene/3d/camera_3d.cpp": {
+              "git_blob": "c66d9bd2c9a650e32d23670ac782f0e2050ad71e",
+              "sha256": "22bfc35b1ce5639f5128b3f1d4513e57b20c3fa37ebe9383c769cabaf13dd5f8"
+            }
+          },
+          "license_note": "Exact cited camera source: Camera3D::set_cull_mask_value, range check and bitwise layer mask update. Pinned source and root MIT grant retrieved independently, both notices retained. No Godot engine source bundled."
+        }
+      ]
+    },
+    {
+      "name": "phantom-camera-managers-source",
+      "version": "commit-83f3b1a78046",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "source_path": "addons/phantom_camera/scripts/managers",
+      "tree_sha": "0f392e6d73dee1482188eeb2dbcce1337d6ae454",
+      "files": {
+        "addons/phantom_camera/scripts/managers/PhantomCameraManager.cs": {
+          "sha256": "fdae07a105086ef11901c073e1e94a702f994155dcd83e0ce185019c1c177cff",
+          "git_blob": "f0f6b96919688d43606d9cb2ccd4a6fa3f0259b3",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/managers/PhantomCameraManager.cs.uid": {
+          "sha256": "d39490f357e58af8556480b9af2ed04f59054e4dd363d96a93c50a4307e63b12",
+          "git_blob": "cdf7f4e8c19e4f6aa4846732cd7d06dc0d61b72e",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/managers/phantom_camera_manager.gd": {
+          "sha256": "e2a7598dbf77d6d1cdc09658522e631bb6a7c65990943030de1408594eabe33b",
+          "git_blob": "bb90ee79faaafd3bf31a017e019c66a6953565e1",
+          "mode": "100644"
+        },
+        "addons/phantom_camera/scripts/managers/phantom_camera_manager.gd.uid": {
+          "sha256": "b02dab605bb252cd73c474e9930d10e3b4bb9884feaeb48da7187b91edd46e50",
+          "git_blob": "ea180236e6b4375230a3e91dba3906c0eb94e57a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        },
+        {
+          "path": "addons/phantom_camera/LICENSE",
+          "sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "94ca8556c5d98047f6bbde1d3f1bc49d066a3e1933a48e01fbf7302c0e2f4d54",
+          "git_blob": "db5ef335ad7df3eb92c3896bf39c6bae030f9828"
+        }
+      }
+    },
+    {
+      "name": "tonejs-oscillator-source",
+      "version": "commit-bdec0320f6ce",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Tonejs/Tone.js",
+      "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4",
+      "source_path": "Tone/source/oscillator",
+      "tree_sha": "2e55bdf284e6d85ef8894486bf7f64fb1a3154e7",
+      "files": {
+        "Tone/source/oscillator/AMOscillator.test.ts": {
+          "sha256": "c31211cef9212a64b6f8f6ea6a6b6010153dc0b085a19cade47da4000fd08890",
+          "git_blob": "beb44330e2be0c36bdb812287e99fb2c792664a2",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/AMOscillator.ts": {
+          "sha256": "d723d1431106976108f265290e6ed66d6d6d04adb6c2f031a36be75932319ea2",
+          "git_blob": "5bd6696650ed622868001ed6f788658e6ba8264b",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/FMOscillator.test.ts": {
+          "sha256": "f2407ae8348a4156d63e3fedb7875738a82f73942c78787a7467e7f9db72b368",
+          "git_blob": "7b848fc7ae2ac57814066fef5306dfd274f92b8d",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/FMOscillator.ts": {
+          "sha256": "069c2f2881c06ed9d97df88c0a553ee7d8aba863a4aee4e6b0df8f50e237d139",
+          "git_blob": "7c787fcecf8908ecb2ab48e470f6a27bae7b447d",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/FatOscillator.test.ts": {
+          "sha256": "f378d792800063d9353a99898f034a9c13f0ffa80171350949eb35620da86ad7",
+          "git_blob": "2da4be3dd6ec9530479eb76fca0002e147d96139",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/FatOscillator.ts": {
+          "sha256": "ebfd17ba2123125ac6dab7e57740013310afe3daa416c7b4cbeefd8050eb57c2",
+          "git_blob": "ec8c3f2cedde243f4556f4c74308e0c1659d1fb1",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/LFO.test.ts": {
+          "sha256": "e11039317a35e60d8c97a5b0cd331e9dc87e9947581b6522c4894216f532cc35",
+          "git_blob": "9bfe103c409cf9063e4edac6b4889fe914878642",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/LFO.ts": {
+          "sha256": "aea3e0940622d346848e6a42229691c9234be5e126edee531330761ffeca09f9",
+          "git_blob": "3f860af12673951dc2ba5d24369c5e607732827c",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/OmniOscillator.test.ts": {
+          "sha256": "811e613fec573743b78d03439060b3a338cd3ac8141801ce2d9c1ac577106b54",
+          "git_blob": "aef6a16870c435d1f99ee5c1551926a84827be16",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/OmniOscillator.ts": {
+          "sha256": "901ec4f10221274db363331344f63b20fc1a10f02dd40362bee2d8ac4d7e1f5d",
+          "git_blob": "7275f5a60c7fd21c6b9e6a3185fadc8fbe96a170",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/Oscillator.test.ts": {
+          "sha256": "b7422e9873d6b633f813cfae79cac96b7e7f701bfcf43e795c627aaeadc2ab11",
+          "git_blob": "4c1a7c58f019fd6a14304f2490eb08d37c7b5ccd",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/Oscillator.ts": {
+          "sha256": "e7ffc277e680421d423739707e5079816d7a8a3116fafe6b8d9a958ad26753c4",
+          "git_blob": "3d1f48603519e82d6e38ece5171c4c69328bb2c4",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/OscillatorInterface.ts": {
+          "sha256": "1268ee711f2d86c0d1d06afae54e011b4831937ba64498a8a7874c630b574677",
+          "git_blob": "3cf1b492b685d307a2cae0c6cb4e74751fc93c93",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/PWMOscillator.test.ts": {
+          "sha256": "4bdc1c747ba45437c4f8083b611d9a7f2fcd23ca3d34359978efb6c521421647",
+          "git_blob": "108ab0c616505f29ac8a7a5c14bd22e5942df652",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/PWMOscillator.ts": {
+          "sha256": "a305d13826eb94f55d3e3a1b527b9a8fb1606928c85c52d4fed4db21c0376db3",
+          "git_blob": "1872502044327b03224774958f22c5be9883050f",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/PulseOscillator.test.ts": {
+          "sha256": "17fd8ca745267f582094b37c38f60a7572ff2eee266e42adef088dc80e1ee68e",
+          "git_blob": "16cefe2a34a3771c88c020515966b636d9e94236",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/PulseOscillator.ts": {
+          "sha256": "59f0edaaae5609aa23ed3f3f3573805ecabd2833127a546d3e6e8fb4b184e25a",
+          "git_blob": "ba11111fc63373170ae8609ed94aa5040c106d3a",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/ToneOscillatorNode.test.ts": {
+          "sha256": "2950fa2cbfe3ea710c3cbd2bb800dd3ed87a98763f799cc0309b45ba76381185",
+          "git_blob": "9f47cabb18604210bdebcf7cb34b97f1ca58a943",
+          "mode": "100644"
+        },
+        "Tone/source/oscillator/ToneOscillatorNode.ts": {
+          "sha256": "67b78ccee5f347de7b3c92f27107dbc7df4e793b0375e836c9b6e202106fa80c",
+          "git_blob": "8d8c030878e55bc36d7cf3ca72fa5923869e396f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "c2f9e2f9fd21639e8f8976e56b7df01d6efcc3b003dfd43ca59d4b10616efce7"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "f82a637dddf5651a2d1a460a58d7955325f449c74ffe2789e4a24c2dae714e6d",
+          "git_blob": "87f1ee5c596323dff1f5957321b2b50941a75643"
+        }
+      }
+    },
+    {
+      "name": "tonejs-envelope-source",
+      "version": "commit-bdec0320f6ce",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Tonejs/Tone.js",
+      "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4",
+      "source_path": "Tone/component/envelope",
+      "tree_sha": "e3ef4e26ef679cd090a9ed829f2a5b0b089d18a1",
+      "files": {
+        "Tone/component/envelope/AmplitudeEnvelope.test.ts": {
+          "sha256": "a31532ca7b00f4a0205496848da178c70b4f16862863a857792d14bf8c9fac2d",
+          "git_blob": "91a01e8fc3a3cf1d2eb3b424e283a41037984103",
+          "mode": "100644"
+        },
+        "Tone/component/envelope/AmplitudeEnvelope.ts": {
+          "sha256": "646937fcaf534c6740445413457fbd6683846e7aaf550f7e61b75c703b890f6c",
+          "git_blob": "7a6ae01d497bd76ce1086367dde52cc02bd3cf65",
+          "mode": "100644"
+        },
+        "Tone/component/envelope/Envelope.test.ts": {
+          "sha256": "860a253fd6e48b46faa9d2bdd7ec0ec06754d33e5c2df0b352ba34aac1e74565",
+          "git_blob": "9eda4ea5c0f11db49dd366eab6b64ca620386b42",
+          "mode": "100644"
+        },
+        "Tone/component/envelope/Envelope.ts": {
+          "sha256": "1b4724447fafe2234a620c13cdf892fb8d392ca9999d6497a13caed4c01cf11a",
+          "git_blob": "280972b001acf4475c40aa0157db4ea621f4cf99",
+          "mode": "100644"
+        },
+        "Tone/component/envelope/FrequencyEnvelope.test.ts": {
+          "sha256": "d8da39952a6b490cff24fed8a57d0bac399bdef42b27fb2fbd0117cd782e6b4f",
+          "git_blob": "e4817431c7818524de8cfffcd8095e1c3e4258d4",
+          "mode": "100644"
+        },
+        "Tone/component/envelope/FrequencyEnvelope.ts": {
+          "sha256": "646a907b853e031bbfff7827d22747037131dfbaf9621ea9251c7d29cb3efc9a",
+          "git_blob": "0cc693180234103ae27c142662699a0c9c256f23",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "c2f9e2f9fd21639e8f8976e56b7df01d6efcc3b003dfd43ca59d4b10616efce7"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "f82a637dddf5651a2d1a460a58d7955325f449c74ffe2789e4a24c2dae714e6d",
+          "git_blob": "87f1ee5c596323dff1f5957321b2b50941a75643"
+        }
+      }
     }
   ]
 }

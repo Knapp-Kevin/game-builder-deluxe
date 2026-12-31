@@ -27,7 +27,7 @@ class AdmissionPolicyTests(unittest.TestCase):
 class ScopedSourcePackagePolicyTests(unittest.TestCase):
     def test_current_lock_and_fail_closed(self):
         manifest = json.loads((ROOT / "manifest.json").read_text())
-        notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_text()
+        notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes().decode("utf-8")
         self.assertEqual(audit_source_package_lock(ROOT, manifest, notices), [])
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -49,7 +49,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
 
     def test_isolated_scopes_fail_closed(self):
         manifest = json.loads((ROOT / "manifest.json").read_text())
-        notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_text()
+        notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes().decode("utf-8")
         self.assertEqual(audit_source_package_lock(ROOT, manifest, notices, isolated=True), [])
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -677,3 +677,20 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertTrue(e["source_only"])
             self.assertFalse(e["runtime_enabled"])
         self.assertEqual(len(scopes["gltf-asset-auditor-source-selection"]["excluded_files"]), 8)
+
+    def test_north_star_notice_bytes_and_inert_scopes(self):
+        manifest = json.loads((ROOT / "manifest.json").read_text())
+        notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes().decode("utf-8")
+        self.assertEqual(audit_source_package_lock(ROOT, manifest, notices), [])
+        errors = audit_source_package_lock(ROOT, manifest, notices.replace("\r\n", "\n"))
+        self.assertFalse(any("harmony-public-patching-source" in err for err in errors))
+        self.assertTrue(any("univrm-runtime-control-rig" in err for err in errors))
+        names = {"harmony-public-patching-source", "harmonyx-patching-interface-source",
+                 "univrm-runtime-control-rig", "phantom-camera-core-source",
+                 "phantom-camera-host-source", "phantom-camera-managers-source",
+                 "tonejs-oscillator-source", "tonejs-envelope-source"}
+        scopes = [e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"] if e["name"] in names]
+        self.assertEqual({e["name"] for e in scopes}, names)
+        self.assertTrue(all(e["source_only"] and not e["runtime_enabled"] and e["license"] == "MIT" for e in scopes))
+        self.assertEqual(82, sum(len(e["files"]) for e in scopes))
+        self.assertIn("THIRD_PARTY_NOTICES.md -text", (ROOT / ".gitattributes").read_text())

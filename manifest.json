@@ -2132,6 +2132,86 @@
       "license_sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1",
       "last_commit_date": "2026-12-31",
       "integration": "Cubemap/image storage and utility interface implementation reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "harmony-public-patching-source",
+      "url": "https://github.com/pardeike/Harmony",
+      "commit": "77d29f71fcc6196027879702b83e9449224ffc1a",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "a5883d0c45eb7e176d3d1631220e7f96e958e37064773d40245ae6db560bbd6d",
+      "last_commit_date": "2026-11-18",
+      "integration": "Managed mod patching API and public processor source, no detour runtime execution; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "harmonyx-patching-interface-source",
+      "url": "https://github.com/BepInEx/HarmonyX",
+      "commit": "217cc408cc3909ee67c727a2d782bede84f6c2b1",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "7e54ab4766ef78637a05fb3454663a66de6bb960dbd4c7088890ed76b0844f36",
+      "last_commit_date": "2026-07-08",
+      "integration": "Managed/native detour patching API reference, no runtime or untrusted mods; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "univrm-runtime-control-rig",
+      "url": "https://github.com/vrm-c/UniVRM",
+      "commit": "0c9d3359e661af860938ec250eec79a0ac92df46",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "5cb01ebb60a7fa1885278a23e7f147f611b44686f772dd78835375365531cfb9",
+      "last_commit_date": "2026-12-09",
+      "integration": "Unity VRM control rig generation and control-bone source, excluding external XR skeleton profile rotations; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "phantom-camera-core-source",
+      "url": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2",
+      "last_commit_date": "2026-12-06",
+      "integration": "Cinematic camera scene, transition, host and manager source; independent runtime held; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "phantom-camera-host-source",
+      "url": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2",
+      "last_commit_date": "2026-12-06",
+      "integration": "Cinematic camera scene, transition, host and manager source; independent runtime held; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "phantom-camera-managers-source",
+      "url": "https://github.com/ramokz/phantom-camera",
+      "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9edff15559a55c27d4b0612d73315d0597980d13f7e5b3d4ff80192ea57c76d2",
+      "last_commit_date": "2026-12-06",
+      "integration": "Cinematic camera scene, transition, host and manager source; independent runtime held; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tonejs-oscillator-source",
+      "url": "https://github.com/Tonejs/Tone.js",
+      "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "c2f9e2f9fd21639e8f8976e56b7df01d6efcc3b003dfd43ca59d4b10616efce7",
+      "last_commit_date": "2026-12-31",
+      "integration": "Web Audio oscillator/envelope synthesis building blocks for original procedural SFX; no playback or media; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tonejs-envelope-source",
+      "url": "https://github.com/Tonejs/Tone.js",
+      "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "c2f9e2f9fd21639e8f8976e56b7df01d6efcc3b003dfd43ca59d4b10616efce7",
+      "last_commit_date": "2026-12-31",
+      "integration": "Web Audio oscillator/envelope synthesis building blocks for original procedural SFX; no playback or media; inert source reference only, dependencies and runtime excluded."
     }
   ],
   "mcp_entries": [
@@ -2329,7 +2409,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "9d442452afff0cf4ef6ed21221784af5499e8c45c41438fb72ee1cbb9a3d0aef",
+    "sha256": "d52bb887ee028b40ff25f67fdceb72a7b75b16de6c348c399dcddc285040ed69",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -3970,6 +4050,70 @@
         "kind": "git-subtree",
         "version": "commit-297b7979cc79",
         "commit": "297b7979cc797f846720f7064fa36e15b77c87aa"
+      },
+      {
+        "name": "harmony-public-patching-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-77d29f71fcc6",
+        "commit": "77d29f71fcc6196027879702b83e9449224ffc1a"
+      },
+      {
+        "name": "harmonyx-patching-interface-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-217cc408cc39",
+        "commit": "217cc408cc3909ee67c727a2d782bede84f6c2b1"
+      },
+      {
+        "name": "univrm-runtime-control-rig",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-0c9d3359e661",
+        "commit": "0c9d3359e661af860938ec250eec79a0ac92df46"
+      },
+      {
+        "name": "phantom-camera-core-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-83f3b1a78046",
+        "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f"
+      },
+      {
+        "name": "phantom-camera-host-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-83f3b1a78046",
+        "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f"
+      },
+      {
+        "name": "phantom-camera-managers-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-83f3b1a78046",
+        "commit": "83f3b1a780460bb484e0732dfede9a1f9f6f1e9f"
+      },
+      {
+        "name": "tonejs-oscillator-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-bdec0320f6ce",
+        "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4"
+      },
+      {
+        "name": "tonejs-envelope-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-bdec0320f6ce",
+        "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4"
       }
     ]
   },
