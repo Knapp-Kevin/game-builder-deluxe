@@ -14336,6 +14336,1075 @@
           "git_blob": "33f25a822f4e8d9f9a81ff719e2e874eeb62c771"
         }
       }
+    },
+    {
+      "name": "ozz-current-animation-headers",
+      "version": "commit-744eb9d99f60",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/guillaumeblanc/ozz-animation",
+      "commit": "744eb9d99f606eda849acb0b1204f7a3dc20bca1",
+      "source_path": "include/ozz/animation/runtime",
+      "tree_sha": "26749c8971718b477bf3c236a3157f4e65607074",
+      "files": {
+        "include/ozz/animation/runtime/animation.h": {
+          "sha256": "b57e2ff47b67c77030adc22ddcba3ee3bb86ad06efbb73ba2d66d658c03ab366",
+          "git_blob": "9ee8f78a5779052b172f3428180fd3e01a77c73e",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/animation_utils.h": {
+          "sha256": "61ff72b5d7d9218e6aa42c350cdad73bb6d07a7fe01f2152014749f79e3f2a3c",
+          "git_blob": "73ce0316d53859952c702e3fa67c3a21d56cb0da",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/blending_job.h": {
+          "sha256": "d1638d7cd24ba9840761465226921ac9c1dfc8c56204c4e8d1ff9623eed67b00",
+          "git_blob": "7146400f7a3aa4373ae3634583448d41ef2d482b",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/export.h": {
+          "sha256": "fd91a6bb8557fb861d223b23feb986ad35cbdd21c01cca2252e9e9857d8767f7",
+          "git_blob": "3c976678b70a87b77df3e34ae8040eea6495b7a8",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/ik_aim_job.h": {
+          "sha256": "5fdcf0a4b6933732a280d2d3f4685db424a314f91130777fb8b2e8a3eebd23d5",
+          "git_blob": "5649d1c2c1dd9fd2d291c4b77df7a8df580f2ac3",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/ik_two_bone_job.h": {
+          "sha256": "14e50614e56b4e433cb0ab0c767e575693f513d410f5a1ec43f40c866850c999",
+          "git_blob": "ded310fdc182af82daad22978c11e502808d0280",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/local_to_model_job.h": {
+          "sha256": "7c926e8fe4a158dac6a75e961cab3fad10a3e17e820ac463359b5ff2fbc9b094",
+          "git_blob": "58fa7de7c3ddfc77123ed833f323babc92b34614",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/motion_blending_job.h": {
+          "sha256": "9326d589ed1b48f9b52dabdba908f48a89a87ef6a229172bab5cd8cb72932a17",
+          "git_blob": "b7e7f5f71217fb9a118192ace218faeb4c607fd0",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/sampling_job.h": {
+          "sha256": "4aefca69107c3144d7a47e59d90e489b4c6ba5f387ec52db77af3ed6594f3cfe",
+          "git_blob": "594a9c64842856a745c8f8117d66399985f9cdb9",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/skeleton.h": {
+          "sha256": "4e85fb601ae696b64003da2d833b3c478c79b41533ddc7bea03eb296757a20aa",
+          "git_blob": "0b8df9c73e43589c10ac3c593a0a86eb6f59b15a",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/skeleton_utils.h": {
+          "sha256": "e3f36fe350fa0588368c849b4f47de9268e36179a3b240f513d196a71c7744fe",
+          "git_blob": "3a14a88ace1457aa3e2c9f44697d3dafa030196b",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/track.h": {
+          "sha256": "f06f4a53ec933eaceea1cf11b55bc309ee86836072580c1ae5f697f1d5aeba2f",
+          "git_blob": "4b324d280e0ae460c087e95bda502f4f2c70e7cd",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/track_sampling_job.h": {
+          "sha256": "0f597422b85a5003ea622696a30cefd230be8fcd2dfbb1c7e281f1d6d560c484",
+          "git_blob": "7e34fca4fceafcded3fcbd74d28d1111fbffb889",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/track_triggering_job.h": {
+          "sha256": "ae2da953b25420ccc424e64ad435036b8aec010c3eccb6b7238ada52d7ec336d",
+          "git_blob": "ff5d54a121247b68bb80088ac14b2779ed006dd2",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/track_triggering_job_trait.h": {
+          "sha256": "73e1bafd9fe27a65ad430ee080efa8df9b018d7a7d5d7e47d4e170b941b1e916",
+          "git_blob": "4aeb063810b520c82c80f6a63c2fff7dedb31477",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "3ddd93e9888fe70b9d61675ceb1c4278a579dc67171678f015de114efe815852",
+          "trailing_newline": false
+        },
+        {
+          "path": "include/ozz/animation/runtime/animation.h#L1-L25",
+          "sha256": "6a5b0cfbcb417c612f0b6520ae14c0e63ad2f55d5906943edc7dc56cf1dc4677"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "d232578af20d80e38c74d2bcec5641f058f8be343a87b35c1c6ad6180a5a887a",
+          "git_blob": "15311e86545d46cc57171d68da5a00999a0ed115"
+        }
+      }
+    },
+    {
+      "name": "ozz-080-animation-source",
+      "version": "commit-4866bf95cf2b",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/guillaumeblanc/ozz-animation",
+      "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22",
+      "source_path": "src/animation/runtime",
+      "tree_sha": "fea9fcb1a1499da681811c486932f64e9a6c1f32",
+      "files": {
+        "src/animation/runtime/CMakeLists.txt": {
+          "sha256": "8fb84e25a5f8fd6841cfdc0221d6a0f3d01257628e34f5853d31e38f49b22662",
+          "git_blob": "7bafcf1b22bc92a59c7ba5fff52cbce5b0ab94d1",
+          "mode": "100644"
+        },
+        "src/animation/runtime/animation.cc": {
+          "sha256": "e5599801fb75e037ad90821bb3853e294d10df7dd79053aea6276c0b01c575e9",
+          "git_blob": "a757f2e04010d16bbb9c9f2eb54043ba77a0bdff",
+          "mode": "100644"
+        },
+        "src/animation/runtime/animation_keyframe.h": {
+          "sha256": "05e5b751990ec82877cb71df091d0b63cbdbae7f1020df1baf750ea84dc4389f",
+          "git_blob": "96e7b697c58154a4f7b406a1ddef7b8888e7f379",
+          "mode": "100644"
+        },
+        "src/animation/runtime/blending_job.cc": {
+          "sha256": "0ed1a67109d0fea1a332c8043fe41cf2b70a385e68b5cf253cb8c3c13e273d41",
+          "git_blob": "eb24fff3d2e043fb26b3d813b3467dc6d583d878",
+          "mode": "100644"
+        },
+        "src/animation/runtime/local_to_model_job.cc": {
+          "sha256": "68b365c2a8eb07bfe6dd60e87d56d440948770b62ee28504610f3a0cefb53867",
+          "git_blob": "d2aa220499f08b40cb67d87b04cca7adfbd1cd85",
+          "mode": "100644"
+        },
+        "src/animation/runtime/sampling_job.cc": {
+          "sha256": "ef80bc5139fb26fe963bcb58484abd874849aedc14a7eef88888319c26ffe50f",
+          "git_blob": "a09ca0f9e7b1551c3b587f392a372a2f5c025cf3",
+          "mode": "100644"
+        },
+        "src/animation/runtime/skeleton.cc": {
+          "sha256": "7adb098716b422b35d95a3647b09f371b95e0ddba30c61d6b77108d604414816",
+          "git_blob": "758fd6a9a0ba0a671af6adb826c7857752138843",
+          "mode": "100644"
+        },
+        "src/animation/runtime/skeleton_utils.cc": {
+          "sha256": "1dcdfb2ed736057b5cb8abbdd14f3c3b02b03a307706e35808c1ffdcaeb4376a",
+          "git_blob": "9d0687e9939311841f765743d4ae5c7e854f32b2",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "06ff27d9357c655bfff3c7d8407b53dcf6dfd77f2d53fd90dc5d6deee8815f11",
+          "trailing_newline": false
+        },
+        {
+          "path": "src/animation/runtime/animation.cc#L1-L25",
+          "sha256": "17c68d2e18f1873459898207e6f6ac72a9ee298fef7142853ba8a7241c13a91a"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "acaa14ce2958207c54c562e1b8166e26d0bdc773b5305f321d78473e3322d722",
+          "git_blob": "44f493eebf9ffe49174054d295efd3f4e69de531"
+        }
+      }
+    },
+    {
+      "name": "ozz-080-animation-headers",
+      "version": "commit-4866bf95cf2b",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/guillaumeblanc/ozz-animation",
+      "commit": "4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22",
+      "source_path": "include/ozz/animation/runtime",
+      "tree_sha": "bd8faa31daf2c525bd55202ee075c2fc723b8219",
+      "files": {
+        "include/ozz/animation/runtime/animation.h": {
+          "sha256": "5aca11abb86c44c68bbd8fceedef1923b2ba190aa3c5b1ea9d3f4acce3020de5",
+          "git_blob": "6f1f4fecbf0bf4c9aa5205335a99065e42f5fb7f",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/blending_job.h": {
+          "sha256": "05516aac61bfaa664e7dbae5dc60854317237eec463bf3f4b5733ba3ba542ed4",
+          "git_blob": "1f793baa1c720191e8a11e7adb942268e0692fb0",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/local_to_model_job.h": {
+          "sha256": "5baa044a4af89f16d31c605bb9334f62b2f0dc7fcf9782b071c5e8d3c0e7fb00",
+          "git_blob": "ab1a8f72b833c9eb174310b3ea97a84d704d9394",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/sampling_job.h": {
+          "sha256": "96f51dd8fb7a8ccde6103c32166d75fa0c4f75d3f79536dcff88d7dc37ac69c4",
+          "git_blob": "6eb3b7d92dd130da99e09a430b4cf674c06f2a33",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/skeleton.h": {
+          "sha256": "4e8b13aa975ee8d49f3a095410a0401e35bc4d6b13d5cc7dfef5eac531bd0177",
+          "git_blob": "5595f3806078db52b060d29a4e55a5f08319bf89",
+          "mode": "100644"
+        },
+        "include/ozz/animation/runtime/skeleton_utils.h": {
+          "sha256": "a4e3cf0ce3e3c114a93cbff058b6391045fab184a628c18e032c62cac102b715",
+          "git_blob": "b3ce28e3016c2f63724ba5a4571573b2a768e142",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "06ff27d9357c655bfff3c7d8407b53dcf6dfd77f2d53fd90dc5d6deee8815f11",
+          "trailing_newline": false
+        },
+        {
+          "path": "include/ozz/animation/runtime/animation.h#L1-L25",
+          "sha256": "17c68d2e18f1873459898207e6f6ac72a9ee298fef7142853ba8a7241c13a91a"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "acaa14ce2958207c54c562e1b8166e26d0bdc773b5305f321d78473e3322d722",
+          "git_blob": "44f493eebf9ffe49174054d295efd3f4e69de531"
+        }
+      }
+    },
+    {
+      "name": "jolt-rigid-body-source",
+      "version": "commit-294d99a680c0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/jrouwe/JoltPhysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "source_path": "Jolt/Physics/Body",
+      "tree_sha": "bc5b9a7d9cf255ab147323be9b9ca5c6a23e1dbd",
+      "files": {
+        "Jolt/Physics/Body/AllowedDOFs.h": {
+          "sha256": "eb33833a1b945add8083433039ead7bce270c2f877467e15a112a9b5f124062a",
+          "git_blob": "8445cb186335ad2bc7ee5befa29487b8b72bb798",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/Body.cpp": {
+          "sha256": "e7c731a599792a868604b4db54ccb9650b9b9f71ec44c599c105ceb63d23e308",
+          "git_blob": "92b3dfe421dc44c8bb0b41f3ca11d19620817239",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/Body.h": {
+          "sha256": "7b3d06efd50f0ea9845e0ce0a882bc239d0dbe245ce43dc6c6d0ceb2eebe38ee",
+          "git_blob": "373ed0e10c57c24bc11e984494147881bf2b796c",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/Body.inl": {
+          "sha256": "b9a14e5cb15e5af44cba89ea1faa016f420f8cf39cab5fdba71e1d12d6db0699",
+          "git_blob": "e316754ad33fbb70c05986ebb10a5504a3cf8a95",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyAccess.h": {
+          "sha256": "64effa25581c7533a8b56fdceabc48a3bec4be3af166e54a2610eef32a356e78",
+          "git_blob": "a7fd6a4ac3b9ed38a23c786c112c688ac4b0ba31",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyActivationListener.h": {
+          "sha256": "74d00929f027645230dbfff978cbc227d422c624f36bf0f861ea895e6c9eab9b",
+          "git_blob": "2c8808a15058ccccc69f38448d9e556a8b706c1a",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyCreationSettings.cpp": {
+          "sha256": "7a43b04451beb2032a342be4e221417df4613efec32822e2e7ae98d50497db1a",
+          "git_blob": "c4b904e3d3cc83edebdfb80d28840095e178e308",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyCreationSettings.h": {
+          "sha256": "16970b628de3fd6c4dc94591879e0da4b191fe7b23129bdee912e84464dee989",
+          "git_blob": "c4f2ad78e4467c36c46ab1d0bdbbae6a91191dbe",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyFilter.h": {
+          "sha256": "0d683802b3257babc4d068b695e2b1d94884e20a4a6e47baa0a64543c69905d5",
+          "git_blob": "111d514018b64daa07ced8ba98f0b3d7e8e0fdf6",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyID.h": {
+          "sha256": "2fad7d231f4503eb273a84d02a2a52ee52e53b58d408cf2e2886e66817e3504f",
+          "git_blob": "8f9ca3a5619d44e86a4669de77fb8178d4a9838d",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyInterface.cpp": {
+          "sha256": "5202ba5e1ed15b962fb8c925413658cabfac918caecc07e0e6525c0aae47cc29",
+          "git_blob": "5ea7a4ef7a1dab62f6fe143a920f8177e57bba0e",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyInterface.h": {
+          "sha256": "d6ea48d9a97456f6b88c64ece2721b9b29e78f9be962926ce7ddd8f65ef29115",
+          "git_blob": "3883deab1ae4964b4cb835de0f8ed889eb869a35",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyLock.h": {
+          "sha256": "18217fcb4c1860e03b7f2a114a405a26b88f1ad254e8860a5aababb9730aacb7",
+          "git_blob": "eccfec4d1e8ee0726874d7e76f485c54e10c226e",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyLockInterface.h": {
+          "sha256": "f30ac9ad4fc0f902f6fe8ffa0fdf9f05e39b7c944dc5e566070d5c6f15528a28",
+          "git_blob": "b65951fc8ccdd9e6de08d4fb240aca4d10d87aeb",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyLockMulti.h": {
+          "sha256": "a7823eacd8282fe90e87c8bdf2f860bad7327a1b1cdacd61198d1b2d42b4dac4",
+          "git_blob": "4c7a186967b557831a2be0cc6bb4ef45b65f2424",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyManager.cpp": {
+          "sha256": "b473bd0263ac6b6e0c43a2f029b9a2d91decbea9ea13ec6aeee5ba2ef32fe4e1",
+          "git_blob": "1c93df2cc323fdf3cb6876f17f5f424e900bca9d",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyManager.h": {
+          "sha256": "4f8ea495cc364520412cd47d8a8fe08525ecf16e6ec5ebd012f4a3d2a5a47627",
+          "git_blob": "61599d658f8b47518bcdead5364ef0f552f869ef",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyPair.h": {
+          "sha256": "bed39329a967258367c321fe7ab8635213606dee810ee76944de82d181c3ab25",
+          "git_blob": "8ac849a49a838a4c46d26793caaab14f68f76217",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/BodyType.h": {
+          "sha256": "61a7dd8a37d24eaac6177ae7d6dec365a88c114e16922becb4c3b30871cbe088",
+          "git_blob": "984af06ad23a4be954c4793a1c59055a97bd0936",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/MassProperties.cpp": {
+          "sha256": "79a82f6a2456af5ae7dd88ab0706ec7abcfa80f50ae2bd44fefde989945bf127",
+          "git_blob": "30455bf2f77e8219d19eb1e8f50a42834c488b6a",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/MassProperties.h": {
+          "sha256": "acb032ae1f8d88121d907e062b33470bc8c701c5e3eacf1c88b3300c9491c12e",
+          "git_blob": "ad18455ee256339f48ad2ef4fae3fa050ca99330",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/MotionProperties.cpp": {
+          "sha256": "2ae91f654db58b2ab3007518489362fd7df159ce0ed78c019182a78d452df497",
+          "git_blob": "b90d5e4e6922c8953b49a153ccb8b03cba9fa8a6",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/MotionProperties.h": {
+          "sha256": "98f8259fd70c754dc8b584ad369fe82c1fbd60b534463f56dc7d5d375fc120d9",
+          "git_blob": "bed09b4ebc383c0fb0300c40dd2780abd8e7fd45",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/MotionProperties.inl": {
+          "sha256": "e51311a7377591f4b5739df0b02f923a8221ab69fcdc9b863eb509339bc75eb6",
+          "git_blob": "5b6abc3f3a70f02efcdabc48ed85b68d113350f0",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/MotionQuality.h": {
+          "sha256": "d0a58d5aa0ac47df84f97d0d9449049d6ec19e29f51b4c0683edc6bc6ddc62b9",
+          "git_blob": "6d944bda91cbc80741efce4aa406964626816f4e",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Body/MotionType.h": {
+          "sha256": "8618c56aa2c14d608f4e99488d2f7b81ffb7d3bec12a2364d0640e2c925ae454",
+          "git_blob": "6de0d8c8ec73f3d5fc60867312528c51a8bef91a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3"
+        },
+        {
+          "path": "Jolt/Physics/Body/AllowedDOFs.h#L1-L3",
+          "sha256": "c57b0b0171a52c04bbd567630bc5768aff46227958c0bdf80d81393f05325dac"
+        },
+        {
+          "path": "Jolt/Physics/Body/Body.cpp#L1-L3",
+          "sha256": "248eaedc6eec09953a6ba878a6e6367fe31468c478a20bf8632c94aa43fd0cca"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "871c05f319153a8f62d7cb6b2eec198f11ccae694431ed8c77b119cb687b61c3",
+          "git_blob": "4237f8a7409a74980c055219860cad9a43b4d8b1"
+        }
+      }
+    },
+    {
+      "name": "jolt-character-controller-source",
+      "version": "commit-294d99a680c0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/jrouwe/JoltPhysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "source_path": "Jolt/Physics/Character",
+      "tree_sha": "ecd979dff75e4a7e3002a4b2184a30c1f1165cbc",
+      "files": {
+        "Jolt/Physics/Character/Character.cpp": {
+          "sha256": "cb4f2c5d58fe778633e634798aa7d0d8a6b92ad8ac96f3f6c3de2f5f795c9b80",
+          "git_blob": "84c4d38a2138e6ed802ada77d5c49ccb95f8a501",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Character/Character.h": {
+          "sha256": "efe3295fffc5581b0cb3dc97eed5cf33b4d5175fd7344f4c485d409190e93c98",
+          "git_blob": "5d276c5e59edec6f400b94180f8a9af982cf6080",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Character/CharacterBase.cpp": {
+          "sha256": "240759af6c743e1f04318f54915cda5593365aa9b3ecc6d600859401fcb92f84",
+          "git_blob": "d31425065097555fd29c84395d0c3e51c74d3230",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Character/CharacterBase.h": {
+          "sha256": "39b39336de790d77ba1509c1040c6743d2b7d7a843285059b063e30de75b7297",
+          "git_blob": "d258a86f6fa71bbf258d3eccf6270a38f2ab339e",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Character/CharacterID.h": {
+          "sha256": "6062b897fa45a0c12969ae31750e029329d058f00d8c83ca98b27ecd50d6d935",
+          "git_blob": "0aa2d6fe66e852d73c7a57f0782dd6048d65d2a7",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Character/CharacterVirtual.cpp": {
+          "sha256": "c45490c2a5a20cd8676c4c1eb517b8bc4f17b61cf30cdd3970d05f002fe999a0",
+          "git_blob": "af44cf6fef372b8c3f7fa2e6b0e3d6967615c7a2",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Character/CharacterVirtual.h": {
+          "sha256": "c8ab15b303ef8483333f08437a0277c2b52fb225d97200be0d351b3e7077bcd4",
+          "git_blob": "64a22ed87b4d4e0120cc7996540b67f3d5fd0413",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3"
+        },
+        {
+          "path": "Jolt/Physics/Character/Character.cpp#L1-L3",
+          "sha256": "248eaedc6eec09953a6ba878a6e6367fe31468c478a20bf8632c94aa43fd0cca"
+        },
+        {
+          "path": "Jolt/Physics/Character/CharacterID.h#L1-L3",
+          "sha256": "6a2d0c27e634e32dde679cc993cb1356f772b78d09b51d08c623eb07f8720c33"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "871c05f319153a8f62d7cb6b2eec198f11ccae694431ed8c77b119cb687b61c3",
+          "git_blob": "4237f8a7409a74980c055219860cad9a43b4d8b1"
+        }
+      }
+    },
+    {
+      "name": "jolt-broadphase-source",
+      "version": "commit-294d99a680c0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/jrouwe/JoltPhysics",
+      "commit": "294d99a680c085d9afcd398a8e38c84854e249eb",
+      "source_path": "Jolt/Physics/Collision/BroadPhase",
+      "tree_sha": "4a32b3ed68d6ed4f04af963c927a7a7ff840ebaf",
+      "files": {
+        "Jolt/Physics/Collision/BroadPhase/BroadPhase.cpp": {
+          "sha256": "04c21cf3b1fa45168d388098708c0a4b128dfb3077e77677212f2f06f26159ce",
+          "git_blob": "1317d13393c79ba72e9dd7dd5e9d7755d45d5bf5",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhase.h": {
+          "sha256": "ed1d899361c0b0bfd979daef21ffd14f9ad225e838b8692ba3d8acf973d606db",
+          "git_blob": "c4d9861a6b03ebea121e189d2d10aa9d0b1ceb11",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseBruteForce.cpp": {
+          "sha256": "41f5f9bd09c92010afa7a4e0bb7677825b7b6311d6f53a972a5b5148c885f52e",
+          "git_blob": "94286eb822afe02c2ec51cae99acaf858e49c7e9",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseBruteForce.h": {
+          "sha256": "f5c5f2973fef285ec8a0ce6b2e6b1c224aed4770a36d2d7e1551e683be6b940c",
+          "git_blob": "3dfd2e0d1239dad11c37129ae823968dac0582b7",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseLayer.h": {
+          "sha256": "b04573adda1f2edffbbdaedb2736d23079b907db1c0d13fb312e9c8a8e0e7faa",
+          "git_blob": "bc591e733b2f79c6d4c006def5cc273a4863e6c3",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseLayerInterfaceMask.h": {
+          "sha256": "8e298817a73bbe7db0b3b6df15f38268bffbff84273e7de77d2dae233317f43b",
+          "git_blob": "15a894bb12c60ed6bab2897a5072e3cbf5a651c7",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseLayerInterfaceTable.h": {
+          "sha256": "285c89814ec9ba28f4ba9e064c2a3142a3e3b356e8e8a37df78774e73d714095",
+          "git_blob": "e777a08589bbd3e458e3eb8e6c0923af156b1fc2",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseQuadTree.cpp": {
+          "sha256": "b3c7375f7da9fa390eb5afa640a9a1478636c2692728fcc7ec82b6fec89e2180",
+          "git_blob": "793a3980826201cc099b3e23bb4511e2b9549e75",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseQuadTree.h": {
+          "sha256": "99c32fc7f252c4f936cdf26aba859367dec953689c31db7451412030272b5735",
+          "git_blob": "34e6aa1178145667ceab7bd0c34c28e5503cfc81",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/BroadPhaseQuery.h": {
+          "sha256": "5452924d5944a1e748402e037b97d38f4be3283e7bd6ac03b9e920fad41822de",
+          "git_blob": "dff7428d6c6818b67d1409344782222ae612775f",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/ObjectVsBroadPhaseLayerFilterMask.h": {
+          "sha256": "7481bc811f78ebe5823ef5dcdfa4ecb1a1961052c2ca385d80198e06ea919062",
+          "git_blob": "f45c6e085f4105ec821f7e5d5a9a15bbae91fdae",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/ObjectVsBroadPhaseLayerFilterTable.h": {
+          "sha256": "11e3a12ac06acae9aa124dcd2cec320a9c59fd8c4cbdc1e023c48572dd583cd6",
+          "git_blob": "8d0836f34e2260a81a800d7ab9aaf6da71544185",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/QuadTree.cpp": {
+          "sha256": "8d5a1bb4191d7c64f02916da0870350ca67c259e99bffa77ec8d532b4ab490cf",
+          "git_blob": "4749fcfa0ed465040820f016ec1f1c7a792f930c",
+          "mode": "100644"
+        },
+        "Jolt/Physics/Collision/BroadPhase/QuadTree.h": {
+          "sha256": "54e0f55a50df6abddefab77037e614a3b1dbcc267c957934f27a3e1f9e7cf9ba",
+          "git_blob": "ff7ac4b4df12812c0586e3e1aaa022424d015bac",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3"
+        },
+        {
+          "path": "Jolt/Physics/Collision/BroadPhase/BroadPhase.cpp#L1-L3",
+          "sha256": "248eaedc6eec09953a6ba878a6e6367fe31468c478a20bf8632c94aa43fd0cca"
+        },
+        {
+          "path": "Jolt/Physics/Collision/BroadPhase/BroadPhaseLayerInterfaceMask.h#L1-L3",
+          "sha256": "c57b0b0171a52c04bbd567630bc5768aff46227958c0bdf80d81393f05325dac"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "871c05f319153a8f62d7cb6b2eec198f11ccae694431ed8c77b119cb687b61c3",
+          "git_blob": "4237f8a7409a74980c055219860cad9a43b4d8b1"
+        }
+      }
+    },
+    {
+      "name": "llamacpp-simple-chat-reference",
+      "version": "commit-ffb7903aa2c2",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b",
+      "source_path": "examples/simple-chat",
+      "tree_sha": "dc900fe10e655d0ec76b4c56cd22b949f61c518f",
+      "files": {
+        "examples/simple-chat/CMakeLists.txt": {
+          "sha256": "d938b71d4de5058258d71b1c3264f476a9786195bd0bc84fd9ac1e840b51f3d2",
+          "git_blob": "567f7fbbbf43a959c8d8f71705f6700c607f90dc",
+          "mode": "100644"
+        },
+        "examples/simple-chat/README.md": {
+          "sha256": "cbfd79668ea3b3d2d147a5a4c5e40701ffcc73f77bcb968ae04f035b44276364",
+          "git_blob": "f0099ce3dd9b6c334e40de65e65d88908894693f",
+          "mode": "100644"
+        },
+        "examples/simple-chat/simple-chat.cpp": {
+          "sha256": "41423e7d6d4630fa0f594e82a3aa84e14ca5e41f8309ae8da56e6212cf3d72ae",
+          "git_blob": "0cad9652c0750d63c6bb9c850105a3fbb32c6174",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "be153ae2e59848f7b4c8a61c5756bfb66900a1a397999ea20c4a3a1f815a39ff",
+          "git_blob": "17ffae0d9b421a0f5242858a124d14b3f90095e0"
+        }
+      }
+    },
+    {
+      "name": "llamacpp-grammar-reference",
+      "version": "commit-ffb7903aa2c2",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "commit": "ffb7903aa2c2712de3d93f150581302a0ab1b04b",
+      "source_path": "grammars",
+      "tree_sha": "28e07335ee44a943d940bf38792c941533bd6065",
+      "files": {
+        "grammars/README.md": {
+          "sha256": "ba3eb61f75f6a5c51b744d1cf65e7056070c8dda10ac95b51d47a48a10387f22",
+          "git_blob": "b35946a4afe8e433a3a9fac70bf2cfe925d3e277",
+          "mode": "100644"
+        },
+        "grammars/arithmetic.gbnf": {
+          "sha256": "dd91e1ef7bb0178e398036c6f5251c694b79c43cb2d223784f4dcf3020994776",
+          "git_blob": "3aa95a9dda7e80dc6ffc5fa07773e334aa6fb9f0",
+          "mode": "100644"
+        },
+        "grammars/c.gbnf": {
+          "sha256": "556cdbde93b832c9283896d68837fd3025e772677b36dc18f066b194fb99698c",
+          "git_blob": "4a0331dd2d6df91b6e2154b78dc31df57a4e715e",
+          "mode": "100644"
+        },
+        "grammars/chess.gbnf": {
+          "sha256": "de1a656bb4cf0fda3991f0d3f1bcde338c0d82a60f7e0e8cabb2ba0c73002e5f",
+          "git_blob": "ef0fc1b07f01c0ff32465597ced7dc36780f6171",
+          "mode": "100644"
+        },
+        "grammars/english.gbnf": {
+          "sha256": "96a248f563c5780af621b63d59c64e8d4823cb3b9b3e7f487eb8f8b3d11b0dcf",
+          "git_blob": "2e53686c8215143477deb5800d4694bf9b07280c",
+          "mode": "100644"
+        },
+        "grammars/japanese.gbnf": {
+          "sha256": "69fc177180f2b15d085d811aa41e360bb85c962d424d7c17dc936c04ca668e00",
+          "git_blob": "43f25ab598586d740c3e92066bfad3a2e9e3c562",
+          "mode": "100644"
+        },
+        "grammars/json.gbnf": {
+          "sha256": "1a3e3469892957861029adcd24ad0c886b778a942dd4a18cc146238ad56474dd",
+          "git_blob": "b6448c87b72ec7526404d563464df4e622a32f63",
+          "mode": "100644"
+        },
+        "grammars/json_arr.gbnf": {
+          "sha256": "f817496d5ee08aaa7dac4fdee59cbecfcf99367088b63e4b1c02d6f632c39206",
+          "git_blob": "b3dc6f9b16277e8e8e1f7dd1f33522695794e0f8",
+          "mode": "100644"
+        },
+        "grammars/list.gbnf": {
+          "sha256": "7e8b142784f991511650e5f0e82d18a123558f09e9d19a056d10718a6986a150",
+          "git_blob": "51e6c9c4b03292a52dfd2b58acc2312fc8aa9338",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "be153ae2e59848f7b4c8a61c5756bfb66900a1a397999ea20c4a3a1f815a39ff",
+          "git_blob": "17ffae0d9b421a0f5242858a124d14b3f90095e0"
+        }
+      }
+    },
+    {
+      "name": "easystar-grid-navigation-source",
+      "version": "commit-10615147add3",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/prettymuchbryce/easystarjs",
+      "commit": "10615147add3af46f76a5d86ee7b7e7bebf83ac5",
+      "source_path": "src",
+      "tree_sha": "382665b5c7d9454359868ee524e7329678bd4a48",
+      "files": {
+        "src/easystar.js": {
+          "sha256": "3e0d27f27018708602adc334fb0b7033a2c460d4c2c2b75505e65d9547d175dd",
+          "git_blob": "832306642396d58cfe3fbec5770aed8bfe408dcf",
+          "mode": "100755"
+        },
+        "src/instance.js": {
+          "sha256": "cebf458b74d6bae4706bc784babfdaa8527a6d9e1d883ad4be2915932eb69169",
+          "git_blob": "67574e8226085746698764392de402607b9ee0b2",
+          "mode": "100644"
+        },
+        "src/node.js": {
+          "sha256": "f7c604c4b1913e4306384e609b017f6ab19c42c2f545109f42a0573bdae3d46e",
+          "git_blob": "f9756c88d93868f744cae8df195d6317edebeed3",
+          "mode": "100755"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "dbb23ecd59fbe6d317945837e986daa8a4c9bdf2f228d01c1834db7f109a5f6d",
+          "trailing_newline": false
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "66d7b16c5f4cdfc0be2552d6da8e0e881f9416dda21ce578c352bf16223c651b",
+          "git_blob": "074d82b854cf71e30bcde817371e22b4b996e34c"
+        }
+      }
+    },
+    {
+      "name": "gltf-transform-asset-io",
+      "version": "commit-18cd42c548ff",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "source_path": "packages/core/src/io",
+      "tree_sha": "e4edea0c1dd0a6d301ec3c6bfee12e466019419d",
+      "files": {
+        "packages/core/src/io/index.ts": {
+          "sha256": "481da7e1c8f14e990803fa800a22af0bbbe4626329014638fb732454908d8d37",
+          "git_blob": "dfa9c6725812178eb3b47ad56ce4695b7933a706",
+          "mode": "100644"
+        },
+        "packages/core/src/io/node-io.ts": {
+          "sha256": "e0c7a9c17c01208f7c3f933f2ae189f5384d1997f1c6f075265d35c570e2f633",
+          "git_blob": "b6e28ce546b7b9f287a0738f7df66b54a6da6e5b",
+          "mode": "100644"
+        },
+        "packages/core/src/io/platform-io.ts": {
+          "sha256": "18257fc4bda5b5d92ab4f40192fcf2327e93dc42e714f6bcddd5db6244227947",
+          "git_blob": "59e4c6c8d72c3032a962ef774eafc08cbd300e45",
+          "mode": "100644"
+        },
+        "packages/core/src/io/reader-context.ts": {
+          "sha256": "2a6988343b181555f75e93a16a72ce6e96dacb6afa4149504082247f4fcac26c",
+          "git_blob": "d9ed803e8433ab96d91865ea3286cb0d1f32c094",
+          "mode": "100644"
+        },
+        "packages/core/src/io/reader.ts": {
+          "sha256": "8cb9b1ea4ac71ec588f2289293b14d5fbbdbc285663cb41d6f1229cc4e7e0889",
+          "git_blob": "ede21f2dbf55b0d8a1a413825420aaa53314d40f",
+          "mode": "100644"
+        },
+        "packages/core/src/io/web-io.ts": {
+          "sha256": "f0c799284ea1bba45e1a23633ac27215d1b8aaa86fbf02b31ac0e7111f148e84",
+          "git_blob": "d1ff1e7b39872372d92dfc4d0596eeb3dccfef12",
+          "mode": "100644"
+        },
+        "packages/core/src/io/writer-context.ts": {
+          "sha256": "e1cf6f9b9bdd0a765731073dbcf4064b1b543dbabe3342caa5428c99d7e91539",
+          "git_blob": "8a9ef3c36f4d8c4b0c485331ff11d6957c29fdc2",
+          "mode": "100644"
+        },
+        "packages/core/src/io/writer.ts": {
+          "sha256": "845b5aeee78600ec712b23567e677e5990a636369d62e9ca14f571127944346c",
+          "git_blob": "6814b8a7eadf4311ab04fcc0bfd555777c7cb4e4",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        },
+        {
+          "path": "packages/core/LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ae75f1972d3e0d68a0fcd5512edd979f0213289fc885f39cb317ef0782374763",
+          "git_blob": "ec532bce2fedd84f2c3d16cf45b46e324c5aae1d"
+        }
+      }
+    },
+    {
+      "name": "gltf-transform-asset-properties",
+      "version": "commit-18cd42c548ff",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "source_path": "packages/core/src/properties",
+      "tree_sha": "92e08ef98146a1212db6ec73a191cb2519b632fa",
+      "files": {
+        "packages/core/src/properties/accessor.ts": {
+          "sha256": "4281f974c3fb9a5701348f1f4d78dafc1fce5c57c6f1228eea53def0ee246f44",
+          "git_blob": "d65a63c34457161cc9e53a96c6e76b1490cfb553",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/animation-channel.ts": {
+          "sha256": "e882a44c942d0bd60e490fe313a575a9f94f505fac16bf2dab396b0a22cb8deb",
+          "git_blob": "e4e66d9d09b6e05df62d2c4df7202aa36f486761",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/animation-sampler.ts": {
+          "sha256": "8c9626c6014634a4be73d8a27922e1660eec5f212af6406d92ad30857aa23a40",
+          "git_blob": "c0a11fea4ef74f06c06f3f7f9d240e2b2e2c1e4b",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/animation.ts": {
+          "sha256": "c646713eb22d765d1ae64739fd80afd5a471060827224464355083f5f4bdda2b",
+          "git_blob": "d3435cdc57766994845503a608770ce472e21cb9",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/buffer.ts": {
+          "sha256": "1220a7a3c3780afd08d5489b565ef13b45afe8e9d11facf1c34ebc961d9f677d",
+          "git_blob": "ac0ffeca412ce75e3e055adad85e3408b85bb22d",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/camera.ts": {
+          "sha256": "bd7b64942acec359538a01bbc10dcab8fda733b2ed1ad980f06f6aa3947a9e2c",
+          "git_blob": "5161a4dc8595123e7161af6e7309f4f2b4698029",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/extensible-property.ts": {
+          "sha256": "ea44a354201f15db9d029a3bda69fb50cf0a28f0d68a2d4e12dfacadb7eb0146",
+          "git_blob": "51f2f713d7ecf6b6804af0eee8132272b1634f56",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/extension-property.ts": {
+          "sha256": "f541085e4e5b433a9251b85f24477c8297e18476fde899f5ba6f3f1b46a2bb8c",
+          "git_blob": "9562513558dcd100a7c5453c07eee87e92a1919f",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/index.ts": {
+          "sha256": "cdfbc97ae586543ddfc394d3e45af8f88ecfe6a5df1b8e0d0ab0d4e1e17885f6",
+          "git_blob": "0029ccb604a1c1df7449e9a6a9b647eb24c204fe",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/material.ts": {
+          "sha256": "f8e7a0b33629284aadd7ee73e770d1a9fc6846149fa0f89a5d164c7b25765889",
+          "git_blob": "ff149d9843e0e0dde087a41066db0b7a2d722899",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/mesh.ts": {
+          "sha256": "a305bdeec19bf50a4c6ee91613bd57ca8060502cc05a58bffb3fb5713982bfc3",
+          "git_blob": "6d786997a71dcba6bc77678398c062e32b8b246d",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/node.ts": {
+          "sha256": "3470a6923930945129d3b5bf3322991d7c3a69d000982ec8f67fd24681f67c80",
+          "git_blob": "dd1d90b17f33cb3e0262da5c203648aad1a388e0",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/primitive-target.ts": {
+          "sha256": "9132e0dfde104e53e70ab2114dedc2c02a82d0df616ec8dd36c2b2d9c2657993",
+          "git_blob": "6e848ff25d88be9467dc3c89f923eb890151f04c",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/primitive.ts": {
+          "sha256": "57b293c59e2dde96e24251a40ed5ca0dab4b3974202efdf7ecfb2371f3c61f65",
+          "git_blob": "1728dbc4978832a5eff94f3728317a89af39bc94",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/property.ts": {
+          "sha256": "829572021ca4620edffa86d336a2be99bdcc14dd7a886426dfb97340a565c22d",
+          "git_blob": "6ec0d157a94d1c1cc3bcf38292b48c88ad22180d",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/root.ts": {
+          "sha256": "901d456db533196ddc729932e619aa6ba30076dac68a9e77093a40df2b9b5907",
+          "git_blob": "6adb7bf849ac5e8b64ba2f1c17fdfd712d2baaf7",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/scene.ts": {
+          "sha256": "9f73db3e784795c0896eefdff42b4d7aeb827f9a0a0173c22387bb99d5a9546d",
+          "git_blob": "2aa463d50f21bb7abab7d3c6b3a776c7bc04e55b",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/skin.ts": {
+          "sha256": "570279d3a4f3f453ea2aaca842e92d0b8c1ee0c4f4b58ccae34a72f419671080",
+          "git_blob": "7ecaa367722ae7bb0bf80099a14a7aded0c0bad0",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/texture-info.ts": {
+          "sha256": "d3fae11572aaf14b1372c9bf14a70e607a309d2cae7439bc0add3d5fe45a4897",
+          "git_blob": "b94f06d2e64e7b14517c2f373cd42bbebc6e314a",
+          "mode": "100644"
+        },
+        "packages/core/src/properties/texture.ts": {
+          "sha256": "5e7c774112f5ef43927e97a68e3b786abdb95343f3dbbfd39264e98e3ce00c54",
+          "git_blob": "d86afa774b9b57275e1d0fae93f04a0e01c615db",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        },
+        {
+          "path": "packages/core/LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ae75f1972d3e0d68a0fcd5512edd979f0213289fc885f39cb317ef0782374763",
+          "git_blob": "ec532bce2fedd84f2c3d16cf45b46e324c5aae1d"
+        }
+      }
+    },
+    {
+      "name": "gltf-transform-meshopt-wrapper",
+      "version": "commit-18cd42c548ff",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "source_path": "packages/extensions/src/ext-meshopt-compression",
+      "tree_sha": "1413b0a0d73dc3a6e521c97e59c340fdacae98d6",
+      "files": {
+        "packages/extensions/src/ext-meshopt-compression/constants.ts": {
+          "sha256": "06e684fe6b57d10b5fe7b770e202d34761aaffacfb28fc175a41cc50e3b4a491",
+          "git_blob": "4f5b695360aa71262ffbde3aa3409eacfb86f3d2",
+          "mode": "100644"
+        },
+        "packages/extensions/src/ext-meshopt-compression/decoder.ts": {
+          "sha256": "266660365ce4c140590d9720af5eef22aa83a0e181a848fa5f820edf9bbef4f9",
+          "git_blob": "2f99191b91493ebd2952ce92ab5acdd006d4e6fc",
+          "mode": "100644"
+        },
+        "packages/extensions/src/ext-meshopt-compression/encoder.ts": {
+          "sha256": "cb1b5bd7b1bcc48187d24cc23dcc193fe279d131108347246837c0c48cd7e909",
+          "git_blob": "d36ae49addd91240247c1c43a7c2edb21af00e57",
+          "mode": "100644"
+        },
+        "packages/extensions/src/ext-meshopt-compression/index.ts": {
+          "sha256": "23c85972a63983cb209ea9a65118c94e68ebe155e136fde3d43dc16eaf5622f5",
+          "git_blob": "8e720d6ddf879bdb73f9b6a4646aef8238747ca9",
+          "mode": "100644"
+        },
+        "packages/extensions/src/ext-meshopt-compression/meshopt-compression.ts": {
+          "sha256": "32ea187baec12091d51f7e595f212a13df149f5b181b9dadb88e99fdf3159552",
+          "git_blob": "4dece96060d95c2bf041ff7d89a2d8771c69f382",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        },
+        {
+          "path": "packages/extensions/LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ae75f1972d3e0d68a0fcd5512edd979f0213289fc885f39cb317ef0782374763",
+          "git_blob": "ec532bce2fedd84f2c3d16cf45b46e324c5aae1d"
+        }
+      }
+    },
+    {
+      "name": "gltf-transform-mesh-quantization",
+      "version": "commit-18cd42c548ff",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "source_path": "packages/extensions/src/khr-mesh-quantization",
+      "tree_sha": "86062adb71a4ce29a8bf0c9b41b84d5fc0936382",
+      "files": {
+        "packages/extensions/src/khr-mesh-quantization/index.ts": {
+          "sha256": "26f37e7282b314a2d440a500489fc05af0c78069af1b1f797270212ebab84eb4",
+          "git_blob": "a8b9ad62d921ea8448255359f9fbe195b928360f",
+          "mode": "100644"
+        },
+        "packages/extensions/src/khr-mesh-quantization/mesh-quantization.ts": {
+          "sha256": "dd0b4d8a2a41ea21259c926cc8aa00ab2065e4f76623b6be25c5247860eac4ce",
+          "git_blob": "53af5b9d70351af7330131063fdc1d8d648858d9",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        },
+        {
+          "path": "packages/extensions/LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ae75f1972d3e0d68a0fcd5512edd979f0213289fc885f39cb317ef0782374763",
+          "git_blob": "ec532bce2fedd84f2c3d16cf45b46e324c5aae1d"
+        }
+      }
+    },
+    {
+      "name": "gltf-transform-mesh-instancing",
+      "version": "commit-18cd42c548ff",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/donmccurdy/glTF-Transform",
+      "commit": "18cd42c548ffce8b7697fada34bd334816a86c33",
+      "source_path": "packages/extensions/src/ext-mesh-gpu-instancing",
+      "tree_sha": "3d19b0d5c32f05d6c510b71e4e107a91daf9fed6",
+      "files": {
+        "packages/extensions/src/ext-mesh-gpu-instancing/index.ts": {
+          "sha256": "5a9d5b6c0601116a4a07d197accaed35e3e832cc1c6af54f6319653b4a4c2324",
+          "git_blob": "4481dffdc31e288fc23a7c6e0b2bf1031717a19f",
+          "mode": "100644"
+        },
+        "packages/extensions/src/ext-mesh-gpu-instancing/instanced-mesh.ts": {
+          "sha256": "d9b02f09702243a4731f6a8d5bb95c1177b0f17cd960a02dc155cc0272ed89f1",
+          "git_blob": "e73b9eb93e93db486120268d602e2ad068ffc2c2",
+          "mode": "100644"
+        },
+        "packages/extensions/src/ext-mesh-gpu-instancing/mesh-gpu-instancing.ts": {
+          "sha256": "8b1a12bac596b25a3271d7c3ceb28b3e57e42e9efd95e6ba1b09cab6f0765ea6",
+          "git_blob": "426e27c89857dc6cb8824931a6565539a22d6437",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        },
+        {
+          "path": "packages/extensions/LICENSE.md",
+          "sha256": "2c4f111d00dbf22b10d31a14813c5f5de6a828640f7311f26b9dda89b3fce165"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ae75f1972d3e0d68a0fcd5512edd979f0213289fc885f39cb317ef0782374763",
+          "git_blob": "ec532bce2fedd84f2c3d16cf45b46e324c5aae1d"
+        }
+      }
     }
   ]
 }

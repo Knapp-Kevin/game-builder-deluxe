@@ -79,3 +79,15 @@ All routes remain source-reference or evaluation-only. No adoption of restrictiv
 | Native audio | [miniaudio](https://github.com/mackron/miniaudio) | Unlicense/MIT-0 outside current allowlist. Official external evaluation only. |
 
 Other new root-license-screened leads are in the research matrix. No feature work, runtime activation or license exceptions.
+
+## Five-layer source reference routes (2026-12-31)
+
+| Capability | Source | Boundary |
+|---|---|---|
+| Skeletal animation | [ozz-animation 0.8.0](https://github.com/guillaumeblanc/ozz-animation/tree/4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22), [current headers](https://github.com/guillaumeblanc/ozz-animation/tree/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime) | Historical matched source/headers and current interfaces; do not mix versions or enable unqualified modern IK/runtime. |
+| Physics | [Jolt Physics](https://github.com/jrouwe/JoltPhysics/tree/294d99a680c085d9afcd398a8e38c84854e249eb/Jolt/Physics) | Bounded Body, Character, BroadPhase MIT source only; native engine and assets separate. |
+| NPC intelligence | [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/ffb7903aa2c2712de3d93f150581302a0ab1b04b) | Chat and grammar source patterns, no model acquisition or activation; independent model rights, hardware and runtime review required. |
+| Grid navigation | [EasyStar.js](https://github.com/prettymuchbryce/easystarjs/tree/10615147add3af46f76a5d86ee7b7e7bebf83ac5/src) | MIT A* source only; use official separate acquisition and dependency review if runtime is eventually authorized. Recast external only. |
+| Optimization and interchange | [glTF Transform](https://github.com/donmccurdy/glTF-Transform/tree/18cd42c548ffce8b7697fada34bd334816a86c33) | Five MIT scopes for interchange, meshopt wrapper, quantization and instancing; no codec or complete functions package cleared. |
+
+Reference-only routes are not installed, loaded, or automatically executed.

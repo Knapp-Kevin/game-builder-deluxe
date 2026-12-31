@@ -443,3 +443,21 @@ Exact source revisions below; star counts not obtained in this pass. Root grant 
 | [Jolt Physics](https://github.com/jrouwe/JoltPhysics/tree/294d99a680c085d9afcd398a8e38c84854e249eb) | 294d99a680c085d9afcd398a8e38c84854e249eb / 2026-12-30 | [MIT LICENSE](https://github.com/jrouwe/JoltPhysics/blob/294d99a680c085d9afcd398a8e38c84854e249eb/LICENSE) | Rigid body physics; scoped source and dependencies pending. |
 
 A proposed godot-navigation repository lookup did not resolve an exact revision; not a candidate admission.
+
+## Five-layer source qualification (2026-12-31)
+
+Star counts not re-observed; date reflects verified exact Git pin. Current root candidate is not a promise of source-wide clearance.
+
+| Upstream candidate | Exact revision / date | License and source boundary | Integration / runtime prerequisites |
+|---|---|---|---|
+| [ozz-animation](https://github.com/guillaumeblanc/ozz-animation/tree/744eb9d99f606eda849acb0b1204f7a3dc20bca1) | 744eb9d99f606eda849acb0b1204f7a3dc20bca1 / 2026-08-01 | [MIT LICENSE.md](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/LICENSE.md); 15-file runtime headers | Inert reference, current IK implementation held; C++ and dependencies external. |
+| [ozz-animation 0.8.0](https://github.com/guillaumeblanc/ozz-animation/tree/4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22) | 4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22 / 2016-03-09 | [MIT LICENSE.md](https://github.com/guillaumeblanc/ozz-animation/blob/4866bf95cf2bcbd53db04be9f6c75b3dff3c8d22/LICENSE.md); 14 files in source and matching headers | Historical sampling/blending only, C++ runtime not tested. |
+| [Jolt Physics](https://github.com/jrouwe/JoltPhysics/tree/294d99a680c085d9afcd398a8e38c84854e249eb) | 294d99a680c085d9afcd398a8e38c84854e249eb / 2026-12-30 | [MIT LICENSE](https://github.com/jrouwe/JoltPhysics/blob/294d99a680c085d9afcd398a8e38c84854e249eb/LICENSE); 47 source files in three scopes | Rigid body, characters, broadphase; C++ and other dependencies unqualified. |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/ffb7903aa2c2712de3d93f150581302a0ab1b04b) | ffb7903aa2c2712de3d93f150581302a0ab1b04b / 2026-12-31 | [MIT LICENSE](https://github.com/ggml-org/llama.cpp/blob/ffb7903aa2c2712de3d93f150581302a0ab1b04b/LICENSE); 12 example/grammar files | NPC local chat/structured output reference; runtime and model rights not cleared. |
+| [EasyStar.js](https://github.com/prettymuchbryce/easystarjs/tree/10615147add3af46f76a5d86ee7b7e7bebf83ac5) | 10615147add3af46f76a5d86ee7b7e7bebf83ac5 / 2020-11-18 | [MIT LICENSE](https://github.com/prettymuchbryce/easystarjs/blob/10615147add3af46f76a5d86ee7b7e7bebf83ac5/LICENSE); three src files | A* grid source; JS heap dependency external. |
+| [PathFinding.js](https://github.com/qiao/PathFinding.js/tree/2904a9afba483c02b5a61eb60fefd63e9b2db78c) | 2904a9afba483c02b5a61eb60fefd63e9b2db78c / 2023-07-17 UTC | MIT text in README, no standalone LICENSE in tree | Held under strict license-file gate. |
+| [three-pathfinding](https://github.com/donmccurdy/three-pathfinding/tree/b55cd7e825c5bd01965083f2543b13048a7d4127) | b55cd7e825c5bd01965083f2543b13048a7d4127 / 2026-10-05 | [MIT LICENSE](https://github.com/donmccurdy/three-pathfinding/blob/b55cd7e825c5bd01965083f2543b13048a7d4127/LICENSE); derivative polygon-test grant held | Navigation meshes; Three.js and derivative review pending. |
+| [glTF Transform](https://github.com/donmccurdy/glTF-Transform/tree/18cd42c548ffce8b7697fada34bd334816a86c33) | 18cd42c548ffce8b7697fada34bd334816a86c33 / 2026-12-29 | [MIT LICENSE.md](https://github.com/donmccurdy/glTF-Transform/blob/18cd42c548ffce8b7697fada34bd334816a86c33/LICENSE.md) plus package licenses; 38 files | IO, properties, three compression/instancing metadata or marshaling scopes; Node/JS codec dependencies held. |
+| [Meshoptimizer v0.12](https://github.com/zeux/meshoptimizer/tree/a2cb4feef2bea20a326d30c2715da631d09a069c) | a2cb4feef2bea20a326d30c2715da631d09a069c / 2019-07-25 | [MIT LICENSE.md](https://github.com/zeux/meshoptimizer/blob/a2cb4feef2bea20a326d30c2715da631d09a069c/LICENSE.md); external code antecedents held | Historical source inspected, no codec admission. |
+
+No current feature/runtime expansion. See the admission register for exact scopes and exclusions.
