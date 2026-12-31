@@ -18021,6 +18021,1007 @@
           "reason": "Outside bounded measurement/registration/reporting source scope; platform timing, external algorithms and build/runtime dependencies not qualified"
         }
       }
+    },
+    {
+      "name": "rvo2-crowd-simulation-selection",
+      "version": "commit-9f741bbed308",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/snape/RVO2",
+      "commit": "9f741bbed308086f835abc9c3d44c612798a9962",
+      "source_path": "src",
+      "tree_sha": "aee01f403b2b304d75c1bfd799ef95b2c4902405",
+      "files": {
+        "src/Agent.cc": {
+          "sha256": "3febd8325b485bf866e7567f49767ada74eec7041c6973436dc21d43f16e8548",
+          "git_blob": "beca7cb74c9a990123d91a8de254205d6f0faf25",
+          "mode": "100644"
+        },
+        "src/Agent.h": {
+          "sha256": "838813f7c67299be52be403d150d90c00fc661690a18cfa69e25f51000ebd2df",
+          "git_blob": "987afdfe934f308509aa6685c1936865539a5b92",
+          "mode": "100644"
+        },
+        "src/BUILD.bazel": {
+          "sha256": "27ac1a8497e39e51185e1a471b5a6ef5b1135863d301cd5e40638581ce76e59c",
+          "git_blob": "b30b755bd7c2151bfd147c55f5197c17ddf2fbba",
+          "mode": "100644"
+        },
+        "src/CMakeLists.txt": {
+          "sha256": "7f4e3e5fe2bedb6059a28a48d78a206fe763f0b27a012ead085c1cc446503948",
+          "git_blob": "7a648b25767000ee4be6f8d74a5a1f39e772fb58",
+          "mode": "100644"
+        },
+        "src/Export.h.in": {
+          "sha256": "2bd0d2bd5a7d68d5646b914006074f6df7dbedb75b3e3cf733f0d507cf92d153",
+          "git_blob": "d068da092e95f73bc03676628009f6799d5b136c",
+          "mode": "100644"
+        },
+        "src/KdTree.cc": {
+          "sha256": "47912813b1949b577798aed4d3ac80b991df2ccdf7fa48a76b06d99762b999d7",
+          "git_blob": "6bdbbfa2d0113b531b2182d230d85b4fe725c3c3",
+          "mode": "100644"
+        },
+        "src/KdTree.h": {
+          "sha256": "63d6886b03f4ba8725692f3639efef36d87bfb9aaef7a17e82f732f049e384eb",
+          "git_blob": "a62e8f10eebcc61204e6ff26f419665866e2e8b6",
+          "mode": "100644"
+        },
+        "src/Line.cc": {
+          "sha256": "a145ab18c104838941da7c4a38278366153b5c4c23841c7e69ebbdf573ce087b",
+          "git_blob": "4ec209adf81f144663f3646ad64497f36fe57db6",
+          "mode": "100644"
+        },
+        "src/Line.h": {
+          "sha256": "5d99331853c2897f4a10f729dff18e96eb202b5dd3d8cdeb388fef4845d7e239",
+          "git_blob": "a8d50b7571059306ebf0e3d8cdb9caa5e1ef6f42",
+          "mode": "100644"
+        },
+        "src/Obstacle.cc": {
+          "sha256": "dd3c7f79b81e76df3322801eb6fcc8d0e309a321b5b6e9b39da054448fc7724d",
+          "git_blob": "f7f54d4fd0db5f48ba0ab737be19e1876109aef9",
+          "mode": "100644"
+        },
+        "src/Obstacle.h": {
+          "sha256": "9c6911e0813aba9004b9d520ed49134a1e4b8e2e820a45f55c7416dd57c97b36",
+          "git_blob": "e2008a796985f27b308b9831d88e185e60377a31",
+          "mode": "100644"
+        },
+        "src/RVOSimulator.cc": {
+          "sha256": "008ccf1c7866c01c0c1cc7a954dc0feec5462e2302c88da13b53582d35399bc8",
+          "git_blob": "1a57bc96b1f97c88593cf7aa85b333d5593b8214",
+          "mode": "100644"
+        },
+        "src/RVOSimulator.h": {
+          "sha256": "fb99d48cfe5988d188db469f93648bf3f16275a715962b5736ec8ce3fd8d5ba3",
+          "git_blob": "29ac88c2c33a4535c843aba75f8704c7ebcc5064",
+          "mode": "100644"
+        },
+        "src/Vector2.cc": {
+          "sha256": "72dd527c14577be84cf28576df9975cac424c3ca7878fc84a7f390585f7e747b",
+          "git_blob": "8056eeb097b2b28dc785d84cc5d1f2d7795e7055",
+          "mode": "100644"
+        },
+        "src/Vector2.h": {
+          "sha256": "90dba081e6179bbb4e94de4c449977344931bf17d0f1e3a05794e2334eeca76d",
+          "git_blob": "ae558011300552070a4d7ec9f8c30d03455939e4",
+          "mode": "100644"
+        },
+        "src/meson.build": {
+          "sha256": "e88f0bd439a00e6755a8b0c6db848e657f6f2ed3c673bc9530b20df760b6fd36",
+          "git_blob": "464a592bc8974ee2bd99b2536bdbca709452ce87",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "LICENSES/Apache-2.0.txt",
+          "sha256": "f9f956b5c4dccc7c30bbbf4800789b991138bb6bea7d8224790c90cc529a18d6"
+        },
+        {
+          "path": "src/Agent.cc#L1-L32",
+          "sha256": "0b0133db5e59495b0c99afe981724a864fe29a4257921dad316d2ba51bf49eb2"
+        },
+        {
+          "path": "src/Agent.h#L1-L32",
+          "sha256": "31c19b441bc7c9c2f599918fa8e1522b8f4417e578f7bd63beaa39b3c0fbd19f"
+        },
+        {
+          "path": "src/Export.h.in#L1-L32",
+          "sha256": "5c19ce59accb784fe05943f9e998dc3bf0d55c5beadf802bc3b5683b894fd37f"
+        },
+        {
+          "path": "src/KdTree.cc#L1-L32",
+          "sha256": "afee61dba751dfa76d6a5880b900c0cce505e8d0e38561f0d23319000efcd8d5"
+        },
+        {
+          "path": "src/KdTree.h#L1-L32",
+          "sha256": "768eaf60efa909a5671f320579d6bfa6d0a0f86a65c244c788ffdfce475d46b8"
+        },
+        {
+          "path": "src/Line.cc#L1-L32",
+          "sha256": "402619e5765e72a9b2aec51aedbc9d21ae5a6c0717a12f1c67a49cbce5c94a31"
+        },
+        {
+          "path": "src/Line.h#L1-L32",
+          "sha256": "4b7548fe2aa471bb84927bf425026f1e02477b269c568c6d4055bae89a093d3c"
+        },
+        {
+          "path": "src/Obstacle.cc#L1-L32",
+          "sha256": "64b8a9f365da00b12cf7578205331f1828797f19d821c4eb351cedc912fd9dc7"
+        },
+        {
+          "path": "src/Obstacle.h#L1-L32",
+          "sha256": "cecfe26a35759860a8c6ae52acde14c6165cc3a3aefacc5b65d13ed1ec07d239"
+        },
+        {
+          "path": "src/RVOSimulator.cc#L1-L32",
+          "sha256": "eb9d599c0cc6643b63f39353b34cc442b2237e37c492082fd473cbf1d4ffdb65"
+        },
+        {
+          "path": "src/RVOSimulator.h#L1-L32",
+          "sha256": "ff6fc84acd97a54b59fc3d58a0d6938ae89a1f72180d66d5cf6d3b85f20a649e"
+        },
+        {
+          "path": "src/Vector2.cc#L1-L32",
+          "sha256": "53b9091e78a17d7844e1ff373c1a220320e7f3a755880eb8285283504d9b13c4"
+        },
+        {
+          "path": "src/Vector2.h#L1-L32",
+          "sha256": "dd534b3b921625b9a691f82e104d2488d2071ed2e77f94ba6cae8ab6c8769c8c"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "daa9cf97ffe1d43f8a1de17b6319c1e9fb92b309970977b4799aea318a21623c",
+          "git_blob": "0ea65a9262383b5bedee0229567e39cea566dfbc"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "src/RVO.h": {
+          "git_blob": "5d5c2336c6e49a4854222da8885c5ab5ea6d3642",
+          "mode": "100644",
+          "reason": "Includes a separately marked CC-BY-SA-4.0 documentation block outside the allowlist"
+        }
+      }
+    },
+    {
+      "name": "resonance-audio-api",
+      "version": "commit-4556a46afd4f",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "source_path": "resonance_audio/api",
+      "tree_sha": "fc74b3b77e298f54e4a95c43f3d39bb674329301",
+      "files": {
+        "resonance_audio/api/binaural_surround_renderer.cc": {
+          "sha256": "98d07569ddfaa1df48fd90854f5cb6381cbe1522033c37b8cda0c79f96af4c7e",
+          "git_blob": "96ed399aebe52fbba4c262cdd16ab893c6082eb5",
+          "mode": "100644"
+        },
+        "resonance_audio/api/binaural_surround_renderer.h": {
+          "sha256": "3b16ee1c78405587e0460dce834084675b27dd96049205ec40c26800159220d9",
+          "git_blob": "31e8e3b6e0acb80db68fbcc59c30ad6149a729af",
+          "mode": "100644"
+        },
+        "resonance_audio/api/resonance_audio_api.cc": {
+          "sha256": "7a134f0b1f98d6b968839aa7f8c90ad541549324096b1ae17e30bf1f6be2b9ab",
+          "git_blob": "d7b9ccfdd4c5a5f0ad4ebac316bb3bbaae2522ba",
+          "mode": "100644"
+        },
+        "resonance_audio/api/resonance_audio_api.h": {
+          "sha256": "1d5eabf34023711834de18d0fcde2b78fa6ce1d7f2b27172641f9ef617a0d060",
+          "git_blob": "f734dbee9fca192c1bb893caaa187821407f934e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "resonance_audio/api/binaural_surround_renderer.cc#L1-L15",
+          "sha256": "7a5c4ad9adeb2de1c6e7e6bfdd2c5ebdbf80d39ce288f91bb767b9889aafd6ce"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "9c4d901c579bccf5d62b4418c2a359cc9d63bb375ccc61199de2454558b13756",
+          "git_blob": "1e69c48b46720a5b9292bd1482985ce3475dd423"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "resonance-audio-graph",
+      "version": "commit-4556a46afd4f",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "source_path": "resonance_audio/graph",
+      "tree_sha": "60a09380bc99cf15a5f4697e4c18bf56d28cca00",
+      "files": {
+        "resonance_audio/graph/ambisonic_binaural_decoder_node.cc": {
+          "sha256": "a91e4ea6bb9ba8fb5784ff34e9bc4323b57b8972f24bcb574183703fbcc769d4",
+          "git_blob": "a3c8ff0cbc8530281bbc2fa8c24830a61bcb31bd",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/ambisonic_binaural_decoder_node.h": {
+          "sha256": "6d46a544a278639ee5a2d1330d349c200a9544e2554fe3429b38ae55c335a8ea",
+          "git_blob": "548d44e01762786995aabdcc4a9519fb76216090",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/ambisonic_mixing_encoder_node.cc": {
+          "sha256": "c54f29a5099cf1c2bc3a67916f21863106806f2e3fa0b4a7affe270e30c526f0",
+          "git_blob": "88405464cde2393729fa7cc8b96a39504ed56756",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/ambisonic_mixing_encoder_node.h": {
+          "sha256": "b81c4b9dd7625ad0171228cad2e54b8145a3dfa5c3becc2489d93dc5af25f8e2",
+          "git_blob": "8656775714ed1a4d76656d9720c37070b73a5e20",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/ambisonic_mixing_encoder_node_test.cc": {
+          "sha256": "1567e5e9ed80e555157a78f3774f584e625c9ee85a4106f140db8539cb06f86a",
+          "git_blob": "1977ab646bf2af87f0012097abb07327c920820d",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/binaural_surround_renderer_impl.cc": {
+          "sha256": "b272ac6c0578dcc04e23fec177a038d9e20db0ecdf57994a7e9e25dd9cf0dcc7",
+          "git_blob": "79889fabd9ffe96346940d056674dcd25bee74e8",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/binaural_surround_renderer_impl.h": {
+          "sha256": "8a5e04dc9cc0b26823350c281647589647f5745a720c1e223d72dbce5a5d2c14",
+          "git_blob": "c4916d66436846d160b113a767044a20d85fe47c",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/binaural_surround_renderer_impl_test.cc": {
+          "sha256": "dd18b6dd0292b0412108d4d2188e68d6ce1edacf293bfef484760da492fba799",
+          "git_blob": "98652ca3e33b06ebe021db81451ffdc415bb323a",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/buffered_source_node.cc": {
+          "sha256": "450d750d8106d12f8571e680226075447c2f6f380e70dcbb230d825a2e2767e8",
+          "git_blob": "ab3e49d738d51d1fc10f461b5722c1547f558c2e",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/buffered_source_node.h": {
+          "sha256": "b36606cadc378a8c7273ee267af418f4569e0c082cfdf608467f247332bc5e00",
+          "git_blob": "3d5ce0b4af1b4036cbeefdd79c101c67b9d2cc06",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/foa_rotator_node.cc": {
+          "sha256": "1f5d659e2edbe2504145d25fff0d1d25739fef4f63978e17c47e9181d75bf04c",
+          "git_blob": "71c81d017aaf8931a3741cdd582b2dc7bebc1f7b",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/foa_rotator_node.h": {
+          "sha256": "a0a95dcb004c629d7ac043a1fda5a38edee7b42cb594e051b579a16163f68eb6",
+          "git_blob": "802478a0a1ccbf0332b4ef7f21c15d4e9441123f",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/gain_mixer_node.cc": {
+          "sha256": "b78bddb91dea7febace2555c0d303c2b6c9b1e1dde4fb77bbe24b1a85336e6ac",
+          "git_blob": "26ab2982f0ee368e94e65c6d042c606eeaf9687e",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/gain_mixer_node.h": {
+          "sha256": "3d3a54c2d963466b2eae43bebc112aabb9b99e513133cceee8e1e66625247b65",
+          "git_blob": "df569ccdde22dc40db79e0e6eca48bc6f405a755",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/gain_mixer_node_test.cc": {
+          "sha256": "4d5800699f81de6d2225d72ef62f33542a710f93681559348c245c196ae3be95",
+          "git_blob": "6e2a98f81d646f25dbe0067e6e3b68bd2d4ba0a9",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/gain_node.cc": {
+          "sha256": "bb3f2e490c18fbfff6bcef485aebefa422e1a81fe825aa6368c9cc7375c3323f",
+          "git_blob": "ca1c8edb2989965f5e262ae0c7960ce9fcb6c121",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/gain_node.h": {
+          "sha256": "c8ffc5130c4dbb970be67b81c3184f721fe4cfa052b8b6a2cf3d7d0dba943d39",
+          "git_blob": "35f8c62b8bbce5b6efe7c7abe59b3c76e57394eb",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/gain_node_test.cc": {
+          "sha256": "9bf14fe4d79aad82533d9617abe67cf33e112c3fa7971b1e27f2612759a828cd",
+          "git_blob": "97391f87637b57a67d42425e678f9bbb58ec4ae5",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/graph_manager.cc": {
+          "sha256": "8d42ebb9d98c3205613680df845233e40fec79cdb6bb2b0a230efb544d3a52c8",
+          "git_blob": "2046699f8ade977c5b216b97a4d4c1e862600590",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/graph_manager.h": {
+          "sha256": "0f93ef6f5f592d91da388e6809a68856116b4d097ccc770ee826d78ed440dac9",
+          "git_blob": "ab797ff546d66b1c2a7ad2f87ac5eca995659467",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/graph_manager_config.h": {
+          "sha256": "196876a9072f9c782fd5a74514f3ec13432adc02b8571d38e1a9f41c592c5040",
+          "git_blob": "f3c310a06b5da31047c456b444f49d0e55307569",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/hoa_rotator_node.cc": {
+          "sha256": "c6dac4a34556a2bda75e365303031c14005cc85bfba4e070c711386d6eddfc81",
+          "git_blob": "4ffae89c39dd6ad21a86e7bb9bd34cb6caa6c2c1",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/hoa_rotator_node.h": {
+          "sha256": "e7feef1b63cdd2a39af82750a7ed1a6df733ee487651aa46fe302206bd95805e",
+          "git_blob": "1ad3442bec181a2159b631079b60f7ff93d5aa58",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/mixer_node.cc": {
+          "sha256": "cf337799294c9a0e8cb08570b44056ca63dc1254142d5f896f506e4eac17bf9d",
+          "git_blob": "8bb91c767cde5aeeef0122d301d294739affb167",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/mixer_node.h": {
+          "sha256": "f9ac9b6b4a077fde1be0d1d44052aa1903be96608854f8eed2a217c67c346ec4",
+          "git_blob": "0fe88f98b21de5f968fcff8f3e4a18d9909e734a",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/mixer_node_test.cc": {
+          "sha256": "538068f58510c76763546f637ef038892535358559707f6eb9d9ffc98d470b4b",
+          "git_blob": "db9e72e171964ff75b9110cff602400dfbd3ef94",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/mono_from_soundfield_node.cc": {
+          "sha256": "a64a2be76cd77ee715608c0dc095f562e6b8310930d009aaed3cf130d229f343",
+          "git_blob": "0519be5ef22ff5373f8f67accdf7289dcc77411f",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/mono_from_soundfield_node.h": {
+          "sha256": "baa2d3884a4b24b99311e39c0e5b50f3234b137c4ad142e7e51442f75ae38eef",
+          "git_blob": "6e8525e174cee5b63849748a3bfe70793cc414dc",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/near_field_effect_node.cc": {
+          "sha256": "007885ba1918bb66c558ef127ccfcf930fc52dd122cd7691d1105a7a7826c74f",
+          "git_blob": "2b75ae6e978d39fb24045598fcfff70a679f3223",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/near_field_effect_node.h": {
+          "sha256": "f9189f075d320296146ff33d2908fc89750500e59b3591bc5c2ffa528b0e3822",
+          "git_blob": "83b8c6d69aec0356e950dca2a5e0536a0871bf44",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/near_field_effect_node_test.cc": {
+          "sha256": "e5c6c76ca0c0f417020abc5c118442875c3312c76681d9b9440de256a25c4db0",
+          "git_blob": "1117ccd2102e9c643cd90373d1aeae87c0a02a71",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/occlusion_node.cc": {
+          "sha256": "d2f61aa78251ccf998bff3e3f72524ce068777a6e6c15923d5c90dafc22eeb5d",
+          "git_blob": "3805836f5421a185ba66dc1acdcd225b0c50e5d1",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/occlusion_node.h": {
+          "sha256": "7d8864be99352ae2aa2573d50ea0f51500379262b7b2d2edebd06e30bc7193f6",
+          "git_blob": "316788751c58267bc2a8919e58d31fa79ae199ef",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/occlusion_node_test.cc": {
+          "sha256": "75698c0bf9877b7325e28873d06eb8c2daa57283b398c073f661979a956e5351",
+          "git_blob": "3dac808c38db6a349b2cdf6f3a2cdae001f5e819",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/reflections_node.cc": {
+          "sha256": "6d0362e4e3a8c35620e2502bd32a2d7b991fc7510e2d1a80eb6ef572642c5537",
+          "git_blob": "1223fe7e80a3e480b781e5b47366dd80d5444a41",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/reflections_node.h": {
+          "sha256": "3da8f6609a2f5c66d1881d7a3ffd89eb62cf37cf774a99b726f0731598c24109",
+          "git_blob": "8685759b94fc27fcc74e29126723fd975afa0713",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/resonance_audio_api_impl.cc": {
+          "sha256": "8d225d2c01ce2ca76b2098a4522c07d42636ee2436bdfe325c38574ca5d086d2",
+          "git_blob": "ec508144a13b0148ad89779a5f65eb50193ee1d8",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/resonance_audio_api_impl.h": {
+          "sha256": "4348b3095d96a4810af76ad586feaab9791b195254d0590bee459840e4f0b84c",
+          "git_blob": "cac118387fcb18ce757d71751d5d408641e7b06a",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/reverb_node.cc": {
+          "sha256": "2a7cd4ad524ffaeedd4950d99ffe1a42c51c6ff6b2e3348b132170cb204b8825",
+          "git_blob": "36b7042bd83406c4a5781cf64c4ed36a1b3d9a0a",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/reverb_node.h": {
+          "sha256": "d1b75a2a4fd3855e73045b606ee8cb500dfbb479cb08701ba5090f9554de57b7",
+          "git_blob": "e25d0a577a02247d4f43849a9036c97704906e29",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/source_graph_config.h": {
+          "sha256": "0a92839469495b5efe4e8bd147b6bf3a65f2594159b8341d0345e8b58b31847a",
+          "git_blob": "513f9b0874c9e8c94ed1c3e59e304f33c1528a51",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/source_parameters_manager.cc": {
+          "sha256": "d0e76535b8a3c95eb344756a317511e9b9bd71d8ff08d944f73bdec417651aac",
+          "git_blob": "edc903cc54cca4b89687e812dbb626917a6f1d81",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/source_parameters_manager.h": {
+          "sha256": "604251d30c71e7c748bacf42a22a781b6a2719afdeb9e9680561f03c80c46e72",
+          "git_blob": "a6b394fd7af1c237eac0e0af1fd126900b3dec73",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/source_parameters_manager_test.cc": {
+          "sha256": "9fa1eb273c0fad47d83e1a7d817790c5cafab9a0995c75c6d5c9495c7f73ebc1",
+          "git_blob": "59c69eaeddb6304a9b07656ebae34e6624b708bd",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/stereo_mixing_panner_node.cc": {
+          "sha256": "66ba5166b27fc931d9a7ffb94218f95867215a464451f1487b38d06747b73687",
+          "git_blob": "d919e94c1c5b3d9c5a6f68bfd094e1d9ac105206",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/stereo_mixing_panner_node.h": {
+          "sha256": "d9fa541f3b0520c5edaadc55ebba23bddee2cc453dd13f625dd925e29cdd5414",
+          "git_blob": "b465917bd4af8205f25b91587915b27fe99ea1ae",
+          "mode": "100644"
+        },
+        "resonance_audio/graph/system_settings.h": {
+          "sha256": "c8eec2d2cc32c2fc89c9c3e0064e75ced4487418692df8be6abbac69d1993fad",
+          "git_blob": "48573be5492029f186bd18453c9012826e55843f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "resonance_audio/graph/ambisonic_binaural_decoder_node.cc#L1-L15",
+          "sha256": "7a5c4ad9adeb2de1c6e7e6bfdd2c5ebdbf80d39ce288f91bb767b9889aafd6ce"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "9c4d901c579bccf5d62b4418c2a359cc9d63bb375ccc61199de2454558b13756",
+          "git_blob": "1e69c48b46720a5b9292bd1482985ce3475dd423"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "resonance-audio-config",
+      "version": "commit-4556a46afd4f",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/resonance-audio/resonance-audio",
+      "commit": "4556a46afd4ffae092aa281bfd072eb0279d3a29",
+      "source_path": "resonance_audio/config",
+      "tree_sha": "bf9658d922d9ade6ed54c495625b6e7fd99654b6",
+      "files": {
+        "resonance_audio/config/global_config.h": {
+          "sha256": "0ac7e682e69543032a8a76a823a5eea8e03dc4acb719c9f16fcfc598ac1eaf18",
+          "git_blob": "4af629e89eea3ea0b799749d4ac824a84d5a65fc",
+          "mode": "100644"
+        },
+        "resonance_audio/config/source_config.cc": {
+          "sha256": "6c7f10e8f42d76b374f7edf462a212bd3ef2ed8c13f210dee5210f623feb1511",
+          "git_blob": "a8e8c75f7d24593cbba20b406285e4a13b9056d1",
+          "mode": "100644"
+        },
+        "resonance_audio/config/source_config.h": {
+          "sha256": "ed02e07757b65e768c94db429f5635e0979ef8c6744886c0359a50d48f8ccc09",
+          "git_blob": "21b71fc0bc62af12cd30a40e16ded081b15165ef",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "resonance_audio/config/global_config.h#L1-L15",
+          "sha256": "7a5c4ad9adeb2de1c6e7e6bfdd2c5ebdbf80d39ce288f91bb767b9889aafd6ce"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "9c4d901c579bccf5d62b4418c2a359cc9d63bb375ccc61199de2454558b13756",
+          "git_blob": "1e69c48b46720a5b9292bd1482985ce3475dd423"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "jfxr-sfx-parameter-selection",
+      "version": "commit-e971e4c183be",
+      "license": "BSD-3-Clause",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/ttencate/jfxr",
+      "commit": "e971e4c183beddaff3abcebb77f2eaae17a2b83b",
+      "source_path": "lib/src",
+      "tree_sha": "1a4be8dbd45a9465076d43d83bbd2a582386ee0f",
+      "files": {
+        "lib/src/clip.js": {
+          "sha256": "ef0ceacdf24876756755f4f337883224352e3054e06dbab2c66164af3e6b1e2b",
+          "git_blob": "615644409c6bdf28e2cc517755e6d2a2685ef8ca",
+          "mode": "100644"
+        },
+        "lib/src/math.js": {
+          "sha256": "227bb6d7a11ffb09abdaccce2ce524ed688984882718f4343f8a6fd4d51e472d",
+          "git_blob": "15339242dcb17ef7f806621fb23adab82fd6ac02",
+          "mode": "100644"
+        },
+        "lib/src/presets.js": {
+          "sha256": "5dd8ac8c046473448ef37ff759f4489c792d354cab8e13169bef6a937cf141e0",
+          "git_blob": "a0333806ee1d28bd96c9e9df744c649a1590fd91",
+          "mode": "100644"
+        },
+        "lib/src/sound.js": {
+          "sha256": "7bd627d9459255f7b99af4155cb015cbb97b9efc201c640ff11565b311418333",
+          "git_blob": "86c3bb536e9e9d39ff9226de1c3b546cb852e8be",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "lib/LICENSE",
+          "sha256": "04bbb09359ddf49c7f93cbb10721ce87434220406b34d3a420f2efe788114225"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "8d37ed214b23237bc99911c87ca3d80770c30d78481204f1082b2071b84d1447",
+          "git_blob": "c73083b86efdafd40a3ae690959c92578a237fcc"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "lib/src/random.js": {
+          "git_blob": "5d79388a187e645b80a9ae786cc48f85aba61946",
+          "mode": "100644",
+          "reason": "Xorshift implementation antecedent and exact grant not reconciled"
+        },
+        "lib/src/synth.js": {
+          "git_blob": "25137b8c4e5343830922da699871f95fe7578342",
+          "mode": "100644",
+          "reason": "Pink-noise synthesis method explicitly credited to external resource; controlling grant unresolved"
+        }
+      }
+    },
+    {
+      "name": "basis-universal-dotnet-texture-files",
+      "version": "commit-6f430afa7d14",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/BinomialLLC/basis_universal",
+      "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae",
+      "source_path": "csharp/src/BasisUniversal.TexFiles",
+      "tree_sha": "b849e0bb00ca5b50602672fd1db248fba0f918e2",
+      "files": {
+        "csharp/src/BasisUniversal.TexFiles/AstcFile.cs": {
+          "sha256": "5b752df82c86df88794c161ed0a9cdd26883fafbd0c68c2b9477a5f5ae79b831",
+          "git_blob": "d487d793fff5c3f345d0b2b1852814dd2cf856cb",
+          "mode": "100644"
+        },
+        "csharp/src/BasisUniversal.TexFiles/AtomicFile.cs": {
+          "sha256": "560cc8b9590176b39ae8f849ac04c7f3a322c9d67255913091eaaf77c33100c8",
+          "git_blob": "21e2d9d6ec4674657d26c40ef36aa386693111fb",
+          "mode": "100644"
+        },
+        "csharp/src/BasisUniversal.TexFiles/BasisUniversal.TexFiles.csproj": {
+          "sha256": "274842b027942861bca8cd866475d820fc5ae06e6eb23aca3fbc36d09aac2445",
+          "git_blob": "7c860759a4c89a0cb02ae5ea376d3e191e9befbf",
+          "mode": "100644"
+        },
+        "csharp/src/BasisUniversal.TexFiles/DdsFile.cs": {
+          "sha256": "6bd5dd6af578850504152c8eb9340ad70e042bc5e09f6b5862d46aef1df598fc",
+          "git_blob": "bd91470027fd8f3029109c4b8c2e54b46b0ec1b2",
+          "mode": "100644"
+        },
+        "csharp/src/BasisUniversal.TexFiles/Ktx2File.cs": {
+          "sha256": "f74f0e02fe92bdf07220862cba86aa9da75e867830924c40e93c97ce9f590209",
+          "git_blob": "b868d07eba78868624d8b9ec82aec0d208adb003",
+          "mode": "100644"
+        },
+        "csharp/src/BasisUniversal.TexFiles/PngWriter.cs": {
+          "sha256": "e627768da5603f8529d6b601c349367fe2cbc75723f868ede7c5aef4ae236111",
+          "git_blob": "f46bdd329c5e815c8d27a5c9cd34d3ecbd8ad62d",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "a710c77f53231533f19fbc00e04a7109077f2dec74232b62a96f2ac1a1c04c85"
+        },
+        {
+          "path": "csharp/src/BasisUniversal.TexFiles/AstcFile.cs#L1-L14",
+          "sha256": "925bc7cea9796873561364fb98f7d59fd783ddcc2b29a7d2bf256374e07772b2"
+        },
+        {
+          "path": "csharp/src/BasisUniversal.TexFiles/AtomicFile.cs#L1-L14",
+          "sha256": "ccec270c805842844bef74158934bb331f773db64e3a40eb3d9f5c75b6112d08"
+        },
+        {
+          "path": "csharp/src/BasisUniversal.TexFiles/DdsFile.cs#L1-L14",
+          "sha256": "9002503bf0d32b2c6ce189284b1766b2b9f1bf10464db39363bd8fa12a620b86"
+        },
+        {
+          "path": "csharp/src/BasisUniversal.TexFiles/Ktx2File.cs#L1-L14",
+          "sha256": "703a6c240c0c4c3b263e1dc47fe7996dee1c884f0645e3cf921b226611c1bf9f"
+        },
+        {
+          "path": "csharp/src/BasisUniversal.TexFiles/PngWriter.cs#L1-L14",
+          "sha256": "5c95289292648a337a7d81511d63bcf57b8f197d019e266d37be2cba67d4d24b"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "b915a18cb8daa178c4270d0f028287931911f1812a1ad3becd690e6d2523e84d",
+          "git_blob": "bd1c80eb880b7bc28cbf792295c1b7e134e064e7"
+        },
+        "rust/tex-files/src/astc_file.rs": {
+          "sha256": "e0019d2ee7924a8b259ebe6ae067593e9fd2be33ad9fea3a3e67fc7e1bb3f691",
+          "git_blob": "bc26d503db1d56176bb8155d0b3fa173588fe52c"
+        },
+        "rust/tex-files/src/dds.rs": {
+          "sha256": "0af0c015115a571b05b793c5b250af4a59cf6303074086526afed4aa6596a7f6",
+          "git_blob": "58ff071a3162d5888e41c09d01511df5a878d586"
+        },
+        "rust/tex-files/src/ktx2.rs": {
+          "sha256": "6dda99b4d7328d4823190aecaf79487905605eb30740e9cbd425c6c167d6b851",
+          "git_blob": "7609207a1cdd0cfa284f4ab61e50734df6ad7f4d"
+        },
+        "rust/tex-files/src/lib.rs": {
+          "sha256": "ba7f3294b51b9472e09ae7ae48ab7079ea06aef31d265bddcdf9f3c26152bbc9",
+          "git_blob": "dace34f7a63c45916bef042c2246a279c693c56f"
+        },
+        "rust/tex-files/src/outfile.rs": {
+          "sha256": "ff53d09f0662f205be380ef05bb692ec62c6e2648fd4bfffa26fddd666be8ecb",
+          "git_blob": "7da2a90fafc01568edcc646f108bef88af1f739a"
+        },
+        "rust/xuastc-dec-cli/src/png.rs": {
+          "sha256": "6fd68d548dc718c46ee553615a26a9033f9136f84a843db462bbc3bdaac36494",
+          "git_blob": "9205fcaceccf40efe210fb7b4c427c1aa4bbe0a8"
+        },
+        "rust/LICENSE": {
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "basis-universal-rust-texture-files",
+      "version": "commit-6f430afa7d14",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/BinomialLLC/basis_universal",
+      "commit": "6f430afa7d14bba201e13d130c47b7c14d9c23ae",
+      "source_path": "rust/tex-files/src",
+      "tree_sha": "55af74a1841602c93354a73ac1fd2398666bcdb9",
+      "files": {
+        "rust/tex-files/src/astc_file.rs": {
+          "sha256": "e0019d2ee7924a8b259ebe6ae067593e9fd2be33ad9fea3a3e67fc7e1bb3f691",
+          "git_blob": "bc26d503db1d56176bb8155d0b3fa173588fe52c",
+          "mode": "100644"
+        },
+        "rust/tex-files/src/dds.rs": {
+          "sha256": "0af0c015115a571b05b793c5b250af4a59cf6303074086526afed4aa6596a7f6",
+          "git_blob": "58ff071a3162d5888e41c09d01511df5a878d586",
+          "mode": "100644"
+        },
+        "rust/tex-files/src/ktx2.rs": {
+          "sha256": "6dda99b4d7328d4823190aecaf79487905605eb30740e9cbd425c6c167d6b851",
+          "git_blob": "7609207a1cdd0cfa284f4ab61e50734df6ad7f4d",
+          "mode": "100644"
+        },
+        "rust/tex-files/src/lib.rs": {
+          "sha256": "ba7f3294b51b9472e09ae7ae48ab7079ea06aef31d265bddcdf9f3c26152bbc9",
+          "git_blob": "dace34f7a63c45916bef042c2246a279c693c56f",
+          "mode": "100644"
+        },
+        "rust/tex-files/src/outfile.rs": {
+          "sha256": "ff53d09f0662f205be380ef05bb692ec62c6e2648fd4bfffa26fddd666be8ecb",
+          "git_blob": "7da2a90fafc01568edcc646f108bef88af1f739a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "a710c77f53231533f19fbc00e04a7109077f2dec74232b62a96f2ac1a1c04c85"
+        },
+        {
+          "path": "rust/tex-files/src/astc_file.rs#L1-L14",
+          "sha256": "449241f5d75e350ac36cb1b345b6c577d0843c1d68114a9fbbfd44890ad37cdb"
+        },
+        {
+          "path": "rust/tex-files/src/dds.rs#L1-L14",
+          "sha256": "a4aa5ffe438d1ddc03920adb0d56e4921cdb8dcb507efc0fb175573e1348da7a"
+        },
+        {
+          "path": "rust/tex-files/src/ktx2.rs#L1-L14",
+          "sha256": "891246e953e41202537ff9a8d1f3e8ff4271ebca7aceb643a6b83336e8ce92ec"
+        },
+        {
+          "path": "rust/tex-files/src/lib.rs#L1-L14",
+          "sha256": "cc43c94006c63ef6855213aee380ff08e00f5bc07fe65cef48d4d7a62aba8b11"
+        },
+        {
+          "path": "rust/tex-files/src/outfile.rs#L1-L14",
+          "sha256": "2ed358b0234283f1c24c4599420eb8a5d80888acb2fc972ef79551dd55cb3823"
+        },
+        {
+          "path": "rust/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "b915a18cb8daa178c4270d0f028287931911f1812a1ad3becd690e6d2523e84d",
+          "git_blob": "bd1c80eb880b7bc28cbf792295c1b7e134e064e7"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "filament-ibl-headers",
+      "version": "commit-a4914a507090",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "source_path": "libs/ibl/include/ibl",
+      "tree_sha": "65caa794e2090cea7281118db1a7c0f7535597d2",
+      "files": {
+        "libs/ibl/include/ibl/Cubemap.h": {
+          "sha256": "bdcceb075c1af570c28f089c1830f6cc4d9b21dc4d2cc516b301add06b31d90b",
+          "git_blob": "2186bdb0241db3ff4ab74083e633d06cb83df902",
+          "mode": "100644"
+        },
+        "libs/ibl/include/ibl/CubemapIBL.h": {
+          "sha256": "9781c84fa93b13ca2e235d4dbaea32e66bdc8b2815f998758252f1f6a4c405c8",
+          "git_blob": "ae8fcb081b9ca52fc453ddc21848ce68ff5fe1a9",
+          "mode": "100644"
+        },
+        "libs/ibl/include/ibl/CubemapSH.h": {
+          "sha256": "d99408b118d8d60961807d66b33dd0b3444213e001a2e5a1842f730648a8f5fc",
+          "git_blob": "b9297c7431b7ab412540229ab213fbecc80d4823",
+          "mode": "100644"
+        },
+        "libs/ibl/include/ibl/CubemapUtils.h": {
+          "sha256": "78e6908fa27bea54486eb36ae63b8c748d6736a44aebe83e5a1a129e26ff832d",
+          "git_blob": "3b4a315403b1be83bc903a46b3633ca7b7caf12e",
+          "mode": "100644"
+        },
+        "libs/ibl/include/ibl/Image.h": {
+          "sha256": "5ea7c770049ca08e9ae7cd400aaa25eb6a4bfe507b2a16cd6a9973122269ca13",
+          "git_blob": "1ebaa62bb34e025558d5b1b5e709aa3e71154b58",
+          "mode": "100644"
+        },
+        "libs/ibl/include/ibl/utilities.h": {
+          "sha256": "cc56c9d70370dc008d9e0e3db3f0e7a38fb1230c7a541c60b92cfbcbcfcb9f77",
+          "git_blob": "6d40cc03e95e6d96d9b04dbc20d5e4c41993092e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1"
+        },
+        {
+          "path": "libs/ibl/include/ibl/Cubemap.h#L1-L15",
+          "sha256": "3b1f665ce521dd2573e4a55af96b38183615ec955358e688c1c3ae21b9b558a6"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c2d1ac0494b4de25f127870b73a51a1afe4fa792fc3059aa37aaf0780e019de2",
+          "git_blob": "4731eff788ab859f1df17a1a752d08c9b1deb812"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "filament-cmgen-baking-source",
+      "version": "commit-a4914a507090",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "source_path": "tools/cmgen/src",
+      "tree_sha": "0c2630a6ef9ad6e392fab7b9435ed2d32a7dab99",
+      "files": {
+        "tools/cmgen/src/ProgressUpdater.cpp": {
+          "sha256": "8bb5819ede45a9d4f32d4160b916a59ab506a434650ea1f7f03c610bf8ed227b",
+          "git_blob": "bede74876a224610747903dd4b528eea09765741",
+          "mode": "100644"
+        },
+        "tools/cmgen/src/ProgressUpdater.h": {
+          "sha256": "6c8555f1b1fea38332bde0414bac0b15a121aba0c0824633d4e565018dfee8b8",
+          "git_blob": "3ef0a7699b484e2cad7370dc4783fd4e66272384",
+          "mode": "100644"
+        },
+        "tools/cmgen/src/cmgen.cpp": {
+          "sha256": "58f0a414d7323b20b5389df133c63fcc70c38088a08852b76a2ed275363c7d88",
+          "git_blob": "722e5737c356f441f13054e332794ef4cd54167c",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1"
+        },
+        {
+          "path": "tools/cmgen/src/ProgressUpdater.cpp#L1-L15",
+          "sha256": "3b1f665ce521dd2573e4a55af96b38183615ec955358e688c1c3ae21b9b558a6"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c2d1ac0494b4de25f127870b73a51a1afe4fa792fc3059aa37aaf0780e019de2",
+          "git_blob": "4731eff788ab859f1df17a1a752d08c9b1deb812"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "filament-fog-material-source",
+      "version": "commit-a4914a507090",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "source_path": "filament/src/materials/fog",
+      "tree_sha": "acb62e5a8aee6c25e1fd14b568a2c3869b7b99ea",
+      "files": {
+        "filament/src/materials/fog/fog.cpp": {
+          "sha256": "e49bf2bc50370baffd99d9baf63165e9c712e0f44f4948b583de69f828f7da94",
+          "git_blob": "0712095c2c8fa5a7dee4d2a4da95a9b105a29a62",
+          "mode": "100644"
+        },
+        "filament/src/materials/fog/fog.h": {
+          "sha256": "789fdeb8f2c541be39912faff5882f04fa84514e12c6797cf460699c6c855597",
+          "git_blob": "6df944de1968ff0a118b36fa000df54ff9761bb6",
+          "mode": "100644"
+        },
+        "filament/src/materials/fog/fog.mat": {
+          "sha256": "fa711d1b8b34c9bfc7f18530430a78640e20209ebca63c612d960980816e5137",
+          "git_blob": "e0507af8e4f683aeeec20dd9074540d78eca25d2",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1"
+        },
+        {
+          "path": "filament/src/materials/fog/fog.cpp#L1-L15",
+          "sha256": "60b8cb00e4392500f0422e526db66fc99cde7b37b00632ac0a52309b6b17df35"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c2d1ac0494b4de25f127870b73a51a1afe4fa792fc3059aa37aaf0780e019de2",
+          "git_blob": "4731eff788ab859f1df17a1a752d08c9b1deb812"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "filament-cubemap-source-selection",
+      "version": "commit-a4914a507090",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/google/filament",
+      "commit": "a4914a5070904c74e0aab13a362794c17785d307",
+      "source_path": "libs/ibl/src",
+      "tree_sha": "2884b781c45378cd88c0ab089b19541d9f79229b",
+      "files": {
+        "libs/ibl/src/Cubemap.cpp": {
+          "sha256": "6f7632d2c92afc72c637f3f45d12ce577d0c38896f843549831623068275b0de",
+          "git_blob": "1aa50ab4fdd7e58e972e72e7266b118b77ea06bb",
+          "mode": "100644"
+        },
+        "libs/ibl/src/CubemapUtilsImpl.h": {
+          "sha256": "f700f75864c51c88ed50db9a868d4b346bbce98aa3e8e6d458470534f63bf607",
+          "git_blob": "fc80bedbbe031ff884eb56e3acf94b94f2c0b144",
+          "mode": "100644"
+        },
+        "libs/ibl/src/Image.cpp": {
+          "sha256": "20923cc8cc46d3e387a4cfacb1b98b64a2de52f85f518c98fe4f28abe5ede444",
+          "git_blob": "8acdc580f1bc7a07849204ca14272eff5c94c604",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "02d70b593dd8e9355dd8e1ca8d13c303bee5bcaf3065b66ff6e4f534e1e6a2c1"
+        },
+        {
+          "path": "libs/ibl/src/Cubemap.cpp#L1-L15",
+          "sha256": "3b1f665ce521dd2573e4a55af96b38183615ec955358e688c1c3ae21b9b558a6"
+        },
+        {
+          "path": "libs/ibl/src/CubemapUtilsImpl.h#L1-L15",
+          "sha256": "d5b00608533cab7379d16aef535da63dec1bf98d481864c24a6d72f2917e9a40"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c2d1ac0494b4de25f127870b73a51a1afe4fa792fc3059aa37aaf0780e019de2",
+          "git_blob": "4731eff788ab859f1df17a1a752d08c9b1deb812"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "libs/ibl/src/CubemapIBL.cpp": {
+          "git_blob": "c54b0d8e35804d1d4719863233f34a5e83266980",
+          "mode": "100644",
+          "reason": "Outside bounded cubemap/image implementation scope; external algorithm attribution unresolved"
+        },
+        "libs/ibl/src/CubemapSH.cpp": {
+          "git_blob": "5d22cb804b89ac492cf12c89493ebfc43430b18d",
+          "mode": "100644",
+          "reason": "Outside bounded cubemap/image implementation scope; external algorithm attribution unresolved"
+        },
+        "libs/ibl/src/CubemapUtils.cpp": {
+          "git_blob": "9bf2ff60c5b20f648abe6d8c955b40dcdf1f7384",
+          "mode": "100644",
+          "reason": "Outside bounded cubemap/image implementation scope; external algorithm attribution unresolved"
+        }
+      }
     }
   ]
 }
