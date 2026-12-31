@@ -262,7 +262,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         entries = {e["source_path"]: e for e in packages if e["name"].startswith("sculta-")}
         for path, count in {"crates/sculta-fem": 4, "crates/sculta-sheet": 4,
                             "crates/sculta-server/src": 1, "examples/goal-planner": 4,
-                            "examples/rigid-stack": 10}.items():
+                            "examples/rigid-stack": 10, "crates/sculta-print/tests": 4}.items():
             entry = entries[path]
             self.assertEqual(len(entry["files"]), count)
             self.assertEqual(entry["kind"], "git-subtree")
@@ -270,9 +270,26 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertTrue(entry["source_only"])
             self.assertFalse(entry["runtime_enabled"])
             self.assertNotIn("excluded_files", entry)
-        self.assertFalse(any(p.startswith(("crates/sculta-cad/", "crates/sculta-print/",
+        self.assertFalse(any(p.startswith(("crates/sculta-cad/", "crates/sculta-print/src/",
                                           "crates/sculta-core/tests/"))
                              for entry in entries.values() for p in entry["files"]))
+
+    def test_vecto_styles_preserves_exact_derivative_notices_and_holds_ui(self):
+        entries = [e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
+                   if e["name"].startswith("vecto3d-")]
+        style = next(e for e in entries if e["name"] == "vecto3d-styles-source")
+        self.assertEqual(set(style["files"]), {"styles/globals.css"})
+        self.assertEqual({x["sha256"] for x in style["licenses"]}, {
+            "01666cedc967aee6b150d92305aec3007a107729210b85c288f086bfda16f1e4",
+            "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+            "0147b84235ed916b8b4e89c1f80655351c5afe7d211b629be61f553a227b34ba",
+        })
+        self.assertEqual({x["commit"] for x in style["upstream_provenance"]}, {
+            "84ec2f60790781ec7daaa72b54dc588bef207a20",
+            "36c1270d6bd2c0b46104db9cd95402d81fbd5ffc",
+        })
+        self.assertFalse(any(path.startswith("components/ui/") for e in entries for path in e["files"]))
+        self.assertFalse(style["runtime_enabled"])
 
     def test_ludo_vecto_references_are_inert_and_referral_synchronized(self):
         packages = json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]
@@ -280,7 +297,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             ("ludo-cli-", {"skills/ludo": 1, "spec": 1}),
             ("vecto3d-", {"lib": 13, "components/controls": 5, "components/edit": 7,
                          "components/previews": 6, "components/forms": 2, "hooks": 3,
-                         "app/edit": 1, "components/layouts": 3, "components/modals": 1}),
+                         "app/edit": 1, "components/layouts": 3, "components/modals": 1, "styles": 1}),
         ):
             entries = [e for e in packages if e["name"].startswith(prefix)]
             self.assertEqual({e["source_path"]: len(e["files"]) for e in entries}, expected)
