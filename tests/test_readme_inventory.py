@@ -161,3 +161,60 @@ class ReadmeInventoryTests(unittest.TestCase):
             self.assertTrue(e["source_only"])
             self.assertFalse(e["runtime_enabled"])
         self.assertIn("FAIL / OPEN", (ROOT / "docs/NORTH_STAR_QUALIFICATION.md").read_text())
+
+    def test_godot_closure_evidence_and_stable_scene_identity(self):
+        import hashlib
+        evidence = json.loads((ROOT / "docs/evidence/godot-closure-qualification.json").read_text())
+        self.assertEqual(evidence["reproducer_sha256"], hashlib.sha256(
+            (ROOT / "tests/reproduce_godot_closure.py").read_bytes()).hexdigest())
+        self.assertTrue(evidence["fixed_pack_identical"])
+        self.assertEqual(evidence["stable_node_id"], 1)
+        old_a, old_b = evidence["unassigned_runs"]
+        a, b = evidence["fixed_runs"]
+        self.assertNotEqual(old_a["pack_sha256"], old_b["pack_sha256"])
+        self.assertEqual(a, b)
+        self.assertEqual(a["pack_bytes"], 6044)
+        self.assertEqual(len(a["entry_sha256"]), 8)
+        self.assertEqual(a["smoke"], "PLAYTEST PASS")
+        self.assertEqual(old_a["source"], old_b["source"])
+        self.assertEqual([p for p in a["source"] if a["source"][p] != old_a["source"][p]],
+                         ["main.tscn"])
+        drift = evidence["root_cause"]
+        self.assertEqual(drift["field"], "node_ids")
+        self.assertNotEqual(*drift["unassigned_ids"])
+        self.assertEqual([p for p in old_a["entry_sha256"]
+                          if old_a["entry_sha256"][p] != old_b["entry_sha256"][p]],
+                         [drift["entry"]])
+        scene = ROOT / "templates/2d-top-down/main.tscn"
+        self.assertIn('type="Node2D" unique_id=1]', scene.read_text())
+        self.assertEqual(hashlib.sha256(scene.read_bytes()).hexdigest(), a["source"]["main.tscn"])
+        self.assertEqual(len(evidence["input_runs"]), 2)
+        self.assertEqual(*evidence["input_runs"])
+        for run in evidence["input_runs"]:
+            self.assertEqual(run["initial"], run["reloaded"])
+            self.assertTrue(run["goal"][2])
+            self.assertTrue(run["killed_after_goal"])
+            self.assertTrue(run["interrupt_exit_nonzero"])
+            self.assertTrue(run["restart_initial_matches"])
+            self.assertEqual(run["reload_error"], 0)
+            self.assertEqual(run["keyboard"], run["conflict"])
+            self.assertEqual(run["dpad"], run["deadzone"])
+            self.assertEqual(run["analog"], run["analog_released"])
+        self.assertFalse(evidence["host"]["dev_input_present"])
+        self.assertFalse(evidence["host"]["display_present"])
+        self.assertEqual(len(evidence["benchmark_runs"]), 3)
+        for run in evidence["benchmark_runs"]:
+            self.assertEqual(run["seed"], 20261231)
+            self.assertEqual(run["static_colliders"], 256)
+            self.assertEqual(run["obstacles"], 296)
+            self.assertEqual(len(run["workloads"]), 4)
+            self.assertEqual([w["queries"] for w in run["workloads"]], [64, 256, 8, 32])
+            self.assertEqual([w.get("hits_per_sample") for w in run["workloads"][:2]], [32, 128])
+            self.assertEqual([w.get("path_points_per_sample") for w in run["workloads"][2:]], [429, 1753])
+            for w in run["workloads"]:
+                ordered = sorted(w["samples_us"])
+                self.assertEqual(len(ordered), 120)
+                self.assertEqual(w["p50_us"], ordered[59])
+                self.assertEqual(w["p95_us"], ordered[113])
+                self.assertEqual(w["p99_us"], ordered[118])
+                self.assertGreater(w["queries_per_second"], 0)
