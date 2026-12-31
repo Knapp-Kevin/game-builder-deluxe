@@ -290,6 +290,29 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(len(entries["webgpu-sph-simulation-source"]["upstream_provenance"]), 1)
         self.assertFalse(any("fxaa" in p.lower() for name in expected for p in entries[name]["files"]))
 
+    def test_independent_3d_fluid_scopes_exclude_fxaa_and_runtime(self):
+        entries = {e["name"]: e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]}
+        expected = {
+            "seb-fluid-unity-3d-compute-source": ("Assets/Scripts/Sim 3D/Compute", 6),
+            "harri665-mpm-opengl-shaders": ("gl/shaders", 6),
+            "harri665-mpm-webgpu-shaders": ("webgpu/shaders", 6),
+        }
+        for name, (path, count) in expected.items():
+            entry = entries[name]
+            self.assertEqual((entry["kind"], entry["license"]), ("git-subtree", "MIT"))
+            self.assertEqual(entry["source_path"], path)
+            self.assertEqual(len(entry["files"]), count)
+            self.assertTrue(entry["source_only"])
+            self.assertFalse(entry["runtime_enabled"])
+            self.assertNotIn("excluded_files", entry)
+            self.assertTrue(all(p.startswith(path + "/") and "fxaa" not in p.lower()
+                                for p in entry["files"]))
+        self.assertFalse(any(e["repository"] == "https://github.com/mitsuhiko/webgl-meincraft"
+                             for e in entries.values()))
+        self.assertFalse(any("fxaa" in p.lower() for e in entries.values()
+                             if e["repository"] == "https://github.com/jeantimex/fluid"
+                             for p in e["files"]))
+
     def test_cad_print_and_fluid_alternatives_are_bounded(self):
         entries = {e["name"]: e for e in json.loads((ROOT / "source-packages.lock.json").read_text())["packages"]}
         expected = {

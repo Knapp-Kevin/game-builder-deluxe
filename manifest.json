@@ -572,6 +572,36 @@
       "license_sha256": "b62b466a38090344abc482c27ba1c02556524437b86e053c5ffe10c2f47c81fc",
       "last_commit_date": "2026-04-16",
       "integration": "Eleven 2D WGSL shader files only; excludes 3D FLIP, FXAA and runtime. Historical Lague attribution retained."
+    },
+    {
+      "name": "seb-fluid-unity-3d-compute-source",
+      "url": "https://github.com/SebLague/Fluid-Sim",
+      "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9e434653b48fba3fd01dfc442bdb399d70eada1ff3368cfa4fe170535cb99d5d",
+      "last_commit_date": "2023-12-24",
+      "integration": "Historical six-file Unity 3D SPH compute scope; three shader sources and metadata, no host, assets or runtime."
+    },
+    {
+      "name": "harri665-mpm-opengl-shaders",
+      "url": "https://github.com/harri665/MPM",
+      "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "20f27f251e0c5d26638dbb60f3868f54af36b34e832b68abcf179f8af8aae1b0",
+      "last_commit_date": "2026-10-21",
+      "integration": "Six-file OpenGL 3D MLS-MPM/APIC solver and particle renderer shader scope; GPU/host unqualified."
+    },
+    {
+      "name": "harri665-mpm-webgpu-shaders",
+      "url": "https://github.com/harri665/MPM",
+      "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "20f27f251e0c5d26638dbb60f3868f54af36b34e832b68abcf179f8af8aae1b0",
+      "last_commit_date": "2026-10-21",
+      "integration": "Six-file WebGPU 3D MLS-MPM/APIC solver and particle renderer shader scope; GPU/host unqualified."
     }
   ],
   "mcp_entries": [
@@ -769,7 +799,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "1a60ba5bb787f4c2426feb85534ca47cfbe0697d3e18caebdd9861cd4477d556",
+    "sha256": "481f2d66989a77261b41ab9c821e45a63173e6998dc2c1e57ad86145488e34eb",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1410,6 +1440,30 @@
         "kind": "git-subtree",
         "version": "commit-9daf3ae2add7",
         "commit": "9daf3ae2add7dedc3eadcc10da5e4a44ef1b771f"
+      },
+      {
+        "name": "seb-fluid-unity-3d-compute-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-2713e8a14fa7",
+        "commit": "2713e8a14fa7e38f0c2e027075c92ee2eeee53f2"
+      },
+      {
+        "name": "harri665-mpm-opengl-shaders",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-c8db8260fbb9",
+        "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89"
+      },
+      {
+        "name": "harri665-mpm-webgpu-shaders",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-c8db8260fbb9",
+        "commit": "c8db8260fbb90c0c6266e56bf946e63adcfe0a89"
       }
     ]
   },

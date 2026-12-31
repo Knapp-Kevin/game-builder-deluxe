@@ -367,3 +367,17 @@ Star snapshots not observed for all sources; no inferred figures. Additional web
 | [glsl-fxaa](https://github.com/mattdesl/glsl-fxaa/tree/6cf589554e182fc50ef8ec962e4550184cf4c940) | 2015-10-23 | MIT LICENSE.md; comparator only, earlier Geeks3D/Ronacher rights unresolved | WebGL/GLSL |
 
 Stars not observed for these exact candidates; none inferred. All admissions are complete inert source-directory references (not Gitlinks or installed packages). See [admission evidence](docs/COMPONENT_ADMISSION.md#independent-tolerance-print-configuration-and-2d-fluid-alternatives-2026-12-30).
+
+## FXAA provenance and 3D fluid alternatives (2026-12-30)
+
+| Repository and exact revision | Reviewed commit date | Exact license / disposition | Runtime prerequisites (not qualified) |
+|---|---|---|---|
+| [webgl-meincraft](https://github.com/mitsuhiko/webgl-meincraft/tree/d1248270012e76ac92311c804c1c83c6438260d2) | 2012-01-11 | BSD-3-Clause LICENSE; comparator only; FXAA shader credits Geeks3D, whose original grant unresolved | WebGL |
+| [Fluid-Sim historical](https://github.com/SebLague/Fluid-Sim/tree/2713e8a14fa7e38f0c2e027075c92ee2eeee53f2) | 2023-12-24 | MIT LICENSE; complete six-file 3D compute source pin | Unity 2022.3/GPU |
+| [Harrison Martin MPM](https://github.com/harri665/MPM/tree/c8db8260fbb90c0c6266e56bf946e63adcfe0a89) | 2026-10-21 | MIT LICENSE; two six-file source pins | OpenGL 4.4 compute or WebGPU; host buffers/dispatch |
+| [Trinity](https://github.com/jamportz/Trinity/tree/a019599f4ab7a8de7b6d138fc87093e53b6d6424) | 2026-12-16 | MIT LICENSE; 22-file shader directory held pending GPU Gems and volume-rendering provenance | WebGL |
+| [Blub](https://github.com/Wumpf/blub/tree/939f346cf3a8e2173834d46fe6979ae42a0d4cc2) | 2022-12-17 | MIT LICENSE; 28-file simulation directory held for pressure solver provenance | Rust/wgpu/GPU |
+| [WaterBall](https://github.com/matsuoka-601/WaterBall/tree/94130dced92b083ece104ff8fbaf559949d86635) | 2025-02-22 | MIT LICENSE; eight-file MLS-MPM directory held for guide-derived source provenance | WebGPU/TypeScript |
+| [libfluid](https://github.com/lukedan/libfluid/tree/cb78d82a34b3d01d3278ef39274a0b4ce72bcde8) | 2021-08-27 | Apache-2.0 LICENSE.txt; no isolated source partition qualified | C++/CMake; third-party deps |
+
+Stars were not observed at exact candidate revisions; no inferred figures. All admissions are inert source-only subtree pins. See [qualification evidence](docs/COMPONENT_ADMISSION.md#historical-fxaa-chain-and-independent-3d-fluid-shaders-2026-12-30).
