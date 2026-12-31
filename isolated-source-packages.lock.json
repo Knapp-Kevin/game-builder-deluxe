@@ -19022,6 +19022,63 @@
           "reason": "Outside bounded cubemap/image implementation scope; external algorithm attribution unresolved"
         }
       }
+    },
+    {
+      "name": "in-toto-attestation-models-source",
+      "version": "commit-e352b43ad7cb",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/in-toto/in-toto",
+      "commit": "e352b43ad7cb8915d84c36d791aa61346152a0a3",
+      "source_path": "in_toto/models",
+      "tree_sha": "c3442da6f9f5719dd3723a3f7c3adde2abeca522",
+      "files": {
+        "in_toto/models/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "mode": "100644"
+        },
+        "in_toto/models/_signer.py": {
+          "sha256": "8e6284c8295743ee505d38160d2a3ebbfb519962f84c68239ae21b17571c7b90",
+          "git_blob": "8bd4cc4c05260d32079e14377c87c89540a65b44",
+          "mode": "100644"
+        },
+        "in_toto/models/common.py": {
+          "sha256": "fb577606f167115576139b693af65036d48b9a2bb0f543aabc06a6e6c6e2173a",
+          "git_blob": "510b9d3708c5a500c46ff6ea6d8ce49ebb9025aa",
+          "mode": "100644"
+        },
+        "in_toto/models/layout.py": {
+          "sha256": "bf0f53fb30958586212ae260992491c134866d857659ca4d78487b802600a576",
+          "git_blob": "88ff3fa87ec78a33ec42118be1345243909d46d2",
+          "mode": "100644"
+        },
+        "in_toto/models/link.py": {
+          "sha256": "e43f1bc574b6944350a02e9a72198511f687e3bd5f167c3798e9dc89eb533508",
+          "git_blob": "7ef05ec12099e2d1f16e9685f015c52754176359",
+          "mode": "100644"
+        },
+        "in_toto/models/metadata.py": {
+          "sha256": "dfac528d200aa9e3da529297b4d3a22c57d0cc9b5b3e7040b726e4b954b9c7c8",
+          "git_blob": "acd6e87aaa854952d4bbed36f59b85166016a695",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "b5c26c8a2ad6dd7cac6646e470a32ee42d23c36124caac4e66c989b6545b2a44"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "49aa9c9e0a5f9a78e15344651e1b04a7fa944c7e382e6f23bfef6c7bb2a25653",
+          "git_blob": "22d98a233e7a375c3da8c6781f1f142ccb31be0f"
+        }
+      },
+      "isolation": "external-process-only"
     }
   ]
 }

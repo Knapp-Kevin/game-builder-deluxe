@@ -1,0 +1,142 @@
+{
+  "blender": "Blender 4.3.2",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "identical_runs": true,
+  "python": "3.12.16",
+  "reproducer_sha256": "07add48407851c083547a4cfd3e03624a748a86ba7fe767eb93c3d20a0bd0cf5",
+  "runs": [
+    {
+      "asset_metrics": {
+        "probe.glb": {
+          "meshes": 1,
+          "triangles": 12
+        },
+        "probe.png": {
+          "bit_depth": 8,
+          "color_type": 6,
+          "height": 16,
+          "width": 16
+        }
+      },
+      "assets_sha256": {
+        "probe.glb": "969d9edef33b8ea3a4d1bb62ba170797ad4ce56037486d8dcd5438a8b961fecc",
+        "probe.png": "383c599d7fe5d9e0c342cf33412c69acf2ce6a7814fb3ea60f17e507a9c9101e",
+        "probe.wav": "fc16f40dfabe88d8ee9ef82bbe4cd27644051c8aed0bfba57eff4c33c88defaa"
+      },
+      "godot_asset_handoff": "ASSET HANDOFF PASS",
+      "narrative": {
+        "choices": 2,
+        "endings": 2,
+        "nodes": 3,
+        "state_variables": 3
+      },
+      "projects": {
+        "godot-2d": {
+          "existing_output_rejected": true,
+          "smoke": "PLAYTEST PASS",
+          "source_files": 5,
+          "source_sha256": {
+            "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+            "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+            "main.tscn": "9aa2f96cb391157d2f5cce5cff88f9af9d5fc296243e934a5c922712326e7083",
+            "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+            "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+          }
+        },
+        "godot-3d": {
+          "existing_output_rejected": true,
+          "smoke": "PLAYTEST PASS",
+          "source_files": 5,
+          "source_sha256": {
+            "README.md": "01b4f17ccd7a0768e39f4f4a6dd0b12b728b83ad9116a4dc5acf86e64d40edb3",
+            "main.gd": "b2f7cdb1d714e236cbf848cf906c71e9c4af4dd3adf1f83b60707c5eee17373b",
+            "main.tscn": "a674a267009c90e2f64df93ca3334ef9beef37ea00580784c7b8cdd3a9f343d5",
+            "plan.json": "b98cca1fca416764ac2773bd431f410b675d8400a1807217601cfdd49afb02d3",
+            "project.godot": "26a3d57f25dc6efea8b73204b1c9a3c405fe1e312d45c68421d1a3cf8f7d9a10"
+          }
+        },
+        "godot-hd2d": {
+          "existing_output_rejected": true,
+          "smoke": "PLAYTEST PASS",
+          "source_files": 5,
+          "source_sha256": {
+            "README.md": "a6822e58690945a92593988b4a8936f2f426679a7a08ed3a940a45c3035d11d1",
+            "main.gd": "f964ffed193b8b9e9bb06625416e7d674cbdaaa2c2687409a3e602dc3be0d9f1",
+            "main.tscn": "a674a267009c90e2f64df93ca3334ef9beef37ea00580784c7b8cdd3a9f343d5",
+            "plan.json": "a2e6c1eab46abe2dafceb84494cf084e370aacfff7f39c567a7c42b910447ab0",
+            "project.godot": "9589c7d3316560d2d1945a6c8a164dfe4c2e08c8121ddb31bd8bd5c8d9a8bfcf"
+          }
+        }
+      },
+      "triangle_budget_rejected": true,
+      "truncated_png_rejected": true
+    },
+    {
+      "asset_metrics": {
+        "probe.glb": {
+          "meshes": 1,
+          "triangles": 12
+        },
+        "probe.png": {
+          "bit_depth": 8,
+          "color_type": 6,
+          "height": 16,
+          "width": 16
+        }
+      },
+      "assets_sha256": {
+        "probe.glb": "969d9edef33b8ea3a4d1bb62ba170797ad4ce56037486d8dcd5438a8b961fecc",
+        "probe.png": "383c599d7fe5d9e0c342cf33412c69acf2ce6a7814fb3ea60f17e507a9c9101e",
+        "probe.wav": "fc16f40dfabe88d8ee9ef82bbe4cd27644051c8aed0bfba57eff4c33c88defaa"
+      },
+      "godot_asset_handoff": "ASSET HANDOFF PASS",
+      "narrative": {
+        "choices": 2,
+        "endings": 2,
+        "nodes": 3,
+        "state_variables": 3
+      },
+      "projects": {
+        "godot-2d": {
+          "existing_output_rejected": true,
+          "smoke": "PLAYTEST PASS",
+          "source_files": 5,
+          "source_sha256": {
+            "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+            "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+            "main.tscn": "9aa2f96cb391157d2f5cce5cff88f9af9d5fc296243e934a5c922712326e7083",
+            "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+            "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+          }
+        },
+        "godot-3d": {
+          "existing_output_rejected": true,
+          "smoke": "PLAYTEST PASS",
+          "source_files": 5,
+          "source_sha256": {
+            "README.md": "01b4f17ccd7a0768e39f4f4a6dd0b12b728b83ad9116a4dc5acf86e64d40edb3",
+            "main.gd": "b2f7cdb1d714e236cbf848cf906c71e9c4af4dd3adf1f83b60707c5eee17373b",
+            "main.tscn": "a674a267009c90e2f64df93ca3334ef9beef37ea00580784c7b8cdd3a9f343d5",
+            "plan.json": "b98cca1fca416764ac2773bd431f410b675d8400a1807217601cfdd49afb02d3",
+            "project.godot": "26a3d57f25dc6efea8b73204b1c9a3c405fe1e312d45c68421d1a3cf8f7d9a10"
+          }
+        },
+        "godot-hd2d": {
+          "existing_output_rejected": true,
+          "smoke": "PLAYTEST PASS",
+          "source_files": 5,
+          "source_sha256": {
+            "README.md": "a6822e58690945a92593988b4a8936f2f426679a7a08ed3a940a45c3035d11d1",
+            "main.gd": "f964ffed193b8b9e9bb06625416e7d674cbdaaa2c2687409a3e602dc3be0d9f1",
+            "main.tscn": "a674a267009c90e2f64df93ca3334ef9beef37ea00580784c7b8cdd3a9f343d5",
+            "plan.json": "a2e6c1eab46abe2dafceb84494cf084e370aacfff7f39c567a7c42b910447ab0",
+            "project.godot": "9589c7d3316560d2d1945a6c8a164dfe4c2e08c8121ddb31bd8bd5c8d9a8bfcf"
+          }
+        }
+      },
+      "triangle_budget_rejected": true,
+      "truncated_png_rejected": true
+    }
+  ],
+  "source_commit": "5cfec259ff8d1577bcbbd362e8e6c7e8bcb24344"
+}
