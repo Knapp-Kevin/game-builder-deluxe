@@ -51,3 +51,7 @@ See [workflow reproduction](WORKFLOW_REPRODUCTION.md) for two independent runs o
 ## Five-priority production qualification (2026-12-31)
 
 See [production qualification](PRODUCTION_QUALIFICATION.md) for two independent repeatable existing-route tests of original UV, four-map material bake, bounded two-bone retarget, 180-tick movement replay and commit-pinned source ZIP with extracted Godot smoke. No new runtime or feature.
+
+## North Star reassessment (2026-12-31)
+
+See [remaining-gap priorities and bounded input/data-pack evidence](NORTH_STAR_QUALIFICATION.md). Existing Godot engine only; no native platform-executable, graphical/human playtest, upstream benchmark or accessibility acceptance.

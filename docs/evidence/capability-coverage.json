@@ -53,7 +53,7 @@
     },
     {
       "name": "UI, accessibility and localization",
-      "references": 6
+      "references": 7
     },
     {
       "name": "Networking and modding",
@@ -61,7 +61,7 @@
     },
     {
       "name": "QA, replay and measurement",
-      "references": 20
+      "references": 22
     },
     {
       "name": "Delivery and provenance",
@@ -3200,6 +3200,33 @@
       "license": "MIT",
       "domain": "Delivery and provenance",
       "source_path": "lib"
+    },
+    {
+      "name": "godot-benchmarks-physics-source",
+      "kind": "source-scope",
+      "repository": "godotengine/godot-benchmarks",
+      "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "benchmarks/physics"
+    },
+    {
+      "name": "godot-benchmarks-navigation-source",
+      "kind": "source-scope",
+      "repository": "godotengine/godot-benchmarks",
+      "commit": "ff8e67af1eac6054f011ee7137163b64bd0bf7fb",
+      "license": "MIT",
+      "domain": "QA, replay and measurement",
+      "source_path": "benchmarks/navigation"
+    },
+    {
+      "name": "gwj-accessible-options-source",
+      "kind": "source-scope",
+      "repository": "godotwildjam/gwj-accessibility-scripts",
+      "commit": "2d530660167af47b3fd85ec9097ac80d292c4010",
+      "license": "MIT",
+      "domain": "UI, accessibility and localization",
+      "source_path": "addons/gwj_accessibility_scripts/options"
     }
   ]
 }

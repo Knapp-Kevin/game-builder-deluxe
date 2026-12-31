@@ -126,3 +126,38 @@ class ReadmeInventoryTests(unittest.TestCase):
             self.assertEqual(entry["license"], license_id)
             self.assertTrue(entry["source_only"])
             self.assertFalse(entry["runtime_enabled"])
+
+    def test_north_star_qualification_and_admissions(self):
+        import hashlib
+        evidence = json.loads((ROOT / "docs/evidence/north-star-qualification.json").read_text())
+        self.assertEqual(evidence["reproducer_sha256"], hashlib.sha256(
+            (ROOT / "tests/reproduce_north_star_checks.py").read_bytes()).hexdigest())
+        self.assertTrue(evidence["input_identical"])
+        self.assertFalse(evidence["pack_identical"])  # Historical negative result, not a promotion gate.
+        a, b = evidence["runs"]
+        for key in ("starter_files", "input_trace_sha256", "changed_trace_sha256",
+                    "first_changed_tick", "first_goal_tick", "released_x"):
+            self.assertEqual(a[key], b[key])
+        self.assertNotEqual(a["pack_sha256"], b["pack_sha256"])
+        for run in (a, b):
+            self.assertEqual(run["input_ticks"], 200)
+            self.assertEqual(run["first_changed_tick"], 100)
+            self.assertEqual(run["first_goal_tick"], 169)
+            self.assertEqual(run["neutral_ticks"], 10)
+            self.assertEqual(run["released_ticks"], 23)
+            self.assertEqual(run["released_x"], 768)
+            self.assertEqual(run["pack_smoke"], "PLAYTEST PASS")
+            self.assertEqual(len(run["starter_files"]), 5)
+            self.assertNotEqual(run["changed_trace_sha256"], run["input_trace_sha256"])
+        entries = {e["name"]: e for e in json.loads(
+            (ROOT / "source-packages.lock.json").read_text())["packages"]}
+        for name, count in (("godot-benchmarks-physics-source", 20),
+                            ("godot-benchmarks-navigation-source", 12),
+                            ("gwj-accessible-options-source", 14)):
+            e = entries[name]
+            self.assertEqual(e["license"], "MIT")
+            self.assertEqual(e["kind"], "git-subtree")
+            self.assertEqual(len(e["files"]), count)
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertIn("FAIL / OPEN", (ROOT / "docs/NORTH_STAR_QUALIFICATION.md").read_text())

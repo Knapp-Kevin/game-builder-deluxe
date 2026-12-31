@@ -1,0 +1,50 @@
+{
+  "godot": "4.8.stable.official.6b1d9928d",
+  "input_identical": true,
+  "pack_identical": false,
+  "python": "3.12.16",
+  "reproducer_sha256": "4f604749b20078c3d6947df1b07dc91de841dcfe41cddcd16b9d143ebdd7f4e4",
+  "runs": [
+    {
+      "changed_trace_sha256": "edf9cef20de15685a52975ab344c15d94e8ed8281b80d5574d7a64f020235528",
+      "first_changed_tick": 100,
+      "first_goal_tick": 169,
+      "input_ticks": 200,
+      "input_trace_sha256": "a533ad2397958adb7cd8f33caf73bcbc63d0a18cfa3d1185004b7a29da5e710b",
+      "neutral_ticks": 10,
+      "pack_bytes": 6044,
+      "pack_sha256": "7552ea2a85c0f9ac4a9a368c278bd5ad33c7612be4a6c2e4f4efb7f5648655aa",
+      "pack_smoke": "PLAYTEST PASS",
+      "released_ticks": 23,
+      "released_x": 768.0,
+      "starter_files": {
+        "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "main.tscn": "9aa2f96cb391157d2f5cce5cff88f9af9d5fc296243e934a5c922712326e7083",
+        "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      }
+    },
+    {
+      "changed_trace_sha256": "edf9cef20de15685a52975ab344c15d94e8ed8281b80d5574d7a64f020235528",
+      "first_changed_tick": 100,
+      "first_goal_tick": 169,
+      "input_ticks": 200,
+      "input_trace_sha256": "a533ad2397958adb7cd8f33caf73bcbc63d0a18cfa3d1185004b7a29da5e710b",
+      "neutral_ticks": 10,
+      "pack_bytes": 6044,
+      "pack_sha256": "31404007f8fd5ce213b9de29b00bda3ab25183efa9f4f661ade7d6b420fa07c8",
+      "pack_smoke": "PLAYTEST PASS",
+      "released_ticks": 23,
+      "released_x": 768.0,
+      "starter_files": {
+        "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "main.tscn": "9aa2f96cb391157d2f5cce5cff88f9af9d5fc296243e934a5c922712326e7083",
+        "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      }
+    }
+  ],
+  "source_commit": "8cd8b9b6db9bd6e99bc48596082626ab76f432db"
+}
