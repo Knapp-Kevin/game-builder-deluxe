@@ -2212,6 +2212,46 @@
       "license_sha256": "c2f9e2f9fd21639e8f8976e56b7df01d6efcc3b003dfd43ca59d4b10616efce7",
       "last_commit_date": "2026-12-31",
       "integration": "Web Audio oscillator/envelope synthesis building blocks for original procedural SFX; no playback or media; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "texturecraft-mesh-map-source",
+      "url": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE-MIT",
+      "license_sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e",
+      "last_commit_date": "2026-11-17",
+      "integration": "Mesh-map sampling, normal/curvature, seam and transfer utilities; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "texturecraft-cage-source",
+      "url": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE-MIT",
+      "license_sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e",
+      "last_commit_date": "2026-11-17",
+      "integration": "High/low-poly bake cage geometry and ray frame; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "texturecraft-ray-tracing-source",
+      "url": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE-MIT",
+      "license_sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e",
+      "last_commit_date": "2026-11-17",
+      "integration": "CPU ray tracing, mesh tracing and hemisphere sampling for mesh-map baking; inert reference only; no runtime, dependencies or assets admitted."
+    },
+    {
+      "name": "in-toto-attestation-models-source",
+      "url": "https://github.com/in-toto/in-toto",
+      "commit": "e352b43ad7cb8915d84c36d791aa61346152a0a3",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "b5c26c8a2ad6dd7cac6646e470a32ee42d23c36124caac4e66c989b6545b2a44",
+      "last_commit_date": "2026-08-27",
+      "integration": "Layout, link, materials/products and metadata models for reproducible handoff evidence; inert reference only; no runtime, dependencies or assets admitted."
     }
   ],
   "mcp_entries": [
@@ -2409,7 +2449,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "d52bb887ee028b40ff25f67fdceb72a7b75b16de6c348c399dcddc285040ed69",
+    "sha256": "06585fb1fbee66a378276568740acd53b24791701cd223aba3c3d867241e99d7",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -4114,12 +4154,36 @@
         "kind": "git-subtree",
         "version": "commit-bdec0320f6ce",
         "commit": "bdec0320f6ce0b805e90c40d8ff3bf3c6b4032e4"
+      },
+      {
+        "name": "texturecraft-mesh-map-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9608a4cbe4c8",
+        "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c"
+      },
+      {
+        "name": "texturecraft-cage-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9608a4cbe4c8",
+        "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c"
+      },
+      {
+        "name": "texturecraft-ray-tracing-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9608a4cbe4c8",
+        "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "a6856a84cb7e7b0ef18ed885641964bbffefa85734a146ae3081d2ad623bc724",
+    "sha256": "af43715fe67c64afba51291d51c1cd26bf6263ca35d54510a4418e9993e0625d",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -4992,6 +5056,14 @@
         "kind": "git-file-selection",
         "version": "commit-a4914a507090",
         "commit": "a4914a5070904c74e0aab13a362794c17785d307"
+      },
+      {
+        "name": "in-toto-attestation-models-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-e352b43ad7cb",
+        "commit": "e352b43ad7cb8915d84c36d791aa61346152a0a3"
       }
     ]
   }

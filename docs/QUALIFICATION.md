@@ -43,3 +43,7 @@ See [engine coverage and verification](ENGINE_STARTERS.md): Phaser and Three.js 
 ## Native engine qualification
 
 See [native engine qualification](NATIVE_ENGINE_QUALIFICATION.md) for Bevy ECS execution, graphical compile checks and the implemented Unity/Unreal qualification runner. Native Unity and Unreal editor execution remains pending.
+
+## Repeatable existing Godot workflow (2026-12-31)
+
+See [workflow reproduction](WORKFLOW_REPRODUCTION.md) for two independent runs of existing original workflow steps, exact input/source hashes, six smoke tests and ten negative cases. No new runtime activation or feature development.

@@ -67,3 +67,30 @@ class ReadmeInventoryTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text()
         self.assertIn(f"all {len(refs)} references from {len({r['repository'] for r in refs})} upstream repositories to {len(data['domains'])} lifecycle domains", readme)
         self.assertIn("docs/CAPABILITY_COVERAGE.md", readme)
+
+    def test_targeted_workflow_evidence_matches_reproducer_and_boundaries(self):
+        import hashlib
+        evidence = json.loads((ROOT / "docs/evidence/workflow-reproduction.json").read_text())
+        self.assertEqual(evidence["reproducer_sha256"],
+                         hashlib.sha256((ROOT / "tests/reproduce_workflow.py").read_bytes()).hexdigest())
+        self.assertTrue(evidence["identical_runs"])
+        self.assertEqual(len(evidence["runs"]), 2)
+        self.assertEqual(*evidence["runs"])
+        for run in evidence["runs"]:
+            self.assertEqual(set(run["projects"]), {"godot-2d", "godot-hd2d", "godot-3d"})
+            self.assertTrue(all(p["smoke"] == "PLAYTEST PASS" and p["existing_output_rejected"]
+                                for p in run["projects"].values()))
+            self.assertTrue(run["truncated_png_rejected"] and run["triangle_budget_rejected"])
+            self.assertEqual(run["godot_asset_handoff"], "ASSET HANDOFF PASS")
+        scopes = {e["name"]: e for lock in ("source-packages.lock.json", "isolated-source-packages.lock.json")
+                  for e in json.loads((ROOT / lock).read_text())["packages"]}
+        for name, count, license_id in (
+                ("texturecraft-mesh-map-source", 16, "MIT"),
+                ("texturecraft-cage-source", 5, "MIT"),
+                ("texturecraft-ray-tracing-source", 9, "MIT"),
+                ("in-toto-attestation-models-source", 6, "Apache-2.0")):
+            entry = scopes[name]
+            self.assertEqual(len(entry["files"]), count)
+            self.assertEqual(entry["license"], license_id)
+            self.assertTrue(entry["source_only"])
+            self.assertFalse(entry["runtime_enabled"])

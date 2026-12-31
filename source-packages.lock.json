@@ -24512,6 +24512,258 @@
           "git_blob": "87f1ee5c596323dff1f5957321b2b50941a75643"
         }
       }
+    },
+    {
+      "name": "texturecraft-mesh-map-source",
+      "version": "commit-9608a4cbe4c8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "source_path": "crates/bake/src/map",
+      "tree_sha": "96ca82150edff9af82cc52ae3880ad9b09fa894b",
+      "files": {
+        "crates/bake/src/map/bake_context.rs": {
+          "sha256": "10298b404e97cf06ae2436e0e30bb53b550509897308a6061431f8a49fc61f79",
+          "git_blob": "bbeb623ecc8e232f13df88cbeafa45ba454a80ac",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/curvature.rs": {
+          "sha256": "e8422d83780f5a31a3429b2b89799660b9524bf9459cd0737635879bf9494f61",
+          "git_blob": "fad35403a586aad2977ac57a5c8cd62ead79a1cb",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/curvature_tuning.rs": {
+          "sha256": "5e2fed9431c16e67a5dd5ae62a6491b53641802ab39a14c32b370c2d79eb2774",
+          "git_blob": "753edfb676b63dc086440814c056e63318a2337d",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/diffusion.rs": {
+          "sha256": "b1b7245fe263be7fb72613ac842bb3d29c1a14c76c0647bd73e9e1849245dae3",
+          "git_blob": "eb59801fec8c28fb602dee46b2868234c91d15f7",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/normal_curvature.rs": {
+          "sha256": "8bd996c0823eed3dd0f240a3d85950a1731ed587e189ad8b3a81a3f91f2e778c",
+          "git_blob": "c96163c708ba8854e6179d8047ddd460d654c0cf",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/normalization.rs": {
+          "sha256": "1afa8e4fee65e408e53e4978efd5a17313ca380a4607c664785182073f3799c0",
+          "git_blob": "b1de98127beaebf80632c844a7459e36867a4928",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/part_key.rs": {
+          "sha256": "c2d01727109fe6c52ae1827d462b0ffcefe2ffdcee3ea5157f0bf07015636442",
+          "git_blob": "bda45809ff7d54f7a0328a070cd8e204fec6e9e0",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/position_projection.rs": {
+          "sha256": "05d7dc6403bc4db8e44eaf39898c3e68069bd6e0593f430deb1766471309f4fd",
+          "git_blob": "eccff2ebc662ae65cee6d65e16b3018b67025c91",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/sample.rs": {
+          "sha256": "575b6fb95f975ac74ecabc58b0655edbf28bdb680425b2b20717cd42e3495169",
+          "git_blob": "2ff9a10ee0b57495c0c2a4c534c63a51c4c439aa",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/sampling.rs": {
+          "sha256": "f6d0a05916af8bf2cd376d21be41921a08f896211731ba022571614fb145fa12",
+          "git_blob": "5f2d26778f6f4b45e71fa870d77934f451b1c473",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/seam.rs": {
+          "sha256": "316553bac0d222f8c576050bf5f95b094e454cb89a4cd2bb25b8534e932c49f9",
+          "git_blob": "4065fd52e903ce6f0fa55f8fba4fbf9fea924148",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/source.rs": {
+          "sha256": "fe49a86e7b95b4873322bc990f4fb3c5a0fb8c42d782256b1e5aa575a3adf619",
+          "git_blob": "c5cd5f3f482baa3f7d26b02ed15c6812a438cf1e",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/texel_grid.rs": {
+          "sha256": "545c8a303129528f90a70043a0dfe2a4117aa854a74d12144a4474c8d0fa5e81",
+          "git_blob": "49e2b5888f4cb1ca5c2716ddf090b7bb941d78db",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/traced.rs": {
+          "sha256": "8efa53d900c8fae994104caf4d60f9c65bf918261e4eb3aec0d296fb98f87f2d",
+          "git_blob": "45107d668735a792f5a3f07ad124061a68ff7ce1",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/transfer.rs": {
+          "sha256": "5a4507da62b520fc344fe326de5dbf73066e73b574c67294204e516a39348df0",
+          "git_blob": "c1200053cae30abaf55ee7089671fb5f471b17e8",
+          "mode": "100644"
+        },
+        "crates/bake/src/map/transfer_keys.rs": {
+          "sha256": "2df8e9bacbee21a17f4e863ea4657d25055893061c55fab82edc5a7b2c5c668e",
+          "git_blob": "69e9b12ab49eacc352dc04e49b71e0c32e4fb6fe",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "bbb029d4c93d0337521bb465c9a632ce6ab287200299ec2b6e4c3702e40cf78a"
+        }
+      ],
+      "provenance_context": {
+        "ATTRIBUTION.md": {
+          "sha256": "6ee6a03342d1918d95c4a8f43eb167576c6b340e5072412bf0907302a963874e",
+          "git_blob": "5d607a5cfe9883d6625533798834c063bc899491"
+        }
+      }
+    },
+    {
+      "name": "texturecraft-cage-source",
+      "version": "commit-9608a4cbe4c8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "source_path": "crates/bake/src/cage",
+      "tree_sha": "aed6bb79a637f5a7f6b658982a1021bcd1a0cd11",
+      "files": {
+        "crates/bake/src/cage/cage_shell.rs": {
+          "sha256": "028cf3a4d24e6ee84fe5c3574edc9903b34a9744351b53baf4c5affa02dca0c8",
+          "git_blob": "07a8eff23b026ab05b459c2e6abff68840834cbe",
+          "mode": "100644"
+        },
+        "crates/bake/src/cage/high_poly_reach.rs": {
+          "sha256": "759d29a189d528df9c6b77eafb6cab73484bd203706875adff9877a79fbadbff",
+          "git_blob": "2f461343f4ac953796bc3168fe2e92eedc34999d",
+          "mode": "100644"
+        },
+        "crates/bake/src/cage/ray_frame.rs": {
+          "sha256": "26276d9207d167dbb0a6fbadd202d8975e6aa30b0ba10cfe94a351facf145560",
+          "git_blob": "e8692cf2dc76cc25d32c7d6586f01676670f2865",
+          "mode": "100644"
+        },
+        "crates/bake/src/cage/ray_start.rs": {
+          "sha256": "5dbee2c8ead891753bdae9598d8a04b6182ccdbb0c4873ee4053296567117c68",
+          "git_blob": "c0c3923a189934d3ba3a695d3872b7f21814a5bc",
+          "mode": "100644"
+        },
+        "crates/bake/src/cage/vertex_reach.rs": {
+          "sha256": "7e3993c3f5c9971ebd6b9b6fc4cfee7a369a525772b0d35ba4e136c733420615",
+          "git_blob": "34adea927871c7f9c5722415ab06be1343f40a73",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "bbb029d4c93d0337521bb465c9a632ce6ab287200299ec2b6e4c3702e40cf78a"
+        }
+      ],
+      "provenance_context": {
+        "ATTRIBUTION.md": {
+          "sha256": "6ee6a03342d1918d95c4a8f43eb167576c6b340e5072412bf0907302a963874e",
+          "git_blob": "5d607a5cfe9883d6625533798834c063bc899491"
+        }
+      }
+    },
+    {
+      "name": "texturecraft-ray-tracing-source",
+      "version": "commit-9608a4cbe4c8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/thepixopik/texturecraft",
+      "commit": "9608a4cbe4c87ed0b47a45bce414396a52cf696c",
+      "source_path": "crates/bake/src/tracing",
+      "tree_sha": "269e2753767a446c2ed38ebd7848f42f16e13b4d",
+      "files": {
+        "crates/bake/src/tracing/cpu_scene.rs": {
+          "sha256": "057f34e1e04bf9dbcb4b229cf25eb73d1eecbe0ed8ce56329d738a0e51800335",
+          "git_blob": "12f85f8bd0553e487ca645387f6eb87d9fee95f3",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/cpu_tracer.rs": {
+          "sha256": "ce2bed8f08fdbcefd6c46d5a8e42f10b45a4be4b87a5014fdeaa65bc43de7eff",
+          "git_blob": "5276e6aadb226daa20bce910a533b29c29d82080",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/hemisphere.rs": {
+          "sha256": "7c779b98d2b29451d614243af19aa3b62729703d035388e7c31bae0a5ec3f7fd",
+          "git_blob": "25d63e0c13e601788cbf10909c900c9a89ef42ea",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/query.rs": {
+          "sha256": "c7fac1c1ad9848fea4b703916c6cc79f25a8b47f5c3956369281d9c6682928d3",
+          "git_blob": "a42e7091f2e3a7d21cc9b2e40a566471b7c4718e",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/ray.rs": {
+          "sha256": "678fe89c585a0a975896e7fd608283b82dc3c903059075aa2caeb38e0b85970d",
+          "git_blob": "85303f1ea02bcf61781e16127e8bc33759130a71",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/ray_kind.rs": {
+          "sha256": "01b8ebdccdd1ea1e207f73f44526a7e15b746793d9ee47a2a108b2680736e6d3",
+          "git_blob": "1ce6eed933685dd06a7ad820949e74fbcd3a3537",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/ray_scene.rs": {
+          "sha256": "16f568dcdcf23b80b9cc98dc4b4c22fc7341df7326bb8d716ce673a874de0863",
+          "git_blob": "9a8004523797ba332cbde8430f7d8e47e4ce3b36",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/trace_mesh.rs": {
+          "sha256": "d8cef165aebdff472eeeebda0e8528aaf110f2a4c6523f6160d12781da2173d1",
+          "git_blob": "f4db3b14ae4011f9e3916602f6d75f8420f3e726",
+          "mode": "100644"
+        },
+        "crates/bake/src/tracing/tracer.rs": {
+          "sha256": "2c5047f046cd51326a4a769c47bc125062f74d89742fa81a31de75e8d67766d5",
+          "git_blob": "cda49f138dc73d5c3edb872aeba28694d81fa88f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "e633935a680147c92dcb2c5ab7a0b2b27310f271a37805ed5f0b031c213b682e"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "bbb029d4c93d0337521bb465c9a632ce6ab287200299ec2b6e4c3702e40cf78a"
+        }
+      ],
+      "provenance_context": {
+        "ATTRIBUTION.md": {
+          "sha256": "6ee6a03342d1918d95c4a8f43eb167576c6b340e5072412bf0907302a963874e",
+          "git_blob": "5d607a5cfe9883d6625533798834c063bc899491"
+        }
+      }
     }
   ]
 }

@@ -602,3 +602,17 @@ Star counts not re-observed. Source-only references, no runtime enabled.
 | [PolyBake](https://github.com/metarex21/PolyBake/tree/7336c32216efb5e171825a9db991bb84fc4dbee4) (2026-01-07) | MIT exact root LICENSE | Held: standalone root Python source alongside archive; no complete bounded subtree admitted under existing policy. Blender external prerequisite. |
 
 See [complete registry crosswalk](docs/CAPABILITY_COVERAGE.md).
+
+## Targeted reproducible workflow and mesh-map alternatives (2026-12-31)
+
+Exact upstream pins/license files inspected; stars not re-observed.
+
+| Candidate / exact pin and date | License | Disposition / prerequisite |
+|---|---|---|
+| [texturecraft-mesh-map-source](https://github.com/thepixopik/texturecraft/tree/9608a4cbe4c87ed0b47a45bce414396a52cf696c) (2026-11-17) | MIT | crates/bake/src/map (16 files); source-only; reviewed external dependencies and native host required for any later execution. |
+| [texturecraft-cage-source](https://github.com/thepixopik/texturecraft/tree/9608a4cbe4c87ed0b47a45bce414396a52cf696c) (2026-11-17) | MIT | crates/bake/src/cage (5 files); source-only; reviewed external dependencies and native host required for any later execution. |
+| [texturecraft-ray-tracing-source](https://github.com/thepixopik/texturecraft/tree/9608a4cbe4c87ed0b47a45bce414396a52cf696c) (2026-11-17) | MIT | crates/bake/src/tracing (9 files); source-only; reviewed external dependencies and native host required for any later execution. |
+| [in-toto-attestation-models-source](https://github.com/in-toto/in-toto/tree/e352b43ad7cb8915d84c36d791aa61346152a0a3) (2026-08-27) | Apache-2.0 | in_toto/models (6 files); source-only; reviewed external dependencies and native host required for any later execution. |
+| [UVAtlas](https://github.com/microsoft/UVAtlas/tree/3a7eaedb26dec6c1a5b5321692b6da2a6902cd4c) (2026-04-22) | Exact MIT LICENSE | Archived; isochart attribution unresolved, reference only. |
+| [DirectXMesh](https://github.com/microsoft/DirectXMesh/tree/e7265b13be07af36f1d2bbf5e3260ac9b610bb62) (2026-12-16) | Exact MIT LICENSE | Mesh cleanup/normal/tangent/optimization useful; cache optimization attribution and full scope review pending. |
+| [Material Painter](https://github.com/alla2001/material-painter/tree/f176e6c7d86779d0f944482c11346d772a2291b3) (2026-11-18) | Exact GPL-3.0 LICENSE | Rejected from bundling; independently licensed external route only. |
