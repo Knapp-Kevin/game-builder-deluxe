@@ -402,7 +402,7 @@
       "license": "MIT root",
       "license_file": "LICENSE",
       "license_sha256": "7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322",
-      "integration": "External source reference only: 20,697 tracked files, extensive generated media and third-party runtime/resources not individually cleared.",
+      "integration": "Complete 11-file MIT Blender domain source reference: skill metadata, distillation prompts, retrieval adapter and MCP implementation. Inert only. In-process bpy and arbitrary Python execution incompatible with active external-process and authority boundaries; generated skill corpus, assets, dependencies and runtime excluded.",
       "last_commit_date": "2026-12-02"
     },
     {
@@ -829,7 +829,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "17f94ff8b58835d326d4664e5c021b6b22601dd56cd360cad773ca8a1ea27de2",
+    "sha256": "75b17bf9d33831cca926c8c2c3a1c2f2f8eff3b8e6ffffcb88eb95c2495d2cbf",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -1510,6 +1510,14 @@
         "kind": "git-subtree",
         "version": "commit-939f346cf3a8",
         "commit": "939f346cf3a8e2173834d46fe6979ae42a0d4cc2"
+      },
+      {
+        "name": "resource2skill-blender-domain",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-1d562f932f65",
+        "commit": "1d562f932f65a7fe7ecfc40f946ad97b4b4dc866"
       }
     ]
   },

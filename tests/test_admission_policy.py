@@ -522,3 +522,15 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         for url in ("https://github.com/Knapp-Kevin/sonic-rift", "https://github.com/Knapp-Kevin/optic-rift"):
             self.assertIn(url, (ROOT / "README.md").read_text())
             self.assertIn(url, (ROOT / "docs/EXTERNAL_REFERRALS.md").read_text())
+
+    def test_resource2skill_blender_domain_inert(self):
+        lock = json.loads((ROOT / "source-packages.lock.json").read_text())
+        scope = next(e for e in lock["packages"] if e["name"] == "resource2skill-blender-domain")
+        self.assertEqual(scope["commit"], "1d562f932f65a7fe7ecfc40f946ad97b4b4dc866")
+        self.assertEqual(scope["tree_sha"], "e9083ba0f63b6a9d1bc227c69e9a89b117588a39")
+        self.assertEqual(len(scope["files"]), 11)
+        self.assertTrue(all(p.startswith("domains/blender/") for p in scope["files"]))
+        self.assertEqual(scope["license"], "MIT")
+        self.assertTrue(scope["source_only"])
+        self.assertFalse(scope["runtime_enabled"])
+        self.assertIn("86 scoped MIT source/package references", (ROOT / "README.md").read_text())

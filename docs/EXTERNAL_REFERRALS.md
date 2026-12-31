@@ -36,11 +36,11 @@ The conditions are capability-based routing judgments, not performance benchmark
 
 Owner-approved on December 30, 2026. Calendar-day milestones use the original request date (Eastern time); no response is a hold, not implicit permission. Review/prepare one owner-approved follow-up at day 7; defer blocked material at day 14; mark indefinitely deferred at day 30 if unanswered. Reopen on sufficient provenance evidence. Do not wait to qualify independent alternatives.
 
-| Request | Day 7 (review) | Day 14 (defer if unresolved) | Day 30 (indefinite deferral) |
-|---|---|---|---|
-| [Sculta #1001](https://github.com/wrong-nebula/sculta/issues/1001) | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
-| [Vecto3d #43](https://github.com/lakshaybhushan/vecto3d/issues/43) | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
-| [GameFactory #121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
+| Request | Status verified Dec 31, 2026 | Day 7 (review) | Day 14 (defer if unresolved) | Day 30 (indefinite deferral) |
+|---|---|---|---|---|
+| [Sculta #1001](https://github.com/wrong-nebula/sculta/issues/1001) | Open; 0 comments | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
+| [Vecto3d #43](https://github.com/lakshaybhushan/vecto3d/issues/43) | Open; 0 comments | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
+| [GameFactory #121](https://github.com/OpenDCAI/GameFactory-3A/issues/121) | Open; 0 comments | Jan 6, 2027 | Jan 13, 2027 | Jan 29, 2027 |
 
 | Blocked capability | Independent source route | Boundary |
 |---|---|---|
@@ -63,3 +63,7 @@ Owner-approved on December 30, 2026. Calendar-day milestones use the original re
 | Trinity / Blub | [Trinity](https://github.com/jamportz/Trinity/tree/a019599f4ab7a8de7b6d138fc87093e53b6d6424), [Blub](https://github.com/Wumpf/blub/tree/939f346cf3a8e2173834d46fe6979ae42a0d4cc2) | Trinity RNG from Hachisuka and an earlier forum remains held; Blub pressure code references Zlib-licensed gpu-fluid and unlicensed comparator, and renderer cites external tables. Blub’s separate two-file conservative-hull voxelization directory is MIT source-only; no other shader adoption or activation. |
 
 All routes remain source-reference or evaluation-only. No adoption of restrictive source, runtime installation, replacement implementation, public follow-up or feature expansion authorized by this record.
+
+**Owner-directed fluid provenance deferral (December 31, 2026):** Trinity PRNG, Blub pressure/screenspace/volume shaders, remaining libfluid solver/mesher, jeantimex 3D FLIP and FXAA remain held. Existing admitted scopes and the GameFactory clarification calendar remain unchanged; reopen on new credible evidence. No follow-up posted.
+
+**Skill distillation reference:** [Resource2Skill Blender domain](https://github.com/microsoft/Resource2Skill/tree/1d562f932f65a7fe7ecfc40f946ad97b4b4dc866/domains/blender) offers metadata, selection and distillation patterns. All 11 files are locked MIT source-only; do not invoke its direct in-process bpy arbitrary-code server or ingest generated skills/media. Existing external Blender runtime boundaries remain mandatory.

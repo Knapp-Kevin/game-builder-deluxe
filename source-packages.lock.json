@@ -13884,6 +13884,76 @@
           "git_blob": "2235e426a43db3237f6579a7fcfbfc605fb8cace"
         }
       }
+    },
+    {
+      "name": "resource2skill-blender-domain",
+      "version": "commit-1d562f932f65",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/microsoft/Resource2Skill",
+      "commit": "1d562f932f65a7fe7ecfc40f946ad97b4b4dc866",
+      "source_path": "domains/blender",
+      "tree_sha": "e9083ba0f63b6a9d1bc227c69e9a89b117588a39",
+      "files": {
+        "domains/blender/agent_hooks.py": {
+          "sha256": "6a05017e98ce451008ae89da001d082d4145a56df7f3f23058f1984e2bee0c95",
+          "git_blob": "29cfcb5a29c30c2160b47be6a9647dd9d218d458"
+        },
+        "domains/blender/agent_prompt.md": {
+          "sha256": "26e7a9e1390d490890b40b3e6a80bc895c9be7b733bce3a8781ce070d84f3f91",
+          "git_blob": "6e7b217a61859e67f7c53ed97da7f611f0791aad"
+        },
+        "domains/blender/capabilities.json": {
+          "sha256": "f1be49f818d634089b5c8aa2a0df5179a374c2d5194c28327fd7d0c534c49413",
+          "git_blob": "122cd6200405c0c141b556cf7cc9b521d2a5f47e"
+        },
+        "domains/blender/distiller_prompt.md": {
+          "sha256": "7fb8a6b2b7d7bfaa9b9193fe5b84b51579fa2bc14a15c758838e61bc0707e7da",
+          "git_blob": "1543bee76c86abcb576c68799ade3db1a21ac8bf"
+        },
+        "domains/blender/domain.yaml": {
+          "sha256": "7ab533be037629525d0f2f6b76ef43d4b34a163857b4cc693308dae29e914122",
+          "git_blob": "9ead7f8a8b8930422ce498dc273e62456756958f"
+        },
+        "domains/blender/mcp_server/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        "domains/blender/mcp_server/blender_engine.py": {
+          "sha256": "39daf3fc292d11d020b4fe0f5771062b8d79c538ebb633d4743652b61a2db4e4",
+          "git_blob": "f70f564ca4d659d36abdfd568046fe4c7805efbf"
+        },
+        "domains/blender/mcp_server/requirements.txt": {
+          "sha256": "be88bb93829227bed19e28b3e903e3bf1c40506987bb09a09d213de82383b384",
+          "git_blob": "10f61da5d9129fdd5feb46f5ae9c4e852c56d485"
+        },
+        "domains/blender/mcp_server/server.py": {
+          "sha256": "22fcd9132223df509d4bed13aa5d91420cc671157b9a45eba30589029d49c164",
+          "git_blob": "638d63156c39e25836a642d39430a113d0b9097e"
+        },
+        "domains/blender/tools_fallback.json": {
+          "sha256": "d2ef12f67ed5262139ef149ee1406315e07d7c53de46c3d2a0783687685f5cbe",
+          "git_blob": "8fe15918c8e4c0f4031dfa28fe7542e9cb7c60aa"
+        },
+        "domains/blender/wiki_adapter.py": {
+          "sha256": "b2cc13ca7223d4291a7ab65874f23ab8ba24c01ae1f3cecc7816657b03ad94fa",
+          "git_blob": "b956eb6e88894e7638289fbae7966d8e24bb941a"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c615e363f35eff4c6864649a3eb8829382cf8811b7b990e79954d8cfae9d3e11",
+          "git_blob": "7456d3f2114e190b6e1637a87337eb8e002efdfa"
+        }
+      }
     }
   ]
 }
