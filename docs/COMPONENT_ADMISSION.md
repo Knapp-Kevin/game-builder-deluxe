@@ -542,3 +542,22 @@ New source-only admissions, no runtime promotion. Exact file and tree identifier
 - **Meshoptimizer and xatlas:** current complete source scopes remain held. Historical Meshoptimizer v0.12 `a2cb4feef2bea20a326d30c2715da631d09a069c` exact MIT LICENSE.md, source still cites external rasterization and index-codec implementation material. Do not infer clearance from older tag. The selected independent glTF Transform wrapper is not a substitute for qualifying the actual codec.
 
 Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 105 MIT scoped references, 78 isolated Apache references (200 total). Fourteen additional MIT scopes covering 129 files. No beneficiary-project references, feature development, new runtime, engine-control surface or upstream communication.
+
+## Four-layer source qualification (2026-12-31)
+
+38 complete MIT source subtrees, 385 text files; exact Git blob IDs and SHA-256 hashes, controlling licenses and applicable inline notices retained. No bundled upstream implementation, new Gitlinks, installation, or runtime activation.
+
+- **[beehave](https://github.com/bitbrain/beehave/tree/fe589153fa780a3f88989578ceb5f539afffb7c2)**: `addons/beehave/nodes` (58).
+- **[limboai](https://github.com/limbonaut/limboai/tree/fb3ff803e97c0f0fd49f57c9b7ffb1f949f2c048)**: `bt/tasks` (88).
+- **[BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP/tree/4a4d1ca18c2fba690e950ec2ef0a883c49162346)**: `src/controls` (13), `src/decorators` (7), `include/behaviortree_cpp/controls` (13), `include/behaviortree_cpp/decorators` (14).
+- **[FastNoiseLite](https://github.com/Auburn/FastNoiseLite/tree/785f37a9ad76e283586a379675085f2063ae03f7)**: `Cpp` (2), `CSharp` (2), `C` (2), `Java` (2), `GLSL` (2), `HLSL` (2), `Rust/src` (1), `JavaScript/src` (1), `Haxe` (2).
+- **[DeBroglie](https://github.com/BorisTheBrave/DeBroglie/tree/27b37fa7a54f7c532b52634622f36eddd2a3c7da)**: `DeBroglie/Wfc` (13), `DeBroglie/Topo` (15), `DeBroglie/Models` (8).
+- **[colyseus](https://github.com/colyseus/colyseus/tree/0af533733a63f141b77fdfef45ea3376209a6d18)**: `packages/core/src/input` (3), `packages/core/src/rooms` (3), `packages/core/src/matchmaker` (6), `packages/core/src/serializer` (3), `packages/transport/ws-transport/src` (3), `packages/testing/src` (3), `packages/loadtest/src` (1), `packages/shared-types/src` (2).
+- **[schema](https://github.com/colyseus/schema/tree/82fffb5c48b0dcb3ec2613773fc822933c6d87b3)**: `src/encoder` (15), `src/decoder` (7), `src/types` (12).
+- **[enet](https://github.com/lsalzman/enet/tree/5aa1b688acc939f315307eb5e59df109638dbcdd)**: `include/enet` (9).
+- **[gdUnit4](https://github.com/MikeSchulze/gdUnit4/tree/264f025235efb8e77024795fb555132c32291890)**: `addons/gdUnit4/src/core/execution` (16), `addons/gdUnit4/src/core/runners` (6), `addons/gdUnit4/src/core/discovery` (5), `addons/gdUnit4/src/core/parameters` (6), `addons/gdUnit4/src/fuzzers` (7), `addons/gdUnit4/src/asserts` (22).
+- **[Gut](https://github.com/bitwes/Gut/tree/cf45f668709d988346e766afee916d4169a9283b)**: `addons/gut/cli` (6), `addons/gut/double_templates` (5).
+
+Boundaries: Beehave and gdUnit4 package-specific licenses retained, GUT controlling license is under addons/gut; BehaviorTree.CPP and LimboAI inline author notices retained, FastNoiseLite per-port grants retained. DeBroglie credits WaveFunctionCollapse; its exact MIT comparator notice is retained without admitting that repository. Colyseus core utility code, Schema encoding (notepack attribution; upstream license retrieval unavailable), all full runtimes, dependencies, bundled assets and unreviewed scopes remain held. ENet headers do not constitute its native implementation. iv4xr-framework has no completed controlling grant. No runtime, network load or gameplay test executed.
+
+Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 143 MIT scoped references, 78 isolated Apache references (238 total). No feature development or upstream communications.

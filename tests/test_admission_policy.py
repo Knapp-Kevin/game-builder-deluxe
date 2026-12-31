@@ -533,7 +533,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         self.assertEqual(scope["license"], "MIT")
         self.assertTrue(scope["source_only"])
         self.assertFalse(scope["runtime_enabled"])
-        self.assertIn("105 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())
 
     def test_targeted_discovery_source_locks(self):
         lock = json.loads((ROOT / "source-packages.lock.json").read_text())
@@ -546,7 +546,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertEqual(e["license"], "MIT")
             self.assertTrue(e["source_only"])
             self.assertFalse(e["runtime_enabled"])
-        self.assertIn("105 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())
 
     def test_five_layer_source_locks(self):
         lock = json.loads((ROOT / "source-packages.lock.json").read_text())
@@ -567,4 +567,16 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertFalse(e["runtime_enabled"])
         self.assertEqual(scopes["ozz-080-animation-source"]["commit"], scopes["ozz-080-animation-headers"]["commit"])
         self.assertNotEqual(scopes["ozz-current-animation-headers"]["commit"], scopes["ozz-080-animation-source"]["commit"])
-        self.assertIn("105 scoped MIT source/package references", (ROOT / "README.md").read_text())
+        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())
+
+    def test_four_layer_source_locks(self):
+        lock = json.loads((ROOT / "source-packages.lock.json").read_text())
+        expected = {'beehave-behavior-nodes': 58, 'limboai-behavior-tasks': 88, 'behaviortree-cpp-source-controls': 13, 'behaviortree-cpp-source-decorators': 7, 'behaviortree-cpp-header-controls': 13, 'behaviortree-cpp-header-decorators': 14, 'fastnoise-lite-cpp': 2, 'fastnoise-lite-csharp': 2, 'fastnoise-lite-c': 2, 'fastnoise-lite-java': 2, 'fastnoise-lite-glsl': 2, 'fastnoise-lite-hlsl': 2, 'fastnoise-lite-rust': 1, 'fastnoise-lite-javascript': 1, 'fastnoise-lite-haxe': 2, 'debroglie-wfc': 13, 'debroglie-topo': 15, 'debroglie-models': 8, 'colyseus-input': 3, 'colyseus-rooms': 3, 'colyseus-matchmaker': 6, 'colyseus-serializer': 3, 'colyseus-ws-transport': 3, 'colyseus-testing': 3, 'colyseus-loadtest': 1, 'colyseus-shared-types': 2, 'colyseus-schema-encoder': 15, 'colyseus-schema-decoder': 7, 'colyseus-schema-types': 12, 'enet-network-headers': 9, 'gdunit4-execution': 16, 'gdunit4-runners': 6, 'gdunit4-discovery': 5, 'gdunit4-parameters': 6, 'gdunit4-fuzzers': 7, 'gdunit4-asserts': 22, 'gut-cli': 6, 'gut-double-templates': 5}
+        scopes = {e["name"]: e for e in lock["packages"] if e["name"] in expected}
+        self.assertEqual({name: len(e["files"]) for name, e in scopes.items()}, expected)
+        for e in scopes.values():
+            self.assertEqual(e["license"], "MIT")
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertNotIn("colyseus-schema-encoding", {e["name"] for e in lock["packages"]})
+        self.assertIn("143 scoped MIT source/package references", (ROOT / "README.md").read_text())

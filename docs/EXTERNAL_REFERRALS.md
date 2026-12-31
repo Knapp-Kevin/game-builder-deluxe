@@ -91,3 +91,14 @@ Other new root-license-screened leads are in the research matrix. No feature wor
 | Optimization and interchange | [glTF Transform](https://github.com/donmccurdy/glTF-Transform/tree/18cd42c548ffce8b7697fada34bd334816a86c33) | Five MIT scopes for interchange, meshopt wrapper, quantization and instancing; no codec or complete functions package cleared. |
 
 Reference-only routes are not installed, loaded, or automatically executed.
+
+## Four-layer source reference routes (2026-12-31)
+
+| Capability | Upstream routes | Boundary |
+|---|---|---|
+| Behavior trees | [Beehave](https://github.com/bitbrain/beehave), [LimboAI](https://github.com/limbonaut/limboai), [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) | MIT nodes and tasks, controls/decorators only. Separate native and engine compatibility review required. |
+| Procedural generation | [FastNoiseLite](https://github.com/Auburn/FastNoiseLite), [DeBroglie](https://github.com/BorisTheBrave/DeBroglie), [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | First two have scoped MIT locks; third is provenance/reference only, not admitted. |
+| Networking | [Colyseus](https://github.com/colyseus/colyseus), [Schema](https://github.com/colyseus/schema), [ENet](https://github.com/lsalzman/enet) | Selected MIT locks; no server, socket, schema encoding, native ENet implementation or dependencies activated. |
+| Automated tests | [gdUnit4](https://github.com/MikeSchulze/gdUnit4), [GUT](https://github.com/bitwes/Gut), [Colyseus](https://github.com/colyseus/colyseus) | MIT scoped references; runner/editor and load testing separate. iv4xr-framework is a research-only lead without a controlling license. |
+
+Exact pins and exclusions are in the research matrix and admission register. No automatic execution.
