@@ -19987,6 +19987,1363 @@
           "git_blob": "ea8b9383e10d6dbc3083982d8e464a0ec34933cd"
         }
       }
+    },
+    {
+      "name": "maaack-input-remapping-nodes",
+      "version": "commit-8b7a0ca27af8",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Maaack/Godot-Input-Remapping",
+      "commit": "8b7a0ca27af8f96aebc294c942e8f368fc43dd62",
+      "source_path": "addons/maaacks_input_remapping/base/nodes",
+      "tree_sha": "e27fa43dbfdec052b2c455b2a42b6b1d02a58f11",
+      "files": {
+        "addons/maaacks_input_remapping/base/nodes/config/app_settings.gd": {
+          "sha256": "f60af2bf790b688c346fd96bafb77ed59d56824f7565b354177b5b31c4f2aaa9",
+          "git_blob": "b235caa4b52cbf9aec4ba688da9a3957ded5f815",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/config/app_settings.gd.uid": {
+          "sha256": "8b24f093485a0a68763209fb3a673ced998ce94ed6b0357bdae462a1ad54aadb",
+          "git_blob": "ed60455515b4c92b92691812c410c1286e8e9949",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/config/player_config.gd": {
+          "sha256": "c2b4b2e9f1eeb7dc281813b874d39ad57eed996baf443da8d2c3b726279f0295",
+          "git_blob": "3501a7de6f7d3dcf9a1e21334a0e4f8dbb81c59c",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/config/player_config.gd.uid": {
+          "sha256": "a590b0b11f9021435f2925fa3b1429159fc7fa7994eb595f026a780c29ea1038",
+          "git_blob": "37212e77ae1a8985b1f4f00db83584f6e62b1853",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/config/start_up/start_up.gd": {
+          "sha256": "b2d57100f34ab23f38d1b3161ffe4aeeb6a5d9bc8315dc913d85f432f81299b0",
+          "git_blob": "5cad1cd3127e5bf0192195a7abaf186f77ab491f",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/config/start_up/start_up.gd.uid": {
+          "sha256": "e731772b395ef5a06df51201d249c0a79b53fa88203a25405461d8e40fa8c93a",
+          "git_blob": "8aab32161a58497e59bfcb4ec0627f55718dbaa8",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/config/start_up/start_up.tscn": {
+          "sha256": "2fd5817c17be031a013a63d147e9703effac61f826fe3df101cbfa1ee2fb2b60",
+          "git_blob": "992fd23a52793d4b4e72d5fea2fff64de650e818",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_device_table.gd": {
+          "sha256": "6678a05fcf23e60668e3808f6829f2ddf6d1c858b3f3ddab66483d6dd6868d75",
+          "git_blob": "3855dcf1843f45d31a4f8984562aa56b7aeffcca",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_device_table.gd.uid": {
+          "sha256": "5b36f8778ea8cac94f4dae8a91510020e0d2fb099bb355293e2c4bb98d739711",
+          "git_blob": "f294cb82078641b1d5db4e9364004f78ab5e3c9b",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_device_table.tscn": {
+          "sha256": "c57237dc637683c2deeac3c1c225eea4927b6b13b3f38cf8e71b84514f37294f",
+          "git_blob": "f689701e6da72b9b2804e6a155c3feb647238c32",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_table.gd": {
+          "sha256": "a0dfb56071402874cb536560dbd5ec2b88a44c9a4442e0713e47386eca5f1c84",
+          "git_blob": "0b5fbedf42813956be6be6fb6089482f81062a84",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_table.gd.uid": {
+          "sha256": "e33f6b6f9d06e8fc407126b722f586fb2d2ed9ae8fdfc27030764d8dd1e3ffa5",
+          "git_blob": "920d4f89fda87c052f71f6647953518585edfdb5",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_table.tscn": {
+          "sha256": "7e4e1b271796416e4cd0e6f0ca68cae07cb80deb37f1d075717b457cdf6ffc7f",
+          "git_blob": "602f057a0a597b1ffd2675429fbadb0774cb26a1",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_tree.gd": {
+          "sha256": "64d3cd5fa3f82ddfd9ab86526c4f0c0e82aafd78a167a7c6d7424af6524e6a6c",
+          "git_blob": "d93065464a640fdfaec6d22cfed46165c3aa56fe",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_tree.gd.uid": {
+          "sha256": "9892e322b55d760a3ac5b8a9d015b02a2bf31aadd4aba331d63e3a787346255c",
+          "git_blob": "d09dd25dbe085130ea93fb1a86f6f82b7340f20c",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_actions_tree.tscn": {
+          "sha256": "4845d327a67ab5b66896e288b6f6ec24b39cf38a309ec1c90edf6e0fd46c72a4",
+          "git_blob": "adcc4a0d320e3bb8348426825bea135378c58fd3",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_icon_mapper.gd": {
+          "sha256": "f56bb4bd58d782c23e589e29386c83b333650d914873d64db401ce321f8a281a",
+          "git_blob": "4bf450b0b08d08e55e9cffb40eccb8f104bcad2d",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_icon_mapper.gd.uid": {
+          "sha256": "780e7d0e495e9835f72ec2f173e5d774390e8439f04290d47ae54de30423eeb5",
+          "git_blob": "4a8d67b3a48da9f76ea2dbdce259b0d754bb4a5a",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_icon_mapper.tscn": {
+          "sha256": "a4c7a7ffa62f60ca4191e34cd2956dd167833be031701367abd6d297758794f1",
+          "git_blob": "96f963f9ca1c7ca255f3994cd6f2429db05a1f1f",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_options_menu.gd": {
+          "sha256": "70b62ba2ef36ddcca1ad5eb65be9a1a2e96073881f88491d2c1ec0566c76b8e4",
+          "git_blob": "bb07ab221abbc3319ffac8fdc7954caf3583ecdf",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_options_menu.gd.uid": {
+          "sha256": "0180d761b824e7f8d77f7aec7a9b70779afb7d9262785467983e88cd4fe5529c",
+          "git_blob": "72cfa78e5c53f4dc943bc40af6aec26f33015f3c",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/input_options_menu.tscn": {
+          "sha256": "a8ccc68c5182498e357c45edd7484ed3728f9e4d64a76e2fd3bedaf010ccfd78",
+          "git_blob": "055f5c6c27b7738966dbdb463f7d7f702b6975a7",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/key_assignment_window.gd": {
+          "sha256": "99899de3bf4e191faf95261b8a769a93451a589e93bebcf0166d0c178c6c38ef",
+          "git_blob": "202bfefc9759ff7f75b6b698ad7a6bf9c1c2c3d9",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/key_assignment_window.gd.uid": {
+          "sha256": "dd1b10421b0aaa57545f6c1a3a521ef24a2f94204c0327fb0a89b57af703b841",
+          "git_blob": "b34806b5dc1db9500b4f0faf0d1bc0f6b73d97f6",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/menus/options_menu/input/key_assignment_window.tscn": {
+          "sha256": "eeaa06d3ab926167124691efe6723b1a2fd0ae662b3b8ea603063031e669bc8c",
+          "git_blob": "9059f0ee946b5882a75982a1e8488a1f6c84ef79",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/utilities/capture_focus.gd": {
+          "sha256": "f90369fccc768dfcce8713afbc655268724917e677f4e841572cb7f4fde84d1b",
+          "git_blob": "4095eb2820cd9e440bcf7b5dd0809571064c640d",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/utilities/capture_focus.gd.uid": {
+          "sha256": "fab11fe649626447bb1e371afc1e74a29b4b063957330e35f011e000a59f2463",
+          "git_blob": "b0eccabcd0da8549dea1bf681ab5b9d3a9e93184",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/utilities/file_lister.gd": {
+          "sha256": "e05af0f2ced655a163d2524c425a0b88f85e8766c89e32899d609fc5dcf01395",
+          "git_blob": "30c3e1d741d59a61da7d7c0392ca895c890c149f",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/utilities/file_lister.gd.uid": {
+          "sha256": "1f785c97020187e375746bf40e63be9c97ab9bfd9e7d55854c0dea70d6d13d8c",
+          "git_blob": "ae15737e2f46103b415f88431aabc6ba03e44b97",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/utilities/input_helper.gd": {
+          "sha256": "925189031e78e2558c30844cac850b89ea767d1c9fcefb32eab657bb2c2cfa57",
+          "git_blob": "5992c87706cf21b5fadd44f3c5f265d226719824",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/utilities/input_helper.gd.uid": {
+          "sha256": "d77a9d43dc5291d0d22077599c79bf30a7655a0cdfb297e538efede715a39ca0",
+          "git_blob": "7dbb6ea5a1570c4144891539d8233445321e2266",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/confirmation_popup_window_panel.gd": {
+          "sha256": "3f7941cfb734f6515a5ef372e674a9d2fb54bdc8ebafeb9dae858b2eb55dee48",
+          "git_blob": "cb1fb41c06456394f2ea7bb7e0a6cddc1160ce11",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/confirmation_popup_window_panel.gd.uid": {
+          "sha256": "8da3039cb9068b739a7d9b2b7237275e089703fd09c6dac53cce0003a6fab441",
+          "git_blob": "5d647aa8c3f21ede66a80905bd082714c6484cba",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/confirmation_popup_window_panel.tscn": {
+          "sha256": "6646b48308acf401aabe4aecaa5769b2e57b0db49c966581d5094397a24ebd8c",
+          "git_blob": "e016d1cd3ba9a88ef8b72d8285997b6ac073f195",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/popup_parent.tscn": {
+          "sha256": "cfdaf21b15352b68ca2d08f5d9eba0bcc4696ac31ee64b930fdbada66e5235a5",
+          "git_blob": "14cf07a3bb6f3a308252e157cb80e85464080a5c",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/popup_window_panel.gd": {
+          "sha256": "dfd11bd93f3b22fd872bf56cfad57c27ea03c7a774b948e3d8fe1738f381c2c2",
+          "git_blob": "52aba2231a84e80aa028d8b90d24b5a5a2ada8c1",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/popup_window_panel.gd.uid": {
+          "sha256": "071f19150124d1e869528638c5af602d6a0de7ea0bce2caead4c2cef415fb73c",
+          "git_blob": "4a7fdb997cf303e929421e69637f6598b40366ee",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/popup_window_panel.tscn": {
+          "sha256": "98c9844e3ad8a5f300793a264da32bf7e50a391901a1e15ab2a76c077da60478",
+          "git_blob": "863fb12298318d84b570b7850520f35ae6624031",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/popup_window_scene_container.gd": {
+          "sha256": "00f191e476db705dff850d0deeeeab7269e986b841f94da9ee251aa44b0d056a",
+          "git_blob": "fb988bb0130743f5c23a9e3c2eb09da5fa3e198b",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/popup_window_scene_container.gd.uid": {
+          "sha256": "2bd068897257750fefa39ffc96b7028abefcea4e14b0ec31c7284037767ab1b0",
+          "git_blob": "c049d95d7d8491a270b4d87036d557305a63d26f",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/popup_window_scene_container.tscn": {
+          "sha256": "ad3bad5795da42ca1cc2aa66bd7094a4ea5a4a89c8723af77e2c666c76b03ff2",
+          "git_blob": "a50706863330fefd5efaf19aed39db448c65f3d8",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/window_panel.gd": {
+          "sha256": "84ee372cf020c65c9911f1b2270a22535177dd07063ffede8f995f4908bb4940",
+          "git_blob": "d0b7a8238ae7cc4021f9cddc6f73d2b832a54909",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/window_panel.gd.uid": {
+          "sha256": "c8d4af088a3ee63f5059bc3a3ae17cd76d09751956c2c7764ba4fe58a9f6a8bf",
+          "git_blob": "49e53805c253c56cff0e67ac243d78e6b6310342",
+          "mode": "100644"
+        },
+        "addons/maaacks_input_remapping/base/nodes/windows/window_panel.tscn": {
+          "sha256": "8e48e1e60781e50bda33b8040d39417f9ebdb74f28ef020a632095d370e47e3e",
+          "git_blob": "17ff804d62283616659a8d81a9c7d67643f9c0d2",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "43209eee620ea92309fce4eba7025d01963708238a8b848a323b15a8c67f3b5d"
+        },
+        {
+          "path": "addons/maaacks_input_remapping/LICENSE.txt",
+          "sha256": "43209eee620ea92309fce4eba7025d01963708238a8b848a323b15a8c67f3b5d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "62dcbbd0f0a83a3d7c7450f6c86eaca0e4c409e0caf8f2159c1973242eb01bd7",
+          "git_blob": "4f464e1b5c494e0841199ec6b7cf8c9c0afe84a8"
+        }
+      }
+    },
+    {
+      "name": "savekit-persistence-source",
+      "version": "commit-9ca2dabdfd24",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/fernforestgames/godot-savekit",
+      "commit": "9ca2dabdfd24712a2ad60b76d0a04e5a981b6e4a",
+      "source_path": "addons/savekit",
+      "tree_sha": "527c75b80cd4e7e30bf408232beaba13dd409a50",
+      "files": {
+        "addons/savekit/LICENSE": {
+          "sha256": "9fe23d405bbf6220de1914b9970d6b6c83dd53fa65f275a5a5dde513ebc99435",
+          "git_blob": "5cbc966558ef5d5e39ba93ae7405d9a84d3b8918",
+          "mode": "100644"
+        },
+        "addons/savekit/README.md": {
+          "sha256": "1732a4df85767dbfbdddd364212e7bb04cdecc8d57507d7497dee78953c9469b",
+          "git_blob": "754f576dc2e43b6af5e4d943b6fb1f2bafc05d7f",
+          "mode": "100644"
+        },
+        "addons/savekit/binary_deserializer.gd": {
+          "sha256": "d22123cbd536476df15ce433f0ef7a33c03f605ff9a0bf45a55fd9878db916de",
+          "git_blob": "2964c331ae7bf554c4475b9c5d4187d8c9b1810c",
+          "mode": "100644"
+        },
+        "addons/savekit/binary_deserializer.gd.uid": {
+          "sha256": "8a29e19a022a9a1fb4358c409bbbb5c831d67034dce44e8f7d739b85697e530e",
+          "git_blob": "c7e31e271652ab2fa71c067d9a9f0cb374d06f5e",
+          "mode": "100644"
+        },
+        "addons/savekit/binary_serializer.gd": {
+          "sha256": "083e6e5fa934a5c85a720a8bea60cb5c4754582706ee484e9cd68db702a4055c",
+          "git_blob": "eb94f8571754e901362424f620ac0d654c35fa70",
+          "mode": "100644"
+        },
+        "addons/savekit/binary_serializer.gd.uid": {
+          "sha256": "d3bc46619511b614a4e70cbb54576a9c2610a9a41827889a298f1d9c648b7066",
+          "git_blob": "99f018020dfe6e88a891f4f10c372f6cb9a88ceb",
+          "mode": "100644"
+        },
+        "addons/savekit/deserializer.gd": {
+          "sha256": "c6e9c21f64f432f381c846215cadaf640a3994d980ebce37587b90a335305fb7",
+          "git_blob": "4fc7fa56d3ac8beecc14d39a6861d55d1be47ca9",
+          "mode": "100644"
+        },
+        "addons/savekit/deserializer.gd.uid": {
+          "sha256": "41c3d2f93cde85fa844afbc0cc7f2f83e9bc0c83163c2617fb51c8e2762ab776",
+          "git_blob": "3f49190c101466117cdd3db727130e28a73edd37",
+          "mode": "100644"
+        },
+        "addons/savekit/json_deserializer.gd": {
+          "sha256": "33a773b88b48004a763a43d3ae994058a8400e3411167a60d05fe6be2e8af6e1",
+          "git_blob": "e0c4ae29931c21e60e40d3f4f0713b64c4717c18",
+          "mode": "100644"
+        },
+        "addons/savekit/json_deserializer.gd.uid": {
+          "sha256": "8766ff6ad8cbd05e8c0bf8bf29a4973dac4b9450e58a50669f3eaacf485d2315",
+          "git_blob": "d0c8b6fb1f5774e67ccc91c22403c8acb093e987",
+          "mode": "100644"
+        },
+        "addons/savekit/json_serializer.gd": {
+          "sha256": "a9fea1944e9006bf12cba70c636ec70a94315c014d7cbe3c60f3760d5c60efdb",
+          "git_blob": "b1dc07abb0dbe8faef1bf3a8ca9b297606d15810",
+          "mode": "100644"
+        },
+        "addons/savekit/json_serializer.gd.uid": {
+          "sha256": "1908e71c5adcc2d68442acba9316c78a1062fde2c3f25b7ed738938660b87749",
+          "git_blob": "84bd643e5188a6a808143674cbfe89c5a3c746f7",
+          "mode": "100644"
+        },
+        "addons/savekit/plugin.cfg": {
+          "sha256": "2bb19cea4ff66a31f8fe621abdd9e2300a84a71e7cf1e49e1bb62c28ecfa6691",
+          "git_blob": "b603bf3a0472db8c7e6258924d714cab5dce8f9d",
+          "mode": "100644"
+        },
+        "addons/savekit/plugin.gd": {
+          "sha256": "4012617717f233ab55065bd616ff9b1720380ca4b43a9df124ba68f1419341f6",
+          "git_blob": "d3c308b74e9d41a12feb6c17d3ab8c605b861879",
+          "mode": "100644"
+        },
+        "addons/savekit/plugin.gd.uid": {
+          "sha256": "c428993371f9d67e99a822952d8fead53d697f358120a7ad345fc298d68ad146",
+          "git_blob": "cfca2d31d87503f7d89ef85a7adb232a6a591bb2",
+          "mode": "100644"
+        },
+        "addons/savekit/reflection_utils.gd": {
+          "sha256": "cf1e12236ac7166b14c872e940337995960aaeb41d6ed2e403841799e3fab56d",
+          "git_blob": "9ece08ce2e0a610d63996c5af7bc752eab33d987",
+          "mode": "100644"
+        },
+        "addons/savekit/reflection_utils.gd.uid": {
+          "sha256": "05dc6bc1cf7f447a89d8967b144cd2bea735929865cd70b65e0d3c0ee56910d4",
+          "git_blob": "20d452d9679b41c4231ad71e1a8804203b3f9a75",
+          "mode": "100644"
+        },
+        "addons/savekit/resource.gd": {
+          "sha256": "efd6f8b32bddf1e1d3c7996d6b2e9fb35291c51781d2f1fc639553c46c12e1ad",
+          "git_blob": "fe7b3b0ab4346c3300d0f9f19261b3360b0458d6",
+          "mode": "100644"
+        },
+        "addons/savekit/resource.gd.uid": {
+          "sha256": "4f69c4ffe0ce05c6fe95c05853b30c1b026988484d030ba9b71f51fbb763ef25",
+          "git_blob": "8700265a26ae94ebb7dade3b4c8ea197276b0d6f",
+          "mode": "100644"
+        },
+        "addons/savekit/resource_utils.gd": {
+          "sha256": "4178f12f48ab4b39c0c217140d4bf3523e43a60fc2b9768b755d31a6c0a1e5d1",
+          "git_blob": "e3ecb6a20c23cabe4691de5e2d6fcf617cdfcc8b",
+          "mode": "100644"
+        },
+        "addons/savekit/resource_utils.gd.uid": {
+          "sha256": "d60181824a6306d8625b4319338b70753446262895a78fb70ea2012da43c4c4e",
+          "git_blob": "ccd018555d237d3279099c2d2c89cbe08bcc81c8",
+          "mode": "100644"
+        },
+        "addons/savekit/save_game_file.gd": {
+          "sha256": "17280e422c2220315da8808e1ca772acfc89652c6c722a13131db22cbe0ab05b",
+          "git_blob": "17673b822b3346388fa4d997d9e9ae6f2f2799e7",
+          "mode": "100644"
+        },
+        "addons/savekit/save_game_file.gd.uid": {
+          "sha256": "620bebbf3a30a0ce6588bf1d8d49dd957139f91fe6ed466f827d624b81ce8845",
+          "git_blob": "2f384a54da2ce8c69d15f79dec487b498ecca787",
+          "mode": "100644"
+        },
+        "addons/savekit/save_manager.gd": {
+          "sha256": "fbd0a65a4fb22dbf205b6bdd5715afc7d036787457b0e941244804d7cdc6bcf8",
+          "git_blob": "897a52ad730cd1f735b82582a9d8b4585b03e26e",
+          "mode": "100644"
+        },
+        "addons/savekit/save_manager.gd.uid": {
+          "sha256": "c479ea8921c8b0a0df6c6d4dc097b270037f8026c282d35a6439cdf96dd0cda3",
+          "git_blob": "57091afcd934d60f2804b917083337c782560735",
+          "mode": "100644"
+        },
+        "addons/savekit/serializer.gd": {
+          "sha256": "e6f9bef132cfd13843f8280c1b6989121c4e3cd324f34a3067e1d622ab017f3a",
+          "git_blob": "d473fe31e524a8b142cdcb744300b8a75b7dfdfd",
+          "mode": "100644"
+        },
+        "addons/savekit/serializer.gd.uid": {
+          "sha256": "069e3267657417339b12efa56c5380f4a4f3bf7d5d9ec4d863e3bf55cbfd59f6",
+          "git_blob": "26cc2c834df5a82772f1b2ed7a276034bfa1f4cb",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "9fe23d405bbf6220de1914b9970d6b6c83dd53fa65f275a5a5dde513ebc99435"
+        },
+        {
+          "path": "addons/savekit/LICENSE",
+          "sha256": "9fe23d405bbf6220de1914b9970d6b6c83dd53fa65f275a5a5dde513ebc99435"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "1732a4df85767dbfbdddd364212e7bb04cdecc8d57507d7497dee78953c9469b",
+          "git_blob": "754f576dc2e43b6af5e4d943b6fb1f2bafc05d7f"
+        }
+      }
+    },
+    {
+      "name": "free-tex-packer-filters",
+      "version": "commit-4db4e8e6bab0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "source_path": "filters",
+      "tree_sha": "ff6e4bd808644b27f3ed31e0e73afaba8c142fb8",
+      "files": {
+        "filters/Filter.js": {
+          "sha256": "38db44c0c3d2c5136c63104a18fdc90495eccfcac2066a78454f8a274ca647fa",
+          "git_blob": "c3cf360b9bb9178951a393ab1b2ec126471d7f16",
+          "mode": "100644"
+        },
+        "filters/Grayscale.js": {
+          "sha256": "5a1383035a0f941cd6f6963062cace136ad0a41d64495e9c1c5ec8f165964a7d",
+          "git_blob": "f799cbb38fc24c26f7fe6b67e6268f542dc036ec",
+          "mode": "100644"
+        },
+        "filters/Mask.js": {
+          "sha256": "31a993a903a3eb5109a79c07ed23d5df7d6a5efc97125083009f008c66cbf028",
+          "git_blob": "47a86fea854d95a78b8308399999916976d852a0",
+          "mode": "100644"
+        },
+        "filters/index.js": {
+          "sha256": "26f5ec2a0bb4ff729732d0e05775511d1d606bf492a15a90614063e11ec4cc1b",
+          "git_blob": "08e4f522d814ea7a64d4c9f0cb45d58ae727693a",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "c4d6fd68a937f984a8f68d99e8070326866d10e4ee471bbb823e73d7bf63ca02"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "d5b19bac36e4fd640e9315ed67b63ec51f895f1bdc1e52e0a6a2b5be32007f04",
+          "git_blob": "4256213c59045bfdef395edab7ba985669c3319c"
+        }
+      }
+    },
+    {
+      "name": "free-tex-packer-math",
+      "version": "commit-4db4e8e6bab0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "source_path": "math",
+      "tree_sha": "02774d74027cafbf12703630e5cec3001754c5e7",
+      "files": {
+        "math/Rect.js": {
+          "sha256": "0f7d74f2d053ae75db96b183d2e146ebd63eb7c8ec53e0eab8a6244d66a2636c",
+          "git_blob": "19c71c0e2dd4d7c3b10dc01b0c0903b22bfe202e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "c4d6fd68a937f984a8f68d99e8070326866d10e4ee471bbb823e73d7bf63ca02"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "d5b19bac36e4fd640e9315ed67b63ec51f895f1bdc1e52e0a6a2b5be32007f04",
+          "git_blob": "4256213c59045bfdef395edab7ba985669c3319c"
+        }
+      }
+    },
+    {
+      "name": "free-tex-packer-utils",
+      "version": "commit-4db4e8e6bab0",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "source_path": "utils",
+      "tree_sha": "764c30f0584a06d27df81caa9daae2b2ce030c78",
+      "files": {
+        "utils/TextureRenderer.js": {
+          "sha256": "df748e3f6545a7a20acb970cb2ce6b95ccc44968ad89c82b6f1711d11a5a182d",
+          "git_blob": "3c8a6d91988d4f0c3807b705a0d93b59e55ca302",
+          "mode": "100644"
+        },
+        "utils/Trimmer.js": {
+          "sha256": "182c8f04daaf3b9057ddde0a4ab735949ae45df2a2e21a2a5142c9b7d9da3b38",
+          "git_blob": "ed18aac87e7899802d323b1deef320cc1dbfe9d6",
+          "mode": "100644"
+        },
+        "utils/imageFormats.js": {
+          "sha256": "cc285957ff2486041a5f33a4016066bb1a5436478ac14854e84290410b13583e",
+          "git_blob": "66ae8ba4ffea211c424d96be12ced322de032090",
+          "mode": "100644"
+        },
+        "utils/jimp.js": {
+          "sha256": "a5e792c5303b2cc25e35f7921576b31f4a35fc819edd48c05ae2a1e9dd57f4b4",
+          "git_blob": "65353a80024b392ae8b3786eb67d0cafdf36494f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "c4d6fd68a937f984a8f68d99e8070326866d10e4ee471bbb823e73d7bf63ca02"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "d5b19bac36e4fd640e9315ed67b63ec51f895f1bdc1e52e0a6a2b5be32007f04",
+          "git_blob": "4256213c59045bfdef395edab7ba985669c3319c"
+        }
+      }
+    },
+    {
+      "name": "rect-packer-skyline-source",
+      "version": "commit-4391696bdcf1",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/kryptan/rect_packer",
+      "commit": "4391696bdcf1ac71bd8f5768735233b282edcb02",
+      "source_path": "src",
+      "tree_sha": "48f3f83d819651040f2cfe7308991e8d385b22b4",
+      "files": {
+        "src/lib.rs": {
+          "sha256": "3b940e9f7537b1072f54ef262a02ae8c19edf7a45a3c65df4fddc59261c6f241",
+          "git_blob": "8ee81915e5efde340d61a041de7bd0dd8c162929",
+          "mode": "100644"
+        },
+        "src/packer/mod.rs": {
+          "sha256": "0a09245e02f0f4f638463884357232630c361f54dbc18609ae9877cd1e8503b8",
+          "git_blob": "85bec3bd2a5ae5b77d164d6c1bce5643009a9f22",
+          "mode": "100644"
+        },
+        "src/packer/packer.rs": {
+          "sha256": "84758ce7c6119bb1d009da6b13f418e051c124e723481594efbbc3330f8ec040",
+          "git_blob": "7349d0aaf2246957600aa8b1ecd3dcd0cbf3c394",
+          "mode": "100644"
+        },
+        "src/rect.rs": {
+          "sha256": "22e02d13a41b22c4169f8e4fd9191997bb20456167ee34fc1e4f181842a305c3",
+          "git_blob": "5b6d52c7c5281716d836d2d2aeb7a8c487b09252",
+          "mode": "100644"
+        },
+        "src/test.rs": {
+          "sha256": "a2a26af1f6f4234d37cf9cbaf46674e788b21fcd6924495f48697af64a2ddbbf",
+          "git_blob": "f208171d0328c3a0a8df8bcf982627798d8303f7",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "4861ba69e71266ace2e9540de46018e33a7527abe253a9cf0b43b945f17c952d"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3156a415f72cdde44a3e142452622c2742d9a1134b39062f8bb80606f4e4b719",
+          "git_blob": "dc51511020665ae4074f0102be990ca55751f015"
+        }
+      }
+    },
+    {
+      "name": "pixijs-sound-htmlaudio",
+      "version": "commit-b059b1d23f0a",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "source_path": "src/htmlaudio",
+      "tree_sha": "34b395775394cf2833e134c8387d472af4de78ab",
+      "files": {
+        "src/htmlaudio/HTMLAudioContext.ts": {
+          "sha256": "69ffc57b0e906812433548d757177e535d3a53b82abb9f13f5cb4171930bcda2",
+          "git_blob": "29680c878c0b397c8bfbc47f551be90d70ee99f2",
+          "mode": "100644"
+        },
+        "src/htmlaudio/HTMLAudioInstance.ts": {
+          "sha256": "48280fc9f0bb36865073d8eab53e735362b06ece9178a29ec5e873910492d11f",
+          "git_blob": "3717b486ed10e67ea02d144c1365da07f9cb567e",
+          "mode": "100644"
+        },
+        "src/htmlaudio/HTMLAudioMedia.ts": {
+          "sha256": "7437d72f1c3d46e341f73bd2def3663c8678923ab26fc071971ea9d326d29e7e",
+          "git_blob": "76a8ca597a90b4427cf2f4d517be1744e56808fc",
+          "mode": "100644"
+        },
+        "src/htmlaudio/index.ts": {
+          "sha256": "67da018e475c7e97217af675da6aee4e526f1d1a17ce56449e8bc7611c96a056",
+          "git_blob": "6da864783c3afb9e8ab911942b7538fdbb19b11f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c3fd702718bb8ffa8920106342079bb6b8ab0e8ebb64cc34fc3b473e5a055f0a",
+          "git_blob": "185ea5e86363b0e92b1266cc611518e5ac7e5576"
+        }
+      }
+    },
+    {
+      "name": "pixijs-sound-interfaces",
+      "version": "commit-b059b1d23f0a",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "source_path": "src/interfaces",
+      "tree_sha": "5b06d0620a99d085efdfbd08ca231380d1095206",
+      "files": {
+        "src/interfaces/IMedia.ts": {
+          "sha256": "2d9857b2b43371f2edf1db862091bfbef2512ff1293bb2a2baccd46cb86da710",
+          "git_blob": "48b2e87f2c5ae3b27a96c4ee357587841469698c",
+          "mode": "100644"
+        },
+        "src/interfaces/IMediaContext.ts": {
+          "sha256": "e2d5a980275cdebcbb5fe4b8aea9a4d0f318a938f4805869c4a5850fc98b31e3",
+          "git_blob": "2b6e7cb97d9180b9f75c3807465e80d575f177ac",
+          "mode": "100644"
+        },
+        "src/interfaces/IMediaInstance.ts": {
+          "sha256": "fcb3eb279066d924f04fba0ec0e4d713df7d86d44de2b22d8706532e2a8def5f",
+          "git_blob": "15c8a09cde5b52e5cf5f13e8b84693836498f556",
+          "mode": "100644"
+        },
+        "src/interfaces/index.ts": {
+          "sha256": "a107dee236c4646806017f28dc9bcb99aac64e6e8c09953d688016b7bef2f3c9",
+          "git_blob": "4bedba798be49e139665e564af565b92effe7991",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c3fd702718bb8ffa8920106342079bb6b8ab0e8ebb64cc34fc3b473e5a055f0a",
+          "git_blob": "185ea5e86363b0e92b1266cc611518e5ac7e5576"
+        }
+      }
+    },
+    {
+      "name": "pixijs-sound-utils",
+      "version": "commit-b059b1d23f0a",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "source_path": "src/utils",
+      "tree_sha": "f469b075d6f6984b85d88c7918c7494eb095d4cb",
+      "files": {
+        "src/utils/index.ts": {
+          "sha256": "cfa723ed9e1a9ba3db681ced095783590040f4064d4c007a4ca01ef38bb080a1",
+          "git_blob": "ab14a33e99983df5488113b93e728278bd52d4bb",
+          "mode": "100644"
+        },
+        "src/utils/playOnce.ts": {
+          "sha256": "bbbaa1447ec3594757b8719e6eb09554cfd0a2eb3d7369fcff5b347dfbcf01c9",
+          "git_blob": "982aa1b82f44cd57e40f9b597d37ba9c8b03d92a",
+          "mode": "100644"
+        },
+        "src/utils/render.ts": {
+          "sha256": "e42a2fc3c04127d9d74508f9295bacc41058ff94f46d57ade5d67c69fe698233",
+          "git_blob": "af62681867e461d6fd15ab292e29e31867c46e7c",
+          "mode": "100644"
+        },
+        "src/utils/sineTone.ts": {
+          "sha256": "f56c651b8e8073731a8bcc6e026a92f08f215c035322424f36de4e3f3d955afa",
+          "git_blob": "55c32e3d1101f397acf7848a8bdd41051a8d5310",
+          "mode": "100644"
+        },
+        "src/utils/supported.ts": {
+          "sha256": "1605e6bb3d0461b24f7eab23bd19835cb79256eb0f43580e77642398828fcfd6",
+          "git_blob": "14296b132887582e4bc6ec486de2c531761a08d4",
+          "mode": "100644"
+        },
+        "src/utils/withoutUndefined.ts": {
+          "sha256": "5b0a665b85fb41a09d85337a7fff786c801db83b7dbb02d289e93e66d2fbbcf0",
+          "git_blob": "27099c987c8ce56563e621b8a0f85a7699f3c016",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c3fd702718bb8ffa8920106342079bb6b8ab0e8ebb64cc34fc3b473e5a055f0a",
+          "git_blob": "185ea5e86363b0e92b1266cc611518e5ac7e5576"
+        }
+      }
+    },
+    {
+      "name": "pixijs-sound-webaudio",
+      "version": "commit-b059b1d23f0a",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "source_path": "src/webaudio",
+      "tree_sha": "219f1be041926e47bc03e4ad4223bc1e8b3f5038",
+      "files": {
+        "src/webaudio/WebAudioContext.ts": {
+          "sha256": "76c6bbd831b3cab0e6eed707b0d37c27a042c5be896dd4d03eb3c52ca0ad7310",
+          "git_blob": "4ec6c9d687ff87c5ccdee13d19afd2b307041701",
+          "mode": "100644"
+        },
+        "src/webaudio/WebAudioInstance.ts": {
+          "sha256": "2d18eb72e7519519231f0816039fe88486329f6b459913e2ac28406e33ff8b77",
+          "git_blob": "dc07cfc4e874754cd6e4f36d3918d8e091f98865",
+          "mode": "100644"
+        },
+        "src/webaudio/WebAudioMedia.ts": {
+          "sha256": "017e5fe69b5fdf7c02ca70cd4ba93de1c1af58b551e049c73be6e82563c1853b",
+          "git_blob": "13f0bb21cfb7ed9e83f00ff8f12a2e24dac5c45e",
+          "mode": "100644"
+        },
+        "src/webaudio/WebAudioNodes.ts": {
+          "sha256": "85ca115638c850e5856987238f99bbd7bb2fa5a2b0ec1bb7d2faac27c86319e1",
+          "git_blob": "6d6722088e2eaf60346028432c2e9ad30d292d05",
+          "mode": "100644"
+        },
+        "src/webaudio/WebAudioStreamInstance.ts": {
+          "sha256": "d81ce3679f002e98635bd143fab94e79982733daff9e746e7f5b320efd64a21b",
+          "git_blob": "43ae6c30edbeb9f6d201c1970c3771a7f67fbb7b",
+          "mode": "100644"
+        },
+        "src/webaudio/WebAudioStreamMedia.ts": {
+          "sha256": "f4c7a63d1a13c9935856f29c0cf4d34abc7778471d6810a150e5e5a51398ca3e",
+          "git_blob": "7e8e0c553d9b91e3866a20c32aa22ee09a9c6bb2",
+          "mode": "100644"
+        },
+        "src/webaudio/WebAudioUtils.ts": {
+          "sha256": "0d7bb08ec8fd76a64f2d34f733cd105a1b75c9c63bfedeb891cc2efcc27cd231",
+          "git_blob": "682b0dcd194ba591583458ecb2bd29d00ee57eb5",
+          "mode": "100644"
+        },
+        "src/webaudio/index.ts": {
+          "sha256": "40ebaec27c41ca2773ef91a94d90f43d552e3dcccec201fc4338b766a4e24678",
+          "git_blob": "3addf662e3f40c54652378e10f02df462c431f17",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c3fd702718bb8ffa8920106342079bb6b8ab0e8ebb64cc34fc3b473e5a055f0a",
+          "git_blob": "185ea5e86363b0e92b1266cc611518e5ac7e5576"
+        }
+      }
+    },
+    {
+      "name": "yoga-layout-core",
+      "version": "commit-62721f25844f",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/facebook/yoga",
+      "commit": "62721f25844f01a5a3a62c3b140096aa21223f4f",
+      "source_path": "yoga",
+      "tree_sha": "036c3425d2b0b1be8440d700f95e27011fdccd03",
+      "files": {
+        "yoga/CMakeLists.txt": {
+          "sha256": "5d977ad158594eff9e5626877ebd71aa2c9ab41c387204705a7a351b993acfff",
+          "git_blob": "e329063613c237a7cffe302c0d7a83dd94204820",
+          "mode": "100644"
+        },
+        "yoga/YGConfig.cpp": {
+          "sha256": "0b53b646b9da2c65a6e21018bd4c3ad6a89e098662c3e11333982bb29badea6d",
+          "git_blob": "b3a82e1adb1a044f216675a36fe539a247d966d1",
+          "mode": "100644"
+        },
+        "yoga/YGConfig.h": {
+          "sha256": "fbe95115f77092670d83d0bc1222cbad26a55fafa0c3f7fcf6c599c6540dd60a",
+          "git_blob": "9baec289112339fea83f226999f90e94b3a8e4f8",
+          "mode": "100644"
+        },
+        "yoga/YGEnums.cpp": {
+          "sha256": "6e684a85e633ba9a1f74125ac166c367263fac7b1052694c4f4c2e23c005547e",
+          "git_blob": "52cac2ffc0a31d57463af433374223ece0df219d",
+          "mode": "100644"
+        },
+        "yoga/YGEnums.h": {
+          "sha256": "0921a9e49513b8e1273413f8003e4afa980c9e7da0337bfb1834f749b4f656cd",
+          "git_blob": "3467f639e0ecb30b9d479a1323338122ee7bd995",
+          "mode": "100644"
+        },
+        "yoga/YGMacros.h": {
+          "sha256": "4b3f1bc3662a59fb339b7e1cab38a08a4518df3bce7bdb1ccc9546fdda87badc",
+          "git_blob": "d7ee31b6522357eb93567da9196df7d9e92e9e83",
+          "mode": "100644"
+        },
+        "yoga/YGNode.cpp": {
+          "sha256": "3bbc946b3cf93e88f0c8a2866bebbcde63768edadba1b833cb8a8a19f6de9583",
+          "git_blob": "db1b892a96f6fb845b8dd86545c5471a82191b4e",
+          "mode": "100644"
+        },
+        "yoga/YGNode.h": {
+          "sha256": "4e5b208b7dd43990f4c27ac56fef266c98af8cf894f0bd55510fcd5a49d4220c",
+          "git_blob": "a28a96381d58d9fc2b5bce83eef4ee8f9d90d291",
+          "mode": "100644"
+        },
+        "yoga/YGNodeLayout.cpp": {
+          "sha256": "c4645e1ebbaa4c607ba92dd53bf8bb18ec1ed289e7dfdc7c5de9968d8b981487",
+          "git_blob": "50c8766ebdb97f6aacfbd6639a4bc530445c2d14",
+          "mode": "100644"
+        },
+        "yoga/YGNodeLayout.h": {
+          "sha256": "4ac26f94d45b7e5143cf170f1a6c0c876dba5c2e15b74ef41d33d7c92bb4b06c",
+          "git_blob": "bddf21938cf2b1970ed1d49fcffb184564163e07",
+          "mode": "100644"
+        },
+        "yoga/YGNodeStyle.cpp": {
+          "sha256": "67b702b123e4a2c800b1b0f4324dc8d07c1aee5372f26eccb4adb26f4e962e11",
+          "git_blob": "7f23eba6d80cf433c04d8f0a588043600543cc9c",
+          "mode": "100644"
+        },
+        "yoga/YGNodeStyle.h": {
+          "sha256": "134b9edf9e73f35610d97f4078fa394f09277d32506cfd7ab8a5e073dbd5cbfc",
+          "git_blob": "d9a745ff98e948d3242ed3047927f14d5b7c5877",
+          "mode": "100644"
+        },
+        "yoga/YGPixelGrid.cpp": {
+          "sha256": "45770680e6033742b1555083e7a84fa98ac0dc763a19aed00a8ca3500f500084",
+          "git_blob": "a855a292c2d665da2ae62a4908b664ae01c7d390",
+          "mode": "100644"
+        },
+        "yoga/YGPixelGrid.h": {
+          "sha256": "7269d6b5a680676467c7a16c1e364e61bc80d547cae93848e3ce6e9873ae5e44",
+          "git_blob": "e2a6aeb6989e532dd5b3ff1f521948d4164700ad",
+          "mode": "100644"
+        },
+        "yoga/YGValue.cpp": {
+          "sha256": "966afe5fcc70abff0201efc66140dcbe4a2d1548ea98be645a434dffb0247fda",
+          "git_blob": "7a469b9cc409fd9db192e06d50e61243025c95f7",
+          "mode": "100644"
+        },
+        "yoga/YGValue.h": {
+          "sha256": "909ba6f527d3d7a878ccbc9508b1d206bd981fdbf6578c9b088f29730d12ff15",
+          "git_blob": "138135229b9609781548d78735856403aa795dfb",
+          "mode": "100644"
+        },
+        "yoga/Yoga.h": {
+          "sha256": "25de158823dab078a6a1e2e2b43e97a9a33e27cf3621b396ce1abe83fd605892",
+          "git_blob": "97f05ed3eade39b32b45ef33422391179ebdaae0",
+          "mode": "100644"
+        },
+        "yoga/algorithm/AbsoluteLayout.cpp": {
+          "sha256": "4a575260f221abfd5744e397ae04e85e214d651ef30a2eb2257c45e2f605696c",
+          "git_blob": "e4143e1487be176e04eb92164a015c678e9fdbe2",
+          "mode": "100644"
+        },
+        "yoga/algorithm/AbsoluteLayout.h": {
+          "sha256": "9f9637dce062ba6c24c02cb8e22ae0a963d8a65262fb26e887467e3214d85f86",
+          "git_blob": "584a586a0400c7c0c61825b003ab2a0d6bd4d65d",
+          "mode": "100644"
+        },
+        "yoga/algorithm/Align.h": {
+          "sha256": "5459f8861c7098425e84d2ed5790b67a1f3402600d7c2d6de2e97c9f890d1215",
+          "git_blob": "b12ae7fd532b213ce3c22f0d194276bf8f5e49c6",
+          "mode": "100644"
+        },
+        "yoga/algorithm/Baseline.cpp": {
+          "sha256": "d0261692ac77ce8dff3fef15d4c73bf9e42b9d664eb04a5a217dba127c02e37c",
+          "git_blob": "e1e94947462b32493fd80c5c0e226a4555f2a8b0",
+          "mode": "100644"
+        },
+        "yoga/algorithm/Baseline.h": {
+          "sha256": "3cfb60c71170ed125d93705d8bb7be0d19d0a8e6b786d9534fca0746657b7e42",
+          "git_blob": "c95ffd0f040b05b6e45b5b063c5322b25d8fe8bb",
+          "mode": "100644"
+        },
+        "yoga/algorithm/BoundAxis.cpp": {
+          "sha256": "d9f9c7945b7dc2eba740ecf80e1c944d17cc916a37491a59516e80fb47720864",
+          "git_blob": "361f879b3a0262471ea8ddc3fc3e75bbc0c0a90f",
+          "mode": "100644"
+        },
+        "yoga/algorithm/BoundAxis.h": {
+          "sha256": "33a991483a83b84350656a1917ef246361cad2e32c7dc7b44f5c74d2c0601fbe",
+          "git_blob": "c3f751c2166b88c59f3f966a3bd650c7f55c4824",
+          "mode": "100644"
+        },
+        "yoga/algorithm/Cache.cpp": {
+          "sha256": "04c65ec3791f456cb32634075fd7c63cfc3685bea1421dea8fd9bf647b62884a",
+          "git_blob": "24f60c50f195d499b8f8de1830ae1dcff8685a3d",
+          "mode": "100644"
+        },
+        "yoga/algorithm/Cache.h": {
+          "sha256": "c3bd0bd08e15ef7ccec618c6679c7ff0062ffcb68234d47001826997eed1a0df",
+          "git_blob": "c46176c0d628771bcf739de4f961e42d5d5a09ef",
+          "mode": "100644"
+        },
+        "yoga/algorithm/CalculateLayout.cpp": {
+          "sha256": "a676b3ecc60b6c482a5df83617055cec207bad489c260ed89a620a93f212349f",
+          "git_blob": "3e22301c2c1490ef0cab16f8b11377159dc22c13",
+          "mode": "100644"
+        },
+        "yoga/algorithm/CalculateLayout.h": {
+          "sha256": "d2ea382c338d522abfd721f4de0db3a2098a1e8fde699838b7c82c6decfed2d3",
+          "git_blob": "6637eee9f17fee805ca9b276f3c96c2306f20641",
+          "mode": "100644"
+        },
+        "yoga/algorithm/FlexBasis.cpp": {
+          "sha256": "2a4b83d8cdf780df35eddb92328c2f2040c9816402fc2b22cbb840bb6b5f1535",
+          "git_blob": "6a59c4ab4f07a49130b7fe5abe4367f3ceba3939",
+          "mode": "100644"
+        },
+        "yoga/algorithm/FlexBasis.h": {
+          "sha256": "a67e6e6b6c96ed39040b1dcd05b542584e529542c80fec26c7f304b4fe1fe5dc",
+          "git_blob": "577e82ffc6eaa0cf01f0fc7a98fbfa30fb0302ec",
+          "mode": "100644"
+        },
+        "yoga/algorithm/FlexDirection.h": {
+          "sha256": "5e4777d388d1d24a9a2eacdf885d7a752979e8eedf1f980a150cc265cd2e61a0",
+          "git_blob": "e76d0d7fc658637ccb28212ea6df7c1047c39eb8",
+          "mode": "100644"
+        },
+        "yoga/algorithm/FlexLine.cpp": {
+          "sha256": "b9475d5e9a422043c9a03fad3598456af7a0d325bb9c704bd7d80846241866ae",
+          "git_blob": "7b14231489db51768b366d2cd6f944d53f3832fa",
+          "mode": "100644"
+        },
+        "yoga/algorithm/FlexLine.h": {
+          "sha256": "e494bbdf00b13af32bf647a9683053712c816d2e0cbb7e7a5d5faede7565c777",
+          "git_blob": "c69e0d7dfdab4b689d7ec73f2f5b5e0bc2892e37",
+          "mode": "100644"
+        },
+        "yoga/algorithm/MinContent.h": {
+          "sha256": "e07966586721c106fb6f5a0a3835272ac75648b311a514b3f018f59eb7b497bd",
+          "git_blob": "f7128e5c392b8921359b839592344a774bbf4f87",
+          "mode": "100644"
+        },
+        "yoga/algorithm/OrderedChildren.h": {
+          "sha256": "708e2dbfeaec808950b2ad0009f6aaea284a1649e0cb3f6830b0b86bc57a5b32",
+          "git_blob": "5d1b8cbf1552a52719d49908f3382561351ded5d",
+          "mode": "100644"
+        },
+        "yoga/algorithm/PixelGrid.cpp": {
+          "sha256": "0a07d11cae4267282b2327926ac8fd7f90ef87132c63b3aae2377ec6528f267d",
+          "git_blob": "711a24021a14ac03827c7d40544f915fbddca458",
+          "mode": "100644"
+        },
+        "yoga/algorithm/PixelGrid.h": {
+          "sha256": "b8af59a19bffc7d2214e93b1031e84be6bbc0aa1748fe84ea7f5fd08aec63626",
+          "git_blob": "f14a9425c3887a16e96d81af5f1b1a2564f17a32",
+          "mode": "100644"
+        },
+        "yoga/algorithm/SizingMode.h": {
+          "sha256": "7d6b176c6734a315be3527b670b16e6fc88e227b6a5391380a7987b7cc6937f4",
+          "git_blob": "7347cf5fb8f6dd7895916448d9633a40a4970edb",
+          "mode": "100644"
+        },
+        "yoga/algorithm/TrailingPosition.h": {
+          "sha256": "a060f517d4f396a3a1d96cfb335114c47ae708964ccec0b46186e41dc87875b2",
+          "git_blob": "84d00edbe50d4dfd8824855f769ebca70e427589",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/AutoPlacement.cpp": {
+          "sha256": "4e09ada30d08eaf33969c16caf76916c795ac0aea68da363f27cff69cd1195cf",
+          "git_blob": "4c201cab94bfdda04075137c948203f48daeba07",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/AutoPlacement.h": {
+          "sha256": "eae2a52a5ad111682b4583d3530f90b1fe87f657cab3b0fe67c6f11170899456",
+          "git_blob": "3e5f58a5257e914b0a1241820a34091fa8c3a45f",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/AutoRepeat.cpp": {
+          "sha256": "a61f785eef0933f6b1a15b160392ff1b3ba2ad83c4540516fe1bfa520f564982",
+          "git_blob": "8454dacc8fc8cf3cb448ff6e947c1ced09e276cb",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/AutoRepeat.h": {
+          "sha256": "ef120ceb0aec43f68de2159cd31495d44cc6e5c92ba3148f91767e8d5ac652d3",
+          "git_blob": "8901975d2409cfb97b2c638bce6d1a0c7c997c9c",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/GridItem.h": {
+          "sha256": "f4259240b6987279dbeb76d62c89676e05a2d8f9504ef42abb7c86394998ed3e",
+          "git_blob": "96903f3e7781988fc5d63c52a207656cf6c89c43",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/GridLanesLayout.cpp": {
+          "sha256": "6f864712cda318fec0109cb0209c417f50573a357b72a986cd6d9a7f26db9afa",
+          "git_blob": "4c486f755ecf745f80389b04da75fee259314e09",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/GridLanesLayout.h": {
+          "sha256": "9fe1327ada3c05422a95ae3df427fd3278efd606fbc4332c60f76892f397eaf1",
+          "git_blob": "d540038dc386f9f1694083eba52a3109100ada3d",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/GridLayout.cpp": {
+          "sha256": "81f7dc0490c600e2889e3f67b8708987a2c12c0cbb00ca5494cf33c9ea8ce0d6",
+          "git_blob": "3f8ae409c0259de18c4f0178e28f5721c96ee3e0",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/GridLayout.h": {
+          "sha256": "4c2788a927ad22e871cd48c328b5766ee9ba40ee57f793179d27ad4c11001bf5",
+          "git_blob": "f33afa2a272e1c2a018de2708fe2becedd507466",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/GridTrack.h": {
+          "sha256": "6707eae06cf3342aef3a635d412ef033c4b11596a28821100d402bfeb8eb72c6",
+          "git_blob": "056721013eac5c1ce55d1c4df96561505d241602",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/LinePlacement.cpp": {
+          "sha256": "55a4bbf352b18db66d822845c384aeffb4cfd426917913bbfbd31af3b8b96d0e",
+          "git_blob": "393054671c7647a8673cb424a738f53495b4ef3b",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/LinePlacement.h": {
+          "sha256": "91cbb2082697c5bb90e8a3ebe5c8be8696183521941718e13708ba5570f48954",
+          "git_blob": "a749a09b689e85fd645a48d197b6b3188a16f099",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/TrackSizing.cpp": {
+          "sha256": "9fa5937df91fc574c7bf5c10950c075e2b35156d2046fa442e955d9db39c341b",
+          "git_blob": "85009f38c5439f421289e63bcef7687c84bbb4d7",
+          "mode": "100644"
+        },
+        "yoga/algorithm/grid/TrackSizing.h": {
+          "sha256": "01ba7a33961a54f0f24bfabe151e010bbd78ee692915006fe36999aa172fa9e7",
+          "git_blob": "4f1cd47796db49fc59602d449608abdc5c715770",
+          "mode": "100644"
+        },
+        "yoga/config/Config.cpp": {
+          "sha256": "39487ce146c138ce0655d9f515fd31ee91fd4f543c7ced6ef51166d9a00c9ce7",
+          "git_blob": "846dcb77c0304a6f00b064e955ddf459c1303338",
+          "mode": "100644"
+        },
+        "yoga/config/Config.h": {
+          "sha256": "1a756bf48dd297fe4be421e1d93234f9bb472ec5b4c9049402d0e8a6a0c7a856",
+          "git_blob": "0bc5b49e218000185bde7edcd788cf0d6558bec0",
+          "mode": "100644"
+        },
+        "yoga/debug/AssertFatal.cpp": {
+          "sha256": "8c4081b28a072d663da76fbd772843307a9978b047107909cb2cd8d3514ba959",
+          "git_blob": "e36af650fc31118e53c6fa4be05eaf1c46505763",
+          "mode": "100644"
+        },
+        "yoga/debug/AssertFatal.h": {
+          "sha256": "30c16b6c7e712e23038b8458f88f0aad78649889a9731830d9743d599d21085c",
+          "git_blob": "bbd8ad19eabbf0273f5f3114205d49b5c1145da9",
+          "mode": "100644"
+        },
+        "yoga/debug/Log.cpp": {
+          "sha256": "b30a17f84ee7ba618048e155c29f3aef7f079434789c2d031602d855134badc6",
+          "git_blob": "9b525d8a8e21757d0758f32a54ceee1d7c93d377",
+          "mode": "100644"
+        },
+        "yoga/debug/Log.h": {
+          "sha256": "8528035fbf0f6d31d641399a9986754a892a7e8c29a4f519e006fd8c85b84597",
+          "git_blob": "0a932d80eb056991ad102951072e6c9f1e9a21dd",
+          "mode": "100644"
+        },
+        "yoga/enums/Align.h": {
+          "sha256": "b2dd39e8e0aa59d2327ef89b7e255fd9a7beb4ea69ba0d0a706a7eac07dc6b3a",
+          "git_blob": "e1b8b29bd74e0d0397449c588b32f8d2ed9df1ae",
+          "mode": "100644"
+        },
+        "yoga/enums/BoxSizing.h": {
+          "sha256": "098255cd9cc502b755e7eb4f8680ca6072db4199efbb0e55a2153f15646995b8",
+          "git_blob": "eb18b99a0d8c3deb92106f1219972ffc6dc0c1ac",
+          "mode": "100644"
+        },
+        "yoga/enums/Dimension.h": {
+          "sha256": "6f160bee48fac6f470cc19511df2c52e8667e4068da4c72716f8a2f12bfc30e0",
+          "git_blob": "965901525ba8c6909922e907fb7b2c238f7b2aa9",
+          "mode": "100644"
+        },
+        "yoga/enums/Direction.h": {
+          "sha256": "f006eda9dac12f19798bccccc2c195304c1a5653943f79f222eda4761ebdc69f",
+          "git_blob": "5bbabaecde5a95167c76b3d9c768bcf74e0f6499",
+          "mode": "100644"
+        },
+        "yoga/enums/Display.h": {
+          "sha256": "321d8c4fd89f3f27691c37529b037e8da8cdd2662e1d980158802f535d7b2280",
+          "git_blob": "7b3da06b0d94dcdf37296b7855325141bd6e50fc",
+          "mode": "100644"
+        },
+        "yoga/enums/Edge.h": {
+          "sha256": "36eebe6fb3359098ac0c58d18a77ee86292fe7aa8990e71be0d210c6c63c8bcd",
+          "git_blob": "3ab6a33faf182e27156b5e7b4291b51f9be97870",
+          "mode": "100644"
+        },
+        "yoga/enums/Errata.h": {
+          "sha256": "bd98a1fe7c081252a8849bad83f6f8b9af96985d6076c9dbfdfd3fb479ae116c",
+          "git_blob": "06e071e56346513fb022af40d407047183c4594b",
+          "mode": "100644"
+        },
+        "yoga/enums/ExperimentalFeature.h": {
+          "sha256": "df34805da0be6abac139c80f70a347e3759de5325bade7d68b111259c1d4302d",
+          "git_blob": "4a988fc6e9b46561cbcb8d2ea8410c4eb9208359",
+          "mode": "100644"
+        },
+        "yoga/enums/FlexDirection.h": {
+          "sha256": "2876e07640fbe33d2d651036a1a23e055dd878d141b34f8aed2674cf8b6abf64",
+          "git_blob": "d2d3f6105d5e7c9da293d47958fe81ee0e4e6917",
+          "mode": "100644"
+        },
+        "yoga/enums/GridAutoFlow.h": {
+          "sha256": "da37431e2cf43b59a37071a7be10e665df5b740f0b0f3ffa02ed8c877c2581f0",
+          "git_blob": "4355dc085daf6bb2d147e03b205238c625ad85de",
+          "mode": "100644"
+        },
+        "yoga/enums/GridAutoRepeat.h": {
+          "sha256": "3927ce279bd4a6000cb5aa8300d2d093ea670972348e2f71ed52147b3e4ed0a3",
+          "git_blob": "57e7be4a5c35c399fe5049deb54102af9f62ec76",
+          "mode": "100644"
+        },
+        "yoga/enums/GridTrackType.h": {
+          "sha256": "4ec62600f58a30e74de9d93ff357f74d72dc024e95aeda153956c7bfb49c9b21",
+          "git_blob": "f2566ee61345f15c96eb66e771100cf571df0d80",
+          "mode": "100644"
+        },
+        "yoga/enums/Gutter.h": {
+          "sha256": "bb0f2f34d5786abac466c1ad0e867b141b8060614e0fe6fc950394829df1d858",
+          "git_blob": "f16bbbcdf452ffdab112349d12454879533ed91f",
+          "mode": "100644"
+        },
+        "yoga/enums/Justify.h": {
+          "sha256": "357a75748d903a7cb932c535b90eca174511e3b2824bbf65569b6a2369f41e98",
+          "git_blob": "db4afece9aa514736fcc7cf5dffcc4135e7ab1d8",
+          "mode": "100644"
+        },
+        "yoga/enums/LogLevel.h": {
+          "sha256": "598d8f7b7ecd3834a871b498500fa95d6b09db64618673f86a8c487e7cbf4e5e",
+          "git_blob": "d4b2c36019fb7cd9474927891a8900cc716674c0",
+          "mode": "100644"
+        },
+        "yoga/enums/MeasureMode.h": {
+          "sha256": "7d7ec02fc324ac4067d2c3dd039b5d77868d5aafd633eda1c765bf11a3dc5fd2",
+          "git_blob": "39e2102fff0f7608b745a523e29f437aba400e81",
+          "mode": "100644"
+        },
+        "yoga/enums/NodeType.h": {
+          "sha256": "e9ada9a7c2341d3ae3dd5b5d9cb3f81a58736f57901008d7d9579e08667c8376",
+          "git_blob": "dc881be831f80884f782b9834724d2c15c3a4dbf",
+          "mode": "100644"
+        },
+        "yoga/enums/Overflow.h": {
+          "sha256": "6fb047504ce19daabad74e6f2c89301591ca03f2a30e2956e891706c61ba9b3f",
+          "git_blob": "0df9518b818b5bb97ad8730d03e561d9111dfc8c",
+          "mode": "100644"
+        },
+        "yoga/enums/PhysicalEdge.h": {
+          "sha256": "afbee784aa11c84a3bab7de59cc8bfa880fd5d6d3755fc36243750cbb5cec826",
+          "git_blob": "21e37d2c2f0d6bfa7e04638bcb687552ccbb2396",
+          "mode": "100644"
+        },
+        "yoga/enums/PositionType.h": {
+          "sha256": "f49d5b3d14c2d182b8158e274b7f42bc63b1a07a830caa85a6e5deccba604f25",
+          "git_blob": "8a552aacbac9f64072604d006fd2a9477532e17d",
+          "mode": "100644"
+        },
+        "yoga/enums/Unit.h": {
+          "sha256": "612c534b1ebe2ec576f08cf055ea3617e6462a9bd8342652062bc8fd40fb4b0b",
+          "git_blob": "685b1caecee6274b50361a837a592a08ba302639",
+          "mode": "100644"
+        },
+        "yoga/enums/Wrap.h": {
+          "sha256": "81fc142ebfb15912e0f0182e872129cfafb1eed1ea8bd4ea71d8c1f497bd9158",
+          "git_blob": "96552b7b2a7b8b6cc5b9dfe34d07a07613fa7bc6",
+          "mode": "100644"
+        },
+        "yoga/enums/YogaEnums.h": {
+          "sha256": "f1f66e179a766f69e545b2054361e618f46406cbbeffc6572dede723c7b652ce",
+          "git_blob": "521d9f7a322780121b123a7dcebf2d9eb110f869",
+          "mode": "100644"
+        },
+        "yoga/event/event.cpp": {
+          "sha256": "6aa7178a0291f03a000b560135ac0853f90ed54fe1dcaf6414fe021c5237c50f",
+          "git_blob": "b9d3737759469dfd7f2c0008a81e7d9d28714d00",
+          "mode": "100644"
+        },
+        "yoga/event/event.h": {
+          "sha256": "fa5942dc4fbe2e7955c7ede31324a9ac5176939245cb3c521034022d8ecbcedb",
+          "git_blob": "0d032240dd94f689b2ed445fe7f2fba6d9d6b416",
+          "mode": "100644"
+        },
+        "yoga/module.modulemap": {
+          "sha256": "3aa40b881d080632196b678c5f6295c6fb520875b97ab67c403d5f0f08836065",
+          "git_blob": "6a0f46030e8c56c19a829e93c0cd7b080bc2fa82",
+          "mode": "100644"
+        },
+        "yoga/node/CachedMeasurement.h": {
+          "sha256": "bb39bcdebabc5398f1335ffca9f62e22ab6f1a90c3f256ce31e7f75581983b97",
+          "git_blob": "51134eab5d66361978203a6b53957a79923b647e",
+          "mode": "100644"
+        },
+        "yoga/node/LayoutResults.cpp": {
+          "sha256": "3033971527740b06ec90c2367fb775c3025da1feb258a961167f0f9775e28060",
+          "git_blob": "acc37a1b4a72f30461d2f5c3ca850b7d11d14748",
+          "mode": "100644"
+        },
+        "yoga/node/LayoutResults.h": {
+          "sha256": "ae0c7a6cd1b58988594403923868f847dc8dd1b6b4aa4afd5ccf0c3580f53ba6",
+          "git_blob": "9ee202d149d74013ff97020f40a1b1c40a555381",
+          "mode": "100644"
+        },
+        "yoga/node/LayoutableChildren.h": {
+          "sha256": "92dd0f86ecb467e78ce61286e5f614a31ff8d12a030e46e4e27011c03e0b8d80",
+          "git_blob": "b158a6a6379d6c8a2d8fee892939b24473c6e656",
+          "mode": "100644"
+        },
+        "yoga/node/Node.cpp": {
+          "sha256": "11958bfae484b8da3e353de09e063e5d09ca10ad2296400d3dfa2220ad5e7f0f",
+          "git_blob": "e46f86ab3a96a4c8de6a595c1858abcdd26be74b",
+          "mode": "100644"
+        },
+        "yoga/node/Node.h": {
+          "sha256": "c35c4489f3eb536a306b4bb87f009fc83a0c96a82454fc2dbfecf00d28e10e5b",
+          "git_blob": "df2aa170fc5d8f1bc8e61ce47976f8459c728685",
+          "mode": "100644"
+        },
+        "yoga/numeric/Comparison.h": {
+          "sha256": "aa51e5991d476c77d1e1cdbabcf2e36a7c60ca2955aeec7454157aa4ef1d25f0",
+          "git_blob": "0e23a837b956d45aaa6df79bbcad6c64a38f22a0",
+          "mode": "100644"
+        },
+        "yoga/numeric/FloatOptional.h": {
+          "sha256": "67fd01fdb26f07205551485965354c3b8283789e17f9f10d3c39a6f564e0dc72",
+          "git_blob": "c255277ae39c85a847c265a606df86762188f21e",
+          "mode": "100644"
+        },
+        "yoga/style/GridLine.h": {
+          "sha256": "cc4342cbd2c33a828bbb82aefb63c92e1fb67e7167a925d10b210ebff2fd31ec",
+          "git_blob": "0a06c0dfa01a9741fa08c4e715e2a741a5165f55",
+          "mode": "100644"
+        },
+        "yoga/style/GridStyle.h": {
+          "sha256": "89c31f390bfcf2aecfd7754c8f414961a96edd9a1e90acff47b6758e62be2f6b",
+          "git_blob": "d8f98f222db69ecdd2b37f0f7b842c0793af8869",
+          "mode": "100644"
+        },
+        "yoga/style/GridTemplateAreas.h": {
+          "sha256": "6dd93680fda8537484339e5b52bde7ec0ecef2fa6f0fc5bdaf92b005ac16cced",
+          "git_blob": "f4c7d3ae2483fc8fff4fae190bc6c63721823a34",
+          "mode": "100644"
+        },
+        "yoga/style/GridTrackSize.h": {
+          "sha256": "3848c9e7d830a596d29dab3edefeb931a29df06e70bbbbd97b676f1c4d8cece7",
+          "git_blob": "c67bb0e347e76efbb0a451b7d186a3398c22856f",
+          "mode": "100644"
+        },
+        "yoga/style/SmallValueBuffer.h": {
+          "sha256": "bf9080df6a566919147b9794baf0ee209c38a91c5061d8e9acb4ae6742317ab9",
+          "git_blob": "8d78a54dc974b4c6043068eb5e8a46b9f039f4a1",
+          "mode": "100644"
+        },
+        "yoga/style/Style.h": {
+          "sha256": "7f17415c04ff98ac43a5ff0d071718bcdc98cadaa44c4e6a70b298099f24d8a1",
+          "git_blob": "3bf659b514e79bf313195a9ab5121c3873359bc9",
+          "mode": "100644"
+        },
+        "yoga/style/StyleLength.h": {
+          "sha256": "66024c4515836c7254a6bd301e021583114d9bb6a2769caa4cec84eee05b7445",
+          "git_blob": "8099ce7df4e45ec063e138fe8b3ea88a3d489a34",
+          "mode": "100644"
+        },
+        "yoga/style/StyleSizeLength.h": {
+          "sha256": "a07cca1b74f1fe7153563566077a001229ec3288e3ff6f2880c33e9d07657113",
+          "git_blob": "ed058b3e75b22d2abfe82955f848763332df06b8",
+          "mode": "100644"
+        },
+        "yoga/style/StyleValueHandle.h": {
+          "sha256": "4fe9a2912b302460b8e94af3568b32344b41eda49ee0f9aaa8725e0d7a729091",
+          "git_blob": "c7c47ef57631c59070670da166e875d22f9e99cb",
+          "mode": "100644"
+        },
+        "yoga/style/StyleValuePool.cpp": {
+          "sha256": "31faf8e7a9c0557114005ae00d531ac19d56f2ea9b140f4df9e8b1c1ab615d9e",
+          "git_blob": "e154625ccc167a905b84e7c29cd3d49a5a114dbd",
+          "mode": "100644"
+        },
+        "yoga/style/StyleValuePool.h": {
+          "sha256": "8bf21f855b6e1a5f3c3377b62e15a363217780253e6a50050d2048a628dee548",
+          "git_blob": "de630a5c93da33e787fed8d08bd56308d537a08b",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+        },
+        {
+          "path": "yoga/CMakeLists.txt#L1-L5",
+          "sha256": "196a769a5eafbf3181b3b91c4a50dc827e872acd8669a9ad36324b6310b18d3d"
+        },
+        {
+          "path": "yoga/YGConfig.cpp#L1-L6",
+          "sha256": "20ca55206c5c357c0bd989c3102e6e6292a290247e20a25dc761c6ea44be46f4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "ea487ee702c37325eee2cbef9e7b67225c20810bcd40abe2b6d9706881529d8e",
+          "git_blob": "04e646e528516a601be2103bbfb4f17a35636f61"
+        }
+      }
     }
   ]
 }

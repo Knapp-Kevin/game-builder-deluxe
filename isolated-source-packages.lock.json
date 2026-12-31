@@ -16348,6 +16348,587 @@
           "reason": "Separate third-party MIT attribution unresolved"
         }
       }
+    },
+    {
+      "name": "gltf-validator-base",
+      "version": "commit-40a561dad1bf",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/KhronosGroup/glTF-Validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "source_path": "lib/src/base",
+      "tree_sha": "980662142ff805195caca820a8bee80e042f9c98",
+      "files": {
+        "lib/src/base/accessor.dart": {
+          "sha256": "0809374cfb48c32241c814c535fff4b56288a45f2529bc673e7b47a11260d5d4",
+          "git_blob": "852caae3cf65011da2e8b252e7a6be2d826d58c8",
+          "mode": "100644"
+        },
+        "lib/src/base/animation.dart": {
+          "sha256": "0f967f376f4c40282be67a472e410381aa7b1a5b341d84267ee74e50f1be1922",
+          "git_blob": "853808b13fab39c845ab558a8141cacea43361ad",
+          "mode": "100644"
+        },
+        "lib/src/base/asset.dart": {
+          "sha256": "45baa3f6e867a7ae33aa1c61db5028744409a8a1d2fd47565f2e599124f36d7f",
+          "git_blob": "1049a3d04002529f38e75c89ef7a39518a23a4df",
+          "mode": "100644"
+        },
+        "lib/src/base/buffer.dart": {
+          "sha256": "1f6d05b3e70dffc5360f423e4ee5c3b2aa00035dfb1b1bd8dccae6783769ac6e",
+          "git_blob": "0d6cfd85f2e4c7fdd0a1bc0d40ed357a7cb53d06",
+          "mode": "100644"
+        },
+        "lib/src/base/buffer_view.dart": {
+          "sha256": "064455e6c30a5ad0b4c582c945cf3b032199b9fd241eaab56dcb401db043dec4",
+          "git_blob": "dc44be67f86c5cca1c01dc8b5e075c0c713126dc",
+          "mode": "100644"
+        },
+        "lib/src/base/camera.dart": {
+          "sha256": "77113980199ab3e5344f492787d8d918b1fb4d4d9864447a74f95e4528b64a5a",
+          "git_blob": "ccc5b12d37696f8b4231e5080e083860cdc12a17",
+          "mode": "100644"
+        },
+        "lib/src/base/gltf.dart": {
+          "sha256": "8a2172218517e85a0c4bf3fd481fc963a0b1aed860e6e1d1bc59c8305cb9f5c0",
+          "git_blob": "575c3e9b221aca60b401ce875f27f3059c660f0b",
+          "mode": "100644"
+        },
+        "lib/src/base/gltf_property.dart": {
+          "sha256": "aa08e6e24bd8732d2586bd022b84f674021dbb53ed243194b3c59c713f0e0072",
+          "git_blob": "c5b6406d89df33d070d1e4917e0b27a88b10c211",
+          "mode": "100644"
+        },
+        "lib/src/base/image.dart": {
+          "sha256": "76a96e236f0f20031debd0c4f10c672d5c0fd0d6c5a8ee32edb278f36d835b4d",
+          "git_blob": "2b4d06757a31a02a7d9489e062e7ef31ce0d17a9",
+          "mode": "100644"
+        },
+        "lib/src/base/material.dart": {
+          "sha256": "2c2aa2dfdd9e350a4f933a952a4f0a32f2f9697622f1350f9e67625e16a26e1a",
+          "git_blob": "57d2292207bcfadf8751cc7dfa24b825ef1ade7e",
+          "mode": "100644"
+        },
+        "lib/src/base/members.dart": {
+          "sha256": "39241b6f09e1d1f152f5a7d80b9305310df71517bdc61c52d5d254ec24609bf1",
+          "git_blob": "ea5c449aaa549da091cbbb42f218262bd58f29bf",
+          "mode": "100644"
+        },
+        "lib/src/base/mesh.dart": {
+          "sha256": "afedc5742356f67dde220de238e90c75698154619270d8e06fe3cbf18f190d6c",
+          "git_blob": "2eb7ad9e7cfc399c6c4cfb633ddbbbadaca1116f",
+          "mode": "100644"
+        },
+        "lib/src/base/node.dart": {
+          "sha256": "82ad6fa49884501037fde3db7e37d7bb6f84e7c0cd493b84aeaa538f39c1d841",
+          "git_blob": "dccef7bf216e196eaec24c20ccb49ec1df7a6936",
+          "mode": "100644"
+        },
+        "lib/src/base/sampler.dart": {
+          "sha256": "f583c6c501634719ad627e72db007e801b6968634714e9147bea321f8dfd6baa",
+          "git_blob": "a6f43e9edbc3ea247317465fe95aac2fa2620e8c",
+          "mode": "100644"
+        },
+        "lib/src/base/scene.dart": {
+          "sha256": "adcef2fd6ab85f8edf0070c18ddbd83f68c23528946c11acedf9fedc87d5749e",
+          "git_blob": "e5216092330919eb446e8f2c49b1d718e0f13f54",
+          "mode": "100644"
+        },
+        "lib/src/base/skin.dart": {
+          "sha256": "91d80d8bb86623c44c4cae47ece9273a84e8be0d4cd02bf0212374187fdda25c",
+          "git_blob": "481a4b18a906e4a2e7c3cb4567059c6a87c60e84",
+          "mode": "100644"
+        },
+        "lib/src/base/texture.dart": {
+          "sha256": "e09070d8508898ce0e22a610f179d215d3537fcb442eb6eec1c993e2fe5d86bb",
+          "git_blob": "0b95d57939ec9e6a90f2e2f6d5efc57259bd1ae8",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICES",
+          "sha256": "d7a1cefe85110c1308632d0384b7a67a18c125193e54175c50d1982d8c81a2f4"
+        },
+        {
+          "path": "lib/src/base/accessor.dart#L1-L15",
+          "sha256": "24653c09cab0d4667b5bf688251af1e1c546a3f5a348f14876e9720d71d943f9"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "adcd74be0aef9bd6416ea2d16df0c26fc09133dd3ed3ab443f93603a40f03d20",
+          "git_blob": "3e0e5c77c0deef41587440b7a246e60b000b86ca"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "gltf-validator-data-access",
+      "version": "commit-40a561dad1bf",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/KhronosGroup/glTF-Validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "source_path": "lib/src/data_access",
+      "tree_sha": "81a6a612dbbe8165cc83265b1a7be23fa91b0245",
+      "files": {
+        "lib/src/data_access/image_decoder.dart": {
+          "sha256": "5feb096c73510a15e5942b454e4023fed4e72623de8fc80e5927c3862f691a1b",
+          "git_blob": "58607b8b2a23e72220293731c056a4754a32a56d",
+          "mode": "100644"
+        },
+        "lib/src/data_access/resources_loader.dart": {
+          "sha256": "b09dc84980d84cd860bc9350b961f5abb2d28df463d7897c6c0ccf1c519d749f",
+          "git_blob": "483011ac5addf45714b40d7cc121eeea9579ce75",
+          "mode": "100644"
+        },
+        "lib/src/data_access/validate_accessors.dart": {
+          "sha256": "2dad5d9385bef552c4814fff406435a47f8d450edf86c200a6f4ebed9d4d1355",
+          "git_blob": "30cf969277dfc43d79b83032c9177aef13f39b37",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICES",
+          "sha256": "d7a1cefe85110c1308632d0384b7a67a18c125193e54175c50d1982d8c81a2f4"
+        },
+        {
+          "path": "lib/src/data_access/image_decoder.dart#L1-L15",
+          "sha256": "24653c09cab0d4667b5bf688251af1e1c546a3f5a348f14876e9720d71d943f9"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "adcd74be0aef9bd6416ea2d16df0c26fc09133dd3ed3ab443f93603a40f03d20",
+          "git_blob": "3e0e5c77c0deef41587440b7a246e60b000b86ca"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "gltf-validator-ext",
+      "version": "commit-40a561dad1bf",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/KhronosGroup/glTF-Validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "source_path": "lib/src/ext",
+      "tree_sha": "a843008b17d57ad87892cc895df0c1f4018bf657",
+      "files": {
+        "lib/src/ext/EXT_texture_webp/ext_texture_webp.dart": {
+          "sha256": "a96f91af45f8fa038284f51f9ab8800187bcf02c8e48d2f02379ff18ee9eba19",
+          "git_blob": "2fe97af08a3e8b60f99687227517a05fbd6acec1",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_animation_pointer/khr_animation_pointer.dart": {
+          "sha256": "eefe27fff1c7defc73313b7eef92da46760e5ad712373c3663a0a61cbf18bf7f",
+          "git_blob": "57c7026cd2ac93f8991e0b3a20b987f08ba4a786",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_lights_punctual/khr_lights_punctual.dart": {
+          "sha256": "1ee230aa0e5114c94d9c0a3178066143598094dd9287afbb80bf02f55f6fcc95",
+          "git_blob": "3275b1e2ac179b86190ce31547f32d8ab054db99",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_anisotropy/khr_materials_anisotropy.dart": {
+          "sha256": "9511fb8203b2b8719f8cf027ed616cff20d03c63cc3a9470f62668ec0176fc13",
+          "git_blob": "2efde5a56957677a5989585d56db51250d99f0e9",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_clearcoat/khr_materials_clearcoat.dart": {
+          "sha256": "f518178d1afba315f24bb0d72b85be053828d1903b9b9c2a489e2ace3607330b",
+          "git_blob": "f78efea60e1a4ebf56a9ef8cfde6af33c4c226fa",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_dispersion/khr_materials_dispersion.dart": {
+          "sha256": "fe187cf970986a4a9aa381ff5bac59086eda83d907d4842779a689cf06c200c8",
+          "git_blob": "ee720a15f769c7ac0fd34ae90256bcc8b11a7cca",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_emissive_strength/khr_materials_emissive_strength.dart": {
+          "sha256": "a5e288b01efab60940cef2521f65cabeb742cc721204dd7895bd5bf45500acb1",
+          "git_blob": "7b0d60bd67d9c1f23f011ee37e6c88280440b207",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_ior/khr_materials_ior.dart": {
+          "sha256": "b11f272202a7f7daaf7f4904dafe949c4519a1bb468da90c6bebfe10361a8ad7",
+          "git_blob": "95727a842a2669a9231e8a3fe34513240c2de00c",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_iridescence/khr_materials_iridescence.dart": {
+          "sha256": "34c7505c039cd54ec86dfd7962927a79e0e197f7a61430a9b66bef96ed450e28",
+          "git_blob": "b5d24545f85804efbd730677662d43853daa9053",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_pbrSpecularGlossiness/khr_materials_pbr_specular_glossiness.dart": {
+          "sha256": "834205c658a142f641fd5dc0958812ea8e3933b3346eef4378bcacca89fbda82",
+          "git_blob": "3baa983cd34a2e321eb1cc33446db2eac1cadeca",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_retroreflection/khr_materials_retroreflection.dart": {
+          "sha256": "d12e6ffdd9c41de753e01bba3e7d6a2a1d0427d9bc06f99f71995fcc0a5d606a",
+          "git_blob": "280ae86d7df26b152c408b6cd898b940aeec3484",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_sheen/khr_materials_sheen.dart": {
+          "sha256": "c430f31c0566eaa943c3acb31ad00e5a7bf821ca689847b70c8fe973d41f6152",
+          "git_blob": "21700e186560d723b5913ff13921e3c29b60dd88",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_specular/khr_materials_specular.dart": {
+          "sha256": "88f941d6a22925cbe103dea53f50e5de0bee96e2cbba435e90f629b8803e3964",
+          "git_blob": "10e6662f490bfc62e372181f038f810556a39efd",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_transmission/khr_materials_transmission.dart": {
+          "sha256": "d1c5a71ed88f5588e5a30fc66a855bd25ee26225c4c034107e46b23d9438986d",
+          "git_blob": "7b5bb92f3bdbe15f3238b477db1ca9436e3f575d",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_unlit/khr_materials_unlit.dart": {
+          "sha256": "44a648ec153e013782673d5d43dcd0d38446bffd89989d2ca08ba80056e703c4",
+          "git_blob": "8c1e0990c532b6483305ead630cab034abe44055",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_variants/KHR_materials_variants.dart": {
+          "sha256": "e8d710af6fcfd7d2c159e1f037d3de9416e46d29868ec390766f094083f457aa",
+          "git_blob": "3667c8d9048de9e9a28d8bc983e606c531e252c6",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_materials_volume/khr_materials_volume.dart": {
+          "sha256": "b1f06dbddcb497c22487d1801b57c185637dfb0afd1e5ac3517bf23d8420c20a",
+          "git_blob": "ba7658d1307fd0b05b5a767cad2d796d0fbad3fe",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_mesh_quantization/khr_mesh_quantization.dart": {
+          "sha256": "f0d6bcdfa5314651198eb5c24cbe7854a55a1afe31dc8ebbadef314fb8fb7c56",
+          "git_blob": "edcc28c4876761cedf85c1eb7d38a1da0fbfd75f",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_node_hoverability/khr_node_hoverability.dart": {
+          "sha256": "50e56639d8266d75d35cf0990984b6c088d3c33578552ca2c75d4ac874122ca7",
+          "git_blob": "ded6e45fa75734aa3d5e909e729f8c0e806945a0",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_node_selectability/khr_node_selectability.dart": {
+          "sha256": "d1117cb340b3ea8ee47699f08db25065f6f3f3bab00f4d35f7cde435aacb4a5c",
+          "git_blob": "45d573cba333f0c4e7f1266d0e53da7693cd9d3e",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_node_visibility/khr_node_visibility.dart": {
+          "sha256": "0af482780cff3893a4b7c97fa91c2ea0502e7ea6def1ee820c5776a0cb84d55a",
+          "git_blob": "ea886c2ed935d022add43f3ce4d893b110848cb2",
+          "mode": "100644"
+        },
+        "lib/src/ext/KHR_texture_transform/khr_texture_transform.dart": {
+          "sha256": "34f44244377ef0d37f9976b5645e6344a98cc1d2ee2df083439b6bef038b3020",
+          "git_blob": "9129fa9eb51b37de098e89421d0f070c9791aebe",
+          "mode": "100644"
+        },
+        "lib/src/ext/extensions.dart": {
+          "sha256": "301fbad7c2f0893e42e43873b1a1081ef1e4d7d3f4f36df640108c05b3457ff6",
+          "git_blob": "0733abf3d4934fd79e438393b506f82ce9a86def",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICES",
+          "sha256": "d7a1cefe85110c1308632d0384b7a67a18c125193e54175c50d1982d8c81a2f4"
+        },
+        {
+          "path": "lib/src/ext/EXT_texture_webp/ext_texture_webp.dart#L1-L15",
+          "sha256": "24653c09cab0d4667b5bf688251af1e1c546a3f5a348f14876e9720d71d943f9"
+        },
+        {
+          "path": "lib/src/ext/KHR_animation_pointer/khr_animation_pointer.dart#L1-L3",
+          "sha256": "00d9ea74637962bd61f7a3a4c14622a9ae1f26f055235274111148eb4b9245eb"
+        },
+        {
+          "path": "lib/src/ext/KHR_materials_clearcoat/khr_materials_clearcoat.dart#L1-L3",
+          "sha256": "f28f1cc1b1c7bbd32b2c45cb41a6ac13a28c9dda92677b51c63aebd739ecdad0"
+        },
+        {
+          "path": "lib/src/ext/KHR_materials_emissive_strength/khr_materials_emissive_strength.dart#L1-L3",
+          "sha256": "938c2bc1b35f9d2a1418bfcb2b2cb5157bc282e2ba69ee855e8ccc94b5ebbe0f"
+        },
+        {
+          "path": "lib/src/ext/KHR_materials_ior/khr_materials_ior.dart#L1-L3",
+          "sha256": "6ad81e233f5a444c42fffca8ac72156dd12019bcff9cf93d3fff6e3119787d0b"
+        },
+        {
+          "path": "lib/src/ext/KHR_materials_retroreflection/khr_materials_retroreflection.dart#L1-L3",
+          "sha256": "dc3bec346b1ba2249a5594a6be17293f7cc9c0699bd1e388c00e6fea83307a62"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "adcd74be0aef9bd6416ea2d16df0c26fc09133dd3ed3ab443f93603a40f03d20",
+          "git_blob": "3e0e5c77c0deef41587440b7a246e60b000b86ca"
+        }
+      },
+      "isolation": "external-process-only"
+    },
+    {
+      "name": "gltf-asset-auditor-source-selection",
+      "version": "commit-9d2ffa82e0f8",
+      "license": "Apache-2.0",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-file-selection",
+      "repository": "https://github.com/KhronosGroup/gltf-asset-auditor",
+      "commit": "9d2ffa82e0f8a78292ae4ca7ac404d9b395f5d1c",
+      "source_path": "src",
+      "tree_sha": "2be9b1c987b486affeeeb3659e52c88de4d52dec",
+      "files": {
+        "src/Auditor.ts": {
+          "sha256": "43d402c11c59f7ada8888c621a7839dc77d035d0b0a17ec5c0fdf71df7f71620",
+          "git_blob": "2970cf0c759aaa969ef05b50979184f120d434a0",
+          "mode": "100644"
+        },
+        "src/EdgeUv.ts": {
+          "sha256": "dda77dfe92ab603f6e0517b8876ce15bb7ba9aa174bbf28b3d52396604ce4b1d",
+          "git_blob": "eade7d9f5ef8c1cd81a1e8cabad382a19ef8f88a",
+          "mode": "100644"
+        },
+        "src/GltfBin.ts": {
+          "sha256": "2d31872ae1a73070ff361a781eb63263819bf0b0de407d26a6fa50ffd1aef529",
+          "git_blob": "66d7af6069c5608cbe49d4acd0450a7c8985e38a",
+          "mode": "100644"
+        },
+        "src/GltfValidatorReport.ts": {
+          "sha256": "e86972fb28908fcee3a5d056cbd23e7bcf576ed165e2d0ff84b725d931c746b9",
+          "git_blob": "821371a29ed004420b4aa67f06d77aa454ad3844",
+          "mode": "100644"
+        },
+        "src/Image.ts": {
+          "sha256": "995c4a7297efcfd288b7b248e7733b01a3ae0bbb4970273b8cccec68067c83d3",
+          "git_blob": "7b16631e9d4111f25cba00d393223604e38a413a",
+          "mode": "100644"
+        },
+        "src/LoadableAttribute.ts": {
+          "sha256": "6adb06c8836fd13a3df8be65091a4303121ef9026899f01144e2ff36a61df82f",
+          "git_blob": "efe1ffa09e6430aa5cd35e22cca0a549215cabf9",
+          "mode": "100644"
+        },
+        "src/NodeTransform.ts": {
+          "sha256": "dbccd970692adebfbc2113a4093954d957bc9ab3153dba63e1b94250c63219c5",
+          "git_blob": "78ab4325c4b7457314dfa7547763ea552c029866",
+          "mode": "100644"
+        },
+        "src/ProductInfo.ts": {
+          "sha256": "a5bdf44839dc86726f55454f560c7d61af5b3123cb6819df57c7a381697a1188",
+          "git_blob": "21fca4d26eeb25f6fc624d6d84ece85834193fee",
+          "mode": "100644"
+        },
+        "src/ProductInfoJSON.ts": {
+          "sha256": "ab24b62cff1b8a71d1f8402fb0058b3a54a41cffc7558fdf4782365b94ebbd64",
+          "git_blob": "e1a65349a2255e065cc7235c9965a0e900231cc0",
+          "mode": "100644"
+        },
+        "src/ReportJSON.ts": {
+          "sha256": "fc7bb6d82b01d113cd871a2ee03ba5528a15de5e41af7a977cab20bbc348568a",
+          "git_blob": "288829a5567fe99116da05c9ad68f973c0daeb0d",
+          "mode": "100644"
+        },
+        "src/Schema.ts": {
+          "sha256": "ab19baa62e7624954295d69c1b16e2b987ac74b776ec72ad0eb25c28df306634",
+          "git_blob": "b775d9fb041b8f9b93b7ab9595a33a352b050541",
+          "mode": "100644"
+        },
+        "src/SchemaJSON.ts": {
+          "sha256": "0d64afead6b3127084994ef7956271e48f4f1a8193bef366c2b2ccd71bcc3313",
+          "git_blob": "d10ed1e192835fa90262089ad7808a6d1e2b42ca",
+          "mode": "100644"
+        },
+        "src/SquareUv.ts": {
+          "sha256": "b925ced47313a5bc52869cce0f7ae040d2417bb8e13c52f0456bf6a8d01a9a56",
+          "git_blob": "04c2bd2a71c2ade1a833d2461a0760792852f800",
+          "mode": "100644"
+        },
+        "src/TriangleXyz.ts": {
+          "sha256": "0b290058328dee8e54c26f7ba47cd38e6c11741ca658a855ac7eeb7e6bb3641b",
+          "git_blob": "aed7c059d1089901f30ff4c560c4516949d92115",
+          "mode": "100644"
+        },
+        "src/UV.ts": {
+          "sha256": "9dd118817186d68a3e381a2ca8362e93858eff4e76820a7c8b63c131fdd6e6c2",
+          "git_blob": "fb633a37a23207cf195cb8d0ebd69ff44faaa74b",
+          "mode": "100644"
+        },
+        "src/UvIsland.ts": {
+          "sha256": "30015703f25c9597285224c2a7f7c3b5e16527dae8fdd945407ab1cacdf27652",
+          "git_blob": "f044d05644aa9fbb298fda734617ea4403780153",
+          "mode": "100644"
+        },
+        "src/VertexUv.ts": {
+          "sha256": "3d3a085ef5d013672260a7b3691058ee8ef5f60c7c88eb24f85ccd052126a959",
+          "git_blob": "55d2efa7b5237139c1d8eabb5daa85d18fa31a31",
+          "mode": "100644"
+        },
+        "src/VertexXyz.ts": {
+          "sha256": "39e05f094db220279fcfb4b29730353043624bb98cf9b3311cbf098f1357fcb2",
+          "git_blob": "d6750bbdf9ad8d3293d5c8f599e535ddfa4e310e",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "c163dc5e38417af1cbd82741cd1232bdbd3fab13f7d32f670a1622a252644847",
+          "git_blob": "93f0c7275ce459d572d714cd9f1fe1530400e080"
+        }
+      },
+      "isolation": "external-process-only",
+      "excluded_files": {
+        "src/EdgeXyz.ts": {
+          "git_blob": "1cbfe29fcc38161b3ebb7466e63a98aac1a5f713",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        },
+        "src/Glb.ts": {
+          "git_blob": "ac082463656343cbe4d8956d69b25a60e9ee080a",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        },
+        "src/GltfJson.ts": {
+          "git_blob": "a1511300a8ebebcfd71394874d1ee62feecee448",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        },
+        "src/Model.ts": {
+          "git_blob": "ee9c12d49cb431dcaaaef732321f49553208579a",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        },
+        "src/Primitive.ts": {
+          "git_blob": "63451f0de65926b6e0899678b89e82a211b98ae3",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        },
+        "src/Report.ts": {
+          "git_blob": "2a902257a065e0d83f18ef19f1617c939e389870",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        },
+        "src/ReportItem.ts": {
+          "git_blob": "73fbf8bf95415b1caffc3f1dccd206d8ebc9c651",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        },
+        "src/TriangleUv.ts": {
+          "git_blob": "5203f573905998e09a4fe2880c5e41f273a8e922",
+          "mode": "100644",
+          "reason": "External algorithm, schema, forum or guideline provenance not yet cleared"
+        }
+      }
+    },
+    {
+      "name": "tracy-instrumentation-headers",
+      "version": "commit-929fbd318a19",
+      "license": "BSD-3-Clause",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/wolfpld/tracy",
+      "commit": "929fbd318a19dfa67bb975d76d262abfd9203cee",
+      "source_path": "public/tracy",
+      "tree_sha": "73309c530a9ee971f6557cd6614c9674ccb3d836",
+      "files": {
+        "public/tracy/Tracy.hpp": {
+          "sha256": "f1c2f0f6f227771090dbbd0e14cd8395ffcfe645a5f4d081d168155a01aae82d",
+          "git_blob": "08d13cac6cea3754b9f2bfb1c51784339b45be6b",
+          "mode": "100644"
+        },
+        "public/tracy/TracyC.h": {
+          "sha256": "8d3a001ad38dc7e3e244733348fb4a6a1cc6fb64426088d9fdb3e60afe08d5af",
+          "git_blob": "d18e36cb3bdb5a90c9f1c2c0bd6b6dc39a829f61",
+          "mode": "100644"
+        },
+        "public/tracy/TracyCUDA.hpp": {
+          "sha256": "f3aa1a96e34be0ee656d3b5e72e528886920e4f1728ff50aee5ec158c2ec20ca",
+          "git_blob": "aa2bec9888c885db90b033f5e5de044284fee555",
+          "mode": "100644"
+        },
+        "public/tracy/TracyD3D11.hpp": {
+          "sha256": "c76c71bed973722e64763ecedf5acee84ab655624159dfabf29575921294e12a",
+          "git_blob": "29f5b0959bed5d6df8e39771daca7eec7e8cc52e",
+          "mode": "100644"
+        },
+        "public/tracy/TracyD3D12.hpp": {
+          "sha256": "6340a84e7e52924419946bab573093a1f94d00eca807501e6768fa649da3746c",
+          "git_blob": "f4f8f8e5e1f618766966aff2f7b233d0a38b9632",
+          "mode": "100644"
+        },
+        "public/tracy/TracyLua.hpp": {
+          "sha256": "807591718a3252e3eb7c28d600f37bd8732c1b2f734e9d2b085dba5e49e7b476",
+          "git_blob": "717bdf22a98879fb35108ce826f2323c888ca975",
+          "mode": "100644"
+        },
+        "public/tracy/TracyMetal.hmm": {
+          "sha256": "d237c2f602a8d91d49e479371e94cbd09de41c5517366c8ef05873c7f6f5af7b",
+          "git_blob": "1859d99c8dfef7ef46e6da235649a883ef0e7e47",
+          "mode": "100644"
+        },
+        "public/tracy/TracyOpenCL.hpp": {
+          "sha256": "ac070776128b39eabc8571a497ececb3f823ba866b6a73a336456624f45bf247",
+          "git_blob": "d9747602bee3f9f8487b2506dcafe021093ef373",
+          "mode": "100644"
+        },
+        "public/tracy/TracyOpenGL.hpp": {
+          "sha256": "c0c2576f823740173b0da1eae5dc2be1c5adecc6e695f8c5c605518a9c87314d",
+          "git_blob": "7cd5f83fbe233af40f9af631d28b179a667ac5cf",
+          "mode": "100644"
+        },
+        "public/tracy/TracyVulkan.hpp": {
+          "sha256": "8c3e675eca876c581aa6dcff797d2f89a66902aed28ca63d37c575fdd83ec539",
+          "git_blob": "3a82c174638e47f4cebb61739a6c9814880c51da",
+          "mode": "100644"
+        },
+        "public/tracy/TracyWebGPU.hpp": {
+          "sha256": "751d0bacc371d002c88f76b4f3da28835cd7baf1a17eca243071f12006b8a17c",
+          "git_blob": "ef3e25dc727d58ae618f0512165ab7409ce9c245",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "27ab6b51e57f7e263a6e953d9c8984cd26e69d2f7606bde81e4b3048acf30732"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "76353c9e76766b92b4a8f633115d8ce98a43bb0d0f0b1d8179279bf88474f7d8",
+          "git_blob": "56794bb8e3675543e37215e589c3d2e96f69c334"
+        }
+      },
+      "isolation": "external-process-only"
     }
   ]
 }

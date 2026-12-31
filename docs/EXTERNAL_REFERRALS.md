@@ -114,3 +114,15 @@ Exact pins and exclusions are in the research matrix and admission register. No 
 | Packaging | [butler](https://github.com/itchio/butler), [Electron Packager](https://github.com/electron/packager) | Butler MIT CLI references only; independently licensed acquisition of Electron Packager is an external referral (BSD-2-Clause outside allowlist). No binary, signing, upload or service execution. |
 
 Exact pins and source bounds in the research matrix and admission records.
+
+## Player experience and asset QA source routes (2026-12-31)
+
+| Capability | Upstream routes | Boundary |
+|---|---|---|
+| Input and save state | [Input Remapping](https://github.com/Maaack/Godot-Input-Remapping), [SaveKit](https://github.com/fernforestgames/godot-savekit) | MIT pinned source; plugin and editor acceptance separate, no asset or save trust assumption. |
+| Atlas packing | [Rect Packer](https://github.com/kryptan/rect_packer), [Free Texture Packer](https://github.com/odrick/free-tex-packer-core) | MIT skyline and bounded helpers; disputed packers and exporters held; no codec installation. |
+| glTF quality | [glTF Validator](https://github.com/KhronosGroup/glTF-Validator), [Asset Auditor](https://github.com/KhronosGroup/gltf-asset-auditor) | Isolated Apache-2.0 validation scopes; official distribution separately licensed/qualified, no live validation performed. |
+| Playback | [PixiJS Sound](https://github.com/pixijs/sound) | MIT playback and interface references only; derivative reverb license file absent. |
+| UI and profiling | [Yoga](https://github.com/facebook/yoga), [Tracy](https://github.com/wolfpld/tracy) | MIT layout core and isolated BSD-3-Clause instrumentation headers; standalone native dependency/security review required. |
+
+See research matrix and admission register for exact pins and exclusions.

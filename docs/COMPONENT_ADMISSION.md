@@ -579,3 +579,21 @@ Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 143 MIT scoped reference
 Quest Manager supports hierarchical quest state, not generation by itself; Tracery supplies procedural text grammar patterns, excludes Almond, inheritance helper and desktop metadata. Godot Gameplay Systems excludes icons, image assets, demos and GUT vendor source; inspector and test scenes reference external assets but do not contain them. Expresso Bits excludes editor, Godot C++ submodule, binaries and media. WebGL Noise retains original per-file author notices. MaterialX core has Apache SPDX and author headers, excluding external libraries and renderers. AccessKit copyright authors, Chromium BSD grant, dual MIT/Apache grants and kurbo MIT comparator retained; no platform adapter or accessibility runtime. Fluent exact NOTICE retained, language negotiation CLDR-attributed data held. i18next complete subtree held for external deferred-promise attribution. Electron Packager BSD-2-Clause is permissive but not on the authorized allowlist. Butler CLI scopes may reference network endpoints; no execution or distribution.
 
 Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 164 MIT scopes, 83 isolated Apache scopes (264 total). No feature development or public upstream communication.
+
+## Player experience, asset QA and profiling (2026-12-31)
+
+16 source scopes (11 MIT, four isolated Apache-2.0, one isolated BSD-3-Clause), 283 text files. Exact Git blob IDs, SHA-256 hashes and upstream notices preserved.
+
+- **[Godot-Input-Remapping](https://github.com/Maaack/Godot-Input-Remapping/tree/8b7a0ca27af8f96aebc294c942e8f368fc43dd62)**: `addons/maaacks_input_remapping/base/nodes` (44); MIT.
+- **[godot-savekit](https://github.com/fernforestgames/godot-savekit/tree/9ca2dabdfd24712a2ad60b76d0a04e5a981b6e4a)**: `addons/savekit` (27); MIT.
+- **[free-tex-packer-core](https://github.com/odrick/free-tex-packer-core/tree/4db4e8e6bab0c61e5f46052ddd475225d6389918)**: `filters` (4), `math` (1), `utils` (4); MIT.
+- **[rect_packer](https://github.com/kryptan/rect_packer/tree/4391696bdcf1ac71bd8f5768735233b282edcb02)**: `src` (5); MIT.
+- **[sound](https://github.com/pixijs/sound/tree/b059b1d23f0a6fa68591989fbc17f9ed7b9a3523)**: `src/htmlaudio` (4), `src/interfaces` (4), `src/utils` (6), `src/webaudio` (8); MIT.
+- **[yoga](https://github.com/facebook/yoga/tree/62721f25844f01a5a3a62c3b140096aa21223f4f)**: `yoga` (104); MIT.
+- **[glTF-Validator](https://github.com/KhronosGroup/glTF-Validator/tree/40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200)**: `lib/src/base` (17), `lib/src/data_access` (3), `lib/src/ext` (23); Apache-2.0.
+- **[gltf-asset-auditor](https://github.com/KhronosGroup/gltf-asset-auditor/tree/9d2ffa82e0f8a78292ae4ca7ac404d9b395f5d1c)**: `src` (18); Apache-2.0.
+- **[tracy](https://github.com/wolfpld/tracy/tree/929fbd318a19dfa67bb975d76d262abfd9203cee)**: `public/tracy` (11); BSD-3-Clause.
+
+Boundaries: Input Remapping root and package MIT grants retained; icons, assets (including GPL-attributed Git logo), installer, updater and examples excluded. SaveKit root and package grants retained; no save-file security claims or plugin execution. Free Texture Packer filters, math and utilities only; MaxRects implementation and Unity-importer exporter provenance held, Jimp/sharp/other dependencies excluded. Rect Packer supplies independent skyline heuristic; sample image and development dependencies excluded. PixiJS playback scopes exclude filters because ReverbFilter credits simple-reverb at a pin with no standalone LICENSE; no media or audio execution. Yoga core retains Meta copyright header, examples excluded. Khronos Validator exact LICENSE and NOTICES (including dependency attributions; dependency source not included) and distinct inline grants retained; no test assets or generated JS binaries. Asset Auditor isolated selection excludes eight files citing or relying on external schema, algorithm, forum or guideline material. Tracy public instrumentation headers only, exact BSD-3-Clause text (including upstream template wording) retained; no client/server, libbacktrace, capture or native SDK.
+
+Inventory: 15 MIT Gitlinks, 2 isolated Apache Gitlinks, 175 MIT scopes, 87 isolated Apache scopes and 1 isolated BSD-3-Clause scope (280 total). No feature development, runtime activation or upstream communications.

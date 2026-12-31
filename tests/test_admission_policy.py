@@ -185,7 +185,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         from pipelines.audit_licenses import selection_matches_tree
         lock = json.loads((ROOT / "isolated-source-packages.lock.json").read_text())
         selections = [entry for entry in lock["packages"] if entry["kind"] == "git-file-selection"]
-        self.assertEqual(len(selections), 25)
+        self.assertEqual(len(selections), 26)
         for entry in selections:
             self.assertTrue(selection_matches_tree(entry))
             altered = copy.deepcopy(entry)
@@ -254,7 +254,7 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
         apache_links = sum(e["license"] == "Apache-2.0" for e in manifest["submodules"])
         unique_files = len({path for e in gamefactory for path in e["files"]})
         expected = (f"{mit_links} MIT Gitlinks in `external/`, {apache_links} isolated Apache-2.0 Gitlinks, "
-                    f"{len(mit)} scoped MIT source/package references, and {len(isolated)} isolated Apache-2.0 source references: "
+                    f"{len(mit)} scoped MIT source/package references, and {sum(e['license'] == 'Apache-2.0' for e in isolated)} isolated Apache-2.0 source references: "
                     f"{sum(map(len, (kokoro, chatterbox, sonic, khronos, libfluid, gamefactory)))} earlier scopes "
                     f"({len(kokoro)} Kokoro, {len(chatterbox)} Chatterbox, {len(sonic)} Sonic Rift, {len(khronos)} Khronos shader, {len(libfluid)} libfluid and {len(gamefactory)} GameFactory-3A scopes covering {unique_files} unique GameFactory files)")
         readme = (ROOT / "README.md").read_text()
@@ -593,3 +593,15 @@ class ScopedSourcePackagePolicyTests(unittest.TestCase):
             self.assertTrue(e["source_only"])
             self.assertFalse(e["runtime_enabled"])
         self.assertEqual(len(scopes["tracery-grammar-source"]["excluded_files"]), 3)
+
+    def test_player_experience_source_locks(self):
+        paths = ["source-packages.lock.json", "isolated-source-packages.lock.json"]
+        scopes = {e["name"]: e for p in paths for e in json.loads((ROOT / p).read_text())["packages"]}
+        expected = {'maaack-input-remapping-nodes': (44, 'MIT'), 'savekit-persistence-source': (27, 'MIT'), 'free-tex-packer-filters': (4, 'MIT'), 'free-tex-packer-math': (1, 'MIT'), 'free-tex-packer-utils': (4, 'MIT'), 'rect-packer-skyline-source': (5, 'MIT'), 'pixijs-sound-htmlaudio': (4, 'MIT'), 'pixijs-sound-interfaces': (4, 'MIT'), 'pixijs-sound-utils': (6, 'MIT'), 'pixijs-sound-webaudio': (8, 'MIT'), 'yoga-layout-core': (104, 'MIT'), 'gltf-validator-base': (17, 'Apache-2.0'), 'gltf-validator-data-access': (3, 'Apache-2.0'), 'gltf-validator-ext': (23, 'Apache-2.0'), 'gltf-asset-auditor-source-selection': (18, 'Apache-2.0'), 'tracy-instrumentation-headers': (11, 'BSD-3-Clause')}
+        for name, (count, license_id) in expected.items():
+            e = scopes[name]
+            self.assertEqual(len(e["files"]), count)
+            self.assertEqual(e["license"], license_id)
+            self.assertTrue(e["source_only"])
+            self.assertFalse(e["runtime_enabled"])
+        self.assertEqual(len(scopes["gltf-asset-auditor-source-selection"]["excluded_files"]), 8)

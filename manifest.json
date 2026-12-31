@@ -1462,6 +1462,166 @@
       "license_sha256": "1594b231e4b39721ddd13d127212d3044c6f7c793de8d5662c24f049e87c4661",
       "last_commit_date": "2024-11-03",
       "integration": "Grammar-based procedural text and quest prompt reference; not a full quest generator; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "maaack-input-remapping-nodes",
+      "url": "https://github.com/Maaack/Godot-Input-Remapping",
+      "commit": "8b7a0ca27af8f96aebc294c942e8f368fc43dd62",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.txt",
+      "license_sha256": "43209eee620ea92309fce4eba7025d01963708238a8b848a323b15a8c67f3b5d",
+      "last_commit_date": "2026-12-11",
+      "integration": "Input mapping menus and action bindings; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "savekit-persistence-source",
+      "url": "https://github.com/fernforestgames/godot-savekit",
+      "commit": "9ca2dabdfd24712a2ad60b76d0a04e5a981b6e4a",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "9fe23d405bbf6220de1914b9970d6b6c83dd53fa65f275a5a5dde513ebc99435",
+      "last_commit_date": "2026-06-17",
+      "integration": "Save/load JSON and binary serialization, reflection and persistence; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "free-tex-packer-filters",
+      "url": "https://github.com/odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "c4d6fd68a937f984a8f68d99e8070326866d10e4ee471bbb823e73d7bf63ca02",
+      "last_commit_date": "2026-11-24",
+      "integration": "Atlas image filtering, rectangle helpers and trimming/rendering source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "free-tex-packer-math",
+      "url": "https://github.com/odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "c4d6fd68a937f984a8f68d99e8070326866d10e4ee471bbb823e73d7bf63ca02",
+      "last_commit_date": "2026-11-24",
+      "integration": "Atlas image filtering, rectangle helpers and trimming/rendering source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "free-tex-packer-utils",
+      "url": "https://github.com/odrick/free-tex-packer-core",
+      "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE.md",
+      "license_sha256": "c4d6fd68a937f984a8f68d99e8070326866d10e4ee471bbb823e73d7bf63ca02",
+      "last_commit_date": "2026-11-24",
+      "integration": "Atlas image filtering, rectangle helpers and trimming/rendering source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "rect-packer-skyline-source",
+      "url": "https://github.com/kryptan/rect_packer",
+      "commit": "4391696bdcf1ac71bd8f5768735233b282edcb02",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "4861ba69e71266ace2e9540de46018e33a7527abe253a9cf0b43b945f17c952d",
+      "last_commit_date": "2017-09-22",
+      "integration": "Skyline texture atlas packing and tests; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "pixijs-sound-htmlaudio",
+      "url": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1",
+      "last_commit_date": "2026-12-29",
+      "integration": "Browser game playback, audio interface and utility source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "pixijs-sound-interfaces",
+      "url": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1",
+      "last_commit_date": "2026-12-29",
+      "integration": "Browser game playback, audio interface and utility source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "pixijs-sound-utils",
+      "url": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1",
+      "last_commit_date": "2026-12-29",
+      "integration": "Browser game playback, audio interface and utility source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "pixijs-sound-webaudio",
+      "url": "https://github.com/pixijs/sound",
+      "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "1234dd59db7a5fe4a70c42fea62f4bad3a3bf21bc304854658889fafc31525f1",
+      "last_commit_date": "2026-12-29",
+      "integration": "Browser game playback, audio interface and utility source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "yoga-layout-core",
+      "url": "https://github.com/facebook/yoga",
+      "commit": "62721f25844f01a5a3a62c3b140096aa21223f4f",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85",
+      "last_commit_date": "2026-12-30",
+      "integration": "Cross-platform flexbox UI layout core; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "gltf-validator-base",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-11-24",
+      "integration": "glTF specification validation rules and data access; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "gltf-validator-data-access",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-11-24",
+      "integration": "glTF specification validation rules and data access; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "gltf-validator-ext",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-11-24",
+      "integration": "glTF specification validation rules and data access; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "gltf-asset-auditor-source-selection",
+      "url": "https://github.com/KhronosGroup/gltf-asset-auditor",
+      "commit": "9d2ffa82e0f8a78292ae4ca7ac404d9b395f5d1c",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "last_commit_date": "2026-07-27",
+      "integration": "Configurable asset requirements and metrics schema source, excluding unresolved derivative files; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tracy-instrumentation-headers",
+      "url": "https://github.com/wolfpld/tracy",
+      "commit": "929fbd318a19dfa67bb975d76d262abfd9203cee",
+      "license": "BSD-3-Clause scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "27ab6b51e57f7e263a6e953d9c8984cd26e69d2f7606bde81e4b3048acf30732",
+      "last_commit_date": "2026-12-31",
+      "integration": "CPU and GPU profiling instrumentation API headers; inert source reference only, dependencies and runtime excluded."
     }
   ],
   "mcp_entries": [
@@ -1659,7 +1819,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "be42c83111d60f5a7494839a086717dad91398c695eb1113897070c798f96b6f",
+    "sha256": "9441a649987de5143820af683f21fc27b4c54ff59a9fb234c7d18de9c41168a2",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -2972,12 +3132,100 @@
         "kind": "git-subtree",
         "version": "commit-6abed1e77ed1",
         "commit": "6abed1e77ed1e18b181627c35f688eb30c9fe75e"
+      },
+      {
+        "name": "maaack-input-remapping-nodes",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-8b7a0ca27af8",
+        "commit": "8b7a0ca27af8f96aebc294c942e8f368fc43dd62"
+      },
+      {
+        "name": "savekit-persistence-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9ca2dabdfd24",
+        "commit": "9ca2dabdfd24712a2ad60b76d0a04e5a981b6e4a"
+      },
+      {
+        "name": "free-tex-packer-filters",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4db4e8e6bab0",
+        "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918"
+      },
+      {
+        "name": "free-tex-packer-math",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4db4e8e6bab0",
+        "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918"
+      },
+      {
+        "name": "free-tex-packer-utils",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4db4e8e6bab0",
+        "commit": "4db4e8e6bab0c61e5f46052ddd475225d6389918"
+      },
+      {
+        "name": "rect-packer-skyline-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4391696bdcf1",
+        "commit": "4391696bdcf1ac71bd8f5768735233b282edcb02"
+      },
+      {
+        "name": "pixijs-sound-htmlaudio",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b059b1d23f0a",
+        "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523"
+      },
+      {
+        "name": "pixijs-sound-interfaces",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b059b1d23f0a",
+        "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523"
+      },
+      {
+        "name": "pixijs-sound-utils",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b059b1d23f0a",
+        "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523"
+      },
+      {
+        "name": "pixijs-sound-webaudio",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-b059b1d23f0a",
+        "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523"
+      },
+      {
+        "name": "yoga-layout-core",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-62721f25844f",
+        "commit": "62721f25844f01a5a3a62c3b140096aa21223f4f"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "9dc20a601f80cca056e1a9c0b53f36b14d8a5e3f53fa8a0be439caeda479c024",
+    "sha256": "d981b9eade317aa9ee6cd33a0fe4d07e3a4268c5ddb5232e7a2c46345338cfce",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -3642,6 +3890,46 @@
         "kind": "git-file-selection",
         "version": "commit-11db07cb8e35",
         "commit": "11db07cb8e3564477de7b9d1eef0b5bb5bd6f391"
+      },
+      {
+        "name": "gltf-validator-base",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-40a561dad1bf",
+        "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200"
+      },
+      {
+        "name": "gltf-validator-data-access",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-40a561dad1bf",
+        "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200"
+      },
+      {
+        "name": "gltf-validator-ext",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-40a561dad1bf",
+        "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200"
+      },
+      {
+        "name": "gltf-asset-auditor-source-selection",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-9d2ffa82e0f8",
+        "commit": "9d2ffa82e0f8a78292ae4ca7ac404d9b395f5d1c"
+      },
+      {
+        "name": "tracy-instrumentation-headers",
+        "license": "BSD-3-Clause",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-929fbd318a19",
+        "commit": "929fbd318a19dfa67bb975d76d262abfd9203cee"
       }
     ]
   }
