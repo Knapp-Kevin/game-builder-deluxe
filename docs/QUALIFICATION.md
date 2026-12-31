@@ -63,3 +63,7 @@ See [Godot closure qualification](GODOT_CLOSURE_QUALIFICATION.md): measured unas
 ## Godot delivery and state recovery (2026-12-31)
 
 See [delivery and recovery qualification](GODOT_DELIVERY_RECOVERY.md): original isolated JSON checkpoint and malformed-state fallback, process interruption before/after atomic rename, and reproducible single-file Linux x86-64 custom-template export. Physical-device review, production save integration, official release-template, clean-machine, release/signing and full-game acceptance remain open. No production changes, binary redistribution or source admission.
+
+## Official release and representative gameplay qualification (2026-12-31)
+
+See [official release and performance](GODOT_RELEASE_PERFORMANCE.md): verified matching official Godot 4.8 template, 2/2 byte-identical one-file Linux x86-64 2D exports and standalone headless smoke, six integrated arena workload repetitions (32/128 actors, 2,160 measured ticks). Raw timing outliers retained. No clean-machine/other-platform, physical/human, rendered frame-time, production persistence or complete-game acceptance. No production changes or binary redistribution. [Active-build readiness](ACTIVE_BUILD_READINESS.md) is an evidence-scoped reference assessment.

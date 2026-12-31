@@ -1,0 +1,67 @@
+{
+  "archive_sha256": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
+  "archive_sha512": "1a9f118018565249d83751c9278940b08c1c00bf5c02951a55741a122cefed497fe7178832ec3818b3887f7adab03b0e4f07b0526080325292d2a08679f7e307",
+  "archive_size": 1351038273,
+  "archive_url": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz",
+  "archive_version": "4.8.stable",
+  "baseline_commit": "de373e0f62575c302be8d8d2a1061bc7709b8e0c",
+  "clean_machine": "NOT_RUN",
+  "distribution": "NOT_RUN",
+  "editor_sha256": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a",
+  "godot": "4.8.stable.official.6b1d9928d",
+  "helper_sha256": "12f912c3f3681fb07f164b75689b0a17903bc8dbff71212b89d7e42d3a8ebb2d",
+  "host": {
+    "affinity_count": 9,
+    "cgroup": {},
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "dev_input_present": false,
+    "display_present": false,
+    "logical_cpus_visible": 9,
+    "machine": "x86_64",
+    "system": "Linux"
+  },
+  "member": "templates/linux_release.x86_64",
+  "physical_playtest": "NOT_RUN",
+  "raw_executable_identical": true,
+  "reproducer_sha256": "2d86e6603645435959295d5718e359499aae004ba288f0d898b4b8c3cc297066",
+  "runs": [
+    {
+      "embedded_pck_bytes": 6048,
+      "embedded_pck_offset": 75827976,
+      "embedded_pck_sha256": "22fd1109a1085e12e642a2b218be91dc47b6469cb238024038428e7fa1fe9306",
+      "executable_bytes": 75834024,
+      "executable_sha256": "19d1395af9b97e741250d1856f5ff3e90470582547c403197ae9624b10bff1f1",
+      "export_exit": 0,
+      "launch": "PLAYTEST PASS",
+      "sidecar_count": 0,
+      "source": {
+        "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "main.tscn": "85631bef47b8eed389c84c81e595eab1c83842abd2f0d0a89e412462390dbf00",
+        "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      }
+    },
+    {
+      "embedded_pck_bytes": 6048,
+      "embedded_pck_offset": 75827976,
+      "embedded_pck_sha256": "22fd1109a1085e12e642a2b218be91dc47b6469cb238024038428e7fa1fe9306",
+      "executable_bytes": 75834024,
+      "executable_sha256": "19d1395af9b97e741250d1856f5ff3e90470582547c403197ae9624b10bff1f1",
+      "export_exit": 0,
+      "launch": "PLAYTEST PASS",
+      "sidecar_count": 0,
+      "source": {
+        "README.md": "2a7e3402d94d82e5d1fcb17df0f6ef62190b2b4c2400e3d5ef085694c8bdeac8",
+        "main.gd": "62f8893570a0afb078b85ee19cf2c8803e7e7406d97f43ae7ed259a50d02d129",
+        "main.tscn": "85631bef47b8eed389c84c81e595eab1c83842abd2f0d0a89e412462390dbf00",
+        "plan.json": "88601495e96246bc7bc731d017a06aebad3b36208cd0a96df160bd175902f1c0",
+        "project.godot": "f1bee0fe5ddfb59a27b409bd3b900db0c8bbcb2aa25497e38422c2239618ccd5"
+      }
+    }
+  ],
+  "target": "linux-x86_64",
+  "template_bytes": 75827976,
+  "template_sha256": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+  "template_version": "4.8.stable.official.6b1d9928d"
+}
