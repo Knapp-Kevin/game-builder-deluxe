@@ -102,3 +102,15 @@ Reference-only routes are not installed, loaded, or automatically executed.
 | Automated tests | [gdUnit4](https://github.com/MikeSchulze/gdUnit4), [GUT](https://github.com/bitwes/Gut), [Colyseus](https://github.com/colyseus/colyseus) | MIT scoped references; runner/editor and load testing separate. iv4xr-framework is a research-only lead without a controlling license. |
 
 Exact pins and exclusions are in the research matrix and admission register. No automatic execution.
+
+## Six-layer scoped routes (2026-12-31)
+
+| Capability | Upstream routes | Boundary |
+|---|---|---|
+| Quest / procedural text | [Quest Manager](https://github.com/Rubonnek/quest-manager), [Tracery](https://github.com/galaxykate/tracery) | Quest state and grammar references only; not a complete quest generator. |
+| Abilities and inventory | [Godot Gameplay Systems](https://github.com/OctoD/godot-gameplay-systems), [Expresso Bits Inventory](https://github.com/expressobits/inventory-system) | MIT scoped source only; game assets, editor plugins and native dependencies excluded. |
+| Shaders/materials | [WebGL Noise](https://github.com/ashima/webgl-noise), [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | MIT GLSL and isolated Apache-2.0 material core; native libraries and viewer external. |
+| Accessibility/localization | [AccessKit](https://github.com/AccessKit/accesskit), [Fluent](https://github.com/projectfluent/fluent.js) | Isolated source only; no platform adapters or CLDR language negotiation. i18next is held for provenance. |
+| Packaging | [butler](https://github.com/itchio/butler), [Electron Packager](https://github.com/electron/packager) | Butler MIT CLI references only; independently licensed acquisition of Electron Packager is an external referral (BSD-2-Clause outside allowlist). No binary, signing, upload or service execution. |
+
+Exact pins and source bounds in the research matrix and admission records.

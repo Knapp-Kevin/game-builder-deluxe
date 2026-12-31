@@ -18861,6 +18861,1132 @@
           "git_blob": "f96ec82b96c4fd06abdb2e297fd12ee06e1c148b"
         }
       }
+    },
+    {
+      "name": "quest-manager-runtime",
+      "version": "commit-8fe88bc8a415",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Rubonnek/quest-manager",
+      "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+      "source_path": "addons/rubonnek.quest_manager/runtime",
+      "tree_sha": "d21acbbd238339448df5b1eaa633ea4a6cbb3a43",
+      "files": {
+        "addons/rubonnek.quest_manager/runtime/quest_entry.gd": {
+          "sha256": "323e720d25a1337e4e4ef3b8c4c37551dcdb9e894b109159466142fbfdfd4605",
+          "git_blob": "1ddaba0d85595e20ea30b768f2b702b38a5b7ccc",
+          "mode": "100644"
+        },
+        "addons/rubonnek.quest_manager/runtime/quest_manager.gd": {
+          "sha256": "efc535d04d61489ff8638c2bdb4dfae43efde2e4108ad300662bbe4705273d16",
+          "git_blob": "a7c6e21772af41753f7de9b1fe543d2bc7f3784f",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "8081e2bcad6cdfa1f2c6764f512ca1147f75908f2b28c63b06b2b95f202ef942"
+        },
+        {
+          "path": "addons/rubonnek.quest_manager/LICENSE.md",
+          "sha256": "8081e2bcad6cdfa1f2c6764f512ca1147f75908f2b28c63b06b2b95f202ef942"
+        },
+        {
+          "path": "addons/rubonnek.quest_manager/runtime/quest_entry.gd#L1-L27",
+          "sha256": "80edd2e277f711ac0e64868f8a4fdded6fa99fa792760903b0e5d0175b72f779"
+        },
+        {
+          "path": "addons/rubonnek.quest_manager/runtime/quest_manager.gd#L1-L27",
+          "sha256": "ad8ae96edfcd8e582ed376d6bf1db1e62ec2213612df2ec8a51bf24e647652f3"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "934c3adabcc8fab71b662c35d10ae5d33fc7abe79e77cc5c6ced2f95e1e93151",
+          "git_blob": "0b63d8841d8acf580a34dc3489d99176443f0761"
+        }
+      }
+    },
+    {
+      "name": "quest-manager-debugger",
+      "version": "commit-8fe88bc8a415",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/Rubonnek/quest-manager",
+      "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+      "source_path": "addons/rubonnek.quest_manager/debugger",
+      "tree_sha": "af0bd88a5621375fd6bf6562b1dd4f4ba6fdd590",
+      "files": {
+        "addons/rubonnek.quest_manager/debugger/editor_debugger_plugin.gd": {
+          "sha256": "0464dc139066a421f9974067770464a0cbfb631cf60645fff55ccbd97d8cacc8",
+          "git_blob": "6f00c5a3f79b3ee2c6effdf01a0f9d57aa5978c0",
+          "mode": "100644"
+        },
+        "addons/rubonnek.quest_manager/debugger/quest_manager_viewer.gd": {
+          "sha256": "2f853af8e55c707b6639622ea4d6213a1354bd20635955271f91df820e795a59",
+          "git_blob": "9f2cab5750bc0b99900d66e00482f658db79955e",
+          "mode": "100644"
+        },
+        "addons/rubonnek.quest_manager/debugger/quest_manager_viewer.tscn": {
+          "sha256": "19e9cc655c53c801c53669cd0c90a54b2d5fb9d4eda324970584bc17dcb5cb25",
+          "git_blob": "c8d71e505490ae7b2de0ecc7014a16c49e4788bf",
+          "mode": "100644"
+        },
+        "addons/rubonnek.quest_manager/debugger/tree_panel_style_box_flat.tres": {
+          "sha256": "452d825bd9a64d01a5e660acd029dc83f700bd140f104f70c25b7c8dc40601e8",
+          "git_blob": "1c5505a8cdcd04628cca0f8c1b21901be92b82a0",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "8081e2bcad6cdfa1f2c6764f512ca1147f75908f2b28c63b06b2b95f202ef942"
+        },
+        {
+          "path": "addons/rubonnek.quest_manager/LICENSE.md",
+          "sha256": "8081e2bcad6cdfa1f2c6764f512ca1147f75908f2b28c63b06b2b95f202ef942"
+        },
+        {
+          "path": "addons/rubonnek.quest_manager/debugger/editor_debugger_plugin.gd#L1-L27",
+          "sha256": "21de5e3c1d4abf96d91b279f938fb8e2cf3979788827ffb34e2809002b0acd9b"
+        },
+        {
+          "path": "addons/rubonnek.quest_manager/debugger/quest_manager_viewer.gd#L1-L27",
+          "sha256": "ba4188dab0d5eb7be66940a37e0e40b5704f47ba3d22a831cf62f5ff66a2691a"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "934c3adabcc8fab71b662c35d10ae5d33fc7abe79e77cc5c6ced2f95e1e93151",
+          "git_blob": "0b63d8841d8acf580a34dc3489d99176443f0761"
+        }
+      }
+    },
+    {
+      "name": "ggs-attributes-and-abilities-nodes",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/nodes",
+      "tree_sha": "62a5f0c0db121ebb5ff9af5a0c6f164b9481cae4",
+      "files": {
+        "addons/godot_gameplay_systems/attributes_and_abilities/nodes/ability_container.gd": {
+          "sha256": "abc3f4e5c90ee0cf27498a26c18b92f02b1a4f7e6efb60706a3105326f26074f",
+          "git_blob": "24425be81329405e0d21f386764f1a3fb9fa69a9",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/nodes/effected_area2d.gd": {
+          "sha256": "aa2c7b4da8e29c6516f910be48ba05a2de5e2cfc1a8749801efa38f209b52149",
+          "git_blob": "8b3bbcbcaefb3e9b413a58fb315ebcc51e262809",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/nodes/effected_area3d.gd": {
+          "sha256": "f72829f35305e901be6d6540003427ff76df58582539096a0f49cc373389edc1",
+          "git_blob": "86ba1f7413fb98186a16b0936d8e7931e85eb5ce",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/nodes/gameplay_attribute_map.gd": {
+          "sha256": "f46682d75c08621ed6b09e66d4491dd97fc38644921b6256d909aea723560da3",
+          "git_blob": "cfc7cdb9861daf9bb7935e30d145f5eafe17b587",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/nodes/gameplay_effect.gd": {
+          "sha256": "8ec163e281c307099363143e4b8756d75b46d12deadf23090684a7587865fc1f",
+          "git_blob": "57703980346d485e721360fcc8b1c5c592879baf",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-attributes-and-abilities-objects",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/objects",
+      "tree_sha": "54fdbba4ed9019bb2183e7f7acf267a88b2615d8",
+      "files": {
+        "addons/godot_gameplay_systems/attributes_and_abilities/objects/activation_event.gd": {
+          "sha256": "2e59a477bc7d32c13553d568b1ad2749321cc0af68e50f2ce0508d2bc387f836",
+          "git_blob": "6d19d99a7f2009615c8dfe5f0a98ad95dfd40af3",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/objects/attribute_spec.gd": {
+          "sha256": "bd8f4c4a0eb629da062b8493eb424839f022842be3f4fc612033dca2ae4078ea",
+          "git_blob": "013db7ba0c4e1f73d68203b5a436e0dc6526cdec",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-attributes-and-abilities-resources",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/resources",
+      "tree_sha": "48cbd50f475af9a85c2ed652ea26584db7ee2a96",
+      "files": {
+        "addons/godot_gameplay_systems/attributes_and_abilities/resources/ability.gd": {
+          "sha256": "001fcbb40b51b3223ef97ffcfdd9cffd9894e5ecbab19b850f26ef794e282cb8",
+          "git_blob": "db6bba195284cd90090c2d29a2adbe54a11432d0",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/resources/attribute.gd": {
+          "sha256": "d0be7b3aecdf680023de96e6fd548c149e73dd4f6d3bea1f0bba75c32e973545",
+          "git_blob": "eb58d2402d63fb8f0dcba55760d28e05c7ccbbd5",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/resources/attribute_effect.gd": {
+          "sha256": "38f070360e76612780a362001d41f2116bca79da45a5ea74eb6d5d85b70cb253",
+          "git_blob": "08f3081d41a77cc16369d6fde9bc6c35bdc59720",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/resources/attribute_effect_condition.gd": {
+          "sha256": "a6188b78da8e9ef65b284e173bc0808314b36b980b575a7952409a217e607206",
+          "git_blob": "c309df82e911f696824572c0fbdf0b1341d7c26a",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/resources/attribute_table.gd": {
+          "sha256": "12c4875e34a58ee987b77555fe29f8d9da86f002efe730b9dbdb0bb2efdad881",
+          "git_blob": "61f05cfe11aeb57f33c7bf554d5088d2551ef6dd",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/resources/stop_effect_at_value.gd": {
+          "sha256": "f190818ced2e410b636dba889080cff5bd91bdbe953f1bc8346988813ca5103e",
+          "git_blob": "dc6488943a0f4e9319fd476e5e331f21a6d66035",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/resources/stop_effect_if_0.gd": {
+          "sha256": "e16cd81092652f421e1d0fba27575f0a303e03ecc7a9548f2f0784670fc739f6",
+          "git_blob": "f16341c2379d2184dffa86d29101688e5698fbe1",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-attributes-and-abilities-test",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/test",
+      "tree_sha": "6da9e9bc531d51181822f3ce81dfac2d33361e33",
+      "files": {
+        "addons/godot_gameplay_systems/attributes_and_abilities/test/unit/test_ability_container.gd": {
+          "sha256": "014f28cb918025ed5253859dd29393c1029a2edf8dad6e8dbc33544467d7219a",
+          "git_blob": "a93dba368a87b7f2365ae676721e0e5fe8a948b5",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/test/unit/test_gameplay_attribute_map.gd": {
+          "sha256": "2cd9c311e019935e8215efabf56f5dd5d79b920308dfa22b15d7b4da73950466",
+          "git_blob": "154dd2bad4be745a898ba0867110d3bebdae02a0",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-attributes-and-abilities-debug",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/debug",
+      "tree_sha": "5529ecf49a1a82ea7a343b2f92c4df7febcea095",
+      "files": {
+        "addons/godot_gameplay_systems/attributes_and_abilities/debug/abilities_debugger.gd": {
+          "sha256": "c2579cb8b95e50176097804b0e275b0881205a78a3feacc24f3c218f92dd2604",
+          "git_blob": "5f2b3b859e5230da0a77fc27f561444e2e65710e",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/debug/abilities_debugger.tscn": {
+          "sha256": "4652a12d702d7b0b9d5d22dff9b624b25644369cf8057bc39fba6012a4441acc",
+          "git_blob": "f6f19875174595396277f38fc139b7d76fb742c4",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-attributes-and-abilities-inspector",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/attributes_and_abilities/inspector",
+      "tree_sha": "e5f405567648879decc83e397cb673d405e39e02",
+      "files": {
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/attribute_editor.gd": {
+          "sha256": "288a6843e0b93b612a3f1abd23e8838f603fdd019d75ddebe3d46d93d1598cf8",
+          "git_blob": "8f3c5d33f9f2603506621d211090ce05152397dd",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/attribute_effect_editor.gd": {
+          "sha256": "b0a2beae9824f7ddaab548d612518acdbfa799adf9674bb5dba3dd78c47786e4",
+          "git_blob": "7bef28135a92eb7e0157468f835d5a5b05a7a87e",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/components/attribute_editor_row.gd": {
+          "sha256": "d5cc268657bc6f9a97a43e58aeeaaec64dac7c0045ba51e09af4ab9c21dcaa42",
+          "git_blob": "93ac5b4b432bba64dabd0c6b8316de85c2beaa5e",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/components/attribute_editor_row.tscn": {
+          "sha256": "e19b4d4d4839bceef5f9f499815cf3222c3110ef904acea5414ef82f6145c5e9",
+          "git_blob": "bc602529882fdec3076351435e8a3143cd2b78fc",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/components/attribute_effect_editor_row.gd": {
+          "sha256": "07084bc3903c0b0f687ffbffd19dcde88aa5c8c22292e15b96002e587452e5c9",
+          "git_blob": "971f6e80b378e3f598e95cd1e873c550b2a8bae9",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/components/attribute_effect_editor_row.tscn": {
+          "sha256": "e313f150af49760bfa7eabbdf85178b79fdd6727cc01b7f664f4f5376f188f2a",
+          "git_blob": "7eed4980f0171c92798cfb59174eabccbe9efe65",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/gameplay_attribute_map_inspector_plugin.gd": {
+          "sha256": "6f1f3f2b56a630b08dc28ae45d5cf170841749094c830bd9a5403868b48b8833",
+          "git_blob": "7d81e6df0156270472bf5d77bb062126a71b58d5",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/attributes_and_abilities/inspector/gameplay_effect_inspector_plugin.gd": {
+          "sha256": "b681ca1906550b2a02bd210755c72ee4c12f046e0018367f2e9661a8b566f667",
+          "git_blob": "061fff6f2644e3295f692a9ea89b0e5a61a2d834",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-inventory-system-nodes",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/nodes",
+      "tree_sha": "3595c065bede81b7fb76feb7ee5abdd72c745533",
+      "files": {
+        "addons/godot_gameplay_systems/inventory_system/nodes/drop.gd": {
+          "sha256": "14e3d0f88f923f1921730116a9987cd0f3b21dd90ff23f63453dd99f337d4cf4",
+          "git_blob": "9c92d684b7adf5f0dcb59ed01d76ca7a78f965f9",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/drop_2d.gd": {
+          "sha256": "89a13efae6c8ac3dc3c618b601d2fed4fce0ae3c58ab1975cb74a6a54ee20296",
+          "git_blob": "72050edcac95f824034194b4ddaef95faf80d6f3",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/drop_3d.gd": {
+          "sha256": "2674c691a4d7890b0384e8b647b9bbf9099bceb77d625d78e9d73f6fe3d0890e",
+          "git_blob": "3466be15bde266c1e81e1be07b2e8393f54c7bd9",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/equipment.gd": {
+          "sha256": "d163044e8d177bd8d8db8bb74b6b4c8b2d7914fe339937f84a6cf26f462afc50",
+          "git_blob": "93e2d311cc4935f15ce607eaa0ef9dae052c8e1e",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/equipped_item_3d.gd": {
+          "sha256": "6065a71d4c55c64b5106b1a63d28aa4808fb6d49b00d7ff68616c73c153847b4",
+          "git_blob": "d804eefa545607e5b250b3d91a096e748071983e",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/inventory.gd": {
+          "sha256": "0141936ff67b5ab87dab0ffb8868d928f1ad1d356bcc79dfdf6c0873c5408601",
+          "git_blob": "1770e059c8c7085278b410ee3544d3ff89caa580",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/pickable_item_2d.gd": {
+          "sha256": "ffb528b7fea98722e91d642c06bd72f6b838cf546f025495a107edc16c2c86b4",
+          "git_blob": "446f83c6925d863714c10efd9e5fcf155d49c98b",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/pickable_item_3d.gd": {
+          "sha256": "10f5f8595cc1b90bcfba90b5165382329549cead3f81306536c018b4f3c98101",
+          "git_blob": "a3db4cef363a23211223a53466dd36d1def46012",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/nodes/radial_menu_container.gd": {
+          "sha256": "b70a7f31b3117b61f427090124fc1067fd0acfc179fde6181f99c8ce033b6414",
+          "git_blob": "1b37e966f028f916c36021ad3022a9a89cfd0aef",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-inventory-system-objects",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/objects",
+      "tree_sha": "beaf85219b18d31e3f0b33689729b691a8b235ee",
+      "files": {
+        "addons/godot_gameplay_systems/inventory_system/objects/item_activation_event.gd": {
+          "sha256": "1263a86479e8e71b4c36cf51ecff595a0b601a8de1062ef6074590ef0dd72742",
+          "git_blob": "1da0081a98f6e9497e992484f942a9bce9ee320b",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-inventory-system-resources",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/resources",
+      "tree_sha": "cbbbb6ca3c03350354b5d7baa81d497add0086eb",
+      "files": {
+        "addons/godot_gameplay_systems/inventory_system/resources/drop_group.gd": {
+          "sha256": "dc1e8e81bf84337d8edd0cc48c5b384b32418fdfb5531356625819a6dd128100",
+          "git_blob": "f405dd10796a34401f939c3334c6c7b14aefa992",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/resources/drop_table.gd": {
+          "sha256": "d4ea99a8e62fa811321f12dde0cec5ae79f3872686b78420b73cc10f0acf066f",
+          "git_blob": "220356507d7241b80ec3e0ad5a8198a5d291d36e",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/resources/equipment_slot.gd": {
+          "sha256": "fc4f4249e78ff02862dde4b6ed8865aed9181c60a99b0c9189fdf923365c8ab2",
+          "git_blob": "681e16066f54e7256dea12db69f4000413750f64",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/resources/item.gd": {
+          "sha256": "eef18ef6f1ae25de2ce370edf0cd07d587eaf29d6badb96c0e202be38b8392a8",
+          "git_blob": "c3288c1d14748e094f806c838e95beff27d3e89c",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "ggs-inventory-system-test",
+      "version": "commit-9349931cc7a5",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "source_path": "addons/godot_gameplay_systems/inventory_system/test",
+      "tree_sha": "04964f7b13175a7e1e624672359a09bb4e7936c5",
+      "files": {
+        "addons/godot_gameplay_systems/inventory_system/test/unit/fixtures/test_drop_scene.gd": {
+          "sha256": "a0fd68d96dd14dd120fd8adf79cab380ae87eb1a9d1fde3b6490ad81160f03a1",
+          "git_blob": "01c1f21ffc67474b2fe764e551adfdb6f191def9",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/test/unit/fixtures/test_drop_scene.tscn": {
+          "sha256": "0ba184017b5f5ad4d6da9bdc6602fff5a9440b705a17edd9ca9e1e26627b8e1f",
+          "git_blob": "a0c98401aa5ede050effb0e92f5d240b0ec223b4",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/test/unit/test_drop.gd": {
+          "sha256": "c0cea7f74c8b6a18789d835e14bd1ae1aeba76d443fb45bece21d9a3bc6629d4",
+          "git_blob": "43e65adcaaac9a46101757fb646fcc052d61591d",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/test/unit/test_equipment.gd": {
+          "sha256": "f06a3df8ee19d19c7fafa4e658088d0df0f55149303e3aff56c22bed607205a5",
+          "git_blob": "b6a3b5bdaa7eeb3213f56f1fdb9851ab5768ae3e",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/test/unit/test_equipment_slot.gd": {
+          "sha256": "88406643afb48e04921d3bd198f2bc79ea21d0d9be1d5eed9e04c34bd8839c27",
+          "git_blob": "49d954a093261d1747ccc143108f10c0f53cf919",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/test/unit/test_inventory.gd": {
+          "sha256": "ceb311658e49b808590a0af222fc92b2c29651a01a33b02ecab99f05a5e209dc",
+          "git_blob": "a8dc2da5532529134f93f1873ab27921a865abc3",
+          "mode": "100644"
+        },
+        "addons/godot_gameplay_systems/inventory_system/test/unit/test_inventory_and_equipment.gd": {
+          "sha256": "c1460600b21532d5dd1d0b3f0071274e0a848dd0d92a3367549d1e93832ae50b",
+          "git_blob": "ab6472b4c76e99e1079b48cbcc6f0367f31dceba",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "3bf32f3b3acb8e4c722a18ef3dceacf7edfb0cf8ecbab42027d6d2312484e61b",
+          "git_blob": "14651de521defb98cb3d9613cda9f135bd2feaf2"
+        }
+      }
+    },
+    {
+      "name": "expressobits-inventory-base",
+      "version": "commit-4718764b8f89",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "source_path": "src/base",
+      "tree_sha": "f07cff4d09d5d5d32ffb0ce3d028a6a7d73b30bd",
+      "files": {
+        "src/base/craft_station_type.cpp": {
+          "sha256": "0aefbfe63d7fccfea050ac06e8560b1c6114d6062f13bab1475651580bd4750e",
+          "git_blob": "b86340f3d1c335d949a91cf2f2062ce490f0f0c4",
+          "mode": "100644"
+        },
+        "src/base/craft_station_type.h": {
+          "sha256": "a9bc3368e7e935a796936e1de0fecbe2237031d9b52e218713fc470977ef9899",
+          "git_blob": "c2b4d2f433803ac93279f5892aeef99a16ceb910",
+          "mode": "100644"
+        },
+        "src/base/inventory_database.cpp": {
+          "sha256": "6f4942cb4e3f81c6005afe73b73000095271ae5e4f1f4264d43d9aa0daba3b51",
+          "git_blob": "0715e3790b70f7998e23f594ce5cab765a4e4251",
+          "mode": "100644"
+        },
+        "src/base/inventory_database.h": {
+          "sha256": "fa984463099cfb55a7d6b319b36b0ff793a459d2653db15fb3d77ec355fc9d21",
+          "git_blob": "3a3f861059079b895ba6af58db775c7a24e3b7a4",
+          "mode": "100644"
+        },
+        "src/base/item_category.cpp": {
+          "sha256": "84d301c506f19f77191bf69fdfad8e3e0767c87311f6ac45dcd68b0e39fa563d",
+          "git_blob": "cf3208488f005b9eb02ec9859b44b97273fcdffb",
+          "mode": "100644"
+        },
+        "src/base/item_category.h": {
+          "sha256": "bd0c4c62d080240103b677ec9aedef274224cafe226af17438f1eb3591392058",
+          "git_blob": "d6e247a2113c034a2d3b074b8809c5c9d0112e88",
+          "mode": "100644"
+        },
+        "src/base/item_definition.cpp": {
+          "sha256": "49370d0330b2f14ed3b789c3db585c09ff9ad664daae3f3bce408c09a214d76f",
+          "git_blob": "9a2ee2a957362433e94a90da30218575ce753328",
+          "mode": "100644"
+        },
+        "src/base/item_definition.h": {
+          "sha256": "860e8f0f0ca5aa1dd4e0e1836a7bfbbb48a272fe80382cac79f6197009891517",
+          "git_blob": "e9bec85145cc8ba0e84ba1e1604ccbc419a57361",
+          "mode": "100644"
+        },
+        "src/base/item_stack.cpp": {
+          "sha256": "c28c6487526b89951925d6b90bbd48715e702a932147a18bff08b4b5192aa136",
+          "git_blob": "519b30615c2315f87006ebab6c85582723fbe326",
+          "mode": "100644"
+        },
+        "src/base/item_stack.h": {
+          "sha256": "c25a1044143dabc0e22bd771721e33a4e9751c6db6005882c2feca18f4295283",
+          "git_blob": "ceb5a0b8bf91e3c25857d4512f87de3b36583e32",
+          "mode": "100644"
+        },
+        "src/base/loot.cpp": {
+          "sha256": "12bd85551950778bd3d2f3b1deac196d6157d56d16eabbf9b721be5fb27c987d",
+          "git_blob": "dceff4aa737bf3386b6cf0e488d12b25c633b3c6",
+          "mode": "100644"
+        },
+        "src/base/loot.h": {
+          "sha256": "67b6a7f08596dea07ebeaa9c889b82b31c124bc35de6238fa836782da31b03a6",
+          "git_blob": "2e05e9dec24a9dbcbbfe9fb98b768cb765352140",
+          "mode": "100644"
+        },
+        "src/base/loot_item.cpp": {
+          "sha256": "eb758edc19e06151d9fc2a1595b455f4724b51e6f24dec1f8fe9d3d3b9f259f4",
+          "git_blob": "57a5034baebafec8f5e9a4e6604b73cced1dc72f",
+          "mode": "100644"
+        },
+        "src/base/loot_item.h": {
+          "sha256": "f5e53bd3647e67fa166dcea4d54bab3bea09bb54da216eacfa12ee7d8e5a7f5c",
+          "git_blob": "9d15a60f13b7e2803f6d1f85f0d6cb837c5fa7e9",
+          "mode": "100644"
+        },
+        "src/base/node_inventories.cpp": {
+          "sha256": "950e0c6cfdc8431800a1e3f44beac75f74f9353d348f244b25adc410ccc9b005",
+          "git_blob": "ec0730a79341f2637d5547648bd9b361ed8ec6b7",
+          "mode": "100644"
+        },
+        "src/base/node_inventories.h": {
+          "sha256": "56bcfbeb7d3db94fa1e4afdcb4fa0587a6c5a20a1385bd82930c4677da8929ed",
+          "git_blob": "5b69612be12b24d499790669fa271a72a6557fb7",
+          "mode": "100644"
+        },
+        "src/base/recipe.cpp": {
+          "sha256": "6c984d16a8097ff1e8f9ba1ef283203eccd834e291a4e98730bd1e625d803d71",
+          "git_blob": "1c51041b1cc0dd9cd7aa764a1a27248dfc528b50",
+          "mode": "100644"
+        },
+        "src/base/recipe.h": {
+          "sha256": "b1a22f9a25b32ac21ccaa61e1bd78ede5fb5929fa24a19dea63ec21bc55e0343",
+          "git_blob": "744641d14888c572419236b89c4441f373f7bd16",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7573eb60d3ad165527bc6081f0e122dc8eef403bc722d7a8084147229afe2b28",
+          "git_blob": "cc539b890c2a67c6e791c623e5a09e72f1514000"
+        }
+      }
+    },
+    {
+      "name": "expressobits-inventory-constraints",
+      "version": "commit-4718764b8f89",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "source_path": "src/constraints",
+      "tree_sha": "ac15c059e9c1e1d5cf84708969acab605973836c",
+      "files": {
+        "src/constraints/grid_inventory_constraint.cpp": {
+          "sha256": "90e51b4e8322ba2ab3e0c04982b28d43683b55110d538827913c8649e5f9fa1c",
+          "git_blob": "e206c7d530378077655670208b456ba304983e6d",
+          "mode": "100644"
+        },
+        "src/constraints/grid_inventory_constraint.h": {
+          "sha256": "bc5c7c9fca298e0a717e0e6f23f6f8ef6a4aa3ffafb8e0114fd80e4f3ca1c9d3",
+          "git_blob": "5da28457bd33a7ec82fe614ae54747326d683ee7",
+          "mode": "100644"
+        },
+        "src/constraints/inventory_constraint.cpp": {
+          "sha256": "73ed82c2363440122815a566a466ac8893c8cc3912212b5711d3bb19403accc4",
+          "git_blob": "187bc1bf6c80cdeab724dc816e5e845d2decd5e0",
+          "mode": "100644"
+        },
+        "src/constraints/inventory_constraint.h": {
+          "sha256": "704ad58b42ee7d863d357ee9ea4833ae0b8915b7f91a84126735593949a4ffbc",
+          "git_blob": "cc3052c8e0340f502fd6b8a44fc3809db510f4e6",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7573eb60d3ad165527bc6081f0e122dc8eef403bc722d7a8084147229afe2b28",
+          "git_blob": "cc539b890c2a67c6e791c623e5a09e72f1514000"
+        }
+      }
+    },
+    {
+      "name": "expressobits-inventory-core",
+      "version": "commit-4718764b8f89",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "source_path": "src/core",
+      "tree_sha": "b5b96178b631ba3532484357974410eaea473aec",
+      "files": {
+        "src/core/grid_inventory.cpp": {
+          "sha256": "32d42b8d4ff12914f4b87c7448eb2ff181bd88db8b55c77ff7dcbae657f485fd",
+          "git_blob": "0c24c9d79e76f4665b900ef037fef96f65b5196d",
+          "mode": "100644"
+        },
+        "src/core/grid_inventory.h": {
+          "sha256": "e4fc911b0c42c62bc9a0176b2e6283829a6360bf9cd1ab0d3cd7d3739455ad70",
+          "git_blob": "df81bec6f1f8bed50363704ee91954d0b825ba33",
+          "mode": "100644"
+        },
+        "src/core/hotbar.cpp": {
+          "sha256": "db625a2ae470c8283670d2a7648e0abfb53ad4eaa0341ebd76c1e92cf4b0c27f",
+          "git_blob": "bf9649ea7e36c98499738833215828fb3afb7ae1",
+          "mode": "100644"
+        },
+        "src/core/hotbar.h": {
+          "sha256": "92753112c78cf4373ccb4753ca530c7cf027cf9793815b40413256d3d04f74f4",
+          "git_blob": "a6b8c0f404f17ac6e783f33b284486fd6723d903",
+          "mode": "100644"
+        },
+        "src/core/inventory.cpp": {
+          "sha256": "4cd86e62f39d7d42e2990f92586a3d836c15c9bcdc911ed976460b2980749b86",
+          "git_blob": "a13be9465fb75b667aae52bee5a83d6fdf82b9b0",
+          "mode": "100644"
+        },
+        "src/core/inventory.h": {
+          "sha256": "47a6e3487e23ff7795a2715ecf76a5e5d2cadb391801fca709ce093589e2b28c",
+          "git_blob": "d624d4e99a8c5fe22a546ba5476ddb7660804768",
+          "mode": "100644"
+        },
+        "src/core/loot_generator.cpp": {
+          "sha256": "e8bfee77061c8be1c3247e5d91d0fa8154d3445204999cbe635d4bf1f27799a3",
+          "git_blob": "e38505f63183c6e84c6bfbc5b842bc925500e9b1",
+          "mode": "100644"
+        },
+        "src/core/loot_generator.h": {
+          "sha256": "eba3cb179fbac7623ea27680add16d98b02dd38b2d80b8f6548b74e898c4428f",
+          "git_blob": "1777e97ebaa99c46cbc0098252fc9bee2a0c0416",
+          "mode": "100644"
+        },
+        "src/core/quad_tree.cpp": {
+          "sha256": "67a9a3922d170109d0621a628b758117bac5b356f9e39ae0d8525faf6fd3bd5d",
+          "git_blob": "be8069e1e3449311a22e8032b1e1a9a8deb00822",
+          "mode": "100644"
+        },
+        "src/core/quad_tree.h": {
+          "sha256": "a2ce38fa34aecdfc0dedc948627060763d453ca7f278b71c82d56bed35df2558",
+          "git_blob": "29f59fcb724c582d31126c763b85957fc1b21e1d",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7573eb60d3ad165527bc6081f0e122dc8eef403bc722d7a8084147229afe2b28",
+          "git_blob": "cc539b890c2a67c6e791c623e5a09e72f1514000"
+        }
+      }
+    },
+    {
+      "name": "expressobits-inventory-craft",
+      "version": "commit-4718764b8f89",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "source_path": "src/craft",
+      "tree_sha": "0a3ca887481ddbfef2465e4db1274a11f83129d7",
+      "files": {
+        "src/craft/craft_station.cpp": {
+          "sha256": "a7d603c1d3b7eba240ca46fc39ba923ad886dc97f6b49167e7f4712c51a1dd15",
+          "git_blob": "dce275acf6c79cf76b4f5376d695b82f40a44563",
+          "mode": "100644"
+        },
+        "src/craft/craft_station.h": {
+          "sha256": "59f6f00d66cca3a01aac7d74ffd00c8c86cd6d366000df50a44fd1b0dabd5a53",
+          "git_blob": "16b7b45d9286fb2878391fcb61f1577cfb7a26cf",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "7573eb60d3ad165527bc6081f0e122dc8eef403bc722d7a8084147229afe2b28",
+          "git_blob": "cc539b890c2a67c6e791c623e5a09e72f1514000"
+        }
+      }
+    },
+    {
+      "name": "butler-validate",
+      "version": "commit-92d7dd6bad8d",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "source_path": "cmd/validate",
+      "tree_sha": "cb45924409b3f7619e6424995de399beaa94835a",
+      "files": {
+        "cmd/validate/validate.go": {
+          "sha256": "a53c9b1430c47019e64d088248ee9711845e5573723145ca63436c70059471c4",
+          "git_blob": "2a419753791c09c3f7faff7aa19ce56de1c34d40",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "8489461be081ab8c91e4c0cdef0b36a83f6bc80163ac4289a0d019b953e9c892",
+          "git_blob": "1f00b18fb5468f022e8e28d4bca1096d86fbda73"
+        }
+      }
+    },
+    {
+      "name": "butler-mkzip",
+      "version": "commit-92d7dd6bad8d",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "source_path": "cmd/mkzip",
+      "tree_sha": "d54d0776a9704b012e754b938fb44f8329dabd1a",
+      "files": {
+        "cmd/mkzip/mkzip.go": {
+          "sha256": "20284c55adead49c3156fe1e3e30e142d9e5dca18e73d37b8025403604eb1a92",
+          "git_blob": "489c84bd83452999cf8f60dda07494f4edfc4294",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "8489461be081ab8c91e4c0cdef0b36a83f6bc80163ac4289a0d019b953e9c892",
+          "git_blob": "1f00b18fb5468f022e8e28d4bca1096d86fbda73"
+        }
+      }
+    },
+    {
+      "name": "butler-verify",
+      "version": "commit-92d7dd6bad8d",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "source_path": "cmd/verify",
+      "tree_sha": "4b6027cd9a304735e8baa11efea152e1074ae480",
+      "files": {
+        "cmd/verify/verify.go": {
+          "sha256": "65f50229720d3de21ce97bfd33cbde8585a0745b7b334958e00483cfbe78bf8f",
+          "git_blob": "0edc124775c3ce9531cd4872dca3da7b652546e1",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "8489461be081ab8c91e4c0cdef0b36a83f6bc80163ac4289a0d019b953e9c892",
+          "git_blob": "1f00b18fb5468f022e8e28d4bca1096d86fbda73"
+        }
+      }
+    },
+    {
+      "name": "butler-repack",
+      "version": "commit-92d7dd6bad8d",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "source_path": "cmd/repack",
+      "tree_sha": "bf286146bb52e64a01378d714882be68ba4272c2",
+      "files": {
+        "cmd/repack/repack.go": {
+          "sha256": "1276757cf3ef9a966979d1e6772fc7432fc0606aaf0bfd480690d8e7c88eeaec",
+          "git_blob": "7286595152560803965dcd6f0647d8d38d14e355",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38"
+        }
+      ],
+      "provenance_context": {
+        "README.md": {
+          "sha256": "8489461be081ab8c91e4c0cdef0b36a83f6bc80163ac4289a0d019b953e9c892",
+          "git_blob": "1f00b18fb5468f022e8e28d4bca1096d86fbda73"
+        }
+      }
+    },
+    {
+      "name": "webgl-noise-shader-source",
+      "version": "commit-6abed1e77ed1",
+      "license": "MIT",
+      "source_only": true,
+      "runtime_enabled": false,
+      "kind": "git-subtree",
+      "repository": "https://github.com/ashima/webgl-noise",
+      "commit": "6abed1e77ed1e18b181627c35f688eb30c9fe75e",
+      "source_path": "src",
+      "tree_sha": "5ea888c869fa4de0cfc2ededc6edad6a244b12b5",
+      "files": {
+        "src/README": {
+          "sha256": "58bb672176597d257f75b2e945fcfd0df89cb57d15b1b77c0a4c9d7961b819de",
+          "git_blob": "5b54cc9bdf9b57ab06bfbad69408c4c5c434476d",
+          "mode": "100644"
+        },
+        "src/cellular2D.glsl": {
+          "sha256": "ef56e910b9925ae2951b105a8c70af5442018d1ca9d1c8d2ba9e7ccdb566ed65",
+          "git_blob": "e5a5177f15a5c25b13796c521b8a2e84daf6180a",
+          "mode": "100644"
+        },
+        "src/cellular2x2.glsl": {
+          "sha256": "e343dddc82679c8ee059d7e5a2b761ac71df9bd0525c1eae97c77e17a9ec66ba",
+          "git_blob": "8ba8cbff2da44907e1d2c9e699789b52623351c1",
+          "mode": "100644"
+        },
+        "src/cellular2x2x2.glsl": {
+          "sha256": "7b26cf9c55cc6bb788a5da06fd6175eabd3db33ce5b2359a9ff4c8c0a943f479",
+          "git_blob": "e3eb6ffc5bda0ea8a7fea4e5b2161d08a121e106",
+          "mode": "100644"
+        },
+        "src/cellular3D.glsl": {
+          "sha256": "916ffd60d91331bf2ca2f7f74b937cc7d51927cc084bc3cd927d469008a884b5",
+          "git_blob": "b5f3a005af2cb1e50f7c1481e69b85fefcb32835",
+          "mode": "100644"
+        },
+        "src/classicnoise2D.glsl": {
+          "sha256": "9097cecc1935512bd15440891655a9c854f234fe2cc1ddb839b272d8aa2a5a71",
+          "git_blob": "47fce1947a0ea865c6db24f89e4dbe076c68c8e8",
+          "mode": "100644"
+        },
+        "src/classicnoise3D.glsl": {
+          "sha256": "61e81e21989b9fd7e567848f5bdc9606237653ee425cbc4746fb47e94de23227",
+          "git_blob": "f0edbacfad3040826b11a48c1a618731c6ca7f01",
+          "mode": "100644"
+        },
+        "src/classicnoise4D.glsl": {
+          "sha256": "43b3ead0918a3786409ba24639f09d1f68d18bb53ca20595045b9d67c757c17c",
+          "git_blob": "825a2e67a569fb74d4d9539b56c0c37474237958",
+          "mode": "100644"
+        },
+        "src/noise2D.glsl": {
+          "sha256": "b0f27c923227e8b2d7618f09dc666e2397f608ca7929f798da632647c3f41884",
+          "git_blob": "6db208685dfc3b3e06ac8d4696f13e5e3c071755",
+          "mode": "100644"
+        },
+        "src/noise3D.glsl": {
+          "sha256": "bf18982b8edd25218b5096cba6f7838a0508416be51acd1fd88d0ba8acb5169e",
+          "git_blob": "0d5858780b7edcededdc2bff9e2c9d4d369fe1ed",
+          "mode": "100644"
+        },
+        "src/noise3Dgrad.glsl": {
+          "sha256": "d1dde865edbd8b5bf64c6a1384232bae0f4257121c8c4f59d11f032095636c62",
+          "git_blob": "e251e147ee71286ae55c331efbbac2dc9c957dd3",
+          "mode": "100644"
+        },
+        "src/noise4D.glsl": {
+          "sha256": "cf936fb1a8a987568ef8a8ad01e6b60bb4baddfbb9809dd10f47ebd5aae65f83",
+          "git_blob": "02c8705b27521dbae18ddb5be1580804706e48c3",
+          "mode": "100644"
+        },
+        "src/psrdnoise2D.glsl": {
+          "sha256": "1565234e052c520742483da77cee6b40a1c1fdf94587d3cf933d1dfd6e31df9f",
+          "git_blob": "30f3b8d8a470b881efa2a9975ee0b8e36be580ee",
+          "mode": "100644"
+        }
+      },
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "bdafce1bb01517c9ae6c4f3620c01340790b5e9d039ae9e356347d1174250916"
+        },
+        {
+          "path": "src/cellular2D.glsl#L1-L6",
+          "sha256": "a6205a1b378d972d94c51c95cf6aa100faf22de0b163b1b08647667e7588006e"
+        },
+        {
+          "path": "src/cellular2x2x2.glsl#L1-L6",
+          "sha256": "4cec52160661128326d1a08d15c7497465fa83937192c427e62b73b2f2d3b499"
+        },
+        {
+          "path": "src/classicnoise2D.glsl#L1-L11",
+          "sha256": "1761c91d51f64f875a016bcda7c5c4e207163f4aafc32672198e80aceb858b36"
+        },
+        {
+          "path": "src/classicnoise3D.glsl#L1-L11",
+          "sha256": "a5856e90fafea8956d7fc7595f9bab3f8d450b7588bc50034df67d6fa29ce430"
+        },
+        {
+          "path": "src/classicnoise4D.glsl#L1-L11",
+          "sha256": "cab7ca0eb74abe596b24e3cd5f4d74104eeac3cd12bef424f7ad20e23edfb0c4"
+        },
+        {
+          "path": "src/noise2D.glsl#L1-L7",
+          "sha256": "482961311b86ae8a847de377f29db80603036c66dccdcc7fcfcdae19fc155121"
+        },
+        {
+          "path": "src/noise3D.glsl#L1-L8",
+          "sha256": "aa29727507cf6215d29b9ec9df60717ba621b2eeb23c5c2c23341f5e363da44a"
+        },
+        {
+          "path": "src/noise4D.glsl#L1-L8",
+          "sha256": "bb649188b532d0ac35ee1532f92dc14a9e5aca36233c65c64e24cd2ddd88eee7"
+        },
+        {
+          "path": "src/psrdnoise2D.glsl#L1-L55",
+          "sha256": "a2da2feed7f2461cba5a7ffe92780b1dd22fe750cf3d9929f27fd595d148d631"
+        }
+      ],
+      "provenance_context": {
+        "README": {
+          "sha256": "6ccb42c342dab3f98041fdbbae78a9c80d480e4c5f33cb2a6e5b4a897dd630dd",
+          "git_blob": "ea8b9383e10d6dbc3083982d8e464a0ec34933cd"
+        }
+      }
     }
   ]
 }

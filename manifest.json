@@ -1202,6 +1202,266 @@
       "license_sha256": "872fea6e72319f72e4ec0aa10bd7ec535ed3124bf2718bd8e0140e9adafef917",
       "last_commit_date": "2026-08-18",
       "integration": "Godot test runner and mock templates; inert source reference, no runtime or dependencies admitted."
+    },
+    {
+      "name": "quest-manager-runtime",
+      "url": "https://github.com/Rubonnek/quest-manager",
+      "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "8081e2bcad6cdfa1f2c6764f512ca1147f75908f2b28c63b06b2b95f202ef942",
+      "last_commit_date": "2026-06-07",
+      "integration": "Godot hierarchical quest state and authoring/debug reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "quest-manager-debugger",
+      "url": "https://github.com/Rubonnek/quest-manager",
+      "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "8081e2bcad6cdfa1f2c6764f512ca1147f75908f2b28c63b06b2b95f202ef942",
+      "last_commit_date": "2026-06-07",
+      "integration": "Godot hierarchical quest state and authoring/debug reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-attributes-and-abilities-nodes",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-attributes-and-abilities-objects",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-attributes-and-abilities-resources",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-attributes-and-abilities-test",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-attributes-and-abilities-debug",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-attributes-and-abilities-inspector",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-inventory-system-nodes",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-inventory-system-objects",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-inventory-system-resources",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "ggs-inventory-system-test",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "f210ebf7702324b341a03f68aab880fcca89c91fe2240e95052f61eea3fd16d4",
+      "last_commit_date": "2025-06-06",
+      "integration": "Godot gameplay abilities, attributes or inventory reference; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "expressobits-inventory-base",
+      "url": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45",
+      "last_commit_date": "2026-12-23",
+      "integration": "Native inventory, loot, constraints or crafting source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "expressobits-inventory-constraints",
+      "url": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45",
+      "last_commit_date": "2026-12-23",
+      "integration": "Native inventory, loot, constraints or crafting source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "expressobits-inventory-core",
+      "url": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45",
+      "last_commit_date": "2026-12-23",
+      "integration": "Native inventory, loot, constraints or crafting source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "expressobits-inventory-craft",
+      "url": "https://github.com/expressobits/inventory-system",
+      "commit": "4718764b8f890d380cf0a553578fbdf38cfada05",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "6d9b7e58d57b3e77061c9f72398be68e453f83ac791ce8a8e9c00b61d9ff0d45",
+      "last_commit_date": "2026-12-23",
+      "integration": "Native inventory, loot, constraints or crafting source; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "butler-validate",
+      "url": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38",
+      "last_commit_date": "2026-12-15",
+      "integration": "Cross-platform distribution and package validation/archiving CLI source; network and signing not activated; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "butler-mkzip",
+      "url": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38",
+      "last_commit_date": "2026-12-15",
+      "integration": "Cross-platform distribution and package validation/archiving CLI source; network and signing not activated; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "butler-verify",
+      "url": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38",
+      "last_commit_date": "2026-12-15",
+      "integration": "Cross-platform distribution and package validation/archiving CLI source; network and signing not activated; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "butler-repack",
+      "url": "https://github.com/itchio/butler",
+      "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "bb5443d8417b6ffaff18c74352c1108b9e4da92bd7077bda185b8b29d4d62d38",
+      "last_commit_date": "2026-12-15",
+      "integration": "Cross-platform distribution and package validation/archiving CLI source; network and signing not activated; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "webgl-noise-shader-source",
+      "url": "https://github.com/ashima/webgl-noise",
+      "commit": "6abed1e77ed1e18b181627c35f688eb30c9fe75e",
+      "license": "MIT scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "bdafce1bb01517c9ae6c4f3620c01340790b5e9d039ae9e356347d1174250916",
+      "last_commit_date": "2024-11-15",
+      "integration": "GLSL noise materials and functions; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "materialx-core-source",
+      "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
+      "commit": "174e43a861220ef45e44b6dbfc7bd27c32ddefa9",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "last_commit_date": "2026-12-28",
+      "integration": "Material graph and document interchange; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "fluent-bundle-source",
+      "url": "https://github.com/projectfluent/fluent.js",
+      "commit": "9a925d2a38b893be735ff4429be8ad62132a204d",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-01-10",
+      "integration": "Localization bundle or syntax processing; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "fluent-syntax-source",
+      "url": "https://github.com/projectfluent/fluent.js",
+      "commit": "9a925d2a38b893be735ff4429be8ad62132a204d",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE",
+      "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "last_commit_date": "2026-01-10",
+      "integration": "Localization bundle or syntax processing; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "accesskit-schema-source",
+      "url": "https://github.com/AccessKit/accesskit",
+      "commit": "e3d1bcfb7e71853f182666d8bd9d8c4cdc0bad63",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE-APACHE",
+      "license_sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "last_commit_date": "2026-12-21",
+      "integration": "Accessibility tree and geometry schema with original Chromium BSD and kurbo MIT grants; inert source reference only, dependencies and runtime excluded."
+    },
+    {
+      "name": "tracery-grammar-source",
+      "url": "https://github.com/galaxykate/tracery",
+      "commit": "11db07cb8e3564477de7b9d1eef0b5bb5bd6f391",
+      "license": "Apache-2.0 scoped source only",
+      "license_file": "LICENSE.MD",
+      "license_sha256": "1594b231e4b39721ddd13d127212d3044c6f7c793de8d5662c24f049e87c4661",
+      "last_commit_date": "2024-11-03",
+      "integration": "Grammar-based procedural text and quest prompt reference; not a full quest generator; inert source reference only, dependencies and runtime excluded."
     }
   ],
   "mcp_entries": [
@@ -1399,7 +1659,7 @@
   },
   "source_package_lock": {
     "path": "source-packages.lock.json",
-    "sha256": "cec3bdf514f5908126954bbf76f6797f40e065fe4fb51547c39c13adbd2d8ffe",
+    "sha256": "be42c83111d60f5a7494839a086717dad91398c695eb1113897070c798f96b6f",
     "packages": [
       {
         "name": "dcc-mcp-unity-wheel",
@@ -2544,12 +2804,180 @@
         "kind": "git-subtree",
         "version": "commit-cf45f668709d",
         "commit": "cf45f668709d988346e766afee916d4169a9283b"
+      },
+      {
+        "name": "quest-manager-runtime",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-8fe88bc8a415",
+        "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d"
+      },
+      {
+        "name": "quest-manager-debugger",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-8fe88bc8a415",
+        "commit": "8fe88bc8a415d0b57e32a11b6114518e6d62ff6d"
+      },
+      {
+        "name": "ggs-attributes-and-abilities-nodes",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-attributes-and-abilities-objects",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-attributes-and-abilities-resources",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-attributes-and-abilities-test",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-attributes-and-abilities-debug",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-attributes-and-abilities-inspector",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-inventory-system-nodes",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-inventory-system-objects",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-inventory-system-resources",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "ggs-inventory-system-test",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9349931cc7a5",
+        "commit": "9349931cc7a5f3cb748c7f820b4073f2e31fc981"
+      },
+      {
+        "name": "expressobits-inventory-base",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4718764b8f89",
+        "commit": "4718764b8f890d380cf0a553578fbdf38cfada05"
+      },
+      {
+        "name": "expressobits-inventory-constraints",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4718764b8f89",
+        "commit": "4718764b8f890d380cf0a553578fbdf38cfada05"
+      },
+      {
+        "name": "expressobits-inventory-core",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4718764b8f89",
+        "commit": "4718764b8f890d380cf0a553578fbdf38cfada05"
+      },
+      {
+        "name": "expressobits-inventory-craft",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-4718764b8f89",
+        "commit": "4718764b8f890d380cf0a553578fbdf38cfada05"
+      },
+      {
+        "name": "butler-validate",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-92d7dd6bad8d",
+        "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b"
+      },
+      {
+        "name": "butler-mkzip",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-92d7dd6bad8d",
+        "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b"
+      },
+      {
+        "name": "butler-verify",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-92d7dd6bad8d",
+        "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b"
+      },
+      {
+        "name": "butler-repack",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-92d7dd6bad8d",
+        "commit": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b"
+      },
+      {
+        "name": "webgl-noise-shader-source",
+        "license": "MIT",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-6abed1e77ed1",
+        "commit": "6abed1e77ed1e18b181627c35f688eb30c9fe75e"
       }
     ]
   },
   "isolated_source_package_lock": {
     "path": "isolated-source-packages.lock.json",
-    "sha256": "34ffe579dc2e853da53718c1d0b1b3a6254eaee34e560d5a036daeec0d0c9ca3",
+    "sha256": "9dc20a601f80cca056e1a9c0b53f36b14d8a5e3f53fa8a0be439caeda479c024",
     "packages": [
       {
         "name": "kokoro-python-source",
@@ -3174,6 +3602,46 @@
         "kind": "git-file-selection",
         "version": "commit-cb78d82a34b3",
         "commit": "cb78d82a34b3d01d3278ef39274a0b4ce72bcde8"
+      },
+      {
+        "name": "materialx-core-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-174e43a86122",
+        "commit": "174e43a861220ef45e44b6dbfc7bd27c32ddefa9"
+      },
+      {
+        "name": "fluent-bundle-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9a925d2a38b8",
+        "commit": "9a925d2a38b893be735ff4429be8ad62132a204d"
+      },
+      {
+        "name": "fluent-syntax-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-9a925d2a38b8",
+        "commit": "9a925d2a38b893be735ff4429be8ad62132a204d"
+      },
+      {
+        "name": "accesskit-schema-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-subtree",
+        "version": "commit-e3d1bcfb7e71",
+        "commit": "e3d1bcfb7e71853f182666d8bd9d8c4cdc0bad63"
+      },
+      {
+        "name": "tracery-grammar-source",
+        "license": "Apache-2.0",
+        "source_only": true,
+        "kind": "git-file-selection",
+        "version": "commit-11db07cb8e35",
+        "commit": "11db07cb8e3564477de7b9d1eef0b5bb5bd6f391"
       }
     ]
   }
