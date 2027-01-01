@@ -1,0 +1,372 @@
+{
+  "baseline_same_5hz_actual_direct": {
+    "samples": 414,
+    "visible": 353,
+    "visible_both_within_5deg": 207
+  },
+  "planned_turns": {
+    "direct": 53,
+    "table": 28
+  },
+  "candidate_5hz": {
+    "all": {
+      "samples": 414,
+      "selected_visible": 414,
+      "selected_visible_both_within_5deg": 325,
+      "direct_visible": 353,
+      "direct_visible_both_within_5deg": 154,
+      "selected_eye_error_p95_deg": 35.112462780012955,
+      "selected_eye_error_max_deg": 89.13599050801614,
+      "reason_counts": {
+        "direct": 271,
+        "table": 143
+      }
+    },
+    "settled": {
+      "samples": 182,
+      "selected_visible": 182,
+      "selected_visible_both_within_5deg": 182,
+      "direct_visible": 152,
+      "direct_visible_both_within_5deg": 62,
+      "selected_eye_error_p95_deg": 0.39713693622621093,
+      "selected_eye_error_max_deg": 1.7936634053476719,
+      "reason_counts": {
+        "direct": 119,
+        "table": 63
+      }
+    },
+    "environment_pairs": 0,
+    "body_pairs": 0,
+    "resting_palm_cases": 792,
+    "resting_palm_near": 792,
+    "min_seat_support_points": 6,
+    "seat_gap_mm": [
+      2.2094547748565674,
+      2.2096335887908936
+    ],
+    "sole_mm": [
+      0.9996662847697735,
+      1.0001073824241757
+    ]
+  },
+  "candidate_10hz": {
+    "all": {
+      "samples": 819,
+      "selected_visible": 819,
+      "selected_visible_both_within_5deg": 642,
+      "direct_visible": 698,
+      "direct_visible_both_within_5deg": 325,
+      "selected_eye_error_p95_deg": 35.849650009174184,
+      "selected_eye_error_max_deg": 89.13599050801614,
+      "reason_counts": {
+        "direct": 536,
+        "table": 283
+      }
+    },
+    "settled": {
+      "samples": 350,
+      "selected_visible": 350,
+      "selected_visible_both_within_5deg": 349,
+      "direct_visible": 294,
+      "direct_visible_both_within_5deg": 138,
+      "selected_eye_error_p95_deg": 0.4382680101276219,
+      "selected_eye_error_max_deg": 6.790182204677444,
+      "reason_counts": {
+        "direct": 228,
+        "table": 122
+      }
+    },
+    "environment_pairs": 0,
+    "body_pairs": 0,
+    "resting_palm_cases": 1557,
+    "resting_palm_near": 1557,
+    "min_seat_support_points": 6,
+    "seat_gap_mm": [
+      2.2094547748565674,
+      2.2096335887908936
+    ],
+    "sole_mm": [
+      0.9996662847697735,
+      1.0001073824241757
+    ]
+  },
+  "head_motion_baseline": {
+    "max_deg_s": 532.5906912879283,
+    "p95_deg_s": 209.61379559230886,
+    "p99_deg_s": 333.90714930797037,
+    "max_sample_speed_delta_deg_s2": 13922.237019686556,
+    "scope": "pose quaternion magnitude, sampled speed-difference magnitude (not vector acceleration)"
+  },
+  "head_motion_corrected": {
+    "max_deg_s": 95.00080316180895,
+    "p95_deg_s": 94.99893251719315,
+    "p99_deg_s": 95.00013780347379,
+    "max_sample_speed_delta_deg_s2": 360.04190793384936,
+    "scope": "pose quaternion magnitude, sampled speed-difference magnitude (not vector acceleration)"
+  },
+  "eye_local_motion": {
+    "L": {
+      "max_deg_s": 180.0045281870348,
+      "p95_deg_s": 180.00033697720676,
+      "p99_deg_s": 180.00174028988047,
+      "max_sample_speed_delta_deg_s2": 5399.753477950614,
+      "scope": "pose quaternion magnitude, sampled speed-difference magnitude (not vector acceleration)"
+    },
+    "R": {
+      "max_deg_s": 180.0042904547582,
+      "p95_deg_s": 180.0003154169416,
+      "p99_deg_s": 180.0016886091229,
+      "max_sample_speed_delta_deg_s2": 5399.7310767062045,
+      "scope": "pose quaternion magnitude, sampled speed-difference magnitude (not vector acceleration)"
+    }
+  },
+  "max_wrist_foot_position_delta_mm": 0,
+  "source_frames": 271,
+  "scope": "offline same-body research; no runtime or subjective realism acceptance",
+  "body_sensitivity": {
+    "control/seat": {
+      "samples": 9,
+      "environment_pairs": 0,
+      "samples_intersecting": 0,
+      "seat_support_pass": 9,
+      "foot_0_10mm_pass": 9,
+      "resting_palm_cases": 15,
+      "resting_palm_pass": 15,
+      "foot_gap_mm": [
+        0.9996662847697735,
+        0.9998781606554985
+      ]
+    },
+    "short_slim/floor": {
+      "samples": 9,
+      "environment_pairs": 3395,
+      "samples_intersecting": 9,
+      "seat_support_pass": 0,
+      "foot_0_10mm_pass": 9,
+      "resting_palm_cases": 15,
+      "resting_palm_pass": 15,
+      "foot_gap_mm": [
+        0.9996662847697735,
+        0.9998743596952298
+      ]
+    },
+    "short_slim/seat": {
+      "samples": 9,
+      "environment_pairs": 1376,
+      "samples_intersecting": 9,
+      "seat_support_pass": 9,
+      "foot_0_10mm_pass": 0,
+      "resting_palm_cases": 15,
+      "resting_palm_pass": 15,
+      "foot_gap_mm": [
+        22.449682970531292,
+        22.44988425262273
+      ]
+    },
+    "tall_broad/floor": {
+      "samples": 9,
+      "environment_pairs": 0,
+      "samples_intersecting": 0,
+      "seat_support_pass": 0,
+      "foot_0_10mm_pass": 9,
+      "resting_palm_cases": 15,
+      "resting_palm_pass": 0,
+      "foot_gap_mm": [
+        0.9996662847697735,
+        0.9998819616157673
+      ]
+    },
+    "tall_broad/seat": {
+      "samples": 9,
+      "environment_pairs": 414,
+      "samples_intersecting": 9,
+      "seat_support_pass": 0,
+      "foot_0_10mm_pass": 0,
+      "resting_palm_cases": 15,
+      "resting_palm_pass": 0,
+      "foot_gap_mm": [
+        -20.450350400991745,
+        -20.450127931311734
+      ]
+    }
+  },
+  "target_facing_proxy": {
+    "direct_target_samples": 536,
+    "target_head_facing_within_80deg": 525,
+    "target_head_facing_within_90deg": 533,
+    "selected_visible_aligned_and_facing_80deg": 411,
+    "scope": "geometric head-forward proxy from reopened 30Hz quaternions at 10Hz; actual face/iris visibility not verified; recipient itself excluded from sightline ray"
+  },
+  "neutral_residual_localization": [
+    {
+      "seat": 1,
+      "scale": 0.95,
+      "environment_pairs": 11,
+      "own_chair_pairs": 11,
+      "table_pairs": 0
+    },
+    {
+      "seat": 1,
+      "scale": 1.05,
+      "environment_pairs": 6,
+      "own_chair_pairs": 0,
+      "table_pairs": 6
+    },
+    {
+      "seat": 5,
+      "scale": 0.95,
+      "environment_pairs": 11,
+      "own_chair_pairs": 11,
+      "table_pairs": 0
+    },
+    {
+      "seat": 5,
+      "scale": 1.05,
+      "environment_pairs": 6,
+      "own_chair_pairs": 0,
+      "table_pairs": 6
+    },
+    {
+      "seat": 9,
+      "scale": 0.95,
+      "environment_pairs": 11,
+      "own_chair_pairs": 11,
+      "table_pairs": 0
+    },
+    {
+      "seat": 9,
+      "scale": 1.05,
+      "environment_pairs": 0,
+      "own_chair_pairs": 0,
+      "table_pairs": 0
+    }
+  ],
+  "scaled_rig_pelvis": {
+    "0.95": {
+      "before": {
+        "samples": 9,
+        "intersection_free": 0,
+        "seat_support_pass": 9,
+        "feet_pass": 0,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 15,
+        "all_gates_pass": 0,
+        "environment_pairs": 1272,
+        "body_pairs": 0
+      },
+      "after": {
+        "samples": 9,
+        "intersection_free": 0,
+        "seat_support_pass": 9,
+        "feet_pass": 9,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 15,
+        "all_gates_pass": 0,
+        "environment_pairs": 99,
+        "body_pairs": 0
+      }
+    },
+    "1.05": {
+      "before": {
+        "samples": 9,
+        "intersection_free": 0,
+        "seat_support_pass": 0,
+        "feet_pass": 0,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 0,
+        "all_gates_pass": 0,
+        "environment_pairs": 414,
+        "body_pairs": 0
+      },
+      "after": {
+        "samples": 9,
+        "intersection_free": 5,
+        "seat_support_pass": 0,
+        "feet_pass": 9,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 15,
+        "all_gates_pass": 0,
+        "environment_pairs": 24,
+        "body_pairs": 0
+      }
+    }
+  },
+  "scaled_rig_fit": {
+    "0.95": {
+      "before": {
+        "samples": 9,
+        "intersection_free": 0,
+        "seat_support_pass": 9,
+        "feet_pass": 0,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 15,
+        "all_gates_pass": 0,
+        "environment_pairs": 1272,
+        "body_pairs": 0
+      },
+      "after": {
+        "samples": 9,
+        "intersection_free": 0,
+        "seat_support_pass": 9,
+        "feet_pass": 9,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 15,
+        "all_gates_pass": 0,
+        "environment_pairs": 405,
+        "body_pairs": 0
+      }
+    },
+    "1.05": {
+      "before": {
+        "samples": 9,
+        "intersection_free": 0,
+        "seat_support_pass": 0,
+        "feet_pass": 0,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 0,
+        "all_gates_pass": 0,
+        "environment_pairs": 414,
+        "body_pairs": 0
+      },
+      "after": {
+        "samples": 9,
+        "intersection_free": 5,
+        "seat_support_pass": 0,
+        "feet_pass": 9,
+        "rest_palm_cases": 15,
+        "rest_palm_pass": 15,
+        "all_gates_pass": 0,
+        "environment_pairs": 24,
+        "body_pairs": 0
+      }
+    }
+  },
+  "glb": {
+    "sha256": "3ae9e6cd1cb8cd8d3e05f730dd6dd9bfcafbb028fd71ed42499ae8e924586fe3",
+    "bytes": 24945868,
+    "skins": 9,
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": 2160,
+        "duration_s": 9.033333333333333
+      }
+    ],
+    "required_extensions": []
+  },
+  "godot": {
+    "skeletons": 9,
+    "mesh_instances": 9,
+    "animations": [
+      {
+        "length_s": 9.03333377838135,
+        "name": "Animation",
+        "tracks": 889
+      }
+    ],
+    "scope": "headless GLB instantiate and AnimationPlayer seeking at 30Hz; no graphics/physics",
+    "frames": 271,
+    "head_peak_deg_s": 95.3506562394017,
+    "all_right_wrists_move": true
+  }
+}

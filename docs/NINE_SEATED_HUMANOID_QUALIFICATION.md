@@ -29,3 +29,6 @@ Reused Microsoft Rocketbox Business_Male_01 MIT at commit 0943055db6ec570bcef9f2
 
 ## Remaining acceptance
 Natural, occlusion-aware eye/head behavior and smooth speed-limited turns; individual body-type/wardrobe fit; facial speech and gestures composed together; GPU engine-specific material, lighting and nine-person performance; owner visual approval. Freeze preserved, engine choice unchanged. Qualification results are evidence, not admission to a supported runtime.
+
+## Follow-on gaze and proportion-sensitive fitting
+See [gaze and seated fit qualification](GAZE_AND_SEATED_FIT_QUALIFICATION.md) and [machine receipt](evidence/gaze-and-seated-fit-qualification.json): sampled selected-target rays and head speed improved, original seated contact preserved, direct-speaker engagement trade-off and resized-body fit failures recorded. Research only, no admission.
