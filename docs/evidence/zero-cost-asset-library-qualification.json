@@ -1,0 +1,635 @@
+{
+  "date": "2027-01-01",
+  "base_revision": "aea90d6d5cf70d45ed4b054f6da58ad5fb50fec4",
+  "scope": "External asset sample qualification only. All content outside repository. No runtime or source admission. No installation, payment or metered service.",
+  "license_review": {
+    "Poly Haven": {
+      "license": "CC0-1.0",
+      "terms": "https://polyhaven.com/license",
+      "api_terms": "https://polyhaven.com/our-api",
+      "samples": [
+        "https://polyhaven.com/a/WoodenChair_01",
+        "https://polyhaven.com/a/studio_small_03"
+      ],
+      "api": "https://api.polyhaven.com/files/WoodenChair_01; https://api.polyhaven.com/files/studio_small_03",
+      "status": "PASS sampled 3D and lighting"
+    },
+    "ambientCG": {
+      "license": "CC0-1.0",
+      "terms": "https://docs.ambientcg.com/license/",
+      "sample": "https://ambientcg.com/a/PavingStones036",
+      "api": "https://ambientcg.com/api/v2/full_json?id=PavingStones036&include=downloadData",
+      "status": "PASS sampled PBR texture adaptation"
+    },
+    "Game-icons.net": {
+      "license": "CC-BY-3.0 (sample) with attribution and adaptation notice",
+      "sample": "https://game-icons.net/1x1/delapouite/chest.html",
+      "status": "PASS sampled icon rasterization only"
+    },
+    "Wikimedia Commons": {
+      "license": "CC0-1.0 (sample only; mixed site)",
+      "sample": "https://commons.wikimedia.org/wiki/File:Sound_Effect_-_Door_Bell.ogg",
+      "status": "PASS sampled audio conversion only"
+    },
+    "Kenney": {
+      "license": "CC0-1.0 for identified packs",
+      "samples": [
+        "https://kenney.nl/assets/pixel-platformer",
+        "https://kenney.nl/assets/interface-sounds"
+      ],
+      "status": "LISTING ONLY; pages and optional $0 route confirmed, file acquisition not completed; no runtime test"
+    },
+    "Quaternius": {
+      "license": "CC0-1.0 stated for Universal Animation Library",
+      "sample": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "creator_download": "https://quaternius.itch.io/universal-animation-library",
+      "status": "LISTING ONLY; free Standard tier separate from paid Pro/Source; download not completed; no rig/clip test"
+    },
+    "OpenGameArt": {
+      "license": "mixed; per asset verification required",
+      "status": "DEFERRED; no particular asset rights/intake verified"
+    }
+  },
+  "download_receipts": [
+    {
+      "path": "poly-chair/WoodenChair_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenChair_01/WoodenChair_01_1k.gltf",
+      "expected_size": 2705,
+      "expected_md5": "a540903a19cd0fd5afaaa21c4b772204",
+      "bytes": 2705,
+      "sha256": "d7139c63be77bb91ceb25cb38733008156bf93d2299a6ca4673ea3c49f5fdec6",
+      "md5": "a540903a19cd0fd5afaaa21c4b772204",
+      "http": "200 https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenChair_01/WoodenChair_01_1k.gltf",
+      "status": "PASS acquired and matched publisher metadata"
+    },
+    {
+      "path": "poly-chair/textures/WoodenChair_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenChair_01/WoodenChair_01_nor_gl_1k.jpg",
+      "expected_size": 213336,
+      "expected_md5": "ff24ff3cd10f2ff20bea9bfd45bde7cb",
+      "bytes": 213336,
+      "sha256": "ddf8d239f1381a8c9407b1af5508b8b9b178b72228ff39f8dcc2feae5cb47e66",
+      "md5": "ff24ff3cd10f2ff20bea9bfd45bde7cb",
+      "http": "200 https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenChair_01/WoodenChair_01_nor_gl_1k.jpg",
+      "status": "PASS acquired and matched publisher metadata"
+    },
+    {
+      "path": "poly-chair/textures/WoodenChair_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenChair_01/WoodenChair_01_arm_1k.jpg",
+      "expected_size": 169084,
+      "expected_md5": "a47f6e96d5aca408f8adc5638c51f46b",
+      "bytes": 169084,
+      "sha256": "ab1ef5b47cfe96cb11f380310d9b6efe458f14bccf4540a45c350919c0c1232c",
+      "md5": "a47f6e96d5aca408f8adc5638c51f46b",
+      "http": "200 https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenChair_01/WoodenChair_01_arm_1k.jpg",
+      "status": "PASS acquired and matched publisher metadata"
+    },
+    {
+      "path": "poly-chair/WoodenChair_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/WoodenChair_01/WoodenChair_01.bin",
+      "expected_size": 546416,
+      "expected_md5": "37afa90d1d47ab37dfd8edb72aaefb44",
+      "bytes": 546416,
+      "sha256": "d36a4fb77139769e17301904dd9fe45a19e29f01273e587bf4e7478d687a016e",
+      "md5": "37afa90d1d47ab37dfd8edb72aaefb44",
+      "http": "200 https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/WoodenChair_01/WoodenChair_01.bin",
+      "status": "PASS acquired and matched publisher metadata"
+    },
+    {
+      "path": "poly-chair/textures/WoodenChair_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenChair_01/WoodenChair_01_diff_1k.jpg",
+      "expected_size": 147990,
+      "expected_md5": "7de73aa8fef4c04d1e0d91acd3a8547d",
+      "bytes": 147990,
+      "sha256": "4deb2125ad6e7dc17597db40be4f01c09a4d7c3b991ea0c269836f864aa67301",
+      "md5": "7de73aa8fef4c04d1e0d91acd3a8547d",
+      "http": "200 https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenChair_01/WoodenChair_01_diff_1k.jpg",
+      "status": "PASS acquired and matched publisher metadata"
+    },
+    {
+      "path": "ambient/PavingStones036_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=PavingStones036_1K-JPG.zip",
+      "expected_size": 9354813,
+      "expected_md5": null,
+      "bytes": 9354813,
+      "sha256": "91223aa46aa4275bb30df310fba788d8bfb740f2b1e9796ac0eb9a14f367e9ce",
+      "md5": "83e5824623159dfe4caaec7873e993b2",
+      "http": "200 https://acg-download.struffelproductions.com/file/ambientCG-Web/download/PavingStones036_g85a3D0H/PavingStones036_1K-JPG.zip",
+      "status": "PASS acquired and matched publisher metadata"
+    },
+    {
+      "path": "poly-hdri/studio_small_03_1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_03_1k.hdr",
+      "expected_size": 1686299,
+      "expected_md5": "74e6ef69ea9024c2cc25b3a7de8ec2f7",
+      "bytes": 1686299,
+      "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817",
+      "md5": "74e6ef69ea9024c2cc25b3a7de8ec2f7",
+      "http": "200 https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_03_1k.hdr",
+      "status": "PASS acquired and matched publisher metadata"
+    }
+  ],
+  "intake": {
+    "ambient": {
+      "archive_sha256": "91223aa46aa4275bb30df310fba788d8bfb740f2b1e9796ac0eb9a14f367e9ce",
+      "files": [
+        {
+          "name": "PavingStones036_1K-JPG.usdc",
+          "bytes": 3020,
+          "crc32": "f973d365",
+          "status": "not extracted"
+        },
+        {
+          "name": "PavingStones036_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 499312,
+          "crc32": "5bf0b769",
+          "status": "decoded",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "L",
+          "format": "JPEG",
+          "sha256": "a30168f74c40a7debfbb0b4038f438679f89067451e790d679d448e69c52db2b"
+        },
+        {
+          "name": "PavingStones036_1K-JPG_Color.jpg",
+          "bytes": 1796007,
+          "crc32": "956da498",
+          "status": "decoded",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "sha256": "065dad4ad95ee74992a6d3cbeb0efb107d3b18a0a3425487bf41452dce12c533"
+        },
+        {
+          "name": "PavingStones036_1K-JPG_Displacement.jpg",
+          "bytes": 517415,
+          "crc32": "11368547",
+          "status": "decoded",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "L",
+          "format": "JPEG",
+          "sha256": "fdda2fdd3b690c26e3b2de8a779b316fe02e8ccdcd81748758495a88dc8efd5f"
+        },
+        {
+          "name": "PavingStones036_1K-JPG_NormalDX.jpg",
+          "bytes": 2139800,
+          "crc32": "5b57eb43",
+          "status": "decoded",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "sha256": "ddf37a6582df1adf8fea15f4793c09a74320eff5c18ade9d72522ee2f5ff26c2"
+        },
+        {
+          "name": "PavingStones036_1K-JPG_NormalGL.jpg",
+          "bytes": 2139484,
+          "crc32": "de68b437",
+          "status": "decoded",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "sha256": "7e86034b299d5628bb072c74ed30364dbab5da21f55e17c675ccbef15b209543"
+        },
+        {
+          "name": "PavingStones036_1K-JPG_Roughness.jpg",
+          "bytes": 688711,
+          "crc32": "7ec69bff",
+          "status": "decoded",
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "L",
+          "format": "JPEG",
+          "sha256": "d97ddc1b344edf9e799d5a63b497c5bafabf3afe189bca565bbd155c79f269a1"
+        },
+        {
+          "name": "PavingStones036_1K-JPG.blend",
+          "bytes": 1109844,
+          "crc32": "475256c6",
+          "status": "not extracted"
+        },
+        {
+          "name": "PavingStones036_1K-JPG.mtlx",
+          "bytes": 2362,
+          "crc32": "61cd8c4a",
+          "status": "not extracted"
+        },
+        {
+          "name": "PavingStones036_1K-JPG.tres",
+          "bytes": 1050,
+          "crc32": "23ff866e",
+          "status": "not extracted"
+        },
+        {
+          "name": "PavingStones036.png",
+          "bytes": 455524,
+          "crc32": "89fd7e11",
+          "status": "not extracted"
+        }
+      ],
+      "decoded_maps": 6,
+      "unpacked_bytes": 9352529
+    },
+    "poly-chair": {
+      "gltf_sha256": "d7139c63be77bb91ceb25cb38733008156bf93d2299a6ca4673ea3c49f5fdec6",
+      "mesh_count": 1,
+      "materials": 1,
+      "buffer_bytes": 546416,
+      "images": {
+        "textures/WoodenChair_01_nor_gl_1k.jpg": {
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "sha256": "ddf8d239f1381a8c9407b1af5508b8b9b178b72228ff39f8dcc2feae5cb47e66"
+        },
+        "textures/WoodenChair_01_diff_1k.jpg": {
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "sha256": "4deb2125ad6e7dc17597db40be4f01c09a4d7c3b991ea0c269836f864aa67301"
+        },
+        "textures/WoodenChair_01_arm_1k.jpg": {
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "sha256": "ab1ef5b47cfe96cb11f380310d9b6efe458f14bccf4540a45c350919c0c1232c"
+        }
+      },
+      "accessor_indices": [
+        59976
+      ]
+    },
+    "hdr": {
+      "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817",
+      "header": "#?RADIANCE\nFORMAT=32-bit_rle_rgbe"
+    }
+  },
+  "scene": {
+    "blender": "4.3.2",
+    "source_meshes": [
+      {
+        "name": "WoodenChair_01",
+        "verts": 13327,
+        "triangles": 19992,
+        "uv_layers": 1,
+        "bounds_m": [
+          [
+            -0.3440864086151123,
+            -0.2913127839565277,
+            -0.0013669622130692005
+          ],
+          [
+            0.3440864086151123,
+            0.3671490550041199,
+            2.2721478939056396
+          ]
+        ],
+        "materials": [
+          "WoodenChair_01"
+        ]
+      }
+    ],
+    "source_materials": [
+      {
+        "WoodenChair_01": [
+          {
+            "name": "WoodenChair_01_diff",
+            "size": [
+              1024,
+              1024
+            ],
+            "colorspace": "sRGB",
+            "linked": true
+          },
+          {
+            "name": "WoodenChair_01_metallic-WoodenChair_01_roughness",
+            "size": [
+              1024,
+              1024
+            ],
+            "colorspace": "Non-Color",
+            "linked": true
+          },
+          {
+            "name": "WoodenChair_01_nor_gl",
+            "size": [
+              1024,
+              1024
+            ],
+            "colorspace": "Non-Color",
+            "linked": true
+          }
+        ]
+      }
+    ],
+    "hdr": {
+      "size": [
+        1024,
+        512
+      ],
+      "channels": 4,
+      "float": true,
+      "linked": true
+    },
+    "floor_maps": [
+      {
+        "name": "PavingStones036_1K-JPG_Color.jpg",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "sRGB",
+        "linked": true
+      },
+      {
+        "name": "PavingStones036_1K-JPG_Roughness.jpg",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "linked": true
+      },
+      {
+        "name": "PavingStones036_1K-JPG_NormalGL.jpg",
+        "size": [
+          1024,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "linked": true
+      }
+    ],
+    "floor_mesh": {
+      "name": "Original Test Floor / ambientCG PavingStones036",
+      "verts": 4,
+      "triangles": 2,
+      "uv_layers": 1,
+      "bounds_m": [
+        [
+          -4.547029495239258,
+          -4.509111404418945,
+          -0.01636696234345436
+        ],
+        [
+          4.547029495239258,
+          4.58494758605957,
+          -0.01636696234345436
+        ]
+      ],
+      "materials": [
+        "ambientCG PavingStones036 / portable PBR"
+      ]
+    },
+    "glb": {
+      "bytes": 6117904,
+      "sha256": "e93c72190019f7d4b49404811fa9b5b4029a7b7ac3669f2b31615e9ab96dfbd1"
+    },
+    "export_triangles": 19994,
+    "reimport_meshes": [
+      {
+        "name": "WoodenChair_01",
+        "verts": 13358,
+        "triangles": 19992,
+        "uv_layers": 1,
+        "bounds_m": [
+          [
+            -0.3440864086151123,
+            -0.2913127839565277,
+            -0.0013669622130692005
+          ],
+          [
+            0.3440864086151123,
+            0.3671490550041199,
+            2.2721478939056396
+          ]
+        ],
+        "materials": [
+          "WoodenChair_01.001"
+        ]
+      },
+      {
+        "name": "Original Test Floor / ambientCG PavingStones036",
+        "verts": 4,
+        "triangles": 2,
+        "uv_layers": 1,
+        "bounds_m": [
+          [
+            -4.547029495239258,
+            -4.509111404418945,
+            -0.01636696234345436
+          ],
+          [
+            4.547029495239258,
+            4.58494758605957,
+            -0.01636696234345436
+          ]
+        ],
+        "materials": [
+          "ambientCG PavingStones036 / portable PBR.001"
+        ]
+      }
+    ],
+    "reimport_triangles": 19994,
+    "reimport_materials": {
+      "WoodenChair_01.001": [
+        {
+          "name": "WoodenChair_01_diff_1k",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "linked": true
+        },
+        {
+          "name": "WoodenChair_01_arm_1k",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "linked": true
+        },
+        {
+          "name": "WoodenChair_01_nor_gl_1k",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "linked": true
+        }
+      ],
+      "ambientCG PavingStones036 / portable PBR.001": [
+        {
+          "name": "PavingStones036_1K-JPG_Color",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "linked": true
+        },
+        {
+          "name": "PavingStones036_1K-JPG_Roughness",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "linked": true
+        },
+        {
+          "name": "PavingStones036_1K-JPG_NormalGL",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "linked": true
+        }
+      ]
+    },
+    "geometry_counts_pass": true,
+    "export_visual_map_count": 6,
+    "render_files": {
+      "master.png": {
+        "bytes": 568051,
+        "sha256": "ebb26c784ea4474352c70b0044ffcc14eea5b9e62d15b2fc70120e602d0f96fa"
+      },
+      "reimport.png": {
+        "bytes": 567796,
+        "sha256": "9e86607f9441760b61961f3e43df393c1950cc6bbcf65ac3ec1d2999baf70201"
+      }
+    },
+    "glb_embedded": {
+      "buffers": 1,
+      "images": 6,
+      "mesh_count": 2,
+      "material_count": 2,
+      "animations": 0
+    },
+    "render_difference": {
+      "mean_abs_8bit_rgb": 0.011246811224489795,
+      "max_abs_8bit_rgb": 41.0,
+      "note": "same Blender camera/HDRI retained; low-sample diagnostic; not aesthetic or engine acceptance"
+    }
+  },
+  "icon": {
+    "source": "https://game-icons.net/1x1/delapouite/chest.html",
+    "author": "Delapouite",
+    "license": "CC-BY-3.0",
+    "source_urls": {
+      "svg": "https://game-icons.net/icons/ffffff/transparent/1x1/delapouite/chest.svg",
+      "png": "https://game-icons.net/icons/ffffff/transparent/1x1/delapouite/chest.png"
+    },
+    "svg_subset": "single local path; no external dependency or executable markup",
+    "original_dimensions": [
+      512,
+      512
+    ],
+    "adapted_dimensions": [
+      128,
+      128
+    ],
+    "transparent_and_opaque_pixels": true,
+    "alpha_bounds": {
+      "original": [
+        41,
+        89,
+        471,
+        423
+      ],
+      "adapted": [
+        10,
+        22,
+        118,
+        106
+      ]
+    },
+    "inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "files": {
+      "chest.svg": {
+        "bytes": 706,
+        "sha256": "2bbec98073c0abc69d158288bb646e485755a573468630a3c29733d708da6d76"
+      },
+      "chest.png": {
+        "bytes": 3142,
+        "sha256": "eec00c03584a96d6c16f7b8274e2b7dc1f64fd4ce4ab26e0c3a474f64bc4bc8b"
+      },
+      "chest-128.png": {
+        "bytes": 1420,
+        "sha256": "163ac1537d801fcc3d2fb80822e6927e85c2155aa2a6b5063a74ad1bdaa62590"
+      }
+    },
+    "status": "PASS sampled static icon intake and rasterization only"
+  },
+  "audio": {
+    "source": {
+      "page": "https://commons.wikimedia.org/w/index.php?title=File:Sound_Effect_-_Door_Bell.ogg&oldid=898070542",
+      "bytes": 98867,
+      "sha256": "3a00855408e16a823176c25052bc801b2f70023c382e75fa11d7d913609daa80",
+      "codec": "vorbis",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "duration_s": 3.699864
+    },
+    "creator": "Amada44",
+    "license": "CC0-1.0",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sound_Effect_-_Door_Bell.ogg",
+    "source_http_status": 200,
+    "source_published_sha1": "aed3d54e71e1309b820c78b6e7d6aa3d8614eac3",
+    "source_sha1_match": true,
+    "converted": {
+      "bytes": 355266,
+      "sha256": "63fe7795924dd8cda176ecfb018b1cd28619d70a35f44d591da9d2ff1acdc0fc",
+      "codec": "pcm_s16le",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "frames": 177594,
+      "duration_s": 3.699875,
+      "peak_dbfs": -5.411,
+      "rms_dbfs": -27.006
+    },
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "status": "PASS original acquisition, integrity and decode/transcode/signal test; listening and target engine not tested"
+  },
+  "cost_usd": 0,
+  "qualification_boundaries": {
+    "all_assets_in_library": false,
+    "full_library_rights": false,
+    "target_engine": false,
+    "visual_owner_acceptance": false,
+    "sprite_animation": false,
+    "skeletal_animation": false,
+    "audio_listening": false,
+    "source_admission": false,
+    "runtime_activation": false,
+    "qortara_equivalent_gate": "NOT_RUN; CLI absent; hosted registration closed HTTP 403; no protected operation or lifecycle gate asserted"
+  }
+}

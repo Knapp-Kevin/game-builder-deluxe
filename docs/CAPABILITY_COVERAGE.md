@@ -88,3 +88,5 @@ Follow-up, January 1: [zero-cost tool qualification](CHARACTER_TOOL_QUALIFICATIO
 
 
 Follow-up: [asset-first character production](CHARACTER_PRODUCTION.md#asset-first-production-discover-adapt-qualify) puts authorized asset discovery and adaptation ahead of new generation and defines separate intake, layered fit and visual review checkpoints. See the [current tool disposition](CHARACTER_TOOL_QUALIFICATION.md#current-disposition-asset-first-recovery-and-staged-fitting-2027-01-01) for the executed construction evidence and outstanding fit gap. This is a methodological change, not new source coverage or runtime qualification.
+
+Follow-up, January 1: [zero-cost asset library qualification](ZERO_COST_ASSET_LIBRARY_QUALIFICATION.md) establishes bounded external asset intake and adaptation across realistic props/HDRI, environmental PBR materials, static UI icons and nonmusical sound effects. Four sampled libraries passed the stated file/render/adaptation checks; sprites and skeletal animation leads remain unqualified. No source-count changes, runtime activation, target-engine visual/animation or full-library clearance.

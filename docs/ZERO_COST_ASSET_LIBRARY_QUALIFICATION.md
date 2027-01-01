@@ -1,0 +1,54 @@
+# Zero-cost external asset library qualification
+
+**2027-01-01 · research-only · no feature, source or runtime admission.** Baseline: `aea90d6d5cf70d45ed4b054f6da58ad5fb50fec4`. Four independent asset libraries passed bounded sample tests; two further libraries are catalogue-only leads. The budget was USD 0: no payment, subscription, API credit, trial export, package installation or marketplace authentication was used. The observed results refer to the samples and operations below, not to whole-library clearance, visual owner acceptance, production engines or game acceptance.
+
+## Priority referral matrix
+
+| Priority | Library and useful domain | Exact sample, terms and disposition |
+|---|---|---|
+| 1 | [Poly Haven](https://polyhaven.com/) — realistic environment props, lighting, textures | [Wooden Chair 01](https://polyhaven.com/a/WoodenChair_01) (Jake Mobley), [Studio Small 03](https://polyhaven.com/a/studio_small_03) (Greg Zaal). [CC0 terms](https://polyhaven.com/license). **PASS sample**: native glTF intake, render, HDR lighting and textured GLB round-trip. Live [API terms](https://polyhaven.com/our-api) are separate: identify the client with a named User-Agent and provide clear Poly Haven credit if using the live API in a product. No API binding added. |
+| 1 | [ambientCG](https://ambientcg.com/) — terrain, buildings, industrial surfaces and general materials | [PavingStones036](https://ambientcg.com/a/PavingStones036), [CC0-1.0](https://docs.ambientcg.com/license/). **PASS sample**: officially acquired 1K archive, six decoded maps and three-map PBR adaptation round-trip. Public v2 metadata worked; future integration would require current API documentation and separate authorization. |
+| 2 | [Game-icons.net](https://game-icons.net/) — inventory, abilities, menus and HUD iconography | [Chest](https://game-icons.net/1x1/delapouite/chest.html) by Delapouite, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). **PASS sample**: SVG/PNG acquisition and 128 px alpha-preserving rasterization. Attribution, license link and modification notice are required when sharing adaptations; prefer CC0 if equivalent. No icons bundled here. |
+| 2 | [Wikimedia Commons](https://commons.wikimedia.org/) — individually licensed environmental/foley audio and other media | [Sound Effect – Door Bell.ogg](https://commons.wikimedia.org/w/index.php?title=File:Sound_Effect_-_Door_Bell.ogg&oldid=898070542), Amada44, CC0-1.0. **PASS sample**: original digest matched; mono WAV conversion and signal checks. No claim of audible/engine acceptance or clearance of other Commons files. No music acquired. |
+| 3 | [Kenney](https://kenney.nl/assets) — coordinated sprites, tiles, UI and short sound effects | [Pixel Platformer](https://kenney.nl/assets/pixel-platformer) and [Interface Sounds](https://kenney.nl/assets/interface-sounds). Publisher pages list CC0-1.0 and a no-donation path; the original archive download flow did not complete in this host. **LISTING ONLY**; no specimen unpacked. Paid bundles excluded. Use the official manual free download, inspect the exact archive/license, then test tileset extraction/gutters/alpha/animation and audio decoding in an isolated project. |
+| 3 | [Quaternius](https://quaternius.com/) — stylized environments, modular 3D and animation | [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) / [creator distribution](https://quaternius.itch.io/universal-animation-library). CC0 stated; the free Standard package is distinct from paid Pro and Source editions. **LISTING ONLY**; native free package download not completed. Retarget, loop/foot contact and export/import an actual clip on a real compatible skeleton before promotion. |
+| Hold | OpenGameArt and mixed catalogues | Potential leads, but no exact sample cleared or acquired in this round. Do not infer compatible rights from a catalogue or zero-price label. No bulk mirror or alternate authentication bypass. |
+
+Priorities are task-dependent recommendations, not source counts or automatic routing.
+
+## Executed evidence
+
+[Machine-readable receipt](evidence/zero-cost-asset-library-qualification.json) records exact source URLs, observed lengths, publisher and local checksums, unpacked entries, tool versions, geometry and sample-level limitations. Qualification took place outside the repository. No publisher asset bytes, archives, image/icon/audio files, scripts, binaries, dependency locks or native editor projects are committed.
+
+### Shared 3D prop, material and lighting scene
+
+- Official Poly Haven file metadata returned the 1K glTF and three maps (diffuse, packed ARM and normal GL), a referenced geometry buffer and a 1K Radiance HDRI. All six acquired Poly Haven files matched published sizes and MD5s; local SHA-256 recorded. Local relative glTF resource references closed and images decoded. HDRI decoded and was connected in Blender as a 1024×512 float environment.
+- ambientCG v2 metadata and download returned the 9,354,813-byte archive. Archive path/CRC and bounded unpack checks passed; only six 1024×1024 JPEG maps were extracted and decoded, including the two distinct normal conventions. Publisher size matched; SHA-256 is local (no upstream digest supplied). Unused USD, Blender, MaterialX, Godot resource and preview entries were not extracted or opened.
+- Existing Blender 4.3.2 (factory startup, autoexec disabled) imported the chair only, constructed an original UV-mapped test plane, connected ambientCG base color as sRGB and roughness/GL normal as non-color, and connected the HDRI. Cycles rendered 560×560 at 16 samples. No imported executable script, vendor native scene or addon.
+- Chair: 19,992 triangles; original plane: 2 triangles. Two meshes and two materials exported to a 6,117,904-byte GLB. Reimport retained 19,994 triangles, mesh bounds, UV layers and six connected 1K visual maps. GLB header/length checked; one embedded buffer and six embedded images, no external URI. Chair vertex count changed from 13,327 to 13,358 on export/reimport; triangle count unchanged.
+- Visually inspected both diagnostic renders: chair silhouette/texture and paving are present in both. The render mean absolute RGB difference was 0.01125 on the 8-bit scale (maximum 41). These are low-sample noisy diagnostics, not an art-direction judgment. Scene/camera/HDRI remained in Blender; the GLB does not carry HDRI lighting. No target-engine frame time, LOD/collision, physical scale suitability, animation or advanced shader portability measured. The published chair is about 2.3 m tall; check intended scale rather than assuming ordinary chair proportions.
+
+### Static UI icon
+
+- Acquired publisher SVG (706 bytes) and transparent 512×512 PNG (3,142 bytes). Checked the SVG is a single path with only expected attributes and no external/executable markup. Existing Inkscape 1.4 produced a 128×128 PNG (1,420 bytes) with full alpha range and proportional nontransparent bounds. Minor Inkscape/Gtk initialization warnings did not prevent output; no target-game readability or atlas acceptance.
+- Required credit if used: **Chest by Delapouite, from [Game-icons.net](https://game-icons.net/1x1/delapouite/chest.html), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); adapted by rasterizing at 128×128.** This asset-specific evidence does not admit CC BY code or change repository license rules.
+
+### Environmental sound effect
+
+- Original creator-declared CC0 doorbell file: 98,867 bytes; source SHA-1 and length matched the revision-bound Commons metadata. FFmpeg 7.1.6 decoded the 44.1 kHz mono Vorbis original and converted to 48 kHz mono PCM signed 16-bit WAV. Output: 177,594 frames, 3.699875 seconds, 355,266 bytes, peak −5.411 dBFS, RMS −27.006 dBFS, no sample clipping. Source duration difference under 1 ms.
+- This is file/signal qualification, not a listening test, loudness balance against a game's mix, loop test or target-engine playback qualification. Use only individually cleared nonmusical samples on mixed catalogues.
+
+## Adopt this method, not a new component
+
+1. Define the unmet visual/functional requirement, permitted cost ceiling, style, engine budget and asset rights. Search the closest authored asset family first, not the easiest generator. Compare its actual appearance/style with the brief. Generate only missing or unsuitable content.
+2. Record publisher, creator, exact asset page/ID/tier, license version, acquisition terms, attribution, source format and intended use. Check third-party dependencies or embedded material. A free catalogue listing or a public preview is not permission to download, modify or redistribute.
+3. Obtain only the accepted file via the official free route; respect authentication, rate limits, separate API terms and a bounded storage/transfer budget. No paid tier, metered credits, silent registration or account bypass. Pin original byte hashes (publisher checksum when supplied) and keep the unmodified original outside this repository.
+4. Intake in an isolated project: validate archive entries and size, local reference closure, safe data formats, dimensions and decoding; do not run bundled executables or native project scripts. Adapt in the existing qualified tools. For materials verify color spaces, normal convention and texture channels; for 3D verify scale, topology, UVs, PBR, rig and LOD as appropriate; for sprites verify grid/alpha, animation metadata and atlas parity; for sound verify decode, channels, clipping, duration, loop and actual mix.
+5. Show the result at the intended viewpoint and animation/game state. Obtain project-specific visual acceptance before costly motion work or optimization. Export/import in the intended engine and validate behavior, collision, performance and failure recovery. Do not call that pass based on an import or catalogue page.
+6. Record source-to-derivative provenance, modifications, license notices and rights in the consuming project's asset manifest. Keep source assets, credentials, downloads and generated projects independent; refer through existing documentation only.
+
+## Governance and follow-up
+
+Feature freeze and existing holds unchanged: no source admission, manifest/lock changes, package installation, new pipeline, marketplace connector, runtime activation, CI/release or automatic download. Review was ordinary research/documentation; no lifecycle gate recorded or sealed. Qortara CLI absent and hosted capabilities returned HTTP 403 registration closed; equivalent protected gate NOT_RUN, no protected operation asserted. No claim of independent owner or agent acceptance.
+
+Next highest value is one authorized free Kenney tileset + short FX pack and one free Quaternius Standard skeletal clip, with real target-engine import/retarget/playback evidence. Keep the decision sequential and qualify actual sample files before recording a pass.
