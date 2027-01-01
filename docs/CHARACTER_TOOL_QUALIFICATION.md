@@ -66,3 +66,7 @@ No purchases or activation approvals are requested by this report. No changes to
 ## Follow-up executed pattern-to-garment investigation
 
 [FreeSewing / Blender wardrobe qualification](FREESEWING_WARDROBE_QUALIFICATION.md): official FreeSewing 5.0.0 produced repeat-identical actual patterns; 19 selected planar seam-bearing pieces transferred correctly. Actual layered fit and pose acceptance failed, so neither the failed fitting adapter nor the external tool is admitted or activated in the toolkit. Preserve feature freeze and independent-project boundary.
+
+## Follow-up physical sewing and seam-collapse qualification
+
+[OpenSew-2 / GarmentCode qualification](OPENSEW_GARMENTCODE_QUALIFICATION.md) executes actual upstream sewing rather than another procedural shell. OpenSew-2 produced separately sewn, rig-bound layers but failed body/layer fit and pose visual acceptance. GarmentCode produced a valid seam-collapsed T-shirt initialization, while the tested lapel pattern remained self-intersecting and the separate simulation runtime was not run. Neither tool is admitted or activated; preserve the feature freeze, zero-cost policy and independent-project boundary.

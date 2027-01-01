@@ -1,0 +1,1417 @@
+{
+  "date": "2027-01-01",
+  "disposition": "PARTIAL; wardrobe fit FAIL, GarmentCode physical simulation NOT_RUN",
+  "zero_cost": true,
+  "feature_freeze_preserved": true,
+  "source_preflight": {
+    "opensew": {
+      "decision": "PROCEED",
+      "inventory_entries": 33,
+      "coverage_complete": true,
+      "absence_guaranteed": false
+    },
+    "garmentcode": {
+      "decision": "PROCEED",
+      "inventory_entries": 219,
+      "coverage_complete": true,
+      "absence_guaranteed": false
+    }
+  },
+  "source_files": [
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "LICENSE",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "README.md",
+      "blob_sha": "9b22b98cb185fc077a8b4fb854cc072123a4793a",
+      "sha256": "4069accf5b26a959b63ed49d9005b233180dae7bd79f728ce96a8e2fdcdd76c6"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/README.md",
+      "blob_sha": "ccf640779b0633bf0abc867cf913297e9aa7981f",
+      "sha256": "8c3e061bfa9ca9faa06dae1fd8c8a4f2fb36203daf574557d2a7b15aaecbd838"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/__init__.py",
+      "blob_sha": "b6b971dd54a8552c0fa3426b192efb79ac313748",
+      "sha256": "b130ccd67dbfd1ec3ccf7f8b09c4cbcbe3077730bdf810d2942b154c36c0f846"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/assets/README.md",
+      "blob_sha": "b4bf029b2da2583445f69d33acb477227ef262a2",
+      "sha256": "a3c87a4a8e8574d451bbd455dd78d842f6e6fbe05bf7777cc8ee84a2830a4552"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/avatar.py",
+      "blob_sha": "7ec633e9528aaa42b974b95b709afd5785a43df7",
+      "sha256": "8c11f49ca6fb8d9a2f55fdcf71d5dc388ababca2c6b4429a679ea7f9e5e2da37"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/build.py",
+      "blob_sha": "b827402ba7de9ece3c399121b0f784fe16292259",
+      "sha256": "6f3f305ab80c0b8798be5853a5db124c19aa2be7c819c0728d6d30f70be0f9b8"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/library.py",
+      "blob_sha": "97a2d64dc76a29b2a7e9d97941642e39300a9832",
+      "sha256": "199ba395d511c7d0d36be78a5c02f4a6d785a23e99b09d7729e6f0186e7a71f0"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/ops.py",
+      "blob_sha": "ec684b663b2c32e7a1fc4f6040309955d6c5ea56",
+      "sha256": "739e733f72b0bd23fdb4ca7e7a977eb100e9bec5b9753eb797face83a40a6da8"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/patterns.py",
+      "blob_sha": "f6b4f9044f4cdcad5b314d3393bee1e6d3aebd36",
+      "sha256": "fbbad1908de985b169fa668c6e53f60867ed0809c4a89be0456dffbbc7fe4dcd"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/props.py",
+      "blob_sha": "d7a3911da8674936db7266fd5413675344922ce6",
+      "sha256": "abdcd372cbb16906dff2b9de4faa7cbe08571e33900877966874f31b18ce3035"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/sim.py",
+      "blob_sha": "07366d922d230897a6823863d9f41cb9256ae4f9",
+      "sha256": "3c7b2dc09c91422972e8493bc20b062bfb5bdcc398a39b0e34c7bab013f52904"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/ui.py",
+      "blob_sha": "e3abc72b745d04df99e0f11b8ba6679e5d91f81f",
+      "sha256": "66e66baa1c40aca2e7d03eae0d5d0312a7f3b3810ce16d0192f254e58e1bb717"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "clothing_design/workspace.py",
+      "blob_sha": "0c1eb2553569319c60df72c9a8958f37b60b0b5c",
+      "sha256": "40448e5e8d641d54cb04bfc17cc1956b9921484aa4447648ca62efdc0f99fa53"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "tests/test_bodies.py",
+      "blob_sha": "767cb7b020f1a49a07e6fa7a774200ec6924dacc",
+      "sha256": "a1b7d721de9d29e1ba5ff41386f85f8be8a52480a95a83ecaf7d2159ad0d2967"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "tests/test_fit.py",
+      "blob_sha": "a0987f6c8586db1a96c7b23e88e4ed8de4d9fa83",
+      "sha256": "e9c7f4ecf3bd16903f599a93c685901eb9f9f0321e762b6b0d5c4657ba746bdd"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "tests/test_presets.py",
+      "blob_sha": "f8789b245cc876056292f70da7f5b3e51e62787a",
+      "sha256": "c957b02e947f50b0c676f0ec318b4969d5e324fd1c820c54bae1f8235642616b"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "tools/make_default_avatars.py",
+      "blob_sha": "a414b99236034b63fca7acd90760713d5807a011",
+      "sha256": "dda609edaf379055c20c1be490ea4637d18b483125def78a64303397b5a62455"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "tools/make_test_bodies.py",
+      "blob_sha": "b47670f1e3da3987f4de95efe7dfc496de3afe1e",
+      "sha256": "3257eed6ab96d2710a76f2ba321cbff49a49cfef5b674dd341c3d74604c54e4d"
+    },
+    {
+      "repo": "MarcelloMorettoni/opensew-2",
+      "ref": "86b432238464d88e3d2c5e1cf3fbf693f1e51722",
+      "path": "tools/render_readme_images.py",
+      "blob_sha": "af263225c5a5b551a7b8d611058a3d06904b0a51",
+      "sha256": "ac0ef437b5884d042ba28daa6e6baedd060365c7c03c303707ae776fd642d7ea"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "LICENSE",
+      "blob_sha": "c35600839d01ba0f3f37be2d0f8754fa51e07598",
+      "sha256": "18da3e9ecad0bc2fc9ea28fb66b57913457da76b52d5236924588a64b1f2b7d3"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "ReadMe.md",
+      "blob_sha": "162951be47b08e6b31b6c23975c4b6f90c35deb3",
+      "sha256": "ccd336e366ef26296b46a3e1dc18d36b6ef04747612cf5e3789a7be6d842cbd0"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/bands.py",
+      "blob_sha": "b829457c859d181446c4806b5d4509926fb0f644",
+      "sha256": "d4f1b8e8e4c42db164b0121a883ca21aa22aa3c006a3fe9dec791dde03c2c3fd"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/base_classes.py",
+      "blob_sha": "bd96c5d8cc6875e72cc83d4d33d4c71496a92b6a",
+      "sha256": "7d1ea14e836ebf6249a6975c5d8c19afbaed4972d85d8321f486551bf0b5c305"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/bodice.py",
+      "blob_sha": "7448038502e59fd06626eac4960b3099e4b9470d",
+      "sha256": "0063bbb8257992dcf67393ab1d27ad06d0ded8a08c557e47ca8ee4a25783d137"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/circle_skirt.py",
+      "blob_sha": "b5ee02f4f7545d87c75851bc42992425c6a84c7e",
+      "sha256": "c77e1dd99eb9619baa6f2d52ba1697fde984d806728ac12f2e521f1b3ac5b9fa"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/collars.py",
+      "blob_sha": "feedd4f4552439faa1cb7f6330a2f4a7ac216635",
+      "sha256": "b7421418b3105a76dee6a729014ab58c6cd4ce8012722ece9502e2b3fa2b39da"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/godet.py",
+      "blob_sha": "d4f2fd69fea47df85f18821a86bc01a92a557114",
+      "sha256": "9a952cdb9ce6f250666357a4f6231a7f20f33fb88e07f54037a6c8f91079be01"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/meta_garment.py",
+      "blob_sha": "0b205d069f7dae1b79b19bcfe70fa48922b57eb0",
+      "sha256": "aaa08457ba8473962041c9784a1d536a8435b610682876d560c03e9ea0a5b7f7"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/pants.py",
+      "blob_sha": "b722598042f6876a328d498567916ffa40bf207f",
+      "sha256": "346716a9c670970d77c7a3b02864296c34d3407f36b1f8168142186cc6983aa7"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/shapes.py",
+      "blob_sha": "57bf2b7ae9d5c77ee9f73f230a6cd761b143dc90",
+      "sha256": "bf788101953e6e32bc8593cd6eeb039d68bc5ee38d5305f3c5d997f9d7a6e100"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/skirt_levels.py",
+      "blob_sha": "4d3985fdb8c2d394edde8cae86931c66631e2006",
+      "sha256": "f879f69fa1b078f9aee1d38613a9d1ec2b5c14cdcb535eb6d0b551011789f419"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/skirt_paneled.py",
+      "blob_sha": "a9f68b46ee8fe9ebb1f705dfe4bb36a8905bb484",
+      "sha256": "6839e3cb448f114dcb726addf553097fe2c88b26d47ef0c2ce892f0e7a62147c"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/sleeves.py",
+      "blob_sha": "775c86906fb9bb87ff008f5186fa78f197e53449",
+      "sha256": "ca57e8d1783c21b75d88ae8cffa5afb5a34259dafef1e994a61f13a222c233d0"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/stats_utils.py",
+      "blob_sha": "771102d7669d6322d8d4ede2a9eff63a1d49b85e",
+      "sha256": "c3f12b52e5d8d6ef71cb8ebbe85a1911d2fbd550316cc6cabb1f3a101b4ba911"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/garment_programs/tee.py",
+      "blob_sha": "e3675a7d9eee4d3722d8f97eb92aba4dc43c9210",
+      "sha256": "52eca81ae62ffbe1788a6f8460f74e1e21f4ad5c2892ce34029803787dbb5fdc"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "docs/Installation.md",
+      "blob_sha": "a7eba5d252e82ded0df128ef82d4fbdccb17bd0f",
+      "sha256": "0d384577a22f835ae102641378bc1612a8bbfc7baacb8d97daf8bd8b50e017cb"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "docs/Running_garmentcode.md",
+      "blob_sha": "84f317bcd8e64790e853a351182e6f428e713fa4",
+      "sha256": "5881adba8c38c888685a8a6844299b9410d44c51c985588ecf48df1421ebc070"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/__init__.py",
+      "blob_sha": "be011c71940a89e26fa77ff9503b87b63592dfbe",
+      "sha256": "7fa4cfffd424b518f5d816d24264b9948c0c510317297abddca808141f97c933"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/data_config.py",
+      "blob_sha": "312c181d652a8903ca4db3ff362a3994b7a6b0b2",
+      "sha256": "b5278b2cfdd93cafa727a9cbe1bc6dd1bedf4282cc652e778b225a0fd13d1853"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/__init__.py",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/base.py",
+      "blob_sha": "2568b6c603c229e7aeb618782ecbe014ee8a4bef",
+      "sha256": "4857f91d2fc6d0459d3f6c5954379a07fc8da54dfbda3ae547b3da430b2961c6"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/component.py",
+      "blob_sha": "1ea1cf782cce73c8c18a76d2a3c42958764c7055",
+      "sha256": "a31a25986314d136db8d2cc4fe6d59fc8668dd4af5e84d0d126328fa2f9acbcb"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/connector.py",
+      "blob_sha": "626d44e3363b8b47f4edfd61fb0773fa07a3f874",
+      "sha256": "12669763eaeb6294e5b89b00596ae6224cd2b2965c6bf21f580fef0721d3fb42"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/edge.py",
+      "blob_sha": "182a1471cc416ddc34f4e01cce0c1fb8e0fff82f",
+      "sha256": "04703abe7ee65e4652715a44703a7fe4cd476418b4e2e767eeb5c13033eb3b0b"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/edge_factory.py",
+      "blob_sha": "dcd7e6dd2abc6abd7c184ebcef6e1310403f8cfe",
+      "sha256": "c607ee29f5f5036feef9bd50bbc2915b37ce0bbd45a7cc164fb3e5b66de7e71f"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/interface.py",
+      "blob_sha": "4745a27a644b1046af0c919cfa57d1c2278796c7",
+      "sha256": "c203515d19d9eb4a601d3a1cf2ab4e13c8099eb127113cdd5fe4b94df783e4d3"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/operators.py",
+      "blob_sha": "feb81d43c50a508c7163e8a7b5487b2034502d75",
+      "sha256": "4eac9e3069d7925a5a424d4d6157cfd94edce999b4caf45ce056c1f04bdea6b4"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/panel.py",
+      "blob_sha": "75f8fd648fbb184ed137ea3e02aee312f3618218",
+      "sha256": "9174f2aaf09fa7b2ef239b600db9cdad616a11886e0bb78bdbc7e1e0cf77645e"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/params.py",
+      "blob_sha": "aed3c2817023548fd0891eb866194bc38adabfb6",
+      "sha256": "1ed916b4429d339de722a2262499576d28853c8664caec9465a7b2d11b22c15d"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/garmentcode/utils.py",
+      "blob_sha": "0fd84c0dfbd6f5a4a13c86072a93032df6aec564",
+      "sha256": "276a53726c6297a871ed36f83b39e4293da12f3b410a8a56350b955ed0e806cc"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/mayaqltools/__init__.py",
+      "blob_sha": "dd4ea2beeafd32936eaae4d4daf6589d0b955ffa",
+      "sha256": "23ba06774825827bd960140d5be9950c997109b1929ce4fa50bd633c821bb53e"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/mayaqltools/garmentUI.py",
+      "blob_sha": "e275e858ff2020b934a06babd647cced853f1bc9",
+      "sha256": "0c9df1f3b7987785690a370691b048f860941a924053185d5fa1328dbc674f5e"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/mayaqltools/mayascene.py",
+      "blob_sha": "6dff8eff4df28dfc8e9d5e7d7651af1b2a7aca61",
+      "sha256": "c86b6d0ce31a49cf6a62cb90e18a5f9e8fe79c207fc25ec395fdbe666ce5953a"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/mayaqltools/qualothwrapper.py",
+      "blob_sha": "517dfba1dab216dd87bc776b64b9468c98fe59de",
+      "sha256": "c80308d2feb75de36244d1dd96833051a78bf250f23d2cf648fbef4ba7a401eb"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/mayaqltools/scan_imitation.py",
+      "blob_sha": "1a2205db111bff034ac820556554b31698c3d2cb",
+      "sha256": "a4ce5b5a81e78712cca2e316aee3f7e0d50d2fcb27d70d45d9132f34141f1b10"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/mayaqltools/simulation.py",
+      "blob_sha": "de87f7495e4ad6673679867dcaa489de28b97308",
+      "sha256": "2c35b704ccce81608e8dc0358cab8c4961322421743d7b51edaceab66d39ee59"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/mayaqltools/utils.py",
+      "blob_sha": "50a2138a4b2f81601a56d7ee73104de947ae4dc7",
+      "sha256": "8e5506a890a9d6969386669335650fc851c89d27f87a386cd90ba1ee7fdfa6c6"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/__init__.py",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/boxmeshgen.py",
+      "blob_sha": "62fea3a6ea02b364d93647cc8cde02d170948d00",
+      "sha256": "c9e90175d3644bc2f98c04a6c4af0cd14d29e565a35ab479185f0f07d0473ca9"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/datasim_utils.py",
+      "blob_sha": "37aa9b0070753addbf923ab6089cd4db196eab86",
+      "sha256": "4ba598dbf4618aac79a12f85203c1883956191aa9d3560f2d43bead450737a51"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/garment.py",
+      "blob_sha": "2a75f81815908dd2f07c2c57973f01ed757c9cec",
+      "sha256": "d52054439484a156cec8e359c30df1de2533f7085d6a2646bfaaa36c4387db6f"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/render/pythonrender.py",
+      "blob_sha": "c944b9cde9ccea8658881d875bf4df3167c78790",
+      "sha256": "660f863bb47254ba4629c6cd4f8d8a593988d684e6aefe23c26583e3317d2e3c"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/render/texture_utils.py",
+      "blob_sha": "b7563e9f68e5610c38eaf6c1f6cdb7cf9d467a2a",
+      "sha256": "b9970f7d1380c9240ccb4d31fa5bcb59cead4b4aa55e0c3d66b1b3b623ac028d"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/sim_config.py",
+      "blob_sha": "08ab7fed0c470d896161bf59ae970c824059be89",
+      "sha256": "b0536e28e4bff0028672ed56ff44ecd7596a9f9e1c0b24ab79f77c869ec5632d"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/simulation.py",
+      "blob_sha": "7c20e969f06e3b982b7dec96c952ac7639c288f2",
+      "sha256": "fa881daa146570de7db739a9a2575f2ac46d36b7eed07f6923110c95643caacc"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/meshgen/triangulation_utils.py",
+      "blob_sha": "a207fb7c2c573a99a937a18b15127a35cfa42cf5",
+      "sha256": "fc270805775c395c7941573f5d7f18d190c070eb97aac65ebf87564dd1dd68e4"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/pattern/__init__.py",
+      "blob_sha": "ba9bc425f9b769bec12ca7ced38a2b27fd3b21f5",
+      "sha256": "a851efb8079d5e69ee888209bea7b3a3d67db0a39af04f8268aefe405b53769f"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/pattern/core.py",
+      "blob_sha": "3bff44aa8d0109ad3aa7e190a6484b9364607ed6",
+      "sha256": "9c98356dd5b9f36079426fc95874ff24ff79ca71c4e6e70e71e9e286e178acc4"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/pattern/rotation.py",
+      "blob_sha": "a23bdfb05415560d6df84f2ef08d723dc99bfd25",
+      "sha256": "5d603c6890c5ab406298366aab4a8538d537fa5bdba855de3ac7fb0af6dc9315"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/pattern/utils.py",
+      "blob_sha": "ecadbd28fb7a25303be44543b5e0ed07f6961769",
+      "sha256": "616734746193e15aee3c0a0816d5609bdd3a47437ad7e9cbfdbfbed6472a8eea"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pygarment/pattern/wrappers.py",
+      "blob_sha": "ab01d6bd0095f30c8f6b6fe38267993555e1328c",
+      "sha256": "a4462b1ca604520129cc288b3cd1b026c88b679df098987465ce1b5a844b401b"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "pyproject.toml",
+      "blob_sha": "fcff5099abb9c402c275cc92f109682463ed35bc",
+      "sha256": "ea08b0cbbd2a52ffe5666f74dd6470dff1821fef7935114eb6dc8295f4d40a4e"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "setup.cfg",
+      "blob_sha": "f7b3b900be9390bca55b3cc4762ef4cca0f163a4",
+      "sha256": "b0efbeb44824ec688bfc2c2837bcdfd377c696beb070d9c87b83dc1e6e06b4de"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/bodies/body_params.py",
+      "blob_sha": "f26fdd5ac7af61108cbc5f0b91c7ff1c9ceaf04d",
+      "sha256": "087305820f7ae71d0be1839b686deff7f6bde834c5f12b437e6f0483c8f58f82"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/design_params/default.yaml",
+      "blob_sha": "ed60dcaa76cefb0f99fe03e84c454b273d71356d",
+      "sha256": "703f5cf470d5bc6e4c92e61dab415c7f27a71f0f6c853b0a55fa57815e1c37e1"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "ref": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+      "path": "assets/design_params/t-shirt.yaml",
+      "blob_sha": "c7778f11b5de35174dd5102cca6d6f19746edf4a",
+      "sha256": "edb80d740c9fea59b548c2d41c39e1ac22a50e1c59e727b7d0b75637175d4083"
+    }
+  ],
+  "dependency_wheels": [
+    {
+      "name": "numpy",
+      "version": "1.26.4",
+      "filename": "numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed",
+      "url": "https://files.pythonhosted.org/packages/0f/50/de23fde84e45f5c4fda2488c759b69990fd4512387a8632860f3ac9cd225/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "CairoSVG",
+      "version": "2.7.1",
+      "filename": "CairoSVG-2.7.1-py3-none-any.whl",
+      "sha256": "8a5222d4e6c3f86f1f7046b63246877a63b49923a1cd202184c3a634ef546b3b",
+      "url": "https://files.pythonhosted.org/packages/01/a5/1866b42151f50453f1a0d28fc4c39f5be5f412a2e914f33449c42daafdf1/CairoSVG-2.7.1-py3-none-any.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "cairocffi",
+      "version": "1.7.1",
+      "filename": "cairocffi-1.7.1-py3-none-any.whl",
+      "sha256": "9803a0e11f6c962f3b0ae2ec8ba6ae45e957a146a004697a1ac1bbf16b073b3f",
+      "url": "https://files.pythonhosted.org/packages/93/d8/ba13451aa6b745c49536e87b6bf8f629b950e84bd0e8308f7dc6883b67e2/cairocffi-1.7.1-py3-none-any.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "cssselect2",
+      "version": "0.8.0",
+      "filename": "cssselect2-0.8.0-py3-none-any.whl",
+      "sha256": "46fc70ebc41ced7a32cd42d58b1884d72ade23d21e5a4eaaf022401c13f0e76e",
+      "url": "https://files.pythonhosted.org/packages/0f/e7/aa315e6a749d9b96c2504a1ba0ba031ba2d0517e972ce22682e3fccecb09/cssselect2-0.8.0-py3-none-any.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "tinycss2",
+      "version": "1.4.0",
+      "filename": "tinycss2-1.4.0-py3-none-any.whl",
+      "sha256": "3a49cf47b7675da0b15d0c6e1df8df4ebd96e9394bb905a5775adb0d884c5289",
+      "url": "https://files.pythonhosted.org/packages/e6/34/ebdc18bae6aa14fbee1a08b63c015c72b64868ff7dae68808ab500c492e2/tinycss2-1.4.0-py3-none-any.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "filename": "defusedxml-0.7.1-py2.py3-none-any.whl",
+      "sha256": "a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61",
+      "url": "https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "webencodings",
+      "version": "0.5.1",
+      "filename": "webencodings-0.5.1-py2.py3-none-any.whl",
+      "sha256": "a0af1213f3c2226497a97e2b3aa01a7e4bee4f403f95be16fc9acd2947514a78",
+      "url": "https://files.pythonhosted.org/packages/f4/24/2a3e3df732393fed8b3ebf2ec078f05546de641fe1b667ee316ec1dcf3b7/webencodings-0.5.1-py2.py3-none-any.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "libigl",
+      "version": "2.6.3",
+      "filename": "libigl-2.6.3-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "4a1d28aebfeb8b232a58943b1af318ec61a1fff7650a9d25a1396ba8fa1ef6d6",
+      "url": "https://files.pythonhosted.org/packages/f6/c2/8641402402fbfa553c51615825434802de9c3b60b2580acdaad5312af396/libigl-2.6.3-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "status": "verified/extracted"
+    },
+    {
+      "name": "cgal",
+      "version": "6.2.1.post202612162330",
+      "filename": "cgal-6.2.1.post202612162330-cp311-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "0384d50c96173e06e416fc9fcb1381c1e3e99bae4ebf9fd19cf677c06ebeadae",
+      "url": "https://files.pythonhosted.org/packages/0e/e3/a9349e5d2a0046a6465d5e5e1cb654c1942b9d308da8efb1d8d319719ef6/cgal-6.2.1.post202612162330-cp311-abi3-manylinux_2_28_x86_64.whl",
+      "status": "verified/extracted"
+    }
+  ],
+  "opensew_fixture": {
+    "blob_sha": "25bf00808beb32593de161d70ebdb3d2866550a8",
+    "sha256": "2d9871b9082e423e54e51c8bc48c7ed76343d2a48c885b52d1bef2035f9b136b",
+    "bytes": 851151,
+    "publisher_declared_license": "CC0",
+    "load": "FAIL: incomplete header/newer Blender",
+    "blender_5_2_1_download": "HTTP 403 checksum fetch, no download/execution"
+  },
+  "opensew_default": {
+    "tool": "OpenSew-2 Clothing Design 1.0.0",
+    "blender": "4.3.2",
+    "body": "original neutral synthetic test form (not a human likeness)",
+    "checks": {
+      "InnerTShirt": {
+        "pieces": 4,
+        "seams": 10,
+        "seam_lengths": [
+          {
+            "name": "Front.side_L - Back.side_L",
+            "m_a": 0.27526404980104174,
+            "m_b": 0.2752640497115873,
+            "difference_m": 8.945444385233259e-11
+          },
+          {
+            "name": "Front.side_R - Back.side_R",
+            "m_a": 0.27526397029996696,
+            "m_b": 0.27526394969212054,
+            "difference_m": 2.060784642932134e-08
+          },
+          {
+            "name": "Front.shoulder_L - Back.shoulder_L",
+            "m_a": 0.18629427084506214,
+            "m_b": 0.18629415461124543,
+            "difference_m": 1.1623381671044264e-07
+          },
+          {
+            "name": "Front.shoulder_R - Back.shoulder_R",
+            "m_a": 0.18629427084506214,
+            "m_b": 0.18629438707318519,
+            "difference_m": 1.1622812304268315e-07
+          },
+          {
+            "name": "Sleeve_L.cap_front - Front.arm_L",
+            "m_a": 0.2731700441555855,
+            "m_b": 0.26633444416264623,
+            "difference_m": 0.006835599992939256
+          },
+          {
+            "name": "Sleeve_L.cap_back - Back.arm_L",
+            "m_a": 0.2749664128343818,
+            "m_b": 0.2663344482736533,
+            "difference_m": 0.008631964560728456
+          },
+          {
+            "name": "Sleeve_L.under_front - Sleeve_L.under_back",
+            "m_a": 0.1852408616074029,
+            "m_b": 0.18516245795106534,
+            "difference_m": 7.840365633757229e-05
+          },
+          {
+            "name": "Sleeve_R.cap_front - Front.arm_R",
+            "m_a": 0.2731700392045571,
+            "m_b": 0.26626230653187616,
+            "difference_m": 0.006907732672680966
+          },
+          {
+            "name": "Sleeve_R.cap_back - Back.arm_R",
+            "m_a": 0.27496628787935745,
+            "m_b": 0.266262311881836,
+            "difference_m": 0.00870397599752143
+          },
+          {
+            "name": "Sleeve_R.under_front - Sleeve_R.under_back",
+            "m_a": 0.18524086160752073,
+            "m_b": 0.1851625248139734,
+            "difference_m": 7.833679354732337e-05
+          }
+        ],
+        "initial": {
+          "base_vertices": 3308,
+          "faces": 3071,
+          "loose_stitches": 172,
+          "connected_component_sizes": [
+            3308
+          ],
+          "components": 1
+        },
+        "initial_body": {
+          "verts": 12926,
+          "below_nearest_normal_4mm": 156,
+          "min_nearest_normal_m": -0.054931565100559965,
+          "overlap_triangle_pairs": 682
+        },
+        "sew_seconds": 502.67227914199975,
+        "sewn": {
+          "base_vertices": 3140,
+          "faces": 3071,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            3140
+          ],
+          "components": 1
+        },
+        "sewn_body": {
+          "verts": 12430,
+          "below_nearest_normal_4mm": 58,
+          "min_nearest_normal_m": -0.04166022068238817,
+          "overlap_triangle_pairs": 1305
+        },
+        "frozen": {
+          "base_vertices": 3140,
+          "faces": 3071,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            3140
+          ],
+          "components": 1
+        }
+      }
+    },
+    "poses": {},
+    "body_measurements": {
+      "chest": 1.037690611164226,
+      "waist": 0.8593070328868065,
+      "hip": 0.95505833407425,
+      "height": 1.781004553195089,
+      "neck": 0.36155989885538364
+    },
+    "sim_settings": {
+      "resolution": 0.017999999225139618,
+      "quality": 12,
+      "stitch_frames": 25,
+      "settle_frames": 50,
+      "coll_distance": 0.004000000189989805,
+      "self_collision": true,
+      "auto_close": true
+    }
+  },
+  "opensew_default_timeout_exit": 124,
+  "opensew_coarse": {
+    "tool": "OpenSew-2 Clothing Design 1.0.0",
+    "blender": "4.3.2",
+    "body": "original neutral synthetic test form (not a human likeness)",
+    "checks": {
+      "InnerTShirt": {
+        "pieces": 4,
+        "seams": 10,
+        "seam_lengths": [
+          {
+            "name": "Front.side_L - Back.side_L",
+            "m_a": 0.2635723728997329,
+            "m_b": 0.26357237283059165,
+            "difference_m": 6.914124828227841e-11
+          },
+          {
+            "name": "Front.side_R - Back.side_R",
+            "m_a": 0.2635723728997329,
+            "m_b": 0.2635724139623778,
+            "difference_m": 4.106264489545097e-08
+          },
+          {
+            "name": "Front.shoulder_L - Back.shoulder_L",
+            "m_a": 0.08513187659919774,
+            "m_b": 0.08513176788524941,
+            "difference_m": 1.0871394832967507e-07
+          },
+          {
+            "name": "Front.shoulder_R - Back.shoulder_R",
+            "m_a": 0.08513198531296533,
+            "m_b": 0.08513176788524941,
+            "difference_m": 2.1742771591504173e-07
+          },
+          {
+            "name": "Sleeve_L.cap_front - Front.arm_L",
+            "m_a": 0.2653028506237308,
+            "m_b": 0.2569342682640806,
+            "difference_m": 0.008368582359650212
+          },
+          {
+            "name": "Sleeve_L.cap_back - Back.arm_L",
+            "m_a": 0.2651868896535917,
+            "m_b": 0.2569342578439298,
+            "difference_m": 0.008252631809661903
+          },
+          {
+            "name": "Sleeve_L.under_front - Sleeve_L.under_back",
+            "m_a": 0.16833682042780063,
+            "m_b": 0.16833676164502198,
+            "difference_m": 5.878277864468373e-08
+          },
+          {
+            "name": "Sleeve_R.cap_front - Front.arm_R",
+            "m_a": 0.2653028262629567,
+            "m_b": 0.2567131866484512,
+            "difference_m": 0.008589639614505484
+          },
+          {
+            "name": "Sleeve_R.cap_back - Back.arm_R",
+            "m_a": 0.2651872538835711,
+            "m_b": 0.25671326007794154,
+            "difference_m": 0.008473993805629576
+          },
+          {
+            "name": "Sleeve_R.under_front - Sleeve_R.under_back",
+            "m_a": 0.16833682042780063,
+            "m_b": 0.1683367281475286,
+            "difference_m": 9.228027203489475e-08
+          }
+        ],
+        "initial": {
+          "base_vertices": 1223,
+          "faces": 1084,
+          "loose_stitches": 92,
+          "connected_component_sizes": [
+            1223
+          ],
+          "components": 1
+        },
+        "initial_body": {
+          "verts": 4702,
+          "below_nearest_normal_4mm": 83,
+          "min_nearest_normal_m": -0.0466925036162138,
+          "overlap_triangle_pairs": 506
+        },
+        "sew_seconds": 51.3217650659999,
+        "sewn": {
+          "base_vertices": 1137,
+          "faces": 1084,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1137
+          ],
+          "components": 1
+        },
+        "sewn_body": {
+          "verts": 4452,
+          "below_nearest_normal_4mm": 64,
+          "min_nearest_normal_m": -0.05781732778996229,
+          "overlap_triangle_pairs": 622
+        },
+        "frozen": {
+          "base_vertices": 1137,
+          "faces": 1084,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1137
+          ],
+          "components": 1
+        },
+        "before_finalize": {
+          "base_vertices": 1137,
+          "faces": 1084,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1137
+          ],
+          "components": 1
+        },
+        "finalized": {
+          "base_vertices": 1137,
+          "faces": 1096,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1137
+          ],
+          "components": 1
+        },
+        "armature_modifiers": [
+          "CD_Armature"
+        ],
+        "weight_groups": 21
+      },
+      "OuterJacket": {
+        "pieces": 5,
+        "seams": 11,
+        "seam_lengths": [
+          {
+            "name": "Front_L.side_L - Back.side_L",
+            "m_a": 0.2609366440184902,
+            "m_b": 0.263572372726973,
+            "difference_m": 0.0026357287084827763
+          },
+          {
+            "name": "Front_R.side_R - Back.side_R",
+            "m_a": 0.2609367022403325,
+            "m_b": 0.263572372726973,
+            "difference_m": 0.0026356704866404845
+          },
+          {
+            "name": "Front_L.shoulder_L - Back.shoulder_L",
+            "m_a": 0.10211803391125127,
+            "m_b": 0.10211848079063758,
+            "difference_m": 4.468793863149356e-07
+          },
+          {
+            "name": "Front_R.shoulder_R - Back.shoulder_R",
+            "m_a": 0.10211803391125127,
+            "m_b": 0.10211848079063758,
+            "difference_m": 4.468793863149356e-07
+          },
+          {
+            "name": "Sleeve_L.cap_front - Front_L.arm_L",
+            "m_a": 0.26538023681294726,
+            "m_b": 0.25441793593158585,
+            "difference_m": 0.010962300881361409
+          },
+          {
+            "name": "Sleeve_L.cap_back - Back.arm_L",
+            "m_a": 0.26526422700895547,
+            "m_b": 0.2570091418308185,
+            "difference_m": 0.008255085178136945
+          },
+          {
+            "name": "Sleeve_L.under_front - Sleeve_L.under_back",
+            "m_a": 0.5603919503483379,
+            "m_b": 0.5603920690712504,
+            "difference_m": 1.1872291250103473e-07
+          },
+          {
+            "name": "Sleeve_R.cap_front - Front_R.arm_R",
+            "m_a": 0.26537990118492694,
+            "m_b": 0.2541384616340931,
+            "difference_m": 0.011241439550833843
+          },
+          {
+            "name": "Sleeve_R.cap_back - Back.arm_R",
+            "m_a": 0.2652639576724868,
+            "m_b": 0.25678971128499517,
+            "difference_m": 0.008474246387491613
+          },
+          {
+            "name": "Sleeve_R.under_front - Sleeve_R.under_back",
+            "m_a": 0.5603919503554938,
+            "m_b": 0.5603920690785809,
+            "difference_m": 1.187230870280942e-07
+          },
+          {
+            "name": "Front_L.button_L - Front_R.button_R",
+            "m_a": 0.060000061572808225,
+            "m_b": 0.06000000239502199,
+            "difference_m": 5.917778623382164e-08
+          }
+        ],
+        "initial": {
+          "base_vertices": 1674,
+          "faces": 1493,
+          "loose_stitches": 123,
+          "connected_component_sizes": [
+            1674
+          ],
+          "components": 1
+        },
+        "initial_body": {
+          "verts": 6452,
+          "below_nearest_normal_4mm": 84,
+          "min_nearest_normal_m": -0.06527313217520714,
+          "overlap_triangle_pairs": 214
+        },
+        "sew_seconds": 96.10225916299987,
+        "sewn": {
+          "base_vertices": 1584,
+          "faces": 1493,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1584
+          ],
+          "components": 1
+        },
+        "sewn_body": {
+          "verts": 6167,
+          "below_nearest_normal_4mm": 68,
+          "min_nearest_normal_m": -0.0621498329564929,
+          "overlap_triangle_pairs": 531
+        },
+        "frozen": {
+          "base_vertices": 1584,
+          "faces": 1493,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1584
+          ],
+          "components": 1
+        },
+        "before_finalize": {
+          "base_vertices": 1584,
+          "faces": 1493,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1584
+          ],
+          "components": 1
+        },
+        "finalized": {
+          "base_vertices": 1584,
+          "faces": 1513,
+          "loose_stitches": 0,
+          "connected_component_sizes": [
+            1584
+          ],
+          "components": 1
+        },
+        "armature_modifiers": [
+          "CD_Armature"
+        ],
+        "weight_groups": 22
+      }
+    },
+    "poses": {
+      "neutral": {
+        "inner_body": {
+          "verts": 8936,
+          "below_nearest_normal_4mm": 140,
+          "min_nearest_normal_m": -0.05835927417501807,
+          "overlap_triangle_pairs": 1250
+        },
+        "outer_body": {
+          "verts": 12398,
+          "below_nearest_normal_4mm": 146,
+          "min_nearest_normal_m": -0.0626124469563365,
+          "overlap_triangle_pairs": 1187
+        },
+        "outer_inner": {
+          "verts": 12398,
+          "below_nearest_normal_4mm": 11,
+          "min_nearest_normal_m": -0.014387637842446566,
+          "overlap_triangle_pairs": 6435
+        }
+      },
+      "arm_bend_15_30": {
+        "inner_body": {
+          "verts": 8936,
+          "below_nearest_normal_4mm": 139,
+          "min_nearest_normal_m": -0.05850980104878545,
+          "overlap_triangle_pairs": 1389
+        },
+        "outer_body": {
+          "verts": 12398,
+          "below_nearest_normal_4mm": 145,
+          "min_nearest_normal_m": -0.06222666893154383,
+          "overlap_triangle_pairs": 1190
+        },
+        "outer_inner": {
+          "verts": 12398,
+          "below_nearest_normal_4mm": 21,
+          "min_nearest_normal_m": -0.015178152607404627,
+          "overlap_triangle_pairs": 6325
+        }
+      }
+    },
+    "body_measurements": {
+      "chest": 1.0370345872990872,
+      "waist": 0.8569795736199941,
+      "hip": 0.9472608465953547,
+      "height": 1.7774276824202389,
+      "neck": 0.6702136173082525
+    },
+    "sim_settings": {
+      "resolution": 0.029999999329447746,
+      "quality": 6,
+      "stitch_frames": 18,
+      "settle_frames": 18,
+      "coll_distance": 0.004000000189989805,
+      "self_collision": true,
+      "auto_close": true
+    },
+    "layer_before_relax": {
+      "verts": 6167,
+      "below_nearest_normal_4mm": 362,
+      "min_nearest_normal_m": -0.05024044611491263,
+      "overlap_triangle_pairs": 1498
+    },
+    "relax_skipped": "coarse bounded diagnostic; no relax qualification",
+    "relax_seconds": 5.8427999647392426e-05,
+    "layer_after_relax": {
+      "verts": 6167,
+      "below_nearest_normal_4mm": 362,
+      "min_nearest_normal_m": -0.05024044611491263,
+      "overlap_triangle_pairs": 1498
+    },
+    "pose_bones": {
+      "upper": [
+        "mixamorig:LeftArm",
+        "mixamorig:RightArm"
+      ],
+      "fore": [
+        "mixamorig:LeftForeArm",
+        "mixamorig:RightForeArm"
+      ]
+    }
+  },
+  "opensew_coarse_exit": 0,
+  "coarse_inner_face_topology": {
+    "CD_Garment_InnerTShirt": {
+      "vertex_count": 1137,
+      "face_count": 1084,
+      "face_edge_components": [
+        1137
+      ],
+      "unreferenced_vertices": 0,
+      "boundary_edges": 131,
+      "nonmanifold_edges_gt2": 0
+    }
+  },
+  "garmentcode": {
+    "tool": "GarmentCode",
+    "commit": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb",
+    "body": "synthetic nominal cm measurements, not exact matched OpenSew form",
+    "numpy": "1.26.4",
+    "results": {
+      "inner_tee": {
+        "panels": 8,
+        "stitches": 14,
+        "self_intersecting": false,
+        "pattern_pass": true,
+        "pattern_seconds": 1.5145869739999398,
+        "box_mesh": {
+          "vertices": 2947,
+          "triangles": 5730,
+          "nonmanifold_edges_gt2": 0,
+          "boundary_edges": 168,
+          "components": [
+            2947
+          ],
+          "degenerate_triangles": 0,
+          "all_finite": true
+        },
+        "box_mesh_seconds": 3.174449158999778,
+        "box_mesh_loaded": true,
+        "seam_count": 14
+      },
+      "outer_lapel_top": {
+        "panels": 12,
+        "stitches": 23,
+        "self_intersecting": false,
+        "pattern_pass": true,
+        "pattern_seconds": 1.1945943190003163,
+        "error": "AttributeError: 'Edge' object has no attribute 'name'"
+      }
+    }
+  },
+  "lapel_retries": [
+    {
+      "res_cm": 1.0,
+      "serialized_self_intersection": true,
+      "loaded": true,
+      "vertices": 15336,
+      "triangles": 30342,
+      "boundary_edges": 334,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "seconds": 10.71453162600028
+    },
+    {
+      "res_cm": 0.65,
+      "serialized_self_intersection": true,
+      "loaded": true,
+      "vertices": 36389,
+      "triangles": 72272,
+      "boundary_edges": 510,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "seconds": 22.90673796200008
+    }
+  ],
+  "serialized_panel_and_lapel_mesh_checks": {
+    "inner_tee": {
+      "left_ftorso": false,
+      "left_sleeve_f": false,
+      "left_sleeve_b": false,
+      "left_btorso": false,
+      "right_ftorso": false,
+      "right_sleeve_b": false,
+      "right_sleeve_f": false,
+      "right_btorso": false
+    },
+    "outer_lapel_top": {
+      "right_collar_front": true,
+      "right_collar_back": false,
+      "right_btorso": false,
+      "right_sleeve_f": false,
+      "right_sleeve_b": false,
+      "right_ftorso": false,
+      "left_collar_back": false,
+      "left_collar_front": true,
+      "left_sleeve_b": false,
+      "left_sleeve_f": false,
+      "left_ftorso": false,
+      "left_btorso": false
+    },
+    "lapel_box_0.65.obj": {
+      "face_components": [
+        36389
+      ]
+    },
+    "lapel_box_1.0.obj": {
+      "face_components": [
+        15336
+      ]
+    }
+  },
+  "garmentcode_simulation": "NOT_RUN separate custom NVIDIA Warp fork not built or installed",
+  "qortara": "NOT_RUN; hosted 403 registration-closed; no protected operation",
+  "render_findings": "Visible rolled/collapsed sleeves, malformed shoulder seams, collar and inter-layer penetrations; rejected.",
+  "coarse_final_face_topology": {
+    "CD_Garment_InnerTShirt": {
+      "vertex_count": 1137,
+      "face_count": 1096,
+      "face_edge_components": [
+        1137
+      ],
+      "unreferenced_vertices": 0,
+      "boundary_edges": 98,
+      "nonmanifold_edges_gt2": 0
+    },
+    "CD_Garment_OuterJacket": {
+      "vertex_count": 1584,
+      "face_count": 1513,
+      "face_edge_components": [
+        1584
+      ],
+      "unreferenced_vertices": 0,
+      "boundary_edges": 180,
+      "nonmanifold_edges_gt2": 0
+    }
+  },
+  "artifacts": [
+    {
+      "path": "opensew-coarse-results/InnerTShirt.blend",
+      "bytes": 2311260,
+      "sha256": "7016b78f264fe25b750df36c87b485682d6db629a6ad590e8bfcb5eab6f908d9"
+    },
+    {
+      "path": "opensew-coarse-results/InnerTShirt_back_diagnostic.png",
+      "bytes": 301667,
+      "sha256": "5e53cc6cc9b6cd968a237272b0de6b366d829a9173779c823584a0cea93f9f12"
+    },
+    {
+      "path": "opensew-coarse-results/InnerTShirt_front_diagnostic.png",
+      "bytes": 291827,
+      "sha256": "4944d3583701ea96c34f7615e7cc9998ce1db4201e2bde8168d72d035b9e4ce6"
+    },
+    {
+      "path": "opensew-coarse-results/InnerTShirt_three_quarter_diagnostic.png",
+      "bytes": 291696,
+      "sha256": "46b7e0684cc137f8dc2cedfe3fd6483764dd7cea070938b5a4407da86b9d5791"
+    },
+    {
+      "path": "opensew-coarse-results/InnerTShirt_topology.json",
+      "bytes": 225,
+      "sha256": "58ccaee51a707341de4afe26c1c844bfe92fb6e7f25a15b037ddc5956098370b"
+    },
+    {
+      "path": "opensew-coarse-results/OuterJacket.blend",
+      "bytes": 2683712,
+      "sha256": "561b8e283769406c5e11eef909c8748ad06667227e44c203a19de6bd9ef94df5"
+    },
+    {
+      "path": "opensew-coarse-results/front.png",
+      "bytes": 397316,
+      "sha256": "ea1faf383e33816d9d90432e90677c9214b7e1a7dd311d1fa594c995fdc815dc"
+    },
+    {
+      "path": "opensew-coarse-results/layered.blend",
+      "bytes": 2857660,
+      "sha256": "a93ac5441799f4d8ff0181cd58ab4cef2f01bf1e572207959247a6149b5bb2a5"
+    },
+    {
+      "path": "opensew-coarse-results/layered_back_diagnostic.png",
+      "bytes": 318642,
+      "sha256": "a3ed6f7ce839582be86810f74c08855df46497bb1ae8a973df416ac4269b8347"
+    },
+    {
+      "path": "opensew-coarse-results/layered_front_diagnostic.png",
+      "bytes": 315564,
+      "sha256": "bfe676cfd99148cf53cacfb3db558d4b494b927467c961fb87d3d1fd9f145efe"
+    },
+    {
+      "path": "opensew-coarse-results/layered_three_quarter_diagnostic.png",
+      "bytes": 314467,
+      "sha256": "2821aaa79190436f3b4f7f72072887f17439cdbb9e2fa750c07698046a341639"
+    },
+    {
+      "path": "opensew-coarse-results/layered_topology.json",
+      "bytes": 447,
+      "sha256": "ae191e93c6689575ace4183a8ccb5428f0ec67fa52bcdb2d4362b078e2d94a5f"
+    },
+    {
+      "path": "opensew-coarse-results/posed.png",
+      "bytes": 402862,
+      "sha256": "32cae8c03bac1402a18877095dd864c4fa8bccef8d925ee2619e988e26991f4e"
+    },
+    {
+      "path": "opensew-coarse-results/rear.png",
+      "bytes": 392566,
+      "sha256": "24823d7ad9ccf1f1d909a676913c91693fcb31e6c7f85bb1bb19e053ea6b47a2"
+    },
+    {
+      "path": "opensew-coarse-results/receipt.json",
+      "bytes": 9812,
+      "sha256": "e70157841f530ceeef8eaa00220cbc78196e8b6701637a88bc28b6e29b5802d5"
+    },
+    {
+      "path": "opensew-coarse-results/three_quarter.png",
+      "bytes": 409552,
+      "sha256": "79b72b3c0979db624fe53ebbb3f0a1322a4080a5d2a8885e17ab3967eb40045a"
+    },
+    {
+      "path": "garmentcode-results/inner_tee/inner_tee_3d_pattern.png",
+      "bytes": 590175,
+      "sha256": "808580d9540bc0b0145b8077384578e151bed51d3154e06aa6dc70220228b08d"
+    },
+    {
+      "path": "garmentcode-results/inner_tee/inner_tee_box.obj",
+      "bytes": 207551,
+      "sha256": "c65e77798bdd127678b759fced03d447a75cdcfe356ea0c17ae5ad21fbebada6"
+    },
+    {
+      "path": "garmentcode-results/inner_tee/inner_tee_pattern.png",
+      "bytes": 48642,
+      "sha256": "0e765232d654aeaad7442af44f4e5eafe8804246b92ff4a5e9697d263bade1a1"
+    },
+    {
+      "path": "garmentcode-results/inner_tee/inner_tee_pattern.svg",
+      "bytes": 13293,
+      "sha256": "883e892b484e4099de3b2059eac77121c07f7d9aed254257bd86007fcacb7ffb"
+    },
+    {
+      "path": "garmentcode-results/inner_tee/inner_tee_specification.json",
+      "bytes": 15586,
+      "sha256": "891fc05cd84d002db5ce7a72008b9399a34db517bf9cf8eac615b0dbe2c406d8"
+    },
+    {
+      "path": "garmentcode-results/lapel_box_0.65.obj",
+      "bytes": 2823854,
+      "sha256": "4a49bcc9807ed4dd92bebd9487f820bf3f1f59e4d53b3d33fa07d37dd0587cb0"
+    },
+    {
+      "path": "garmentcode-results/lapel_box_1.0.obj",
+      "bytes": 1149632,
+      "sha256": "3409e6ed4fd7ee03a1be0fc059f9daa32952178bac13e09b12cf48cb067112bd"
+    },
+    {
+      "path": "garmentcode-results/lapel_retries.json",
+      "bytes": 515,
+      "sha256": "a4210b83f8ae56d1d6ff5858e2135dddcd53c16f9d61a0b8bcde9cd7e9cd2f0b"
+    },
+    {
+      "path": "garmentcode-results/outer_lapel_top/outer_lapel_top_3d_pattern.png",
+      "bytes": 636815,
+      "sha256": "275135f0c7d8b3e9080afc62b7a4784d781a1efe151553c7536305b9527831f3"
+    },
+    {
+      "path": "garmentcode-results/outer_lapel_top/outer_lapel_top_pattern.png",
+      "bytes": 69745,
+      "sha256": "cd89fe78d1d189ec58c9df8859c40d315a1cff95148c81d13b0af7ce24206082"
+    },
+    {
+      "path": "garmentcode-results/outer_lapel_top/outer_lapel_top_pattern.svg",
+      "bytes": 18630,
+      "sha256": "9a2b6d0ebc7afe85ee4215aaffa045ce22b50d9c3e81fae31132586747c3a5ad"
+    },
+    {
+      "path": "garmentcode-results/outer_lapel_top/outer_lapel_top_specification.json",
+      "bytes": 22914,
+      "sha256": "914edcbe30f5deb5d45b22c4d30e06e91f3ff4cd4c195c13cf4f016293df20eb"
+    },
+    {
+      "path": "garmentcode-results/receipt.json",
+      "bytes": 988,
+      "sha256": "5635ef069071473a4c8f89ab296d014907574c1c6fa7bd98ba84d9dd2e031c86"
+    },
+    {
+      "path": "garmentcode-results/serialized_panel_checks.json",
+      "bytes": 763,
+      "sha256": "c5bbf98ecf23e7e403a87ea893d37e4c75569aa7c162b1e97d2d54315631f5ed"
+    },
+    {
+      "path": "garmentcode-results/synthetic_body.yaml",
+      "bytes": 383,
+      "sha256": "d705a9c890c7767257191a21385f5c5ad2779b21711ce05a58e7a1ccc7e2ad60"
+    }
+  ]
+}
