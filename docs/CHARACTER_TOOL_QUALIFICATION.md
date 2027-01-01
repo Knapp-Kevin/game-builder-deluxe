@@ -62,3 +62,7 @@ The [original diagnostic](../tests/reproduce_character_checks.py) is opt-in, not
 4. Export the approved asset and validate skeleton, separate garment weights, morph timings, actions, materials and groom fidelity in the actual candidate engine. Explicitly bind required clips; capture interactive and visual evidence. Compare performance at accepted quality. No architecture selection is implied by this reference qualification.
 
 No purchases or activation approvals are requested by this report. No changes to manifest, locks, components, MCP configurations, engine starters, production pipelines or beneficiary projects. Qortara native CLI/local inspection unavailable and hosted capabilities returned registration-closed; governed lifecycle gate equivalence NOT_RUN, no gate recorded or independent principal asserted. This is ordinary authorized qualification work, not release/architecture admission.
+
+## Follow-up executed pattern-to-garment investigation
+
+[FreeSewing / Blender wardrobe qualification](FREESEWING_WARDROBE_QUALIFICATION.md): official FreeSewing 5.0.0 produced repeat-identical actual patterns; 19 selected planar seam-bearing pieces transferred correctly. Actual layered fit and pose acceptance failed, so neither the failed fitting adapter nor the external tool is admitted or activated in the toolkit. Preserve feature freeze and independent-project boundary.

@@ -1,0 +1,743 @@
+{
+  "date": "2027-01-01",
+  "status": "PARTIAL; wardrobe visual/deformation FAIL",
+  "environment": "Node 24.24.0 / Blender 4.3.2 Linux x86_64",
+  "source_commit": "ba91677315c88feb13b13821127ebbdcdde939be",
+  "source_license_sha256": "851be3d2517b5f17640e0ce8b1eba36c3c2a699c104d3789cb50ab081fbcb212",
+  "actual_draft_runs": 2,
+  "draft_output_hashes_byte_identical": true,
+  "undeclared_imports": [
+    "@freesewing/config@5.0.0",
+    "@freesewing/plugin-transform@5.0.0"
+  ],
+  "no_install_scripts": true,
+  "cost_usd": 0,
+  "acquisition": {
+    "@freesewing/jaeger": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-4tbT1VysZziRzpr4wLQJ/z1/f9ptfdRQaTI1jifzC0KD0j0TnxrL5tNfEiOApLdGLWw3cSngyt3dK1UF/X8gOA==",
+      "tarball_sha256": "c5fdbae35afae349838e321bcbff97793b6162fd11939a15ba2095e4c68a8214",
+      "url": "https://registry.npmjs.org/@freesewing/jaeger/-/jaeger-5.0.0.tgz",
+      "dependencies": {
+        "@freesewing/core": "5.0.0",
+        "@freesewing/brian": "5.0.0",
+        "@freesewing/bent": "5.0.0",
+        "@freesewing/plugin-bust": "5.0.0"
+      },
+      "files": 27,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ]
+    },
+    "@freesewing/simon": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-cG/keE8oko6MfOtcBRHQojl0bvxxi9qgskceYy/CCz1s1omKKsTUe7p5USS7TcaPSn26zvYsyeJDFyXVZnbl6Q==",
+      "tarball_sha256": "48da5e8b937d1c0d38af5c9e9d9b4b57d7ddbd7c35be1ce42e68952c78330303",
+      "url": "https://registry.npmjs.org/@freesewing/simon/-/simon-5.0.0.tgz",
+      "dependencies": {
+        "@freesewing/core": "5.0.0",
+        "@freesewing/brian": "5.0.0",
+        "@freesewing/plugin-bust": "5.0.0",
+        "@freesewing/plugin-flip": "5.0.0"
+      },
+      "files": 33,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ]
+    },
+    "@freesewing/core": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-yYAEVqTZlm3PleWNLkLBztbmORu3tdR0J0IyjOpe9s+4MjR3MU7vcVSVqKnoTIl9XGTOReSspUQ/59y0R/fYxw==",
+      "tarball_sha256": "84d072c7283d1d13e1918ecc7310909b9127f4b16fdb0355698d118ec3faac07",
+      "url": "https://registry.npmjs.org/@freesewing/core/-/core-5.0.0.tgz",
+      "dependencies": {
+        "@freesewing/core-plugins": "5.0.0",
+        "bezier-js": "6.1.4",
+        "hooks": "0.3.2",
+        "lodash": "4.18.1"
+      },
+      "files": 24,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "report",
+        "testci",
+        "prettier",
+        "jsdoc"
+      ]
+    },
+    "@freesewing/core-plugins": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-nRWNAnjdrAGqPuWe9pZfGlJWzdbJ7vjJsNB84G0/Du337BQ3qsF7mqvcQHfAhnJya7GOnngCg2uXSzofEgLUkg==",
+      "tarball_sha256": "e7745e72f0d5859987e394c83526d29467ada00b1e61721c9b7d2b245e48348f",
+      "url": "https://registry.npmjs.org/@freesewing/core-plugins/-/core-plugins-5.0.0.tgz",
+      "dependencies": {
+        "@freesewing/plugin-annotations": "5.0.0",
+        "@freesewing/plugin-measurements": "5.0.0",
+        "@freesewing/plugin-mirror": "5.0.0",
+        "@freesewing/plugin-round": "5.0.0",
+        "@freesewing/plugin-sprinkle": "5.0.0",
+        "@freesewing/plugin-bin-pack": "5.0.0",
+        "@freesewing/core": "5.0.0"
+      },
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ]
+    },
+    "bezier-js": {
+      "version": "6.1.4",
+      "license_metadata": "MIT",
+      "integrity": "sha512-PA0FW9ZpcHbojUCMu28z9Vg/fNkwTj5YhusSAjHHDfHDGLxJ6YUKrAN2vk1fP2MMOxVw4Oko16FMlRGVBGqLKg==",
+      "tarball_sha256": "3619e2920f86ce8c16540898cffa2e386364e83ece53f51da6d3aa6dc94f9665",
+      "url": "https://registry.npmjs.org/bezier-js/-/bezier-js-6.1.4.tgz",
+      "dependencies": {},
+      "files": 8,
+      "scripts": [
+        "test",
+        "start",
+        "build",
+        "build:browser",
+        "build:node",
+        "prettier",
+        "prettier:src",
+        "prettier:text",
+        "jest"
+      ]
+    },
+    "@freesewing/bent": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-iQhlqhYRG9gfqGVdOgeXvhD6tmRiPa6tErBeIzBWWrxP8gvaIfFY+50dS1mp2JMm2mce4bXtgCT7+1/8C4D9Ig==",
+      "tarball_sha256": "6184e4455bd126b047c822e5f767b2e06c1048022ca43ff8a22325538b84c8b7",
+      "url": "https://registry.npmjs.org/@freesewing/bent/-/bent-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 6,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0",
+        "@freesewing/brian": "5.0.0",
+        "@freesewing/plugin-bust": "5.0.0"
+      }
+    },
+    "@freesewing/brian": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-Jb4mUCw25bIJPKmyHAVRaPRZ4gg5ZCg7Ee7IJOWDuJXQ8RczpbpVRwDhN+N8dzMuFndQKkB8jXqC4K5T1aSY+A==",
+      "tarball_sha256": "7c9d923a2dc84b54c47a17ce15302a1dc0f247e51f58ad0bfced72cb9ef18b55",
+      "url": "https://registry.npmjs.org/@freesewing/brian/-/brian-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 10,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0",
+        "@freesewing/library": "5.0.0",
+        "@freesewing/plugin-bust": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-bust": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-cbTLpwgkV0hcggN5UMXK+oCC3ggXx30ms0bnsy7EbThChmr2mUj2shcbMkzOgCRkvHRl8QAuxkBuelbljC26xA==",
+      "tarball_sha256": "43f897f62890cfb78a7e72213da47297fc241c535b43e107b31f14763e16df99",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-bust/-/plugin-bust-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-flip": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-zNLRi8P01Y+fPHwpmqorep0ArLZIFi1vn8REQOZwVY339mjB+SWL02/zaHyH3rIXtwarGVfWSgrmMxR3WrSkZw==",
+      "tarball_sha256": "d5a6e354b8bf9e5704eaf88ba752c0615b87e12ce8f00656e324272a5eb3924c",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-flip/-/plugin-flip-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "hooks": {
+      "version": "0.3.2",
+      "license_metadata": [
+        "MIT"
+      ],
+      "integrity": "sha512-TqeFzUf12rSzcbm5lUls81jimUC8TmXZ4ANPxxeeMou09hrjBcHYhAQ0WgyN5YqNCXOzz7L6xVNl/+ctFuSeOw==",
+      "tarball_sha256": "dfcf76903959e70d6718f8e6f39bd2c037b69c3d4084ed31b9948261d24fd6b0",
+      "url": "https://registry.npmjs.org/hooks/-/hooks-0.3.2.tgz",
+      "gitHead": null,
+      "files": 7,
+      "scripts": [
+        "test"
+      ],
+      "dependencies": {}
+    },
+    "lodash": {
+      "version": "4.18.1",
+      "license_metadata": "MIT",
+      "integrity": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==",
+      "tarball_sha256": "696942c2a488c9d7428e9ca5f12ccf03b52de01dcdbfe4d4751d392f0491ae16",
+      "url": "https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz",
+      "gitHead": "4f0b76e2eca13de1c1fe8b4305abc1f7d63f4b86",
+      "files": 1051,
+      "scripts": [
+        "test"
+      ],
+      "dependencies": {}
+    },
+    "@freesewing/library": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-N5ztYJ/e/Qddu8KI2mHY+I1CuGeila02C8RgN8YwRhqQDikJJJOQqOvSm7vIEn+OFexQkIuckxn/y1EgJ4l+Cg==",
+      "tarball_sha256": "7ea2b0d45df66a2d3db34d7f4a5c9ccb0d4be286bdacd49d3caa1c970d87fc40",
+      "url": "https://registry.npmjs.org/@freesewing/library/-/library-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 25,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-annotations": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-oDC1QsE84hkVNsg2va46Ce9UIJtZwxniLeQJ72IpxMR2Ru39mKWauUNuNYWp+pqf8aQeVktAjjSejykhncMp2w==",
+      "tarball_sha256": "a353ea44dbf27cbaa16f4e255bb78bf2a3e7c330da9ef06d7c06f97c73bb7868",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-annotations/-/plugin-annotations-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 21,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-bin-pack": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-2oIEEHKZoFufaE5gsxyZU643Sp83FZi5F5GDwgxZbUhHGTryj0RcGFIqPfbAk0Ag8DVyKU91slB2wEV3GYnkGA==",
+      "tarball_sha256": "2da5bd22cd3a4975e20015a0ad868c9d662b818923c9793085a3817900ce3969",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-bin-pack/-/plugin-bin-pack-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 5,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-measurements": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-eR1DyF+LWAamyE7FOPqDF3hOLn/rqDniE6EYf84ASDEUn8+GwC8YYX7JnPQ1/09PS9284pl9396DuVwPPurfCg==",
+      "tarball_sha256": "39fc48935df58165733345db1e127598a068003b11bb9f0af9f6e4ecbffb45a3",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-measurements/-/plugin-measurements-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-mirror": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-Hwd+D3zyPGgRtE+VH7TUvKMh5cyqe1vjgM1wzObLF/+qNTmLhjtNpH2YBFBLxJsDeAo4QwGnEvaGzdeik5bYrg==",
+      "tarball_sha256": "c16c5f50317195d9714f10d91dd25dfb0a7fab61b6c605bf3f1f9b07c13a41f7",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-mirror/-/plugin-mirror-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-round": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-onI6aDcHaJKy8WH2PjxEuQY8dv0btz+MnE2S6TTfYkIdYWbKNfTURpdrsrFX5tMqa5kwGCr6fs/jp6PgEooIig==",
+      "tarball_sha256": "963adadb710e509074293f5010d0ee25e74886df83009916fa7cba5db7ed5fdb",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-round/-/plugin-round-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/plugin-sprinkle": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-XhzXRp0gfBddgO9jxJg2yZVeBXnyO4ulfVNz425sTtSGqmQrafFFSZITwXLLhVLipLXC/GOfy6YhJ2qZDzzgXQ==",
+      "tarball_sha256": "904ee9aba3392b1831204531eedaa6172aabbd32788fa0a95733682cb1b1b5c0",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-sprinkle/-/plugin-sprinkle-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    },
+    "@freesewing/config": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-LH5QdKZM1UTRi29cB7/GizvKgB5Vw5fFkwNvkr14ccLPYUGvpJd5USUO46eeA+gqYNbVeVMzS8ZPd/53Co83Rw==",
+      "tarball_sha256": "a7767a77683185fb407c4ab387892fc7a14955eb706eec74b6d08ee2a65a1609",
+      "url": "https://registry.npmjs.org/@freesewing/config/-/config-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 13,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint"
+      ],
+      "dependencies": {}
+    },
+    "@freesewing/plugin-transform": {
+      "version": "5.0.0",
+      "license_metadata": "MIT",
+      "integrity": "sha512-XgA/Lhk4UclPhzVHLMuoE8bBnOsPyYa8LXqmYPQSR5ExADHX3wzDIMaCSpCP6D271tjyX5Oy+QxN96zyxFjbIw==",
+      "tarball_sha256": "9219159d0b28ac3e1c3701d231af8264e789338a9ff14198b2bc1d9f45934f8d",
+      "url": "https://registry.npmjs.org/@freesewing/plugin-transform/-/plugin-transform-5.0.0.tgz",
+      "gitHead": "ba91677315c88feb13b13821127ebbdcdde939be",
+      "files": 4,
+      "scripts": [
+        "symlink",
+        "test",
+        "tips",
+        "lint",
+        "prettier",
+        "testci"
+      ],
+      "dependencies": {
+        "@freesewing/core": "5.0.0"
+      }
+    }
+  },
+  "initial": {
+    "fixture": "original neutral dress form; no beneficiary character",
+    "blender": "4.3.2",
+    "pattern_release": "5.0.0",
+    "pattern_dimensions_mm": {
+      "jaeger_hem": 784.4441671138695,
+      "simon_hem": 812.5,
+      "jaeger_break": 338.43333333333334,
+      "jaeger_collar_width": 328.4429497402325,
+      "simon_collar_width": 407.8697779553413
+    },
+    "geometry": {
+      "Shirt / continuous seamed torso and sleeves": {
+        "base_vertices": 5595,
+        "evaluated_vertices": 42914,
+        "evaluated_polygons": 42520,
+        "weight_max_error": 4.2782630771398544e-8
+      },
+      "Jacket / continuous seamed torso and sleeves": {
+        "base_vertices": 5595,
+        "evaluated_vertices": 42914,
+        "evaluated_polygons": 42520,
+        "weight_max_error": 3.725290298461914e-8
+      }
+    },
+    "poses": {
+      "neutral": {
+        "arm_deg": 0,
+        "elbow_deg": 0,
+        "body_shirt_polygon_pairs": 1429,
+        "shirt_jacket_polygon_pairs": 5995,
+        "jacket_body_polygon_pairs": 1606
+      },
+      "gesture": {
+        "arm_deg": 18,
+        "elbow_deg": 38,
+        "body_shirt_polygon_pairs": 1424,
+        "shirt_jacket_polygon_pairs": 5967,
+        "jacket_body_polygon_pairs": 1571
+      },
+      "stress": {
+        "arm_deg": 32,
+        "elbow_deg": 62,
+        "body_shirt_polygon_pairs": 1418,
+        "shirt_jacket_polygon_pairs": 5803,
+        "jacket_body_polygon_pairs": 1557
+      }
+    },
+    "limits": "pattern-guided authored 3D fitting; not physically sewn flat panels; original procedural weave shader, no scanned textiles; torso/arm shells only"
+  },
+  "corrected": {
+    "fixture": "original neutral dress form; no beneficiary character",
+    "blender": "4.3.2",
+    "pattern_release": "5.0.0",
+    "pattern_dimensions_mm": {
+      "jaeger_hem": 784.4441671138695,
+      "simon_hem": 812.5,
+      "jaeger_break": 338.43333333333334,
+      "jaeger_collar_width": 328.4429497402325,
+      "simon_collar_width": 407.8697779553413
+    },
+    "geometry": {
+      "Shirt / continuous seamed torso and sleeves": {
+        "base_vertices": 5595,
+        "evaluated_vertices": 42914,
+        "evaluated_polygons": 42520,
+        "weight_max_error": 4.470348358154297e-8
+      },
+      "Jacket / continuous seamed torso and sleeves": {
+        "base_vertices": 5595,
+        "evaluated_vertices": 42914,
+        "evaluated_polygons": 42520,
+        "weight_max_error": 3.725290298461914e-8
+      }
+    },
+    "poses": {
+      "neutral": {
+        "arm_deg": 0,
+        "elbow_deg": 0,
+        "body_shirt_polygon_pairs": 898,
+        "shirt_jacket_polygon_pairs": 2690,
+        "jacket_body_polygon_pairs": 1084
+      },
+      "gesture": {
+        "arm_deg": 18,
+        "elbow_deg": 38,
+        "body_shirt_polygon_pairs": 896,
+        "shirt_jacket_polygon_pairs": 2675,
+        "jacket_body_polygon_pairs": 1088
+      },
+      "stress": {
+        "arm_deg": 32,
+        "elbow_deg": 62,
+        "body_shirt_polygon_pairs": 888,
+        "shirt_jacket_polygon_pairs": 2688,
+        "jacket_body_polygon_pairs": 1086
+      }
+    },
+    "limits": "pattern-guided authored 3D fitting with continuous nested corresponding surfaces; source seam outlines retained as curves; not physically sewn flat panels; original procedural weave shader, no scanned textiles; torso/arm shells only"
+  },
+  "panels": {
+    "blender": "4.3.2",
+    "parts": [
+      {
+        "part": "jaeger.front",
+        "boundary_vertices": 519,
+        "triangles": 517,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.18501007698763916,
+        "blender_area_m2": 0.18501007666163155,
+        "relative_error": 1.7621073138540463e-9,
+        "pass": true
+      },
+      {
+        "part": "jaeger.back",
+        "boundary_vertices": 582,
+        "triangles": 580,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.17566689027958035,
+        "blender_area_m2": 0.1756668946042721,
+        "relative_error": 2.461870724029968e-8,
+        "pass": true
+      },
+      {
+        "part": "jaeger.side",
+        "boundary_vertices": 387,
+        "triangles": 385,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.04488377681352612,
+        "blender_area_m2": 0.044883779932115786,
+        "relative_error": 6.948144487132833e-8,
+        "pass": true
+      },
+      {
+        "part": "jaeger.topsleeve",
+        "boundary_vertices": 391,
+        "triangles": 389,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.11166112368568433,
+        "blender_area_m2": 0.11166112311207144,
+        "relative_error": 5.13708687824108e-9,
+        "pass": true
+      },
+      {
+        "part": "jaeger.undersleeve",
+        "boundary_vertices": 264,
+        "triangles": 262,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.07207853200065903,
+        "blender_area_m2": 0.07207852965232031,
+        "relative_error": 3.258027949163106e-8,
+        "pass": true
+      },
+      {
+        "part": "jaeger.collar",
+        "boundary_vertices": 260,
+        "triangles": 258,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.018774232163941505,
+        "blender_area_m2": 0.018774231776317762,
+        "relative_error": 2.0646582973249064e-8,
+        "pass": true
+      },
+      {
+        "part": "jaeger.collarStand",
+        "boundary_vertices": 258,
+        "triangles": 256,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.005814043984968283,
+        "blender_area_m2": 0.005814044019526676,
+        "relative_error": 5.943951157338958e-9,
+        "pass": true
+      },
+      {
+        "part": "jaeger.underCollar",
+        "boundary_vertices": 260,
+        "triangles": 258,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.024588276148909786,
+        "blender_area_m2": 0.024588276552204746,
+        "relative_error": 1.6401920878272162e-8,
+        "pass": true
+      },
+      {
+        "part": "jaeger.frontFacing",
+        "boundary_vertices": 457,
+        "triangles": 455,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.0879422448068434,
+        "blender_area_m2": 0.08794224357128194,
+        "relative_error": 1.4049692061135977e-8,
+        "pass": true
+      },
+      {
+        "part": "jaeger.pocket",
+        "boundary_vertices": 132,
+        "triangles": 130,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.03601051979836346,
+        "blender_area_m2": 0.03601051975073233,
+        "relative_error": 1.3227005723290979e-9,
+        "pass": true
+      },
+      {
+        "part": "jaeger.chestPocketWelt",
+        "boundary_vertices": 6,
+        "triangles": 4,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.0032278264728938886,
+        "blender_area_m2": 0.0032278262660838664,
+        "relative_error": 6.407098521842952e-8,
+        "pass": true
+      },
+      {
+        "part": "simon.frontLeft",
+        "boundary_vertices": 390,
+        "triangles": 388,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.2697778403160334,
+        "blender_area_m2": 0.269777838902872,
+        "relative_error": 5.238241286089075e-9,
+        "pass": true
+      },
+      {
+        "part": "simon.frontRight",
+        "boundary_vertices": 390,
+        "triangles": 388,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.2327142976994448,
+        "blender_area_m2": 0.23271429581471992,
+        "relative_error": 8.098878731554361e-9,
+        "pass": true
+      },
+      {
+        "part": "simon.back",
+        "boundary_vertices": 324,
+        "triangles": 322,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.19455688716284533,
+        "blender_area_m2": 0.1945568884080906,
+        "relative_error": 6.400417308120769e-9,
+        "pass": true
+      },
+      {
+        "part": "simon.yoke",
+        "boundary_vertices": 260,
+        "triangles": 258,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.038342428263059516,
+        "blender_area_m2": 0.038342429645126686,
+        "relative_error": 3.6045374058216756e-8,
+        "pass": true
+      },
+      {
+        "part": "simon.sleeve",
+        "boundary_vertices": 580,
+        "triangles": 578,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.18657086449679705,
+        "blender_area_m2": 0.18657083008821473,
+        "relative_error": 1.8442634336041716e-7,
+        "pass": true
+      },
+      {
+        "part": "simon.collar",
+        "boundary_vertices": 260,
+        "triangles": 258,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.01808422289309158,
+        "blender_area_m2": 0.01808422328440429,
+        "relative_error": 2.1638347981258513e-8,
+        "pass": true
+      },
+      {
+        "part": "simon.collarStand",
+        "boundary_vertices": 642,
+        "triangles": 640,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.013760943499160424,
+        "blender_area_m2": 0.013760943497464151,
+        "relative_error": 1.232672258435821e-10,
+        "pass": true
+      },
+      {
+        "part": "simon.cuff",
+        "boundary_vertices": 6,
+        "triangles": 4,
+        "closed_gap_m": 0,
+        "shoelace_area_m2": 0.015090972222222223,
+        "blender_area_m2": 0.015090971486642957,
+        "relative_error": 4.874300045544218e-8,
+        "pass": true
+      }
+    ],
+    "passed": 19,
+    "total": 19,
+    "pass": true,
+    "scope": "2D seam polygon tessellation only; boundary sampled cubic Beziers; no seam pairing, cloth draping, or fit qualification"
+  },
+  "hashes": [
+    "d12e26a47115ff3dd7236b57327d3ec3036074e441cfd2481b2179e9fa2f6f45  jaeger.svg",
+    "6ed829d354027f3a13832d0e5bc1d7a3df2f4b95709f54228589d42478a945ab  jaeger.json",
+    "acd3b8a115c55b958950d7e84f6cf6659bece7ef9cc127a0bc3d50a6959e5fc2  simon.svg",
+    "6083c6f85dbef434c3ec9b079e53d9c07f3abe59a84d1c93a121a931dced52b5  simon.json",
+    "d12e26a47115ff3dd7236b57327d3ec3036074e441cfd2481b2179e9fa2f6f45  draft-repeat/jaeger.svg",
+    "6ed829d354027f3a13832d0e5bc1d7a3df2f4b95709f54228589d42478a945ab  draft-repeat/jaeger.json",
+    "acd3b8a115c55b958950d7e84f6cf6659bece7ef9cc127a0bc3d50a6959e5fc2  draft-repeat/simon.svg",
+    "6083c6f85dbef434c3ec9b079e53d9c07f3abe59a84d1c93a121a931dced52b5  draft-repeat/simon.json",
+    "236d1d7a5f2a519ac2488cb6736c21cfa4c74addcc8b6945de55e27fc9f03bc6  draft.mjs",
+    "79768d3a153ee20381cff0724888c566ead545aded2a0c9473b2d2e1df582988  qualify_flat_panels.py",
+    "21933b57eec7f62e0351fd5f7f4f2c6c15c067ad21adaacb4ff543f1c4683bb1  build_initial.py",
+    "898a78b097309847a2f8eefd793abd709c874e567adfaae6428a529663876e6d  build_wardrobe.py",
+    "dc5118b4411c8cb07b57adc47c82aa790909d32028af27357cb5d98d1663f134  acquisition.json",
+    "851be3d2517b5f17640e0ce8b1eba36c3c2a699c104d3789cb50ab081fbcb212  freesewing.LICENSE",
+    "b9edaf8ae1badcfe676eab74f548436f0a75e77d8916c98350afd80eaf542c51  panels/draft_panels.blend",
+    "150ca0a815a88a735dc8aed5f8969d9a87beab1258a20933acaaec98dfbeb60f  panels/receipt.json",
+    "edbd2a965518651f95245621bf400eefce7fe6620fc5ec2cb2e692dcd807136b  corrected/wardrobe.blend",
+    "3e5178829b3dbfa4b8a517b72bc22541ae1930aad8bed01517811331374e1c33  corrected/receipt.json",
+    "ce480017f8acb1ba8687915313705fff31c87c2491b3b328c5bee28ed10ecba5  corrected/front.png",
+    "f341f0246c5b27cb14367541be03762b65513530b967b40cccdb538d3c0f5eee  corrected/three_quarter.png",
+    "49732f296a2b268049870dab6b56f578ca3250992d6e215cc07900d9cfdcf3c1  corrected/rear.png",
+    "c332fe5ef8ba641fefe05f1172116ad9ed2aea6f2191a1ff31badf75c72ce738  corrected/gesture.png",
+    "46c80d740cc37955dc3f0cec8017622654eb3f8a7a2bb06bd70c63004121c372  rendered/initial_front.png",
+    "dbfe59dc19e6d870ebaed77494d3ef3eead5088a26e41e1088d1d0cbf10edc3d  rendered/initial_receipt.json"
+  ]
+}
