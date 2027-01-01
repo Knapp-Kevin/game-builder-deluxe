@@ -17,7 +17,7 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It cu
 
 **Start here:** [create a project](#quick-start), [compare engines](#choose-an-engine), or [discover the toolkit](#component-inventory).
 
-**Active build reference:** [read the readiness assessment](docs/ACTIVE_BUILD_READINESS.md). Use this repository as a pinned technical playbook, source registry and starter foundation for a separate original game project. Godot 2D is the strongest qualified starting route; no autonomous generation or production-wide runtime approval is claimed.
+**Active build reference:** [read the readiness assessment and practical vertical-slice handoff checklist](docs/ACTIVE_BUILD_READINESS.md#practical-vertical-slice-handoff-checklist). Use this repository as a pinned technical playbook, source registry and starter foundation for a separate original game project. Godot 2D is the strongest qualified starting route; no autonomous generation or production-wide runtime approval is claimed.
 
 ## Contents
 

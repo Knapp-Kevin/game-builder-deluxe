@@ -35,3 +35,19 @@ See [engine starter evidence](ENGINE_STARTERS.md), [asset production evidence](P
 The repository has no blanket runtime, rights, UI/UX or security approval for curated sources. Source locks and licenses establish an admission scope, not runtime promotion. The diagnostic save fixture is not a production save implementation; the representative headless arena is not a GPU benchmark or game-specific release budget. No complete original generative-AI game workflow, autonomous agent integration, official release across all engines/platforms, physical/human playtest, clean-machine distribution, signed artifact or end-to-end production readiness is claimed.
 
 An active builder should use this as the **technical playbook, tool selection registry and starting source**, not treat it as a monolithic dependency or outsource game judgment to the toolkit. The next North Star milestone is a separately agreed playable original vertical slice, with actual project-specific evidence and human acceptance.
+
+## Practical vertical-slice handoff checklist
+
+For separate original builds, use the following gates in order. These are reusable acceptance methods, not a reference to, incorporation of, or public disclosure of any beneficiary game. Keep each game and its evidence in its own repository or authorized private handoff.
+
+| Gate | Evidence required |
+|---|---|
+| Brief, scope and rights | Original premise, engine/version, controls, gameplay loop, failure/exit states, performance target, rights manifest. State which creative routes were actually used. |
+| Factory and authoring | Record the exact Game Builder Deluxe revision and factory output; put game-specific edits and generated assets in the separate project. Validate actual assets and meaningful narrative structure, not just test fixtures. Keep new source and stable import/resource IDs under that project's version control. |
+| Functional game loop | Exercise actual engine input dispatch for movement/actions, successful completion, at least one loss state and restart. Compare independently repeated logical traces and an independently derived expected result where practical. Synthetic input is not physical playtest. |
+| Integrated state recovery | Test a real game's save contract across fresh processes, schema/version and invalid/bounded input cases, fallback to a previous valid checkpoint, and explicit new-run reset. Record what persistence/durability/security cases remain unproved. Do not promote an isolated reference fixture into a production save library. |
+| Repeatable delivery | Compare two independently exported data packs or packages from the exact source revision, launch both in clean launch directories and check actual gameplay result (not just exit status). Pin relevant resource IDs, asset import metadata, exporter options and runtime versions. A data pack needs its engine; same-host headless launch does not qualify a native executable or clean-machine distribution. |
+| Measured playability | Record headless functional timing separately from target-device rendered frame time, memory, actual control feedback, accessible input and human playtest. Document outliers/failed gates, not only successes. |
+| Handoff and evidence | Supply exact source revision, asset hashes/provenance, reproducible build instructions, test output, qualified artifact hashes, unresolved gates and ownership/distribution boundary. Deliver only the authorized private game materials; do not admit it as a toolkit component or fixture. |
+
+Practical testing should inform this checklist and existing capability gaps, not trigger automatic revisions to the toolkit's production code. Missing manual/target-device gates remain open even if deterministic replay, saves and package hashes pass. The separate game project is the place to implement game-specific features while the reference repository remains frozen.
