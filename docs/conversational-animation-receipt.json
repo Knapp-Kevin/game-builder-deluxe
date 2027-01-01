@@ -1,0 +1,276 @@
+{
+  "date": "2027-01-01",
+  "cost_usd_incremental": 0,
+  "scope": "isolated diagnostic qualification, no admission",
+  "source_scene_sha256": "9ace7365e3c3f92f116dd7a85548d2e3a72ea12cd6d2273c587e8fd71b4ebef0",
+  "geometry_and_face": {
+    "duration_s": 18.733333333333334,
+    "turns": 9,
+    "frames": 563,
+    "contact_samples": 188,
+    "seat_samples": 1692,
+    "environment_triangle_pairs": 0,
+    "interbody_triangle_pairs": 0,
+    "resting_palms": 3206,
+    "resting_palms_with_surface_point_within_10mm": 3206,
+    "resting_palm_min_gap_mm": [
+      2.0608901977539062,
+      9.947061538696289
+    ],
+    "resting_palm_negative_min_gap_cases": 0,
+    "seat_support_min": 6,
+    "feet_mm": [
+      0.9996662847697735,
+      1.0001073824241757
+    ],
+    "head_peak_deg_s": 63.342552393755035,
+    "phoneme_midpoints": 139,
+    "mapped_class_matches": 136,
+    "gap_within_2mm": 138,
+    "width_within_3mm": 139,
+    "max_midpoint_sampling_error_ms": 16.502904415130804,
+    "bilabials_total": 9,
+    "bilabials_with_gap_abs_le_2mm": 9,
+    "listener_neutral_samples": 1557,
+    "listener_max_abs_gap_mm": 0.17070770263671875,
+    "blink_peak_samples": 59,
+    "blink_peak_rim_gap_mm": {
+      "L": [
+        -1.2305974960327148,
+        -0.8096694946289062
+      ],
+      "R": [
+        -0.8037090301513672,
+        -0.37729740142822266
+      ]
+    },
+    "gesture": [
+      {
+        "seat": 1,
+        "speaker_peak_mm": 141.36220267007997,
+        "speaker_peak_t_s": 1.3,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.008937715987198815
+      },
+      {
+        "seat": 6,
+        "speaker_peak_mm": 141.33051301895296,
+        "speaker_peak_t_s": 3.4,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.0083224819544349
+      },
+      {
+        "seat": 3,
+        "speaker_peak_mm": 141.32514619741056,
+        "speaker_peak_t_s": 5.266666666666667,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.009417734283566268
+      },
+      {
+        "seat": 8,
+        "speaker_peak_mm": 141.31916673766742,
+        "speaker_peak_t_s": 6.8,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.00828933261859364
+      },
+      {
+        "seat": 9,
+        "speaker_peak_mm": 153.45390221607025,
+        "speaker_peak_t_s": 8.766666666666667,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.008587207061506274
+      },
+      {
+        "seat": 2,
+        "speaker_peak_mm": 141.32718346594575,
+        "speaker_peak_t_s": 10.733333333333333,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.008649248056016324
+      },
+      {
+        "seat": 5,
+        "speaker_peak_mm": 141.3354016247725,
+        "speaker_peak_t_s": 12.766666666666667,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.009260852897258642
+      },
+      {
+        "seat": 4,
+        "speaker_peak_mm": 141.32657964913687,
+        "speaker_peak_t_s": 14.8,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.008613232090261592
+      },
+      {
+        "seat": 7,
+        "speaker_peak_mm": 141.34659567313452,
+        "speaker_peak_t_s": 17.1,
+        "peak_within_audio": true,
+        "listener_peak_mm": 0.008478380979974316
+      }
+    ]
+  },
+  "glb": {
+    "sha256": "2b5ce7c132f1babac22a4d3961a1958a0fbd26e8b3c104c5bad22c3435074471",
+    "bytes": 28885220,
+    "skins": 9,
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": {
+          "translation": 720,
+          "rotation": 720,
+          "scale": 720,
+          "weights": 9
+        },
+        "duration_s": 18.766666666666666
+      }
+    ]
+  },
+  "godot_clock_retest": {
+    "seek_offset_s": 0.03333333333333333,
+    "seats": [
+      {
+        "seat": 1,
+        "max_abs_delta_deg": 0.10366516741089526,
+        "mean_abs_delta_deg": 0.046139866144471194
+      },
+      {
+        "seat": 2,
+        "max_abs_delta_deg": 0.030480619713898705,
+        "mean_abs_delta_deg": 0.00019517230574437241
+      },
+      {
+        "seat": 3,
+        "max_abs_delta_deg": 0.03211937874810644,
+        "mean_abs_delta_deg": 0.004484715470328385
+      },
+      {
+        "seat": 4,
+        "max_abs_delta_deg": 0.06210965718020134,
+        "mean_abs_delta_deg": 0.02309130691150099
+      },
+      {
+        "seat": 5,
+        "max_abs_delta_deg": 0.09057131792310713,
+        "mean_abs_delta_deg": 0.0005265010033509226
+      },
+      {
+        "seat": 6,
+        "max_abs_delta_deg": 0.05714021562330629,
+        "mean_abs_delta_deg": 0.0019364729541127218
+      },
+      {
+        "seat": 7,
+        "max_abs_delta_deg": 0.6342604729991024,
+        "mean_abs_delta_deg": 0.01693296419461953
+      },
+      {
+        "seat": 8,
+        "max_abs_delta_deg": 0.038925580498400336,
+        "mean_abs_delta_deg": 0.0038067557702026636
+      },
+      {
+        "seat": 9,
+        "max_abs_delta_deg": 0.05159320057261141,
+        "mean_abs_delta_deg": 0.01156861431577415
+      }
+    ],
+    "max_abs_delta_deg": 0.6342604729991024,
+    "all_9_distinct_seat_tracks": true
+  },
+  "coarticulation_recipe": {
+    "sampled_controls": 5067,
+    "class_matches": 5067,
+    "max_jaw_control_difference_deg": 3.907985046680551e-14
+  },
+  "turn_contract": {
+    "turns": 9,
+    "sample_count": 299733,
+    "quiet_nonzero_samples": 0,
+    "cancel_tail_ms": [
+      9.9375
+    ],
+    "pass": true,
+    "scope": "offline PCM and declared ownership, not device or streaming latency"
+  },
+  "contact_contract": {
+    "sample_instants": 188,
+    "per_seat": {
+      "1": {
+        "rest": 357,
+        "near": 357,
+        "nonpenetrating": 357,
+        "pass": 357
+      },
+      "2": {
+        "rest": 355,
+        "near": 355,
+        "nonpenetrating": 355,
+        "pass": 355
+      },
+      "3": {
+        "rest": 361,
+        "near": 361,
+        "nonpenetrating": 361,
+        "pass": 361
+      },
+      "4": {
+        "rest": 356,
+        "near": 356,
+        "nonpenetrating": 356,
+        "pass": 356
+      },
+      "5": {
+        "rest": 357,
+        "near": 357,
+        "nonpenetrating": 357,
+        "pass": 357
+      },
+      "6": {
+        "rest": 353,
+        "near": 353,
+        "nonpenetrating": 353,
+        "pass": 353
+      },
+      "7": {
+        "rest": 350,
+        "near": 350,
+        "nonpenetrating": 350,
+        "pass": 350
+      },
+      "8": {
+        "rest": 358,
+        "near": 358,
+        "nonpenetrating": 358,
+        "pass": 358
+      },
+      "9": {
+        "rest": 359,
+        "near": 359,
+        "nonpenetrating": 359,
+        "pass": 359
+      }
+    },
+    "resting_hands": 3206,
+    "resting_hands_pass": 3206,
+    "environment_pairs": 0,
+    "body_pairs": 0,
+    "seat_support_failures": 0,
+    "sole_clearance_failures": 0,
+    "pass": true,
+    "scope": "sampled geometric proxies only; no continuous collision, pressure or cloth acceptance"
+  },
+  "sha256": {
+    "conversation.blend": "53514538e9355954a5330f81c21447bd1687fe2a740f305543007ee53fe21e4b",
+    "conversation.glb": "2b5ce7c132f1babac22a4d3961a1958a0fbd26e8b3c104c5bad22c3435074471",
+    "dialogue.wav": "151a77bb5f5a15826f10422d86b4d40e818304468e0bb1ea9ba421b4b47d2825",
+    "evaluation.json": "b1db3b4decfaec8a951ffbe9524542b210e4927c2fa863adb496cb9bd17e868d",
+    "timeline.json": "5c44e45b2936242f238a05e4f54f10179520997a80944731271bf6c32a0fc134",
+    "schedule.json": "9f16c0b2ad3820a6a454e58132ca9efb1d3be2c6ecf84420aa382aa86e192d18",
+    "godot-playback-raw.json": "02c61b5180ab9c291d8f4d65a47c7b076cdbede1c2dcc1c57a65f2b5b4e6c578",
+    "godot-playback-corrected.json": "7373616e325397d6f4ece4a514af6002d7508aadadeee2e26f5b17a788bf11ea",
+    "conversation-speaking-face.png": "1641029c919507626565989a8a57cdb91c506fa893ec016c663e05942731ccb0",
+    "conversation-wide.png": "4f380f6753ea2f51cacf98cf660ed5795525aaf21585dd4a5cead08a3e126c63"
+  }
+}
