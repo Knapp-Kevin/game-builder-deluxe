@@ -2,6 +2,8 @@
 
 **2027-01-01 · research-only · no feature, source or runtime admission.** Baseline: `aea90d6d5cf70d45ed4b054f6da58ad5fb50fec4`. Four independent asset libraries passed bounded sample tests; two further libraries are catalogue-only leads. The budget was USD 0: no payment, subscription, API credit, trial export, package installation or marketplace authentication was used. The observed results refer to the samples and operations below, not to whole-library clearance, visual owner acceptance, production engines or game acceptance.
 
+**Same-day follow-up:** [Kenney and Quaternius actual-asset qualification](KENNEY_QUATERNIUS_QUALIFICATION.md) supersedes only the initial listing-only dispositions: 231 Kenney tiles matched both atlas variants, 100 interface sounds decoded and passed a gain-corrected conversion, and Quaternius 43-clip source variants plus nine independently retargeted motions passed bounded Godot playback. Other findings and limitations remain unchanged. The table below preserves the initial acquisition-stage evidence.
+
 ## Priority referral matrix
 
 | Priority | Library and useful domain | Exact sample, terms and disposition |
@@ -51,4 +53,4 @@ Priorities are task-dependent recommendations, not source counts or automatic ro
 
 Feature freeze and existing holds unchanged: no source admission, manifest/lock changes, package installation, new pipeline, marketplace connector, runtime activation, CI/release or automatic download. Review was ordinary research/documentation; no lifecycle gate recorded or sealed. Qortara CLI absent and hosted capabilities returned HTTP 403 registration closed; equivalent protected gate NOT_RUN, no protected operation asserted. No claim of independent owner or agent acceptance.
 
-Next highest value is one authorized free Kenney tileset + short FX pack and one free Quaternius Standard skeletal clip, with real target-engine import/retarget/playback evidence. Keep the decision sequential and qualify actual sample files before recording a pass.
+The originally identified free Kenney tileset/FX and Quaternius Standard motion qualification is now recorded in the [same-day follow-up](KENNEY_QUATERNIUS_QUALIFICATION.md). Next: one actually authored target character, full hand mapping, contact and transition quality in a representative scene. Keep the decision sequential and qualify actual sample files before recording a pass.

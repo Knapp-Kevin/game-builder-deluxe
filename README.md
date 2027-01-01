@@ -21,7 +21,7 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It cu
 
 **Character-led projects:** [character production playbook](docs/CHARACTER_PRODUCTION.md) prioritizes legitimate asset discovery and adaptation before generating missing geometry, with budget and rights gates, sequential fit/layer checkpoints, visual acceptance before expensive animation, and portable live qualification before selecting the production renderer. Research gaps are documented separately; no end-to-end character pipeline is claimed.
 
-**Asset-first production:** [zero-cost external asset library qualification](docs/ZERO_COST_ASSET_LIBRARY_QUALIFICATION.md) records sampled prop/lighting, PBR material, HUD icon and environmental audio intake/adaptation evidence, plus still-unqualified sprite/audio-pack and skeletal animation leads. These are project-local external referrals, not bundled libraries, new integrations or production engine acceptance.
+**Asset-first production:** [zero-cost external asset library qualification](docs/ZERO_COST_ASSET_LIBRARY_QUALIFICATION.md) records sampled prop/lighting, PBR material, HUD icon and environmental audio intake/adaptation evidence, and the [Kenney/Quaternius follow-up](docs/KENNEY_QUATERNIUS_QUALIFICATION.md) records exact atlas parity, 100 interface sound decodes, real source animation playback and nine clips retargeted to an independent diagnostic rig with native Godot playback. These are project-local external referrals, not bundled libraries, new integrations or production engine acceptance.
 
 ## Contents
 
