@@ -1,0 +1,1070 @@
+{
+  "schema": "gbd.environment-qualification/v1",
+  "baseline": "fbd54b22976fe374d543c8ca453582bf271ba34a",
+  "cost_usd": 0,
+  "asset_provenance": [
+    {
+      "asset": "dining_chair_02",
+      "path": "dining_chair_02_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dining_chair_02/dining_chair_02_1k.gltf",
+      "bytes": 2723,
+      "md5": "5aff75016e0943e84161de89dcc3ceb8",
+      "sha256": "88352a44a17319846f61fe03ce75c79fb1849aa508b6a262366c149c1bbd06b8"
+    },
+    {
+      "asset": "dining_chair_02",
+      "path": "dining_chair_02.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dining_chair_02/dining_chair_02.bin",
+      "bytes": 544592,
+      "md5": "b7f8a91c0a5249d02de7885f3b242c4e",
+      "sha256": "c7f1ef858f73815176d2ab304472a69ccf6097e971e5258eb924a75f841d4af5"
+    },
+    {
+      "asset": "dining_chair_02",
+      "path": "textures/dining_chair_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_chair_02/dining_chair_02_nor_gl_1k.jpg",
+      "bytes": 119612,
+      "md5": "9c0e1003f9c8859a2e5c2c7f92a8f238",
+      "sha256": "348703512ca1215f8389e9108419c2d1a46537663db25f423c3ef900d20cfe61"
+    },
+    {
+      "asset": "dining_chair_02",
+      "path": "textures/dining_chair_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_chair_02/dining_chair_02_diff_1k.jpg",
+      "bytes": 91518,
+      "md5": "6b7b8e4ac0a3aad9ecdf314a97b0ef75",
+      "sha256": "343990f764790da1149485a422dee2bc6797945a6af06a37d02d7a7de041acf5"
+    },
+    {
+      "asset": "dining_chair_02",
+      "path": "textures/dining_chair_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_chair_02/dining_chair_02_arm_1k.jpg",
+      "bytes": 162630,
+      "md5": "2b16c9ddb3ea83d200b02de54a4fdcb8",
+      "sha256": "0a81c0c886baa1e65d94fb6fb90ab4751bee319888ecf1c428ae62042d8a5b15"
+    },
+    {
+      "asset": "wooden_table_02",
+      "path": "wooden_table_02_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_table_02/wooden_table_02_1k.gltf",
+      "bytes": 2687,
+      "md5": "957c5d94784eed976cb4c6f0256a85e7",
+      "sha256": "bb38e301840cb629d72c43c83fdb7fb308518efe2d0bc01e1ed0e9a9e43ed9d3"
+    },
+    {
+      "asset": "wooden_table_02",
+      "path": "textures/wooden_table_02_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_diff_1k.jpg",
+      "bytes": 178379,
+      "md5": "07075a87918208594260c86c727e4396",
+      "sha256": "2334ac3e23d69222322515d9bad066b4e90d7d81989fe231b8fb12f39179ad9e"
+    },
+    {
+      "asset": "wooden_table_02",
+      "path": "textures/wooden_table_02_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_nor_gl_1k.jpg",
+      "bytes": 122129,
+      "md5": "63ac7819b624149e77ae9459472ded6d",
+      "sha256": "9470e08e5dab4ab6a7cafab2a488a50fb54fa8f38890e9032c39dcbf7f5846d2"
+    },
+    {
+      "asset": "wooden_table_02",
+      "path": "wooden_table_02.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02.bin",
+      "bytes": 7576,
+      "md5": "a17c24e5366a0f7ad5522b88a4a9ea85",
+      "sha256": "52ed7cc67b3aa403375cf9bd18050e8cc21bcced6532a0183c1a733f0965df6d"
+    },
+    {
+      "asset": "wooden_table_02",
+      "path": "textures/wooden_table_02_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_arm_1k.jpg",
+      "bytes": 174545,
+      "md5": "8ee06c71a226e7f53b2ba53da79a55be",
+      "sha256": "b970a81e4b03f3b8a341c9eb639f112fff1782d681c846255ebc9073cd803ced"
+    },
+    {
+      "asset": "wood_floor",
+      "path": "textures/wood_floor_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_nor_gl_1k.jpg",
+      "bytes": 423303,
+      "md5": "620f174d2c09b579c5d02d37b2106668",
+      "sha256": "452247f0d0d1b7fc7f8324ff3b6ed60bcc6de1405f4284eeb8d9bce90d4939c2"
+    },
+    {
+      "asset": "wood_floor",
+      "path": "textures/wood_floor_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+      "bytes": 734493,
+      "md5": "b7e927d2bf2f8f103820ff3890c8407c",
+      "sha256": "2a1c07687b6dbb214c4b9213739c6d92d425f1f0fc8ab3ac157f105d78240789"
+    },
+    {
+      "asset": "wood_floor",
+      "path": "textures/wood_floor_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_arm_1k.jpg",
+      "bytes": 447855,
+      "md5": "02090ec0443778b85ba3df555236b755",
+      "sha256": "a84d9457fa35a76cf8a41da8bcef55387230c6b236819de878799585eda76059"
+    },
+    {
+      "asset": "potted_plant_04",
+      "path": "potted_plant_04_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_04/potted_plant_04_1k.gltf",
+      "bytes": 7081,
+      "md5": "077d481764145f6e5e256593aab427bb",
+      "sha256": "b3a3bc3e97da75844999c4da07b7104b6c023f729a7c045979929b9504184339"
+    },
+    {
+      "asset": "potted_plant_04",
+      "path": "potted_plant_04.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_04/potted_plant_04.bin",
+      "bytes": 241800,
+      "md5": "03774ca8e28e2aa30fb26cb68d5e0093",
+      "sha256": "158c1d27503d4845eb3573f00c01ae3f4f77f1d6ca8754c67bf1762745946f7f"
+    },
+    {
+      "asset": "potted_plant_04",
+      "path": "textures/potted_plant_04_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_nor_gl_1k.jpg",
+      "bytes": 817786,
+      "md5": "1c0b87906fd92c7b7ce5508110976474",
+      "sha256": "66e4627f6691a2d8104a6c53a39b41daddbd5bad8103e73f372c39166a3dcb07"
+    },
+    {
+      "asset": "potted_plant_04",
+      "path": "textures/potted_plant_04_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_arm_1k.jpg",
+      "bytes": 478413,
+      "md5": "ed0030c6085bba45b6f63f3043b0b237",
+      "sha256": "7f3288345570ef700c851ea382ed267490ffc8c901ccc31f2ec5507e4d098e48"
+    },
+    {
+      "asset": "potted_plant_04",
+      "path": "textures/potted_plant_04_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_diff_1k.jpg",
+      "bytes": 577545,
+      "md5": "4a72fb3667fd3686ca4014f6676f59c4",
+      "sha256": "8693a971557fbafb12a24a2e23c1a04ab6b04ecdc4d26808c5ad3516a4971f24"
+    }
+  ],
+  "source_grants": {
+    "poly_haven": "CC0; https://polyhaven.com/license",
+    "rocketbox_reference": "MIT; source already independently qualified in contact studies",
+    "quaternius_standard_motion": "CC0; previously independently qualified"
+  },
+  "blender_version": "4.3.2",
+  "room_dimensions_m": [
+    4.6,
+    4.8,
+    2.8
+  ],
+  "room_shell": "three walls, no ceiling, open front for diagnostic; reverse view exposes void, not production room",
+  "chair_fit": {
+    "uniform_scale": 1.0,
+    "origin_y": 0.4108854146837783,
+    "z_offset_m": -0.0012850910425186157,
+    "candidate_count": 125,
+    "selected": [
+      0,
+      -12,
+      0.0037488707304000855,
+      0.0,
+      1.0,
+      0.4108854146837783,
+      -0.0012850910425186157,
+      {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      }
+    ]
+  },
+  "table_fit": {
+    "origin_y": -0.5,
+    "candidate_count": 23,
+    "selected": [
+      0,
+      0,
+      0.06412501633167267,
+      -0.5
+    ]
+  },
+  "contact_samples": [
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 0,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06729184836149216,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 6,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06579438596963882,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 12,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06458303332328796,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 18,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06412501633167267,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 25,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06390158087015152,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 31,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06424117833375931,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 37,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06532633304595947,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 43,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06650830805301666,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Idle_Loop",
+      "index": 50,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.06729184836149216,
+      "over_table_hand_vertices": 0,
+      "over_table_vertical_gap_min_m": null
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 0,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.08620345592498779,
+      "over_table_hand_vertices": 842,
+      "over_table_vertical_gap_min_m": 0.08620335356681608
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 11,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.13832759857177734,
+      "over_table_hand_vertices": 716,
+      "over_table_vertical_gap_min_m": 0.1383275558182504
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 22,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.09010440111160278,
+      "over_table_hand_vertices": 825,
+      "over_table_vertical_gap_min_m": 0.09010435835807584
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 33,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.09207624197006226,
+      "over_table_hand_vertices": 820,
+      "over_table_vertical_gap_min_m": 0.09207619921653531
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 44,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.15990638732910156,
+      "over_table_hand_vertices": 707,
+      "over_table_vertical_gap_min_m": 0.15990634457557462
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 55,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.12094807624816895,
+      "over_table_hand_vertices": 681,
+      "over_table_vertical_gap_min_m": 0.120948033494642
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 66,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.15692001581192017,
+      "over_table_hand_vertices": 770,
+      "over_table_vertical_gap_min_m": 0.15691997305839323
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 77,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.17299771308898926,
+      "over_table_hand_vertices": 828,
+      "over_table_vertical_gap_min_m": 0.17299767033546232
+    },
+    {
+      "clip": "Sitting_Talking_Loop",
+      "index": 88,
+      "chair_pairs": 0,
+      "table_pairs": 0,
+      "chair": {
+        "support_count_10mm": 12,
+        "minimum_gap_m": 0.00025112926959991455,
+        "near_count_abs_10mm": 12
+      },
+      "sole_min_m": {
+        "l": 0.0010000477777794003,
+        "r": 0.00099997129291296
+      },
+      "closest_hand_table_surface_m": 0.08620345592498779,
+      "over_table_hand_vertices": 842,
+      "over_table_vertical_gap_min_m": 0.08620335356681608
+    }
+  ],
+  "static_environment_glb": {
+    "bytes": 5218388,
+    "sha256": "34b2929d425aeec8c6594e3e5c803d68942495b004cc2eddb6e8b34ffc075163",
+    "meshes": 27,
+    "materials": 10,
+    "embedded_images": 12
+  },
+  "blender_roundtrip": {
+    "original_triangles": 54641,
+    "reimport_triangles": 54641,
+    "verification": {
+      "body_pair_triangle_overlap_pairs": 0,
+      "opposed_head_points_m": [
+        [
+          0.010842985473573208,
+          0.11928731203079224,
+          1.3748606443405151
+        ],
+        [
+          -0.010842984542250633,
+          -1.119287133216858,
+          1.3748606443405151
+        ]
+      ],
+      "opposed_head_distance_m": 1.2387643349569173,
+      "opposed_line_of_sight_environment_clear": true,
+      "camera_checks": [
+        {
+          "name": "room-wide",
+          "head_checks": [
+            {
+              "environment_clear": true,
+              "other_actor_clear": true,
+              "head_in_frame": true,
+              "ndc": [
+                0.5630056858062744,
+                0.6513761281967163,
+                3.416253089904785
+              ]
+            },
+            {
+              "environment_clear": true,
+              "other_actor_clear": true,
+              "head_in_frame": true,
+              "ndc": [
+                0.34817662835121155,
+                0.5735453367233276,
+                2.5477917194366455
+              ]
+            }
+          ]
+        },
+        {
+          "name": "room-reverse",
+          "head_checks": [
+            {
+              "environment_clear": true,
+              "other_actor_clear": true,
+              "head_in_frame": true,
+              "ndc": [
+                0.669490396976471,
+                0.6348394751548767,
+                2.29184627532959
+              ]
+            },
+            {
+              "environment_clear": true,
+              "other_actor_clear": true,
+              "head_in_frame": true,
+              "ndc": [
+                0.4065511226654053,
+                0.6884220242500305,
+                3.189419746398926
+              ]
+            }
+          ]
+        },
+        {
+          "name": "seated-contact",
+          "head_checks": [
+            {
+              "environment_clear": true,
+              "other_actor_clear": true,
+              "head_in_frame": false,
+              "ndc": [
+                0.5303117632865906,
+                1.3655105829238892,
+                1.5735507011413574
+              ]
+            },
+            {
+              "environment_clear": true,
+              "other_actor_clear": true,
+              "head_in_frame": false,
+              "ndc": [
+                -0.4032078981399536,
+                1.3558852672576904,
+                1.6220968961715698
+              ]
+            }
+          ]
+        }
+      ],
+      "matched_object_triangle_bounds_0_1mm": 28,
+      "original_objects": 28,
+      "reimport_objects": 28,
+      "reimport_materials": 10,
+      "reimport_linked_decoded_images": 12,
+      "reimport_all_uvs": true
+    }
+  },
+  "godot_headless_import": {
+    "engine": {
+      "build": "official",
+      "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+      "hex": 264192,
+      "major": 4,
+      "minor": 8,
+      "patch": 0,
+      "status": "stable",
+      "string": "4.8-stable (official)",
+      "timestamp": 0
+    },
+    "materials": 10,
+    "mesh_instances": 28,
+    "meshes": [
+      {
+        "aabb_position": [
+          -0.21678538620472,
+          0.0,
+          -0.741909265518188
+        ],
+        "aabb_size": [
+          0.433570772409439,
+          0.973377704620361,
+          0.576420187950134
+        ],
+        "name": "dining_chair_02",
+        "triangles": 22013
+      },
+      {
+        "aabb_position": [
+          -0.567208230495453,
+          0.0,
+          0.146987587213516
+        ],
+        "aabb_size": [
+          1.1344165802002,
+          0.799542903900146,
+          0.706024885177612
+        ],
+        "name": "wooden_table_02",
+        "triangles": 196
+      },
+      {
+        "aabb_position": [
+          0.295701056718826,
+          0.931906938552856,
+          0.364498674869537
+        ],
+        "aabb_size": [
+          0.147333800792694,
+          0.0217312574386597,
+          0.148881793022156
+        ],
+        "name": "potted_plant_04_ground",
+        "triangles": 1380
+      },
+      {
+        "aabb_position": [
+          0.291123628616333,
+          0.933402836322784,
+          0.361365973949432
+        ],
+        "aabb_size": [
+          0.156380712985992,
+          0.0191600918769836,
+          0.156231224536896
+        ],
+        "name": "potted_plant_04_dirt",
+        "triangles": 411
+      },
+      {
+        "aabb_position": [
+          0.307616353034973,
+          0.934659361839294,
+          0.367680907249451
+        ],
+        "aabb_size": [
+          0.146111726760864,
+          0.132341265678406,
+          0.173127353191376
+        ],
+        "name": "potted_plant_04_plant",
+        "triangles": 3394
+      },
+      {
+        "aabb_position": [
+          0.286056846380234,
+          0.799542903900146,
+          0.356056839227676
+        ],
+        "aabb_size": [
+          0.167886316776276,
+          0.155074417591095,
+          0.167886346578598
+        ],
+        "name": "potted_plant_04_pot",
+        "triangles": 3744
+      },
+      {
+        "aabb_position": [
+          -0.216785416007042,
+          0.0,
+          1.16548919677734
+        ],
+        "aabb_size": [
+          0.433570802211761,
+          0.973377704620361,
+          0.576420068740845
+        ],
+        "name": "Opposite dining_chair_02",
+        "triangles": 22013
+      },
+      {
+        "aabb_position": [
+          -2.29999995231628,
+          0.0,
+          -1.90000009536743
+        ],
+        "aabb_size": [
+          4.59999990463257,
+          9.99999974737875e-06,
+          4.80000019073486
+        ],
+        "name": "Floor original modular shell",
+        "triangles": 2
+      },
+      {
+        "aabb_position": [
+          -2.29999995231628,
+          0.0,
+          -1.95999991893768
+        ],
+        "aabb_size": [
+          4.59999990463257,
+          2.79999995231628,
+          0.119999885559082
+        ],
+        "name": "Rear wall",
+        "triangles": 12
+      },
+      {
+        "aabb_position": [
+          2.24000000953674,
+          0.0,
+          -1.90000009536743
+        ],
+        "aabb_size": [
+          0.119999885559082,
+          2.79999995231628,
+          4.80000019073486
+        ],
+        "name": "Right wall",
+        "triangles": 12
+      },
+      {
+        "aabb_position": [
+          -2.35999989509583,
+          0.0,
+          -1.90000009536743
+        ],
+        "aabb_size": [
+          0.119999885559082,
+          0.759999990463257,
+          4.80000019073486
+        ],
+        "name": "Left wall lower",
+        "triangles": 12
+      },
+      {
+        "aabb_position": [
+          -2.35999989509583,
+          2.39999985694885,
+          -1.90000009536743
+        ],
+        "aabb_size": [
+          0.119999885559082,
+          0.400000095367432,
+          4.80000019073486
+        ],
+        "name": "Left wall upper",
+        "triangles": 12
+      },
+      {
+        "aabb_position": [
+          -2.35999989509583,
+          0.760000050067902,
+          1.54999995231628
+        ],
+        "aabb_size": [
+          0.119999885559082,
+          1.64000010490417,
+          1.34999990463257
+        ],
+        "name": "Left window pier -1",
+        "triangles": 12
+      },
+      {
+        "aabb_position": [
+          -2.35999989509583,
+          0.760000050067902,
+          -1.90000009536743
+        ],
+        "aabb_size": [
+          0.119999885559082,
+          1.64000010490417,
+          1.15000009536743
+        ],
+        "name": "Left window pier 1",
+        "triangles": 12
+      },
+      {
+        "aabb_position": [
+          -2.25500011444092,
+          0.760000050067902,
+          1.52749991416931
+        ],
+        "aabb_size": [
+          0.070000171661377,
+          1.64000010490417,
+          0.0450000762939453
+        ],
+        "name": "Window mullion 0",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.25500011444092,
+          0.760000050067902,
+          0.760833382606506
+        ],
+        "aabb_size": [
+          0.070000171661377,
+          1.64000010490417,
+          0.0449999570846558
+        ],
+        "name": "Window mullion 1",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.25500011444092,
+          0.760000050067902,
+          -0.0058333333581686
+        ],
+        "aabb_size": [
+          0.070000171661377,
+          1.64000010490417,
+          0.0450000017881393
+        ],
+        "name": "Window mullion 2",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.25500011444092,
+          0.760000050067902,
+          -0.772499978542328
+        ],
+        "aabb_size": [
+          0.070000171661377,
+          1.64000010490417,
+          0.0449999570846558
+        ],
+        "name": "Window mullion 3",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.26999998092651,
+          0.732500016689301,
+          -0.75
+        ],
+        "aabb_size": [
+          0.0999999046325684,
+          0.0549999475479126,
+          2.29999995231628
+        ],
+        "name": "Window rail",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.26999998092651,
+          2.37250018119812,
+          -0.75
+        ],
+        "aabb_size": [
+          0.0999999046325684,
+          0.054999828338623,
+          2.29999995231628
+        ],
+        "name": "Window rail_001",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.50999999046326,
+          0.760000050067902,
+          -0.75
+        ],
+        "aabb_size": [
+          0.0199999809265137,
+          1.64000010490417,
+          2.29999995231628
+        ],
+        "name": "Window exterior soft panel",
+        "triangles": 12
+      },
+      {
+        "aabb_position": [
+          -2.29999995231628,
+          0.0,
+          2.82999992370605
+        ],
+        "aabb_size": [
+          4.59999990463257,
+          0.0700000002980232,
+          0.059999942779541
+        ],
+        "name": "Wall baseboard",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.29999995231628,
+          0.0,
+          -1.88999998569489
+        ],
+        "aabb_size": [
+          4.59999990463257,
+          0.0700000002980232,
+          0.059999942779541
+        ],
+        "name": "Wall baseboard_001",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -2.28999996185303,
+          0.0,
+          -1.90000009536743
+        ],
+        "aabb_size": [
+          0.059999942779541,
+          0.0700000002980232,
+          4.80000019073486
+        ],
+        "name": "Wall baseboard_002",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          2.23000001907349,
+          0.0,
+          -1.90000009536743
+        ],
+        "aabb_size": [
+          0.059999942779541,
+          0.0700000002980232,
+          4.80000019073486
+        ],
+        "name": "Wall baseboard_003",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -1.26999998092651,
+          1.07999992370605,
+          -1.85000002384186
+        ],
+        "aabb_size": [
+          0.740000009536743,
+          1.12000012397766,
+          0.059999942779541
+        ],
+        "name": "Acoustic panel 0",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          -0.370000004768372,
+          1.07999992370605,
+          -1.85000002384186
+        ],
+        "aabb_size": [
+          0.740000009536743,
+          1.12000012397766,
+          0.059999942779541
+        ],
+        "name": "Acoustic panel 1",
+        "triangles": 108
+      },
+      {
+        "aabb_position": [
+          0.529999971389771,
+          1.07999992370605,
+          -1.85000002384186
+        ],
+        "aabb_size": [
+          0.740000009536743,
+          1.12000012397766,
+          0.059999942779541
+        ],
+        "name": "Acoustic panel 2",
+        "triangles": 108
+      }
+    ],
+    "mode": "headless scene import + instantiation; no graphical or physical simulation test",
+    "surfaces": 28,
+    "texture_resources": 12,
+    "triangles": 54641,
+    "uv_surfaces": 28
+  },
+  "renders": {
+    "files": [
+      "room-wide.png",
+      "room-reverse.png",
+      "seated-contact.png"
+    ],
+    "settings": {
+      "engine": "Cycles CPU",
+      "samples": 24,
+      "resolution": [
+        800,
+        512
+      ],
+      "denoise": false
+    },
+    "visual_review": "rough low-sample CPU diagnostic; open-front reverse view sees dark outside void; production visual quality not accepted."
+  },
+  "camera_correction": "Initial room-receipt projected stale camera matrices (updated too late); separate verification updates view layer before projection. Authoritative verified-scene.json instead. Close contact camera intentionally crops heads.",
+  "limits": [
+    "18 sampled frames, not dense trajectory; BVH surface pairs not volumetric collision proof",
+    "fixed lower-body reused; tabletop contact absent, closest sampled hand to table 63.90 mm",
+    "two static copies of the same stock character, no real facial or seated animation qualification on this GLB",
+    "GLB environment only: no actors, camera, lights/HDRI, collision shapes or behavior exported",
+    "Godot headless import only, no graphical playtest/render or performance qualification",
+    "feature freeze/no source or runtime activation; C-Suite independent"
+  ]
+}
