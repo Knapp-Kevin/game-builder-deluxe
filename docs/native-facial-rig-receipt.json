@@ -1,0 +1,961 @@
+{
+  "schema": "gbd.native-facial-rig-diagnostic/v1",
+  "as_of": "2027-01-01",
+  "source_page": "https://studio.blender.org/characters/einar/v1/",
+  "archive_sha256": "3cbb5a1dd9ffd3ca39edab420a83ea7f7db337b435a78ef27a0c87ff3e6977f7",
+  "blend_sha256": "1c6663da0a2e9d6822978467c244e9186edc76083bae2414e02f9e695e711f7b",
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "head_base_vertices": 4596,
+  "main_rig_bones": 799,
+  "native_shape_keys_excluding_basis": 65,
+  "native_shape_driver_count": 63,
+  "blender": "4.3.2",
+  "autoexec_disabled": true,
+  "cases": {
+    "Face_default": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 0.0,
+        "C_LipsSmile.R": 0.0,
+        "D_Blink_Lower.L": 4e-05,
+        "D_Blink_Lower.R": 4e-05,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": -0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.0,
+        "F_LipsSquash_Upper": 0.0,
+        "F_Squint.L": 0.0,
+        "F_Squint.R": 0.0,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": -0.0,
+        "JawOpen+LipsWide.L": 0.0,
+        "JawOpen+LipsWide.R": 0.0,
+        "D_Blink_Upper.L": 0.0001,
+        "D_Blink_Upper.R": 0.0001,
+        "Squint+EyesClosed.L": 0.0,
+        "Squint+EyesClosed.R": 0.0,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.0,
+        "JawOpen+LipsDown.R": 0.0,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 150
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 183
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 204
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 193
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 164
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 202
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 231
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 246
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 226
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 188
+            }
+          }
+        }
+      }
+    },
+    "Face_eyes_closed": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 0.0,
+        "C_LipsSmile.R": 0.0,
+        "D_Blink_Lower.L": 0.9983,
+        "D_Blink_Lower.R": 0.9983,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": -0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.0,
+        "F_LipsSquash_Upper": 0.0,
+        "F_Squint.L": 0.0,
+        "F_Squint.R": 0.0,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": -0.0,
+        "JawOpen+LipsWide.L": 0.0,
+        "JawOpen+LipsWide.R": 0.0,
+        "D_Blink_Upper.L": 0.99836,
+        "D_Blink_Upper.R": 0.98644,
+        "Squint+EyesClosed.L": 0.0,
+        "Squint+EyesClosed.R": 0.0,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.0,
+        "JawOpen+LipsDown.R": 0.0,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 0
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 0
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 0
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 0
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 0
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 0
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 0
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 0
+            }
+          }
+        }
+      }
+    },
+    "Face_squint": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 0.0,
+        "C_LipsSmile.R": 0.0,
+        "D_Blink_Lower.L": 4e-05,
+        "D_Blink_Lower.R": 4e-05,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": -0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.0,
+        "F_LipsSquash_Upper": 0.0,
+        "F_Squint.L": 0.70589,
+        "F_Squint.R": 0.70592,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": -0.0,
+        "JawOpen+LipsWide.L": 0.0,
+        "JawOpen+LipsWide.R": 0.0,
+        "D_Blink_Upper.L": 0.02267,
+        "D_Blink_Upper.R": 0.02267,
+        "Squint+EyesClosed.L": 0.016,
+        "Squint+EyesClosed.R": 0.016,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.0,
+        "JawOpen+LipsDown.R": 0.0,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 90
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 109
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 114
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 98
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 78
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 101
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 124
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 142
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 132
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 111
+            }
+          }
+        }
+      }
+    },
+    "Face_content": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 1.0,
+        "C_LipsSmile.R": 0.99999,
+        "D_Blink_Lower.L": 0.04607,
+        "D_Blink_Lower.R": 0.04607,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": 0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.46476,
+        "F_LipsSquash_Upper": 0.46476,
+        "F_Squint.L": 0.37855,
+        "F_Squint.R": 0.37855,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": 0.0,
+        "JawOpen+LipsWide.L": 0.41031,
+        "JawOpen+LipsWide.R": 0.4103,
+        "D_Blink_Upper.L": 0.0843,
+        "D_Blink_Upper.R": 0.0843,
+        "Squint+EyesClosed.L": 0.03191,
+        "Squint+EyesClosed.R": 0.03191,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.23305,
+        "JawOpen+LipsDown.R": 0.23304,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 103
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 124
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 131
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 114
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 94
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 137
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 158
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 168
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 155
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 133
+            }
+          }
+        }
+      }
+    },
+    "Face_scared": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.78735,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.28611,
+        "B_Lips_Lower_Sneer.R": 0.28614,
+        "C_LipsSmile.L": 0.0,
+        "C_LipsSmile.R": 0.0,
+        "D_Blink_Lower.L": 0.0,
+        "D_Blink_Lower.R": 0.0,
+        "D_LipsWide.L": 0.04578,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": 0.73705,
+        "E_LipsDown.R": 0.78207,
+        "F_LipsSquash_Lower": 0.0,
+        "F_LipsSquash_Upper": 0.0,
+        "F_Squint.L": 0.0,
+        "F_Squint.R": 0.0,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": 0.0,
+        "JawOpen+LipsWide.L": 0.0,
+        "JawOpen+LipsWide.R": 0.01921,
+        "D_Blink_Upper.L": 0.0,
+        "D_Blink_Upper.R": 0.0,
+        "Squint+EyesClosed.L": 0.0,
+        "Squint+EyesClosed.R": 0.0,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.29016,
+        "JawOpen+LipsDown.R": 0.30788,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 315
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 393
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 442
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 435
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 390
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 387
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 433
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 449
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 402
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 332
+            }
+          }
+        }
+      }
+    },
+    "Face_compressed1": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 0.03703,
+        "C_LipsSmile.R": 0.037,
+        "D_Blink_Lower.L": 0.36661,
+        "D_Blink_Lower.R": 0.36661,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": 0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.99733,
+        "F_LipsSquash_Upper": 0.99733,
+        "F_Squint.L": 0.88228,
+        "F_Squint.R": 0.88229,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": 0.0,
+        "JawOpen+LipsWide.L": 0.00628,
+        "JawOpen+LipsWide.R": 0.00626,
+        "D_Blink_Upper.L": 0.52702,
+        "D_Blink_Upper.R": 0.52702,
+        "Squint+EyesClosed.L": 0.46498,
+        "Squint+EyesClosed.R": 0.46499,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.01852,
+        "JawOpen+LipsDown.R": 0.0185,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 0
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 0
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 0
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 0
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 1
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 1
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 1
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 1
+            }
+          }
+        }
+      }
+    },
+    "wink_L": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 0.0,
+        "C_LipsSmile.R": -0.0,
+        "D_Blink_Lower.L": 0.9983,
+        "D_Blink_Lower.R": 0.9983,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": 0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.0,
+        "F_LipsSquash_Upper": 0.0,
+        "F_Squint.L": 0.0,
+        "F_Squint.R": 0.0,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": 0.0,
+        "JawOpen+LipsWide.L": 0.0,
+        "JawOpen+LipsWide.R": 0.0,
+        "D_Blink_Upper.L": 0.99836,
+        "D_Blink_Upper.R": 0.0001,
+        "Squint+EyesClosed.L": 0.0,
+        "Squint+EyesClosed.R": 0.0,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.0,
+        "JawOpen+LipsDown.R": 0.0,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 0
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 0
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 0
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 0
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 199
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 226
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 241
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 220
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 184
+            }
+          }
+        }
+      }
+    },
+    "wink_R": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 0.0,
+        "C_LipsSmile.R": -0.0,
+        "D_Blink_Lower.L": 4e-05,
+        "D_Blink_Lower.R": 4e-05,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": 0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.0,
+        "F_LipsSquash_Upper": 0.0,
+        "F_Squint.L": 0.0,
+        "F_Squint.R": 0.0,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": 0.0,
+        "JawOpen+LipsWide.L": 0.0,
+        "JawOpen+LipsWide.R": 0.0,
+        "D_Blink_Upper.L": 0.0001,
+        "D_Blink_Upper.R": 0.98644,
+        "Squint+EyesClosed.L": 0.0,
+        "Squint+EyesClosed.R": 0.0,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.0,
+        "JawOpen+LipsDown.R": 0.0,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 150
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 183
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 204
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 193
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 164
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 0
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 0
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 0
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 0
+            }
+          }
+        }
+      }
+    },
+    "native_closed_correctives_muted": {
+      "head_evaluated_vertices": 4596,
+      "head_evaluated_triangles": 9044,
+      "values": {
+        "A_JawOpen": 0.0,
+        "A_JawOpenWide": 0.0,
+        "B_Lips_Upper_Sneer.L": 5e-05,
+        "B_Lips_Upper_Sneer.R": 2e-05,
+        "B_Lips_Lower_Sneer.L": 0.0,
+        "B_Lips_Lower_Sneer.R": 0.0,
+        "C_LipsSmile.L": 0.0,
+        "C_LipsSmile.R": -0.0,
+        "D_Blink_Lower.L": 0.9983,
+        "D_Blink_Lower.R": 0.9983,
+        "D_LipsWide.L": 0.0,
+        "D_LipsWide.R": 0.0,
+        "E_LipsDown.L": 0.0,
+        "E_LipsDown.R": 0.0,
+        "F_LipsSquash_Lower": 0.0,
+        "F_LipsSquash_Upper": 0.0,
+        "F_Squint.L": 0.0,
+        "F_Squint.R": 0.0,
+        "LipsPucker.L": 0.0,
+        "LipsPucker.R": 0.0,
+        "JawOpen+LipsWide.L": 0.0,
+        "JawOpen+LipsWide.R": 0.0,
+        "D_Blink_Upper.L": 0.99836,
+        "D_Blink_Upper.R": 0.98644,
+        "Squint+EyesClosed.L": 0.0,
+        "Squint+EyesClosed.R": 0.0,
+        "JawOpen+LipsWide.L.001": 1.0,
+        "JawOpen+LipsWide.R.001": 1.0,
+        "JawOpen+LipsDown.L": 0.0,
+        "JawOpen+LipsDown.R": 0.0,
+        "JawOpen+LipsUp.L": 0.0,
+        "JawOpen+LipsUp.R": 0.0
+      },
+      "eyes": {
+        "L": {
+          "center": [
+            0.029259929433465004,
+            -0.11326886713504791,
+            1.6764277219772339
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1333,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1350,
+              "visible": 0
+            },
+            "0": {
+              "ocular_hits": 1348,
+              "visible": 0
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 0
+            },
+            "35": {
+              "ocular_hits": 1342,
+              "visible": 0
+            }
+          }
+        },
+        "R": {
+          "center": [
+            -0.029852064326405525,
+            -0.11555903404951096,
+            1.6770213842391968
+          ],
+          "view_counts": {
+            "-35": {
+              "ocular_hits": 1341,
+              "visible": 0
+            },
+            "-20": {
+              "ocular_hits": 1348,
+              "visible": 0
+            },
+            "0": {
+              "ocular_hits": 1339,
+              "visible": 0
+            },
+            "20": {
+              "ocular_hits": 1347,
+              "visible": 0
+            },
+            "35": {
+              "ocular_hits": 1343,
+              "visible": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "driver_wiring": [
+    [
+      "key_blocks[\"D_Blink_Lower.L\"].value",
+      "SCRIPTED",
+      "var/-0.006",
+      [
+        [
+          "var",
+          "TRANSFORMS",
+          [
+            [
+              "RIG-einar",
+              "",
+              "Blink.L",
+              "LOC_Y",
+              "LOCAL_SPACE"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "key_blocks[\"D_Blink_Lower.R\"].value",
+      "SCRIPTED",
+      "var/-0.006",
+      [
+        [
+          "var",
+          "TRANSFORMS",
+          [
+            [
+              "RIG-einar",
+              "",
+              "Blink.L",
+              "LOC_Y",
+              "LOCAL_SPACE"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "bounded_scope": "Static orthographic head-vs-eye BVH diagnostic; 45x45 rays per eye/view. Does not include cornea/lashes, final displacement, visual gate, dynamic speech, seating, export or runtime.",
+  "cost_usd": 0,
+  "environmental_lane": "Queued original neutral room, furniture, physical contact, PBR, lighting, cameras, portability; no production integration.",
+  "feature_freeze_preserved": true,
+  "render_spot_check": {
+    "observed": [
+      "Face_default.png",
+      "Face_eyes_closed.png"
+    ],
+    "settings": {
+      "cycles_cpu": true,
+      "samples": 12,
+      "resolution": [
+        512,
+        512
+      ],
+      "denoising": false,
+      "render_subdivision_max": 1
+    },
+    "visual_disposition": "NOT_QUALIFIED: severe noise; render-only head nodes disabled; unrelated shoulder bind mismatch warnings."
+  }
+}
