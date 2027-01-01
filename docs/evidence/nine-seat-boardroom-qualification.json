@@ -1,0 +1,1262 @@
+{
+  "parent": "4cbad3f407ef0f525b9a21ca5daaa902c6c08f5b",
+  "scope": "research only; cost 0; feature freeze preserved",
+  "geometry": {
+    "scope": "static neutral reference duplicated 9x; no runtime game or dynamic contact",
+    "input_artifacts": {
+      "boardroom-assets-qual/results/glb/mint-chair-fitted.glb": "1bec2a78965a84fea7c8e036d4b17cb2cd0f51311dd17a4ab1acdf060b658fe0",
+      "boardroom-assets-qual/results/glb/modern_wooden_cabinet.glb": "fb7a09a4d300c7279e0d5bc97268a67c9ab6fd0f827a19ecb0af1592cefd231e",
+      "boardroom-assets-qual/results/glb/binder_notebook.glb": "62c0151b0e5ea2ee28cc69a614feda8bddfb5b1c4d1529536848083ad75472e2",
+      "environment-qual/results/neutral-room.blend": "c229bfbb30615b5a971dc318b6247ea4649f56d5f4d07cb111e3d948048615f5"
+    },
+    "room_size_including_corridor_m": [
+      8.6,
+      6.8,
+      3.15
+    ],
+    "table_bounds_m": [
+      [
+        -2.4000000953674316,
+        -0.75,
+        0.004999999888241291
+      ],
+      [
+        2.4000000953674316,
+        0.75,
+        0.8019999861717224
+      ]
+    ],
+    "table_top_m": 0.8,
+    "table_underside_m": 0.725,
+    "table_triangles": 7828,
+    "seat_checks": [
+      {
+        "seat": 1,
+        "reference_origin_xyz_m": [
+          -1.8,
+          0.91,
+          0
+        ],
+        "yaw_deg": 0.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            -2.085033416748047,
+            1.031504511833191,
+            0.0
+          ],
+          [
+            -1.514966607093811,
+            1.5884956121444702,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            -2.095290422439575,
+            0.5484832525253296,
+            0.0009999711764976382
+          ],
+          [
+            -1.527551293373108,
+            1.287213921546936,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 2,
+        "reference_origin_xyz_m": [
+          -0.6,
+          0.91,
+          0
+        ],
+        "yaw_deg": 0.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            -0.8850334286689758,
+            1.031504511833191,
+            0.0
+          ],
+          [
+            -0.31496661901474,
+            1.5884956121444702,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            -0.8952905535697937,
+            0.5484832525253296,
+            0.0009999711764976382
+          ],
+          [
+            -0.32755130529403687,
+            1.287213921546936,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 3,
+        "reference_origin_xyz_m": [
+          0.6,
+          0.91,
+          0
+        ],
+        "yaw_deg": 0.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            0.31496661901474,
+            1.031504511833191,
+            0.0
+          ],
+          [
+            0.8850334286689758,
+            1.5884956121444702,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            0.3047095239162445,
+            0.5484832525253296,
+            0.0009999711764976382
+          ],
+          [
+            0.872448742389679,
+            1.287213921546936,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 4,
+        "reference_origin_xyz_m": [
+          1.8,
+          0.91,
+          0
+        ],
+        "yaw_deg": 0.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            1.5149664878845215,
+            1.031504511833191,
+            0.0
+          ],
+          [
+            2.085033416748047,
+            1.5884956121444702,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            1.5047094821929932,
+            0.5484832525253296,
+            0.0009999711764976382
+          ],
+          [
+            2.07244873046875,
+            1.287213921546936,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 5,
+        "reference_origin_xyz_m": [
+          -1.8,
+          -0.91,
+          0
+        ],
+        "yaw_deg": 180.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            -2.0850331783294678,
+            -1.5884956121444702,
+            0.0
+          ],
+          [
+            -1.5149664878845215,
+            -1.031504511833191,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            -2.07244873046875,
+            -1.287213921546936,
+            0.0009999711764976382
+          ],
+          [
+            -1.5047094821929932,
+            -0.5484832525253296,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 6,
+        "reference_origin_xyz_m": [
+          -0.6,
+          -0.91,
+          0
+        ],
+        "yaw_deg": 180.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            -0.8850334882736206,
+            -1.5884956121444702,
+            0.0
+          ],
+          [
+            -0.31496667861938477,
+            -1.031504511833191,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            -0.872448742389679,
+            -1.287213921546936,
+            0.0009999711764976382
+          ],
+          [
+            -0.3047095239162445,
+            -0.5484832525253296,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 7,
+        "reference_origin_xyz_m": [
+          0.6,
+          -0.91,
+          0
+        ],
+        "yaw_deg": 180.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            0.3149665594100952,
+            -1.5884956121444702,
+            0.0
+          ],
+          [
+            0.885033369064331,
+            -1.031504511833191,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            0.32755133509635925,
+            -1.287213921546936,
+            0.0009999711764976382
+          ],
+          [
+            0.8952905535697937,
+            -0.5484832525253296,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 8,
+        "reference_origin_xyz_m": [
+          1.8,
+          -0.91,
+          0
+        ],
+        "yaw_deg": 180.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            1.514966607093811,
+            -1.5884956121444702,
+            0.0
+          ],
+          [
+            2.085033416748047,
+            -1.031504511833191,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            1.527551293373108,
+            -1.287213921546936,
+            0.0009999711764976382
+          ],
+          [
+            2.095290422439575,
+            -0.5484832525253296,
+            1.4498144388198853
+          ]
+        ]
+      },
+      {
+        "seat": 9,
+        "reference_origin_xyz_m": [
+          2.58,
+          0,
+          0
+        ],
+        "yaw_deg": -90.0,
+        "body_vs_table_pairs": 0,
+        "chair_vs_table_pairs": 0,
+        "body_vs_own_chair_pairs": 0,
+        "body_vs_partition_pairs": 0,
+        "chair_vs_partition_pairs": 0,
+        "chair_bounds_m": [
+          [
+            2.7015044689178467,
+            -0.2850334644317627,
+            0.0
+          ],
+          [
+            3.258495569229126,
+            0.2850334346294403,
+            0.8940253853797913
+          ]
+        ],
+        "body_bounds_m": [
+          [
+            2.2184832096099854,
+            -0.27244868874549866,
+            0.0009999711764976382
+          ],
+          [
+            2.957213878631592,
+            0.2952905297279358,
+            1.4498144388198853
+          ]
+        ]
+      }
+    ],
+    "pair_surface_intersections": {
+      "body_body": 0,
+      "chair_chair": 0,
+      "other_body_chair": 0
+    },
+    "door_passage_proxy_width_m": 0.78,
+    "door_passage_surface_pairs": 0,
+    "door_gap_nominal_m": 1.0050000000000003,
+    "glazing": [
+      {
+        "name": "Partition pane 00",
+        "bounds_m": [
+          [
+            -4.127500057220459,
+            2.5739998817443848,
+            0.06500005722045898
+          ],
+          [
+            -2.8524999618530273,
+            2.5859999656677246,
+            2.9600000381469727
+          ]
+        ],
+        "thickness_m": 0.012000083923339844,
+        "closed_manifold": true,
+        "triangles": 12
+      },
+      {
+        "name": "Partition pane 01",
+        "bounds_m": [
+          [
+            -2.807500123977661,
+            2.5739998817443848,
+            0.06500005722045898
+          ],
+          [
+            -1.5325000286102295,
+            2.5859999656677246,
+            2.9600000381469727
+          ]
+        ],
+        "thickness_m": 0.012000083923339844,
+        "closed_manifold": true,
+        "triangles": 12
+      },
+      {
+        "name": "Partition pane 02",
+        "bounds_m": [
+          [
+            -1.4874999523162842,
+            2.5739998817443848,
+            0.06500005722045898
+          ],
+          [
+            -0.21250003576278687,
+            2.5859999656677246,
+            2.9600000381469727
+          ]
+        ],
+        "thickness_m": 0.012000083923339844,
+        "closed_manifold": true,
+        "triangles": 12
+      },
+      {
+        "name": "Partition pane 03",
+        "bounds_m": [
+          [
+            -0.16749998927116394,
+            2.5739998817443848,
+            0.06500005722045898
+          ],
+          [
+            1.1074999570846558,
+            2.5859999656677246,
+            2.9600000381469727
+          ]
+        ],
+        "thickness_m": 0.012000083923339844,
+        "closed_manifold": true,
+        "triangles": 12
+      },
+      {
+        "name": "Partition pane 04",
+        "bounds_m": [
+          [
+            1.152500033378601,
+            2.5739998817443848,
+            0.06500005722045898
+          ],
+          [
+            2.1075000762939453,
+            2.5859999656677246,
+            2.9600000381469727
+          ]
+        ],
+        "thickness_m": 0.012000083923339844,
+        "closed_manifold": true,
+        "triangles": 12
+      },
+      {
+        "name": "Partition pane 05",
+        "bounds_m": [
+          [
+            3.2024998664855957,
+            2.5739998817443848,
+            0.06500005722045898
+          ],
+          [
+            4.127500057220459,
+            2.5859999656677246,
+            2.9600000381469727
+          ]
+        ],
+        "thickness_m": 0.012000083923339844,
+        "closed_manifold": true,
+        "triangles": 12
+      },
+      {
+        "name": "Open door glass leaf",
+        "bounds_m": [
+          [
+            2.1470000743865967,
+            2.5799999237060547,
+            0.06500005722045898
+          ],
+          [
+            2.1590001583099365,
+            3.559999942779541,
+            2.9049999713897705
+          ]
+        ],
+        "thickness_m": 0.012000083923339844,
+        "closed_manifold": true,
+        "triangles": 12
+      }
+    ],
+    "geometry_pass": true,
+    "exports": {
+      "conference-table": {
+        "bytes": 1989480,
+        "sha256": "757e4f7dd8737357e0fd45b53540dc494fd4ba0a8291fd3e95ef7747066a6c60",
+        "world_bounds_m": [
+          [
+            -2.4000000953674316,
+            -0.75,
+            0.004999999888241291
+          ],
+          [
+            2.4000000953674316,
+            0.75,
+            0.8019999861717224
+          ]
+        ],
+        "triangles": 7828,
+        "mesh_instances": 11,
+        "materials": 3,
+        "embedded_images": 3,
+        "extensionsUsed": [],
+        "extensionsRequired": [],
+        "glass_material": []
+      },
+      "glass-partition": {
+        "bytes": 202444,
+        "sha256": "247f91cd9b32aec4c645dfa93470b96fc8735d9f78bc795968d013181fe60e7b",
+        "world_bounds_m": [
+          [
+            -4.172500133514404,
+            2.5325000286102295,
+            0.0
+          ],
+          [
+            4.172500133514404,
+            3.5774998664855957,
+            3.069999933242798
+          ]
+        ],
+        "triangles": 3844,
+        "mesh_instances": 27,
+        "materials": 3,
+        "embedded_images": 0,
+        "extensionsUsed": [
+          "KHR_materials_transmission",
+          "KHR_materials_volume"
+        ],
+        "extensionsRequired": [],
+        "glass_material": [
+          {
+            "doubleSided": true,
+            "extensions": {
+              "KHR_materials_transmission": {
+                "transmissionFactor": 1
+              },
+              "KHR_materials_volume": {
+                "thicknessFactor": 0.012
+              }
+            },
+            "name": "Clear architectural glass 12 mm",
+            "pbrMetallicRoughness": {
+              "baseColorFactor": [
+                0.9700000286102295,
+                0.9850000143051147,
+                0.9800000190734863,
+                1
+              ],
+              "metallicFactor": 0,
+              "roughnessFactor": 0.07500000298023224
+            }
+          }
+        ]
+      },
+      "architectural-light-fixtures": {
+        "bytes": 207348,
+        "sha256": "376e88f2f12eefd608b294d68eb901c00aeb04b9e391831f1783f12ad24a4739",
+        "world_bounds_m": [
+          [
+            -3.5999999046325684,
+            -3.007499933242798,
+            2.8879997730255127
+          ],
+          [
+            3.5999999046325684,
+            3.0999999046325684,
+            3.1024999618530273
+          ]
+        ],
+        "triangles": 3760,
+        "mesh_instances": 20,
+        "materials": 2,
+        "embedded_images": 0,
+        "extensionsUsed": [
+          "KHR_materials_emissive_strength"
+        ],
+        "extensionsRequired": [],
+        "glass_material": []
+      },
+      "nine-seat-room": {
+        "bytes": 14724920,
+        "sha256": "c15b172aee40a0c976542bb3210ddcfe53867be1a7a7f17725ee0501b1c781cd",
+        "world_bounds_m": [
+          [
+            -4.360000133514404,
+            -3.4600000381469727,
+            -0.07999999821186066
+          ],
+          [
+            4.360000133514404,
+            3.5774998664855957,
+            3.2699999809265137
+          ]
+        ],
+        "triangles": 254298,
+        "mesh_instances": 128,
+        "materials": 16,
+        "embedded_images": 21,
+        "extensionsUsed": [
+          "KHR_materials_transmission",
+          "KHR_materials_emissive_strength",
+          "KHR_materials_volume"
+        ],
+        "extensionsRequired": [],
+        "glass_material": [
+          {
+            "doubleSided": true,
+            "extensions": {
+              "KHR_materials_transmission": {
+                "transmissionFactor": 1
+              },
+              "KHR_materials_volume": {
+                "thicknessFactor": 0.012
+              }
+            },
+            "name": "Clear architectural glass 12 mm",
+            "pbrMetallicRoughness": {
+              "baseColorFactor": [
+                0.9700000286102295,
+                0.9850000143051147,
+                0.9800000190734863,
+                1
+              ],
+              "metallicFactor": 0,
+              "roughnessFactor": 0.07500000298023224
+            }
+          }
+        ]
+      },
+      "glass-partition-alpha-fallback": {
+        "bytes": 202288,
+        "sha256": "8ab7ff6902d97766af617661da963fb8121d4e56a73f138fb0014ea7d1116052",
+        "world_bounds_m": [
+          [
+            -4.172500133514404,
+            2.5325000286102295,
+            0.0
+          ],
+          [
+            4.172500133514404,
+            3.5774998664855957,
+            3.069999933242798
+          ]
+        ],
+        "triangles": 3844,
+        "mesh_instances": 27,
+        "materials": 3,
+        "embedded_images": 0,
+        "extensionsUsed": [],
+        "extensionsRequired": [],
+        "glass_material": []
+      }
+    }
+  },
+  "cross_checks": {
+    "scope": "static geometry and headless import; paired Blender CPU rendering; no game runtime",
+    "assets": {
+      "conference-table": {
+        "geometry_pass": true,
+        "triangles": 7828,
+        "mesh_instances": 11,
+        "blender_uv_meshes": 11,
+        "godot_uv_surfaces": 11,
+        "blender_max_bounds_error_m": 0.0,
+        "godot_max_bounds_error_m": 1.7763568394002505e-15,
+        "bytes": 1989480,
+        "sha256": "757e4f7dd8737357e0fd45b53540dc494fd4ba0a8291fd3e95ef7747066a6c60",
+        "extensions_used": [],
+        "embedded_images": 3
+      },
+      "glass-partition": {
+        "geometry_pass": true,
+        "triangles": 3844,
+        "mesh_instances": 27,
+        "blender_uv_meshes": 27,
+        "godot_uv_surfaces": 27,
+        "blender_max_bounds_error_m": 0.0,
+        "godot_max_bounds_error_m": 4.440892098500626e-15,
+        "bytes": 202444,
+        "sha256": "247f91cd9b32aec4c645dfa93470b96fc8735d9f78bc795968d013181fe60e7b",
+        "extensions_used": [
+          "KHR_materials_transmission",
+          "KHR_materials_volume"
+        ],
+        "embedded_images": 0
+      },
+      "architectural-light-fixtures": {
+        "geometry_pass": true,
+        "triangles": 3760,
+        "mesh_instances": 20,
+        "blender_uv_meshes": 20,
+        "godot_uv_surfaces": 20,
+        "blender_max_bounds_error_m": 0.0,
+        "godot_max_bounds_error_m": 2.6645352591003757e-15,
+        "bytes": 207348,
+        "sha256": "376e88f2f12eefd608b294d68eb901c00aeb04b9e391831f1783f12ad24a4739",
+        "extensions_used": [
+          "KHR_materials_emissive_strength"
+        ],
+        "embedded_images": 0
+      },
+      "nine-seat-room": {
+        "geometry_pass": true,
+        "triangles": 254298,
+        "mesh_instances": 128,
+        "blender_uv_meshes": 128,
+        "godot_uv_surfaces": 128,
+        "blender_max_bounds_error_m": 0.0,
+        "godot_max_bounds_error_m": 4.440892098500626e-15,
+        "bytes": 14724920,
+        "sha256": "c15b172aee40a0c976542bb3210ddcfe53867be1a7a7f17725ee0501b1c781cd",
+        "extensions_used": [
+          "KHR_materials_transmission",
+          "KHR_materials_emissive_strength",
+          "KHR_materials_volume"
+        ],
+        "embedded_images": 21
+      },
+      "glass-partition-alpha-fallback": {
+        "geometry_pass": true,
+        "triangles": 3844,
+        "mesh_instances": 27,
+        "blender_uv_meshes": 27,
+        "godot_uv_surfaces": 27,
+        "blender_max_bounds_error_m": 0.0,
+        "godot_max_bounds_error_m": 4.440892098500626e-15,
+        "bytes": 202288,
+        "sha256": "8ab7ff6902d97766af617661da963fb8121d4e56a73f138fb0014ea7d1116052",
+        "extensions_used": [],
+        "embedded_images": 0
+      }
+    },
+    "controls": {
+      "glass-present": {
+        "resolution": [
+          600,
+          390
+        ],
+        "a": "glass-present",
+        "b": "glass-removed-control",
+        "a_mean_display_luma": 0.5734128591520027,
+        "b_mean_display_luma": 0.5818125403686945,
+        "mean_absolute_luma_difference": 0.09542778821853527,
+        "a_over_b_mean_ratio": 0.9855629079232825,
+        "pearson_display_luma": 0.7808576107805869,
+        "interpretation": "display-referred pixel comparison, not physical lux or energy; Monte Carlo noise present"
+      },
+      "lighting-on": {
+        "resolution": [
+          600,
+          390
+        ],
+        "a": "lighting-on",
+        "b": "lighting-off-control",
+        "a_mean_display_luma": 0.5748706599061505,
+        "b_mean_display_luma": 0.30419309649740234,
+        "mean_absolute_luma_difference": 0.2736259539433551,
+        "a_over_b_mean_ratio": 1.889821519703882,
+        "pearson_display_luma": 0.7168053461027732,
+        "interpretation": "display-referred pixel comparison, not physical lux or energy; Monte Carlo noise present"
+      }
+    },
+    "fallback_glb_material": {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "name": "Preview only - alpha glazing",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6800000071525574,
+          0.8299999833106995,
+          0.8399999737739563,
+          0.12999999523162842
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.20000000298023224
+      }
+    },
+    "physical_glass_material": {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_transmission": {
+          "transmissionFactor": 1
+        },
+        "KHR_materials_volume": {
+          "thicknessFactor": 0.012
+        }
+      },
+      "name": "Clear architectural glass 12 mm",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9700000286102295,
+          0.9850000143051147,
+          0.9800000190734863,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.07500000298023224
+      }
+    },
+    "godot_physical_glass": {
+      "albedo_color": [
+        0.986695230007172,
+        0.993377149105072,
+        0.99115651845932,
+        1.0
+      ],
+      "cull_mode": 2,
+      "emission": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emission_enabled": false,
+      "emission_energy_multiplier": 1.0,
+      "metallic": 0.0,
+      "refraction_enabled": false,
+      "refraction_scale": 0.0500000007450581,
+      "roughness": 0.0750000029802322,
+      "transparency": 0
+    },
+    "godot_alpha_glass": {
+      "albedo_color": [
+        0.843389213085175,
+        0.921191453933716,
+        0.926074862480164,
+        0.129999995231628
+      ],
+      "cull_mode": 2,
+      "emission": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emission_enabled": false,
+      "emission_energy_multiplier": 1.0,
+      "metallic": 0.0,
+      "refraction_enabled": false,
+      "refraction_scale": 0.0500000007450581,
+      "roughness": 0.200000002980232,
+      "transparency": 4
+    },
+    "godot_fixture_diffuser": {
+      "albedo_color": [
+        0.982207119464874,
+        0.921191453933716,
+        0.82097989320755,
+        1.0
+      ],
+      "cull_mode": 2,
+      "emission": [
+        1.0,
+        0.937937676906586,
+        0.836006999015808,
+        1.0
+      ],
+      "emission_enabled": true,
+      "emission_energy_multiplier": 2.39999985694885,
+      "metallic": 0.0,
+      "refraction_enabled": false,
+      "refraction_scale": 0.0500000007450581,
+      "roughness": 0.449999988079071,
+      "transparency": 0
+    },
+    "render_sha256": {
+      "boardroom-reverse.png": "2346ed8e409392258b4550d49142085c71dceca225baaef384e556f2bc3f3ffa",
+      "boardroom-wide.png": "2c3124b0bfd306305a25088702d9176e8d1de9a445ece8a66b40b38de6b36df1",
+      "glass-present.png": "202111011b481672c1c3e7a3a0e2e0194e9368c588c79e740808db23129d6215",
+      "glass-removed-control.png": "b2e26956038916c35646f64e775048a1b0159139e43728459563742dfeb91823",
+      "lighting-off-control.png": "cd12147146f19f6271f6cf7bcc42992f85317c18b8855b78fc339beee94a2212",
+      "lighting-on.png": "14b61fc96a5d72321090cac80bf9113af620a267e60009cbb541da73c518504b"
+    }
+  },
+  "editable": {
+    "objects": 143,
+    "mesh_objects": 128,
+    "lights": 12,
+    "diagnostic_objects": [],
+    "armatures": 0,
+    "actions": [
+      "modern_wooden_cabinet_body_modern_wooden_cabinet_body",
+      "modern_wooden_cabinet_path_l_modern_wooden_cabinet_path_l",
+      "modern_wooden_cabinet_path_r_modern_wooden_cabinet_path_r"
+    ],
+    "animated_objects": [
+      "modern_wooden_cabinet_body",
+      "modern_wooden_cabinet_path_l",
+      "modern_wooden_cabinet_path_r"
+    ],
+    "unpacked_file_images": []
+  },
+  "lighting": {
+    "coordinate_basis": "Blender right-handed Z-up metres; glTF mapping x,y,z -> x,z,-y",
+    "lights": [
+      {
+        "name": "Table strip",
+        "position_m": [
+          -1.25,
+          -0.88,
+          2.88
+        ],
+        "aim_m": [
+          -1.25,
+          -0.88,
+          0.75
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          2.13,
+          0.084
+        ],
+        "blender_power_W": 200,
+        "color_linear_rgb": [
+          1,
+          0.9,
+          0.76
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Table strip",
+        "position_m": [
+          1.25,
+          -0.88,
+          2.88
+        ],
+        "aim_m": [
+          1.25,
+          -0.88,
+          0.75
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          2.13,
+          0.084
+        ],
+        "blender_power_W": 200,
+        "color_linear_rgb": [
+          1,
+          0.9,
+          0.76
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Table strip",
+        "position_m": [
+          -1.25,
+          0.88,
+          2.88
+        ],
+        "aim_m": [
+          -1.25,
+          0.88,
+          0.75
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          2.13,
+          0.084
+        ],
+        "blender_power_W": 200,
+        "color_linear_rgb": [
+          1,
+          0.9,
+          0.76
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Table strip",
+        "position_m": [
+          1.25,
+          0.88,
+          2.88
+        ],
+        "aim_m": [
+          1.25,
+          0.88,
+          0.75
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          2.13,
+          0.084
+        ],
+        "blender_power_W": 200,
+        "color_linear_rgb": [
+          1,
+          0.9,
+          0.76
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Corridor strip",
+        "position_m": [
+          -3,
+          3,
+          3.047
+        ],
+        "aim_m": [
+          -3,
+          3,
+          0.2
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          0.8,
+          0.15
+        ],
+        "blender_power_W": 105,
+        "color_linear_rgb": [
+          0.88,
+          0.94,
+          1
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Corridor strip",
+        "position_m": [
+          0,
+          3,
+          3.047
+        ],
+        "aim_m": [
+          0,
+          3,
+          0.2
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          0.8,
+          0.15
+        ],
+        "blender_power_W": 105,
+        "color_linear_rgb": [
+          0.88,
+          0.94,
+          1
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Corridor strip",
+        "position_m": [
+          3,
+          3,
+          3.047
+        ],
+        "aim_m": [
+          3,
+          3,
+          0.2
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          0.8,
+          0.15
+        ],
+        "blender_power_W": 105,
+        "color_linear_rgb": [
+          0.88,
+          0.94,
+          1
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "South wash",
+        "position_m": [
+          -2.6,
+          -2.91,
+          2.94
+        ],
+        "aim_m": [
+          -2.6,
+          -3.3,
+          1.2
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          1.9,
+          0.045
+        ],
+        "blender_power_W": 70,
+        "color_linear_rgb": [
+          1,
+          0.87,
+          0.69
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "South wash",
+        "position_m": [
+          0,
+          -2.91,
+          2.94
+        ],
+        "aim_m": [
+          0,
+          -3.3,
+          1.2
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          1.9,
+          0.045
+        ],
+        "blender_power_W": 70,
+        "color_linear_rgb": [
+          1,
+          0.87,
+          0.69
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "South wash",
+        "position_m": [
+          2.6,
+          -2.91,
+          2.94
+        ],
+        "aim_m": [
+          2.6,
+          -3.3,
+          1.2
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          1.9,
+          0.045
+        ],
+        "blender_power_W": 70,
+        "color_linear_rgb": [
+          1,
+          0.87,
+          0.69
+        ],
+        "group": "architectural",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Soft ambient corridor bounce",
+        "position_m": [
+          0,
+          3.16,
+          2.7
+        ],
+        "aim_m": [
+          0,
+          0,
+          0.9
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          2.8,
+          0.44
+        ],
+        "blender_power_W": 220,
+        "color_linear_rgb": [
+          0.84,
+          0.91,
+          1
+        ],
+        "group": "reference-fill",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      },
+      {
+        "name": "Soft ceiling bounce",
+        "position_m": [
+          2.2,
+          0.1,
+          3.03
+        ],
+        "aim_m": [
+          0,
+          0,
+          0.9
+        ],
+        "shape": "rectangular area",
+        "size_m": [
+          2.5,
+          1.8
+        ],
+        "blender_power_W": 240,
+        "color_linear_rgb": [
+          1,
+          0.96,
+          0.9
+        ],
+        "group": "reference-fill",
+        "note": "Blender reference power; recalibrate per engine rather than treating as lumens/lux."
+      }
+    ],
+    "world": {
+      "color": [
+        0.38,
+        0.45,
+        0.56
+      ],
+      "strength": 0.12
+    },
+    "exposure": 0,
+    "view_transform": "AgX",
+    "not_photometric_calibration": true,
+    "no_area_light_in_glb": true
+  },
+  "archive": {
+    "name": "GBD-Nine-Seat-Boardroom-Qualification-2027-01-01.zip",
+    "sha256": "15a08e698f58cf4a731ed6c6184ce6b7cde10ce88d368c58a2b8c0bb9dcd2014",
+    "bytes": 32421101,
+    "entries": 34
+  },
+  "runtime_optics": "NOT_QUALIFIED",
+  "qortara_governance_check": "NOT_RUN (registration closed; no protected action)",
+  "optional_preflight_scanner": "NOT_RUN"
+}
