@@ -1,10 +1,10 @@
 # Zero-cost character tool qualification
 
-**2027-01-01 | Scope:** independent, zero-incremental-cost research and opt-in native diagnostic evidence. Feature development and runtime expansion remain frozen. No third-party addon, model, asset, dependency, or service was installed, downloaded, activated, or purchased. No source scope admitted; all source, model, asset and runtime admission gates remain unchanged. These are additional leads, not an assertion that a realistic character has been delivered.
+**2027-01-01 | Original baseline scope:** independent, zero-incremental-cost research and opt-in native diagnostic evidence. Feature development and runtime expansion remain frozen. No third-party addon, model, asset, dependency, or service was installed, downloaded, activated, or purchased in the original baseline; subsequent isolated executions and their distinct acquisition scopes are recorded in the linked follow-ups. No source scope admitted; all source, model, asset and runtime admission gates remain unchanged. These are additional leads, not an assertion that a realistic character has been delivered.
 
 ## 1. Ranked routes for practical delivery
 
-Ranked by next useful experiment, not popularity or paper metrics. "Source reviewed" means specific pinned files read, not full dependency/license inventory or executable acceptance. "Listing reviewed" means publisher metadata only; exact delivered files are not inspected. The project must separately authorize acquisition and confirm rights, availability, cost and fit.
+Historical initial research ranking, retained as evidence of the original baseline, not the current execution order or an up-to-date qualification claim. The executed follow-ups and asset-first disposition below supersede this initial ranking. Ranked by next useful experiment, not popularity or paper metrics. "Source reviewed" means specific pinned files read, not full dependency/license inventory or executable acceptance. "Listing reviewed" means publisher metadata only; exact delivered files are not inspected. The project must separately authorize acquisition and confirm rights, availability, cost and fit.
 
 | Priority | Candidate | What it actually contributes | Evidence and limits |
 |---|---|---|---|
@@ -70,3 +70,17 @@ No purchases or activation approvals are requested by this report. No changes to
 ## Follow-up physical sewing and seam-collapse qualification
 
 [OpenSew-2 / GarmentCode qualification](OPENSEW_GARMENTCODE_QUALIFICATION.md) executes actual upstream sewing rather than another procedural shell. OpenSew-2 produced separately sewn, rig-bound layers but failed body/layer fit and pose visual acceptance. GarmentCode produced a valid seam-collapsed T-shirt initialization, while the tested lapel pattern remained self-intersecting and the separate simulation runtime was not run. Neither tool is admitted or activated; preserve the feature freeze, zero-cost policy and independent-project boundary.
+
+
+## Current disposition: asset-first recovery and staged fitting (2027-01-01)
+
+**Preferred next delivery route:** discover and adapt an independently authorized, authentic authored asset before attempting another garment generation experiment. Use the [asset-first production sequence](CHARACTER_PRODUCTION.md#asset-first-production-discover-adapt-qualify). Prioritize existing editable garments that already have the required collar, placket, buttons, lapels, sleeve/armhole construction and material maps; a candidate is not a qualified asset until exact rights, actual bytes, zero-cost export, fit and visual evidence pass. Preserve the accepted identity and body/rig, fit one component at a time, then layer and inspect static poses. Preserve high-quality masters, defer performance optimization and stop at Gate V before full animation.
+
+| Route | Current status | Appropriate next use |
+|---|---|---|
+| Licensed ready-made authored garment + already authorized DCC | Preferred investigation; actual adaptation acceptance **NOT_RUN** in this reference repository | Inspect, fit, and qualify an original or independently cleared asset with complete provenance and zero incremental cost. |
+| FreeSewing + Blender | Pattern creation and planar transfer **PASS**; layered fit and posed acceptance **FAIL** | Use if sourcing/adaptation leaves a specific custom-pattern gap; real panel-to-seam assembly and physical fit remain unqualified. |
+| OpenSew-2 | Separate isolated trial demonstrated real stitch/weld/layer and rig operations; visual and static-pose fit **FAIL** on tested fixture; official avatar/runtime compatibility **BLOCKED** | Research only when actual cloth construction/fitting is required; compatible cleared fixture and bounded execution still needed. GPL external-only. |
+| GarmentCode | T-shirt seam-collapse initialization **PASS**; tested lapel serialized pattern intersection **FAIL**; custom simulator **NOT_RUN** | Research structured patterns and real seam topology, not production drape. |
+
+The separate qualification runs do not establish production wardrobe interoperability or actual fit of a marketplace asset. Keep prior reports and negative evidence intact. This methodological revision admits no source, adds no catalogue connector or acquisition feature, authorizes no installation, changes no runtime, and contains no consuming-project asset or implementation. Zero-cost constraints and all existing holds remain unchanged.

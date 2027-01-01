@@ -19,7 +19,7 @@ Game Builder Deluxe brings those steps into a single open-source workflow. It cu
 
 **Active build reference:** [read the readiness assessment and practical vertical-slice handoff checklist](docs/ACTIVE_BUILD_READINESS.md#practical-vertical-slice-handoff-checklist). Use this repository as a pinned technical playbook, source registry and starter foundation for a separate original game project. Godot 2D is the strongest qualified starting route; no autonomous generation or production-wide runtime approval is claimed.
 
-**Character-led projects:** [character production playbook](docs/CHARACTER_PRODUCTION.md) covers source/adapt versus generate, project budget and rights, visual acceptance before expensive animation, and portable live qualification before selecting the production renderer. Research gaps are documented separately; no end-to-end character pipeline is claimed.
+**Character-led projects:** [character production playbook](docs/CHARACTER_PRODUCTION.md) prioritizes legitimate asset discovery and adaptation before generating missing geometry, with budget and rights gates, sequential fit/layer checkpoints, visual acceptance before expensive animation, and portable live qualification before selecting the production renderer. Research gaps are documented separately; no end-to-end character pipeline is claimed.
 
 ## Contents
 
