@@ -39,3 +39,6 @@ Reopened packed authoring master: 128 mesh objects, 12 lights, no actor, armatur
 
 ## Governance
 Baseline 4cbad3f407ef0f525b9a21ca5daaa902c6c08f5b. Qortara CLI not found; hosted capability registration closed (403); governance checks NOT_RUN, no lifecycle seal or protected operation. Documentation/evidence only, no code, dependency, activation, release, architecture decision, CI request or private-project changes.
+
+## Follow-on nine seated humanoid rehearsal
+See [nine seated humanoid qualification](NINE_SEATED_HUMANOID_QUALIFICATION.md) and [machine receipt](evidence/nine-seated-humanoid-qualification.json). Sampled contact and nine-rig portable playback passed; direct gaze occlusion and overly rapid head transitions remain unresolved. Research-only; no runtime admission.

@@ -1,0 +1,754 @@
+{
+  "scope": "isolated nine copies of a clothed stock humanoid; separate rigs, 9s gesture schedule, no voice, no likeness or art approval, no live renderer performance",
+  "budget_usd": 0,
+  "key_samples": {
+    "person_poses": 414,
+    "body_environment_surface_pairs": 0,
+    "body_table_surface_pairs": 0,
+    "body_own_chair_surface_pairs": 0,
+    "min_seat_support_points_10mm": 6,
+    "seat_min_gap_mm_range": [
+      2.2094547748565674,
+      2.2095441818237305
+    ],
+    "sole_z_mm_range": [
+      0.9996662847697735,
+      1.0000477777794003
+    ],
+    "palm_proximity_count": 792,
+    "intended_resting_palm_cases": 792,
+    "resting_palm_near_count": 792,
+    "body_body_surface_pairs": 0
+  },
+  "midpoint_samples": {
+    "person_poses": 405,
+    "body_environment_surface_pairs": 0,
+    "body_table_surface_pairs": 0,
+    "body_own_chair_surface_pairs": 0,
+    "min_seat_support_points_10mm": 6,
+    "seat_min_gap_mm_range": [
+      2.2094547748565674,
+      2.209603786468506
+    ],
+    "sole_z_mm_range": [
+      0.9996662847697735,
+      1.0001073824241757
+    ],
+    "palm_proximity_count": 765,
+    "intended_resting_palm_cases": 765,
+    "resting_palm_near_count": 765,
+    "body_body_surface_pairs": 0
+  },
+  "gaze": {
+    "direct_clear": 353,
+    "direct_blocked": 61,
+    "max_eye_error_deg": 18.84333025433409,
+    "direct_clear_both_eyes_within_5deg": 316,
+    "settled_samples": 243,
+    "settled_clear": 206,
+    "settled_clear_and_both_eyes_within_5deg": 185,
+    "blocked_by_other_seats": 61,
+    "blocked_by_environment": 0,
+    "scope": "direct ray and evaluated eye-cap axis; no automatic alternative-target fallback, no naturalness acceptance"
+  },
+  "gesture": [
+    {
+      "seat": 1,
+      "right_wrist_vertical_excursion_mm": 125.8617639541626,
+      "max_key_step_mm": 90.2687601356913
+    },
+    {
+      "seat": 2,
+      "right_wrist_vertical_excursion_mm": 125.8617639541626,
+      "max_key_step_mm": 90.2687398340739
+    },
+    {
+      "seat": 3,
+      "right_wrist_vertical_excursion_mm": 125.86158514022827,
+      "max_key_step_mm": 90.26875644443122
+    },
+    {
+      "seat": 4,
+      "right_wrist_vertical_excursion_mm": 125.86182355880737,
+      "max_key_step_mm": 90.26886348929838
+    },
+    {
+      "seat": 5,
+      "right_wrist_vertical_excursion_mm": 125.86140632629395,
+      "max_key_step_mm": 90.2686826203788
+    },
+    {
+      "seat": 6,
+      "right_wrist_vertical_excursion_mm": 125.86140632629395,
+      "max_key_step_mm": 90.26875921291074
+    },
+    {
+      "seat": 7,
+      "right_wrist_vertical_excursion_mm": 125.86158514022827,
+      "max_key_step_mm": 90.26873614300978
+    },
+    {
+      "seat": 8,
+      "right_wrist_vertical_excursion_mm": 125.86164474487305,
+      "max_key_step_mm": 90.26884687888203
+    },
+    {
+      "seat": 9,
+      "right_wrist_vertical_excursion_mm": 139.33956623077393,
+      "max_key_step_mm": 90.26882888433589
+    }
+  ],
+  "lighting": {
+    "portraits": [
+      {
+        "seat": 1,
+        "mean_display_luma": 0.6238470654805132,
+        "p10_p90": [
+          0.328828,
+          0.8280825098039215
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.004436728395061728,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 2,
+        "mean_display_luma": 0.6977921925683853,
+        "p10_p90": [
+          0.47850439215686275,
+          0.8390039215686275
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.0023148148148148147,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 3,
+        "mean_display_luma": 0.7186261266945049,
+        "p10_p90": [
+          0.528492862745098,
+          0.8467621176470587
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.0011574074074074073,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 4,
+        "mean_display_luma": 0.6882130009380295,
+        "p10_p90": [
+          0.46318133333333333,
+          0.8389992156862746
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.0021219135802469135,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 5,
+        "mean_display_luma": 0.6541260767671265,
+        "p10_p90": [
+          0.39274964705882354,
+          0.8328425098039216
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.002507716049382716,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 6,
+        "mean_display_luma": 0.7212333349975794,
+        "p10_p90": [
+          0.555935137254902,
+          0.8454770196078432
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.0005787037037037037,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 7,
+        "mean_display_luma": 0.7310315292907287,
+        "p10_p90": [
+          0.5702113725490197,
+          0.8471505882352941
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.0009645061728395061,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 8,
+        "mean_display_luma": 0.7071872198015008,
+        "p10_p90": [
+          0.5258592941176471,
+          0.8442499607843136
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.00038580246913580245,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      },
+      {
+        "seat": 9,
+        "mean_display_luma": 0.7088516890583394,
+        "p10_p90": [
+          0.5200807058823529,
+          0.8481010196078431
+        ],
+        "near_white_fraction": 0.0,
+        "near_black_fraction": 0.001736111111111111,
+        "roi_xyxy": [
+          76,
+          74,
+          148,
+          146
+        ]
+      }
+    ],
+    "seat1_off": {
+      "mean_display_luma": 0.23545610112563545,
+      "p10_p90": [
+        0.025675294117647057,
+        0.4807794509803921
+      ],
+      "near_white_fraction": 0.0,
+      "near_black_fraction": 0.1724537037037037,
+      "roi_xyxy": [
+        76,
+        74,
+        148,
+        146
+      ]
+    },
+    "scope": "display-referred central facial-region ROI (not skin segmentation, physical illumination or photometry); CPU noise; fixed exposure with fixtures toggled, fill unchanged",
+    "seat1_on_off_luma_ratio": 2.649526015669642
+  },
+  "camera": [
+    {
+      "camera": "wide",
+      "seat": "01",
+      "head_ndc": [
+        0.4962182641029358,
+        0.6017820239067078,
+        7.184811592102051
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "02",
+      "head_ndc": [
+        0.5562519431114197,
+        0.5783573389053345,
+        6.322037696838379
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "03",
+      "head_ndc": [
+        0.6379131078720093,
+        0.543352484703064,
+        5.393160343170166
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "04",
+      "head_ndc": [
+        0.7532585263252258,
+        0.49350523948669434,
+        4.466570854187012
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "05",
+      "head_ndc": [
+        0.35041460394859314,
+        0.5703394412994385,
+        6.091288089752197
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "06",
+      "head_ndc": [
+        0.3952071964740753,
+        0.533700168132782,
+        5.191895961761475
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "07",
+      "head_ndc": [
+        0.4594142735004425,
+        0.48023611307144165,
+        4.271644115447998
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "08",
+      "head_ndc": [
+        0.5616843104362488,
+        0.3968178331851959,
+        3.346223831176758
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "wide",
+      "seat": "09",
+      "head_ndc": [
+        0.8072682023048401,
+        0.380197674036026,
+        3.2053465843200684
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "01",
+      "head_ndc": [
+        0.5069617629051208,
+        0.353391170501709,
+        2.839669704437256
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "02",
+      "head_ndc": [
+        0.41954442858695984,
+        0.4684872329235077,
+        3.8449106216430664
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "03",
+      "head_ndc": [
+        0.37005311250686646,
+        0.5358192920684814,
+        4.852295398712158
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "04",
+      "head_ndc": [
+        0.3395395576953888,
+        0.5794691443443298,
+        5.853946208953857
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "05",
+      "head_ndc": [
+        0.7887083888053894,
+        0.4595634937286377,
+        3.748033285140991
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "06",
+      "head_ndc": [
+        0.6584084033966064,
+        0.5302550792694092,
+        4.757138729095459
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "07",
+      "head_ndc": [
+        0.5736477375030518,
+        0.5761656165122986,
+        5.765677452087402
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "08",
+      "head_ndc": [
+        0.5133727192878723,
+        0.607938289642334,
+        6.7561140060424805
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "reverse",
+      "seat": "09",
+      "head_ndc": [
+        0.40394675731658936,
+        0.6130601167678833,
+        6.966837406158447
+      ],
+      "head_in_frame": true
+    },
+    {
+      "camera": "portrait",
+      "seat": 1,
+      "sample": 2,
+      "eye_ndc": [
+        0.5000003576278687,
+        0.6228962540626526,
+        0.8188440799713135
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        -1.8104602098464966,
+        0.16636675596237183,
+        1.3471697568893433
+      ],
+      "camera_target": [
+        -1.8025099039077759,
+        0.9863282442092896,
+        1.267169713973999
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 2,
+      "sample": 27,
+      "eye_ndc": [
+        0.49999991059303284,
+        0.6228966116905212,
+        0.8188440203666687
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        -0.6109562516212463,
+        0.1689683198928833,
+        1.3496555089950562
+      ],
+      "camera_target": [
+        -0.6035984754562378,
+        0.9889353513717651,
+        1.269655466079712
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 3,
+      "sample": 12,
+      "eye_ndc": [
+        0.5000001192092896,
+        0.6228960752487183,
+        0.8188439011573792
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        0.586641788482666,
+        0.17528831958770752,
+        1.3528048992156982
+      ],
+      "camera_target": [
+        0.5936787724494934,
+        0.995258092880249,
+        1.272804856300354
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 4,
+      "sample": 37,
+      "eye_ndc": [
+        0.4999998211860657,
+        0.622897207736969,
+        0.8188439011573792
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        1.78622567653656,
+        0.17290061712265015,
+        1.3524802923202515
+      ],
+      "camera_target": [
+        1.79317045211792,
+        0.9928711652755737,
+        1.2724802494049072
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 5,
+      "sample": 32,
+      "eye_ndc": [
+        0.5000003576278687,
+        0.6228969097137451,
+        0.8188439607620239
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        -1.7879540920257568,
+        -0.17666864395141602,
+        1.3549370765686035
+      ],
+      "camera_target": [
+        -1.7951819896697998,
+        -0.9966367483139038,
+        1.2749370336532593
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 6,
+      "sample": 7,
+      "eye_ndc": [
+        0.4999997615814209,
+        0.6228968501091003,
+        0.8188440799713135
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        -0.5886201858520508,
+        -0.16914862394332886,
+        1.3503154516220093
+      ],
+      "camera_target": [
+        -0.596337080001831,
+        -0.989112377166748,
+        1.270315408706665
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 7,
+      "sample": 42,
+      "eye_ndc": [
+        0.49999988079071045,
+        0.6228971481323242,
+        0.8188440203666687
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        0.6108692288398743,
+        -0.15910273790359497,
+        1.3441756963729858
+      ],
+      "camera_target": [
+        0.6031866073608398,
+        -0.9790667295455933,
+        1.2641756534576416
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 8,
+      "sample": 17,
+      "eye_ndc": [
+        0.49999988079071045,
+        0.6228964924812317,
+        0.8188439011573792
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        1.8098645210266113,
+        -0.162073016166687,
+        1.344838261604309
+      ],
+      "camera_target": [
+        1.8015714883804321,
+        -0.9820310473442078,
+        1.2648382186889648
+      ]
+    },
+    {
+      "camera": "portrait",
+      "seat": 9,
+      "sample": 22,
+      "eye_ndc": [
+        0.4999998211860657,
+        0.622896671295166,
+        0.818844199180603
+      ],
+      "head_in_frame": true,
+      "camera_pos": [
+        1.8805186748504639,
+        0.26518455147743225,
+        1.350730061531067
+      ],
+      "camera_target": [
+        2.6670005321502686,
+        0.03313615173101425,
+        1.2707300186157227
+      ]
+    }
+  ],
+  "glb": {
+    "sha256": "37e833c10d14f2539af9d03cd752f2e4d7febb54277cf3056d9726993d21c6da",
+    "bytes": 24945868,
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": 2160,
+        "duration_s": 9.033333333333333
+      }
+    ],
+    "skins": 9,
+    "mesh_nodes": 9,
+    "required_extensions": []
+  },
+  "end_fit": {
+    "y": -0.15,
+    "pitch": -32,
+    "failures": 0,
+    "palm_supported": 19
+  },
+  "first_pass_environment_pairs": 0,
+  "first_pass_palm_near_count": 0,
+  "refined_before_end_pairs": 390,
+  "replay_max_wrist_error_mm": 0.0050382674834738165,
+  "render_sha256": {
+    "face-seat-09.png": "8aad838cc7683c3fc707f8ec950ecd9dd9d3aa4183a2664c6a5625d1f371be77",
+    "face-seat-02.png": "9d380d0caa6d95b90c40a9b514490905b585d627efbe9e9689fcf886a826536c",
+    "boardroom-reverse.png": "70e4572d159ece7d81c6b39bee54ecbed8935c261ac37ecd3483fd07c855a01d",
+    "face-seat-04.png": "778d5567418b1cc0aff66d220fedf808d29596d2a628fd105621138b9f2fd094",
+    "face-seat-07.png": "6b2b3f12d52aad8f16f67f6a90a18ffd045aa4a900948e8791d9ca96a16ca099",
+    "face-seat-05.png": "0d36b732d5e47e6b6713e2c7f49e46f4392787bcb97edd1fd69545996192db5d",
+    "face-seat-01.png": "86aad7da17a17b452cef2e15056065232d1896fbfa4d4af1c566e272b02598b6",
+    "face-seat-03.png": "7aa6c4a39aab5c540fdc9c676eca5fab58447dc1017a15cc1d8ce8e6662d845c",
+    "face-seat-06.png": "29c37e2cf48a7cbd94de1a97e71da2d69aa18fa3048e663b13c61767547743f9",
+    "face-seat-08.png": "11a6c055c7a89bdfa2956b184e071c30bb0a0bbb49e0ebc100f76d50217aa50b",
+    "face-seat-01-light-off-control.png": "8eb1d5a2ab6ee0d64582909c72e2b5295be8f3e916f464fa7edfc48a4d9615f3",
+    "boardroom-wide.png": "45892fed94d01bded5c47220486ac0092199164c101b35568dedd01d10803ae8"
+  },
+  "motion_30hz": {
+    "frames": 271,
+    "rigs": 9,
+    "max_wrist_speed_m_s": 0.4690706161964477,
+    "max_head_step_deg": 17.753076731952618,
+    "packed_images": true,
+    "scope": "discrete reopened file trajectory; not visual naturalness proof"
+  },
+  "godot": {
+    "engine": {
+      "build": "official",
+      "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+      "hex": 264192,
+      "major": 4,
+      "minor": 8,
+      "patch": 0,
+      "status": "stable",
+      "string": "4.8-stable (official)",
+      "timestamp": 0
+    },
+    "skeletons": 9,
+    "skin_meshes": 9,
+    "animations": [
+      {
+        "length_s": 9.03333377838135,
+        "name": "Animation",
+        "tracks": 895
+      }
+    ],
+    "per_skeleton": [
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 111.53751611709595
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 112.59204149246193
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 111.23311519622803
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 112.35958337783791
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 111.37408018112205
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 112.17355728149391
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 111.33182048797596
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 111.76824569702093
+      },
+      {
+        "name": "Skeleton3D",
+        "bones": 80,
+        "right_hand_vertical_excursion_mm": 125.85419416427601
+      }
+    ],
+    "all_seats_move": true,
+    "scope": "headless GLB instantiate and AnimationPlayer seeking; no graphics/physics"
+  }
+}
