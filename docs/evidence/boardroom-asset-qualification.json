@@ -1,0 +1,1529 @@
+{
+  "date": "2027-01-01",
+  "scope": "engine-independent environmental asset intake, static render, GLB roundtrip and bounded neutral static chair contact",
+  "incremental_expenditure_usd": 0,
+  "tool_versions": {
+    "blender": "4.3.2",
+    "godot": "4.8.stable.official.6b1d9928d"
+  },
+  "poly_haven": {
+    "license": "CC0",
+    "license_url": "https://polyhaven.com/license",
+    "api_terms": "https://polyhaven.com/our-api",
+    "authors": {
+      "binder_notebook": {
+        "DaDrood": "All"
+      },
+      "black_walnut_veneer_02": {
+        "Jenelle van Heerden": "All"
+      },
+      "modern_ceiling_lamp_01": {
+        "James Ray Cock": "All"
+      },
+      "modern_coffee_table_01": {
+        "Amin": "All"
+      },
+      "modern_wooden_cabinet": {
+        "Patrik Pangerl": "All"
+      },
+      "white_plaster_02": {
+        "Rob Tuytel": "All"
+      }
+    },
+    "file_count": 30,
+    "bytes": 14339221,
+    "files": [
+      {
+        "asset": "modern_wooden_cabinet",
+        "path": "modern_wooden_cabinet_1k.gltf",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_wooden_cabinet/modern_wooden_cabinet_1k.gltf",
+        "bytes": 10960,
+        "publisher_md5": "623406579e948eb75ff52ec1498085c8",
+        "sha256": "9c0765063297018e854d11bc27da3cbab3c33904a3be2f5c15f46635df7e857f"
+      },
+      {
+        "asset": "modern_wooden_cabinet",
+        "path": "modern_wooden_cabinet.bin",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_wooden_cabinet/modern_wooden_cabinet.bin",
+        "bytes": 1170136,
+        "publisher_md5": "0a619e6311e6b04b92e9f226f3d0978d",
+        "sha256": "04e664a95f52c48d0caa8c3148ab7e4ad4a0554b37a2a5c0e39dc6ed6c46cafe"
+      },
+      {
+        "asset": "modern_wooden_cabinet",
+        "path": "textures/modern_wooden_cabinet_nor_gl_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_wooden_cabinet/modern_wooden_cabinet_nor_gl_1k.jpg",
+        "bytes": 430053,
+        "publisher_md5": "62477103e44ac1b2746c9bb201f89e06",
+        "sha256": "f08b3d0619a60e2eac19c9d9c0d7dc0e3eb75af2692d84b32ddfd12d857c15ab"
+      },
+      {
+        "asset": "modern_wooden_cabinet",
+        "path": "textures/modern_wooden_cabinet_arm_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_wooden_cabinet/modern_wooden_cabinet_arm_1k.jpg",
+        "bytes": 574020,
+        "publisher_md5": "bb821c89979d89ce2421df13af67fb07",
+        "sha256": "fad6df227ec6d431387b10bd244a0d087e89e6dce0b1c732df5c87f0a1def3f5"
+      },
+      {
+        "asset": "modern_wooden_cabinet",
+        "path": "textures/modern_wooden_cabinet_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_wooden_cabinet/modern_wooden_cabinet_diff_1k.jpg",
+        "bytes": 670353,
+        "publisher_md5": "9c7e897741dd9aea6382f04e710d739b",
+        "sha256": "e494b67439da73775413d6aaea369ae05a8ebd7705be8df08dbcd2ee4fd545e4"
+      },
+      {
+        "asset": "modern_ceiling_lamp_01",
+        "path": "modern_ceiling_lamp_01_1k.gltf",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+        "bytes": 6177,
+        "publisher_md5": "b85c212ffcc2cb9c74b9e68f314fec3b",
+        "sha256": "f88b5d0a81fa813457a77474e7e4e812f97ad5fac2109ba03ddb183274be3f8c"
+      },
+      {
+        "asset": "modern_ceiling_lamp_01",
+        "path": "textures/modern_ceiling_lamp_01_arm_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_arm_1k.jpg",
+        "bytes": 124022,
+        "publisher_md5": "6667aa4091a273a041715dccd3b83bc8",
+        "sha256": "f4c6a8e7c86b1deaaf0f74099539ff635063b63f594b0fadfc3ec8fac805df4e"
+      },
+      {
+        "asset": "modern_ceiling_lamp_01",
+        "path": "textures/modern_ceiling_lamp_01_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_diff_1k.jpg",
+        "bytes": 79705,
+        "publisher_md5": "7197acc141761c4c417023b9fb58db95",
+        "sha256": "c08bfbf7576a86a4a09d386ae9f0a92965fc652bf82f3a8dba1c796b1aa9e535"
+      },
+      {
+        "asset": "modern_ceiling_lamp_01",
+        "path": "modern_ceiling_lamp_01.bin",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_ceiling_lamp_01/modern_ceiling_lamp_01.bin",
+        "bytes": 146828,
+        "publisher_md5": "48b86e7e6db78e6d3dfd85b765c3ab68",
+        "sha256": "ae5140a64e12e639554158901a5e92340bb37c706096ff255804e3220fb96367"
+      },
+      {
+        "asset": "modern_ceiling_lamp_01",
+        "path": "textures/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+        "bytes": 79333,
+        "publisher_md5": "f3ebd90aa565968ce1faf25a03b1f912",
+        "sha256": "dd75bd21a901581325f5c363bd89b45430b8531cb27dead314cd087196a33c27"
+      },
+      {
+        "asset": "modern_coffee_table_01",
+        "path": "modern_coffee_table_01_1k.gltf",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_coffee_table_01/modern_coffee_table_01_1k.gltf",
+        "bytes": 2771,
+        "publisher_md5": "f1c079ab5bc307630258cf3b40910511",
+        "sha256": "a35d811da4c174d0c888f23353dda21501763dbf5505c66f57fef4b3f613e50c"
+      },
+      {
+        "asset": "modern_coffee_table_01",
+        "path": "modern_coffee_table_01.bin",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_coffee_table_01/modern_coffee_table_01.bin",
+        "bytes": 154864,
+        "publisher_md5": "6e8f65bff935af308eab9eff062f6daa",
+        "sha256": "b8fe0d49041b879a5d5962685a39e3daf009679f7b6a88ced1347e6dc6c0851e"
+      },
+      {
+        "asset": "modern_coffee_table_01",
+        "path": "textures/modern_coffee_table_01_rough_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_rough_1k.jpg",
+        "bytes": 403959,
+        "publisher_md5": "6ccbc448fa0e2bed32eac52511e84e2c",
+        "sha256": "8013b48b0ebb845907f840afcae9cbc915a5205ac82ed99cbba31771febacb0f"
+      },
+      {
+        "asset": "modern_coffee_table_01",
+        "path": "textures/modern_coffee_table_01_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_diff_1k.jpg",
+        "bytes": 410569,
+        "publisher_md5": "356014e027b59c21b3c99ac112e645f9",
+        "sha256": "069b89dd3ef03ddcbb7b2e6a124b1903aa7848394509121aa19f87bd0ef0218c"
+      },
+      {
+        "asset": "modern_coffee_table_01",
+        "path": "textures/modern_coffee_table_01_nor_gl_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_nor_gl_1k.jpg",
+        "bytes": 359134,
+        "publisher_md5": "d263e6131abc518760d6771390bc5066",
+        "sha256": "43e0d317d0f8418b130c0058c645225ee83b808b1dc0e5e7236bead3bdd77139"
+      },
+      {
+        "asset": "binder_notebook",
+        "path": "binder_notebook_1k.gltf",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/binder_notebook/binder_notebook_1k.gltf",
+        "bytes": 4309,
+        "publisher_md5": "8d05e6a6436c12169debc073692b7f5e",
+        "sha256": "714596552fad383ae3ca76d42038b03a20b6864d6ef5bc6d12620ac21fef1b1e"
+      },
+      {
+        "asset": "binder_notebook",
+        "path": "textures/binder_notebook_nor_gl_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/binder_notebook/binder_notebook_nor_gl_1k.jpg",
+        "bytes": 319694,
+        "publisher_md5": "51af6519e740f1e53d33b8eb09def5dd",
+        "sha256": "24b18d9792c3816337d7d09b30aed400a887747ea6beb04b23612b6e1210a29e"
+      },
+      {
+        "asset": "binder_notebook",
+        "path": "textures/binder_notebook_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/binder_notebook/binder_notebook_diff_1k.jpg",
+        "bytes": 533256,
+        "publisher_md5": "0c6bbb11b58934e7ed6b6a0729e20e8b",
+        "sha256": "8591cce815138bd737c252dc12a4d9bf41bceb499ace7dbfef0725e64dadda2d"
+      },
+      {
+        "asset": "binder_notebook",
+        "path": "textures/binder_notebook_arm_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/binder_notebook/binder_notebook_arm_1k.jpg",
+        "bytes": 507028,
+        "publisher_md5": "825aa742d0d2083656d8ebe636cde087",
+        "sha256": "c0bc38cd13e5ada9552c3a9b60f88c36acf9e672011d97d066a6c0148f01898a"
+      },
+      {
+        "asset": "binder_notebook",
+        "path": "binder_notebook.bin",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/binder_notebook/binder_notebook.bin",
+        "bytes": 525488,
+        "publisher_md5": "bade6e7ed1349d598b27018c61cf674d",
+        "sha256": "68e28e6fac708a6e172230c42debd990e48819566fa07f222415467b1034b9c0"
+      },
+      {
+        "asset": "black_walnut_veneer_02",
+        "path": "black_walnut_veneer_02_1k.gltf",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/1k/black_walnut_veneer_02/black_walnut_veneer_02_1k.gltf",
+        "bytes": 2862,
+        "publisher_md5": "d5f4e934ef52cd76be9641ba3f8f53e0",
+        "sha256": "0b764f369195193a5b98bc8034d6d7b59d28ee34bc6c6a0a96f80f2863821b49"
+      },
+      {
+        "asset": "black_walnut_veneer_02",
+        "path": "textures/black_walnut_veneer_02_nor_gl_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/black_walnut_veneer_02/black_walnut_veneer_02_nor_gl_1k.jpg",
+        "bytes": 401633,
+        "publisher_md5": "c0c6e98576374b8aae8d2a270de7725f",
+        "sha256": "34c8eb00bfbe8fcac0535f20c0150165be0212bb08715e9f556aec9f34795e1e"
+      },
+      {
+        "asset": "black_walnut_veneer_02",
+        "path": "textures/black_walnut_veneer_02_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/black_walnut_veneer_02/black_walnut_veneer_02_diff_1k.jpg",
+        "bytes": 578708,
+        "publisher_md5": "c3a69027cf0e76bd7c3b70307e5a69e7",
+        "sha256": "fb123dbccd477791ff911511f1483d0fa87b424f05da852d4c75b3dc19c92b45"
+      },
+      {
+        "asset": "black_walnut_veneer_02",
+        "path": "textures/black_walnut_veneer_02_arm_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/black_walnut_veneer_02/black_walnut_veneer_02_arm_1k.jpg",
+        "bytes": 625700,
+        "publisher_md5": "78d56dcf09fe99a89042a1c4223da40f",
+        "sha256": "3daff3268dde882f973a54eef53e58edff665ae61c9135c1630ea7bf92ac2ed9"
+      },
+      {
+        "asset": "black_walnut_veneer_02",
+        "path": "black_walnut_veneer_02.bin",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/8k/black_walnut_veneer_02/black_walnut_veneer_02.bin",
+        "bytes": 2369428,
+        "publisher_md5": "e0da98c39a480c773e416c175f5bdc1e",
+        "sha256": "40c381e663fd6f708bce799eb25145eefe422a57786cc7f06ec713bf64aeb66e"
+      },
+      {
+        "asset": "white_plaster_02",
+        "path": "white_plaster_02_1k.gltf",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/1k/white_plaster_02/white_plaster_02_1k.gltf",
+        "bytes": 2734,
+        "publisher_md5": "730057d40aa225e8ae086346bff57188",
+        "sha256": "e9ed9195cac807be1c984c934cdcea78edabe2bf4db7d81c81456bc4849737f2"
+      },
+      {
+        "asset": "white_plaster_02",
+        "path": "textures/white_plaster_02_nor_gl_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_gl_1k.jpg",
+        "bytes": 652310,
+        "publisher_md5": "55fc03203ebf1dc703a380fde93ff502",
+        "sha256": "eb572ca3630d5bfde72e2601b1f02412da23ca005cd19384dced8690be4cb783"
+      },
+      {
+        "asset": "white_plaster_02",
+        "path": "textures/white_plaster_02_diff_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg",
+        "bytes": 527219,
+        "publisher_md5": "7b10c2686bcfd76d1f309a20fd06b57e",
+        "sha256": "a1ebbe091bd1ae93d2abd5de8d69f9003a8d0ee6532bcf9a87c2492c97051f23"
+      },
+      {
+        "asset": "white_plaster_02",
+        "path": "textures/white_plaster_02_rough_1k.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_rough_1k.jpg",
+        "bytes": 295900,
+        "publisher_md5": "8b28f263360b8c4ddbdc4f7c650c4eeb",
+        "sha256": "4ff1fe957cd161b07f721fe6c28a9459c8c2e8ec65627a26c16e483a07c80d85"
+      },
+      {
+        "asset": "white_plaster_02",
+        "path": "white_plaster_02.bin",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/gltf/8k/white_plaster_02/white_plaster_02.bin",
+        "bytes": 2370068,
+        "publisher_md5": "b190db2e6640c1d43309afeeddbec980",
+        "sha256": "c224304c4a9b74e5804d6a76d5ceac785e0fe19d04d99813455961638dab90e6"
+      }
+    ]
+  },
+  "mint": {
+    "asset": "Executive Leather Office Chair",
+    "license": "CC0-1.0 publisher dedication; generated with Mint Modeler; no generator execution",
+    "source_url": "https://mint.gg/free-3d-models/executive-leather-office-chair",
+    "download_url": "https://mint.gg/free-3d-models/download/executive-leather-office-chair.glb",
+    "bytes": 1354832,
+    "sha256": "d6671893ce0571abbf863bc915f039c45b0882be1ee10b98cc65f6ce86cfd1f8",
+    "published_bytes_match": true,
+    "publisher_checksum_available": false
+  },
+  "tevy": {
+    "license": "CC0-1.0",
+    "assets": [
+      {
+        "asset": "office-chair",
+        "local": "assets/tevy-chair-lod0.glb",
+        "version": 1,
+        "license": "CC0-1.0",
+        "url": "https://tevy.dev/models/office-chair/v1/lod0.glb",
+        "bytes": 436548,
+        "sha256": "afb893f580fc71bcec661f0da12e5899c04c40786ee5c877bc7ef7c8d4de4087",
+        "declared_triangles": 9287,
+        "dimensions": {
+          "x": 0.652,
+          "y": 1.133,
+          "z": 0.672
+        }
+      },
+      {
+        "asset": "office-chair",
+        "local": "assets/tevy-chair-lod1.glb",
+        "version": 1,
+        "license": "CC0-1.0",
+        "url": "https://tevy.dev/models/office-chair/v1/lod1.glb",
+        "bytes": 161764,
+        "sha256": "5942d66ce042f81b503f76a1436a29c3a107e3e53b1ae88a61d305d4ec7d31e1",
+        "declared_triangles": 5189,
+        "dimensions": {
+          "x": 0.652,
+          "y": 1.133,
+          "z": 0.672
+        }
+      },
+      {
+        "asset": "office-chair",
+        "local": "assets/tevy-chair-lod2.glb",
+        "version": 1,
+        "license": "CC0-1.0",
+        "url": "https://tevy.dev/models/office-chair/v1/lod2.glb",
+        "bytes": 64672,
+        "sha256": "f5b1b5c87e7bd2c79a7c607c5b8cba4ed658deb212350e2f723803026d05858d",
+        "declared_triangles": 2521,
+        "dimensions": {
+          "x": 0.652,
+          "y": 1.133,
+          "z": 0.672
+        }
+      },
+      {
+        "asset": "meeting-room",
+        "local": "assets/tevy-meeting-room-lod0.glb",
+        "version": 2,
+        "license": "CC0-1.0",
+        "url": "https://tevy.dev/models/meeting-room/v2/lod0.glb",
+        "bytes": 1036196,
+        "sha256": "edaa76327139e17ee1601d4889dae9fa53a91f28fe894195d5229f1d9b7fed41",
+        "declared_triangles": 23632,
+        "dimensions": {
+          "x": 6.114,
+          "y": 3.08,
+          "z": 4.151
+        }
+      }
+    ],
+    "godot_direct_import_failures": 4,
+    "blender_lod0_failure": "EXT_meshopt_compression not available",
+    "status": "HELD; exact hashes match but required compression extensions incompatible with installed importers; no decoder installed"
+  },
+  "innerscene": {
+    "status": "STOPPED: responses explicitly marked BULK DOWNLOADS ARE NOT ALLOWED, no further download, processing or redistribution",
+    "assets": [
+      {
+        "source_url": "https://www.innerscene.com/tools/library/3d-parts/boat-shaped-conference-table-3600-10-seats-31bd9f22",
+        "bytes": 237664,
+        "response_sha256": "2c15ba15025b6bbc46ee011391a766999a7789d29ddd2373b85a50aa3fe4da8e"
+      },
+      {
+        "source_url": "https://www.innerscene.com/tools/library/3d-parts/vector-ergonomic-office-chair-ae299d68",
+        "bytes": 233344,
+        "response_sha256": "123676eae7af6464c342037289a73af87139247fa579cc2cc7ff12469014a6a5"
+      }
+    ]
+  },
+  "blender": [
+    {
+      "id": "modern_wooden_cabinet",
+      "source": "assets/modern_wooden_cabinet/modern_wooden_cabinet_1k.gltf",
+      "source_sha256": "9c0765063297018e854d11bc27da3cbab3c33904a3be2f5c15f46635df7e857f",
+      "import": {
+        "meshes": 3,
+        "triangles": 24976,
+        "uv_meshes": 3,
+        "materials": 1,
+        "min_xyz_m": [
+          -1.220000147819519,
+          -0.25,
+          1.6823410987854004e-05
+        ],
+        "max_xyz_m": [
+          1.2200002670288086,
+          0.27000001072883606,
+          0.680159330368042
+        ],
+        "size_xyz_m": [
+          2.440000534057617,
+          0.5199999809265137,
+          0.6801425218582153
+        ],
+        "mesh_triangles": [
+          [
+            "modern_wooden_cabinet_body",
+            18400
+          ],
+          [
+            "modern_wooden_cabinet_door_l",
+            3288
+          ],
+          [
+            "modern_wooden_cabinet_door_r",
+            3288
+          ]
+        ]
+      },
+      "glb": {
+        "bytes": 2856128,
+        "sha256": "fb7a09a4d300c7279e0d5bc97268a67c9ab6fd0f827a19ecb0af1592cefd231e",
+        "images": 3,
+        "material_slots": 1,
+        "extensions": []
+      },
+      "reimport": {
+        "meshes": 3,
+        "triangles": 24976,
+        "uv_meshes": 3,
+        "materials": 1,
+        "min_xyz_m": [
+          -1.220000147819519,
+          -0.25,
+          1.6823410987854004e-05
+        ],
+        "max_xyz_m": [
+          1.2200002670288086,
+          0.27000001072883606,
+          0.680159330368042
+        ],
+        "size_xyz_m": [
+          2.440000534057617,
+          0.5199999809265137,
+          0.6801425218582153
+        ],
+        "mesh_triangles": [
+          [
+            "modern_wooden_cabinet_body.001",
+            18400
+          ],
+          [
+            "modern_wooden_cabinet_door_l.001",
+            3288
+          ],
+          [
+            "modern_wooden_cabinet_door_r.001",
+            3288
+          ]
+        ]
+      },
+      "preview": "modern_wooden_cabinet.png"
+    },
+    {
+      "id": "modern_ceiling_lamp_01",
+      "source": "assets/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+      "source_sha256": "f88b5d0a81fa813457a77474e7e4e812f97ad5fac2109ba03ddb183274be3f8c",
+      "import": {
+        "meshes": 1,
+        "triangles": 5602,
+        "uv_meshes": 1,
+        "materials": 3,
+        "min_xyz_m": [
+          -0.21579641103744507,
+          -0.2173331081867218,
+          0.22109216451644897
+        ],
+        "max_xyz_m": [
+          0.21585291624069214,
+          0.2143276482820511,
+          1.1726436614990234
+        ],
+        "size_xyz_m": [
+          0.4316493272781372,
+          0.4316607713699341,
+          0.9515514969825745
+        ],
+        "mesh_triangles": [
+          [
+            "modern_ceiling_lamp_01",
+            5602
+          ]
+        ]
+      },
+      "glb": {
+        "bytes": 433764,
+        "sha256": "4895fc84ee3e5aa93d7b67f3cc8a59ebec383d28a45770fb6f2ff6cd5c752b19",
+        "images": 3,
+        "material_slots": 3,
+        "extensions": []
+      },
+      "reimport": {
+        "meshes": 1,
+        "triangles": 5602,
+        "uv_meshes": 1,
+        "materials": 3,
+        "min_xyz_m": [
+          -0.21579641103744507,
+          -0.2173331081867218,
+          0.22109216451644897
+        ],
+        "max_xyz_m": [
+          0.21585291624069214,
+          0.2143276482820511,
+          1.1726436614990234
+        ],
+        "size_xyz_m": [
+          0.4316493272781372,
+          0.4316607713699341,
+          0.9515514969825745
+        ],
+        "mesh_triangles": [
+          [
+            "modern_ceiling_lamp_01.001",
+            5602
+          ]
+        ]
+      },
+      "preview": "modern_ceiling_lamp_01.png"
+    },
+    {
+      "id": "modern_coffee_table_01",
+      "source": "assets/modern_coffee_table_01/modern_coffee_table_01_1k.gltf",
+      "source_sha256": "a35d811da4c174d0c888f23353dda21501763dbf5505c66f57fef4b3f613e50c",
+      "import": {
+        "meshes": 1,
+        "triangles": 4504,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.2999998927116394,
+          -0.601161003112793,
+          -0.00011512637138366699
+        ],
+        "max_xyz_m": [
+          0.3000001311302185,
+          0.6006690263748169,
+          0.3898848593235016
+        ],
+        "size_xyz_m": [
+          0.6000000238418579,
+          1.2018300294876099,
+          0.38999998569488525
+        ],
+        "mesh_triangles": [
+          [
+            "modern_coffee_table_01",
+            4504
+          ]
+        ]
+      },
+      "glb": {
+        "bytes": 1330352,
+        "sha256": "08c185cb7aa52d934ccfd9c42d04e42f4471eb93d6e7f6ca0098aaae6e33d5f8",
+        "images": 3,
+        "material_slots": 1,
+        "extensions": []
+      },
+      "reimport": {
+        "meshes": 1,
+        "triangles": 4504,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.2999998927116394,
+          -0.601161003112793,
+          -0.00011512637138366699
+        ],
+        "max_xyz_m": [
+          0.3000001311302185,
+          0.6006690263748169,
+          0.3898848593235016
+        ],
+        "size_xyz_m": [
+          0.6000000238418579,
+          1.2018300294876099,
+          0.38999998569488525
+        ],
+        "mesh_triangles": [
+          [
+            "modern_coffee_table_01.001",
+            4504
+          ]
+        ]
+      },
+      "preview": "modern_coffee_table_01.png"
+    },
+    {
+      "id": "binder_notebook",
+      "source": "assets/binder_notebook/binder_notebook_1k.gltf",
+      "source_sha256": "714596552fad383ae3ca76d42038b03a20b6864d6ef5bc6d12620ac21fef1b1e",
+      "import": {
+        "meshes": 2,
+        "triangles": 18077,
+        "uv_meshes": 2,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.15681171417236328,
+          -0.10034429281949997,
+          -0.0020946459844708443
+        ],
+        "max_xyz_m": [
+          0.42721712589263916,
+          0.09961403161287308,
+          0.023194780573248863
+        ],
+        "size_xyz_m": [
+          0.5840288400650024,
+          0.19995832443237305,
+          0.025289427489042282
+        ],
+        "mesh_triangles": [
+          [
+            "binder_notebook",
+            9021
+          ],
+          [
+            "binder_notebook_closed",
+            9056
+          ]
+        ]
+      },
+      "glb": {
+        "bytes": 1896600,
+        "sha256": "62c0151b0e5ea2ee28cc69a614feda8bddfb5b1c4d1529536848083ad75472e2",
+        "images": 3,
+        "material_slots": 1,
+        "extensions": []
+      },
+      "reimport": {
+        "meshes": 2,
+        "triangles": 18077,
+        "uv_meshes": 2,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.15681171417236328,
+          -0.10034429281949997,
+          -0.0020946459844708443
+        ],
+        "max_xyz_m": [
+          0.42721712589263916,
+          0.09961403161287308,
+          0.023194780573248863
+        ],
+        "size_xyz_m": [
+          0.5840288400650024,
+          0.19995832443237305,
+          0.025289427489042282
+        ],
+        "mesh_triangles": [
+          [
+            "binder_notebook.001",
+            9021
+          ],
+          [
+            "binder_notebook_closed.001",
+            9056
+          ]
+        ]
+      },
+      "preview": "binder_notebook.png"
+    },
+    {
+      "id": "black_walnut_veneer_02",
+      "source": "assets/black_walnut_veneer_02/black_walnut_veneer_02_1k.gltf",
+      "source_sha256": "0b764f369195193a5b98bc8034d6d7b59d28ee34bc6c6a0a96f80f2863821b49",
+      "import": {
+        "meshes": 1,
+        "triangles": 107390,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.5003345012664795,
+          -0.5003350377082825,
+          -0.5002990961074829
+        ],
+        "max_xyz_m": [
+          0.5003344416618347,
+          0.5003349781036377,
+          0.5003030896186829
+        ],
+        "size_xyz_m": [
+          1.000669002532959,
+          1.0006699562072754,
+          1.0006022453308105
+        ],
+        "mesh_triangles": [
+          [
+            "sphere_gltf",
+            107390
+          ]
+        ]
+      },
+      "glb": {
+        "bytes": 3977292,
+        "sha256": "df51e04ae97cf7e1997377fa363be5dd3d37b9cbc7a3d08827e893bceda08e81",
+        "images": 3,
+        "material_slots": 1,
+        "extensions": []
+      },
+      "reimport": {
+        "meshes": 1,
+        "triangles": 107390,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.5003345012664795,
+          -0.5003350377082825,
+          -0.5002990961074829
+        ],
+        "max_xyz_m": [
+          0.5003344416618347,
+          0.5003349781036377,
+          0.5003030896186829
+        ],
+        "size_xyz_m": [
+          1.000669002532959,
+          1.0006699562072754,
+          1.0006022453308105
+        ],
+        "mesh_triangles": [
+          [
+            "sphere_gltf.001",
+            107390
+          ]
+        ]
+      },
+      "preview": "black_walnut_veneer_02.png"
+    },
+    {
+      "id": "white_plaster_02",
+      "source": "assets/white_plaster_02/white_plaster_02_1k.gltf",
+      "source_sha256": "e9ed9195cac807be1c984c934cdcea78edabe2bf4db7d81c81456bc4849737f2",
+      "import": {
+        "meshes": 1,
+        "triangles": 107390,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.49935927987098694,
+          -0.5003306865692139,
+          -0.5012102127075195
+        ],
+        "max_xyz_m": [
+          0.4993591606616974,
+          0.5003525614738464,
+          0.5015833973884583
+        ],
+        "size_xyz_m": [
+          0.9987184405326843,
+          1.000683307647705,
+          1.002793550491333
+        ],
+        "mesh_triangles": [
+          [
+            "sphere_gltf",
+            107390
+          ]
+        ]
+      },
+      "glb": {
+        "bytes": 3847300,
+        "sha256": "ef004fc90ed82af36793670c2e90d1e1b16893187e6c0f637027ea363dc0fc5d",
+        "images": 3,
+        "material_slots": 1,
+        "extensions": []
+      },
+      "reimport": {
+        "meshes": 1,
+        "triangles": 107390,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.49935927987098694,
+          -0.5003306865692139,
+          -0.5012102127075195
+        ],
+        "max_xyz_m": [
+          0.4993591606616974,
+          0.5003525614738464,
+          0.5015833973884583
+        ],
+        "size_xyz_m": [
+          0.9987184405326843,
+          1.000683307647705,
+          1.002793550491333
+        ],
+        "mesh_triangles": [
+          [
+            "sphere_gltf.001",
+            107390
+          ]
+        ]
+      },
+      "preview": "white_plaster_02.png"
+    },
+    {
+      "id": "mint-chair",
+      "source": "assets/mint-chair.glb",
+      "source_sha256": "d6671893ce0571abbf863bc915f039c45b0882be1ee10b98cc65f6ce86cfd1f8",
+      "import": {
+        "meshes": 1,
+        "triangles": 19796,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.6068673729896545,
+          -0.598828911781311,
+          -0.9517503976821899
+        ],
+        "max_xyz_m": [
+          0.6060407757759094,
+          0.5862586498260498,
+          0.950431227684021
+        ],
+        "size_xyz_m": [
+          1.212908148765564,
+          1.1850875616073608,
+          1.902181625366211
+        ],
+        "mesh_triangles": [
+          [
+            "Mesh",
+            19796
+          ]
+        ]
+      },
+      "glb": {
+        "bytes": 1235972,
+        "sha256": "78099a23a2df7006c5d0a93ddf8c17da1d99910b6092141be1f6257383fe5645",
+        "images": 3,
+        "material_slots": 1,
+        "extensions": []
+      },
+      "reimport": {
+        "meshes": 1,
+        "triangles": 19796,
+        "uv_meshes": 1,
+        "materials": 1,
+        "min_xyz_m": [
+          -0.6068673729896545,
+          -0.598828911781311,
+          -0.9517503976821899
+        ],
+        "max_xyz_m": [
+          0.6060407757759094,
+          0.5862586498260498,
+          0.950431227684021
+        ],
+        "size_xyz_m": [
+          1.212908148765564,
+          1.1850875616073608,
+          1.902181625366211
+        ],
+        "mesh_triangles": [
+          [
+            "Mesh.001",
+            19796
+          ]
+        ]
+      },
+      "preview": "mint-chair.png"
+    }
+  ],
+  "godot": {
+    "assets": {
+      "binder_notebook": {
+        "materials": 1,
+        "mesh_instances": 2,
+        "meshes": [
+          {
+            "aabb_position": [
+              -0.156811714172363,
+              -0.00209464598447084,
+              -0.0996140316128731
+            ],
+            "aabb_size": [
+              0.365238666534424,
+              0.0178549438714981,
+              0.199958309531212
+            ],
+            "name": "binder_notebook",
+            "triangles": 9021
+          },
+          {
+            "aabb_position": [
+              0.256571561098099,
+              -0.00209464598447084,
+              -0.0996140316128731
+            ],
+            "aabb_size": [
+              0.17064556479454,
+              0.0252894274890423,
+              0.199958324432373
+            ],
+            "name": "binder_notebook_closed",
+            "triangles": 9056
+          }
+        ],
+        "status": "PASS",
+        "surfaces": 2,
+        "texture_resources": 3,
+        "triangles": 18077,
+        "uv_surfaces": 2
+      },
+      "black_walnut_veneer_02": {
+        "materials": 1,
+        "mesh_instances": 1,
+        "meshes": [
+          {
+            "aabb_position": [
+              -0.500334501266479,
+              -0.500299096107483,
+              -0.500334978103638
+            ],
+            "aabb_size": [
+              1.00066900253296,
+              1.00060224533081,
+              1.00066995620728
+            ],
+            "name": "sphere_gltf",
+            "triangles": 107390
+          }
+        ],
+        "status": "PASS",
+        "surfaces": 1,
+        "texture_resources": 3,
+        "triangles": 107390,
+        "uv_surfaces": 1
+      },
+      "mint-chair": {
+        "materials": 1,
+        "mesh_instances": 1,
+        "meshes": [
+          {
+            "aabb_position": [
+              -0.606867372989655,
+              -0.95175039768219,
+              -0.58625864982605
+            ],
+            "aabb_size": [
+              1.21290814876556,
+              1.90218162536621,
+              1.18508756160736
+            ],
+            "name": "Mesh",
+            "triangles": 19796
+          }
+        ],
+        "status": "PASS",
+        "surfaces": 1,
+        "texture_resources": 3,
+        "triangles": 19796,
+        "uv_surfaces": 1
+      },
+      "modern_ceiling_lamp_01": {
+        "materials": 3,
+        "mesh_instances": 1,
+        "meshes": [
+          {
+            "aabb_position": [
+              -0.215796411037445,
+              0.221092164516449,
+              -0.214327648282051
+            ],
+            "aabb_size": [
+              0.431649327278137,
+              0.951551496982574,
+              0.431660771369934
+            ],
+            "name": "modern_ceiling_lamp_01",
+            "triangles": 5602
+          }
+        ],
+        "status": "PASS",
+        "surfaces": 3,
+        "texture_resources": 3,
+        "triangles": 5602,
+        "uv_surfaces": 3
+      },
+      "modern_coffee_table_01": {
+        "materials": 1,
+        "mesh_instances": 1,
+        "meshes": [
+          {
+            "aabb_position": [
+              -0.299999892711639,
+              -0.000115126371383667,
+              -0.600669026374817
+            ],
+            "aabb_size": [
+              0.600000023841858,
+              0.389999985694885,
+              1.20183002948761
+            ],
+            "name": "modern_coffee_table_01",
+            "triangles": 4504
+          }
+        ],
+        "status": "PASS",
+        "surfaces": 1,
+        "texture_resources": 3,
+        "triangles": 4504,
+        "uv_surfaces": 1
+      },
+      "modern_wooden_cabinet": {
+        "materials": 1,
+        "mesh_instances": 3,
+        "meshes": [
+          {
+            "aabb_position": [
+              -1.22000014781952,
+              1.6823410987854e-05,
+              -0.270000010728836
+            ],
+            "aabb_size": [
+              2.44000053405762,
+              0.680142521858215,
+              0.519999980926514
+            ],
+            "name": "modern_wooden_cabinet_body",
+            "triangles": 18400
+          },
+          {
+            "aabb_position": [
+              -1.19998633861542,
+              0.16399759054184,
+              -0.112258851528168
+            ],
+            "aabb_size": [
+              1.1897166967392,
+              0.476318538188934,
+              0.352431863546371
+            ],
+            "name": "modern_wooden_cabinet_door_l",
+            "triangles": 3288
+          },
+          {
+            "aabb_position": [
+              0.0106536149978638,
+              0.16399759054184,
+              -0.112258762121201
+            ],
+            "aabb_size": [
+              1.18933320045471,
+              0.476318538188934,
+              0.3522127866745
+            ],
+            "name": "modern_wooden_cabinet_door_r",
+            "triangles": 3288
+          }
+        ],
+        "status": "PASS",
+        "surfaces": 3,
+        "texture_resources": 3,
+        "triangles": 24976,
+        "uv_surfaces": 3
+      },
+      "white_plaster_02": {
+        "materials": 1,
+        "mesh_instances": 1,
+        "meshes": [
+          {
+            "aabb_position": [
+              -0.499359279870987,
+              -0.50121021270752,
+              -0.500352561473846
+            ],
+            "aabb_size": [
+              0.998718440532684,
+              1.00279355049133,
+              1.00068330764771
+            ],
+            "name": "sphere_gltf",
+            "triangles": 107390
+          }
+        ],
+        "status": "PASS",
+        "surfaces": 1,
+        "texture_resources": 3,
+        "triangles": 107390,
+        "uv_surfaces": 1
+      }
+    },
+    "engine": {
+      "build": "official",
+      "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+      "hex": 264192,
+      "major": 4,
+      "minor": 8,
+      "patch": 0,
+      "status": "stable",
+      "string": "4.8-stable (official)",
+      "timestamp": 0
+    },
+    "mode": "headless import + instantiation; no graphical or physics test"
+  },
+  "chair_scale_probe": {
+    "source": "Mint Executive Leather Office Chair (generated original CC0, publisher claims)",
+    "uniform_scale": 0.5993118558174093,
+    "target_height_m": 1.14,
+    "bounds_xyz_m": [
+      0.7269102335727485,
+      0.7102370258530358,
+      1.14
+    ],
+    "floor_min_m": 0.0,
+    "top_ray_grid_m": [
+      [
+        null,
+        null,
+        null,
+        0.545,
+        0.551,
+        0.552,
+        0.552,
+        0.552,
+        0.551,
+        0.545,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        0.519,
+        0.525,
+        0.559,
+        0.563,
+        0.563,
+        0.564,
+        0.564,
+        0.563,
+        0.559,
+        0.525,
+        0.521,
+        null
+      ],
+      [
+        null,
+        0.542,
+        0.536,
+        0.557,
+        0.562,
+        0.562,
+        0.562,
+        0.562,
+        0.562,
+        0.557,
+        0.535,
+        0.542,
+        null
+      ],
+      [
+        0.698,
+        0.551,
+        0.543,
+        0.55,
+        0.556,
+        0.557,
+        0.557,
+        0.557,
+        0.556,
+        0.55,
+        0.542,
+        0.55,
+        0.698
+      ],
+      [
+        0.707,
+        0.554,
+        0.547,
+        0.532,
+        0.545,
+        0.546,
+        0.546,
+        0.546,
+        0.544,
+        0.533,
+        0.546,
+        0.554,
+        0.707
+      ],
+      [
+        0.709,
+        0.556,
+        0.55,
+        0.518,
+        0.531,
+        0.532,
+        0.532,
+        0.532,
+        0.531,
+        0.518,
+        0.55,
+        0.555,
+        0.709
+      ],
+      [
+        0.709,
+        0.556,
+        0.552,
+        0.517,
+        0.528,
+        0.529,
+        0.529,
+        0.529,
+        0.528,
+        0.517,
+        0.552,
+        0.556,
+        0.709
+      ],
+      [
+        0.708,
+        0.554,
+        0.551,
+        0.515,
+        0.524,
+        0.525,
+        0.525,
+        0.525,
+        0.523,
+        0.514,
+        0.551,
+        0.554,
+        0.708
+      ],
+      [
+        0.705,
+        0.685,
+        0.736,
+        0.508,
+        0.644,
+        0.653,
+        0.656,
+        0.655,
+        0.646,
+        0.507,
+        0.735,
+        0.689,
+        0.705
+      ],
+      [
+        0.616,
+        0.775,
+        0.856,
+        0.811,
+        0.79,
+        0.79,
+        0.82,
+        0.79,
+        0.79,
+        0.808,
+        0.856,
+        0.775,
+        0.615
+      ],
+      [
+        null,
+        0.796,
+        0.958,
+        0.98,
+        1.095,
+        1.099,
+        1.099,
+        1.1,
+        1.095,
+        0.978,
+        0.962,
+        0.799,
+        null
+      ],
+      [
+        null,
+        0.766,
+        1.082,
+        1.097,
+        1.13,
+        1.132,
+        1.132,
+        1.132,
+        1.13,
+        1.098,
+        1.082,
+        0.77,
+        null
+      ],
+      [
+        null,
+        null,
+        1.086,
+        1.114,
+        1.137,
+        1.139,
+        1.14,
+        1.139,
+        1.136,
+        1.114,
+        1.087,
+        null,
+        null
+      ]
+    ],
+    "xy_sample_coords_m": [
+      -0.3,
+      -0.25,
+      -0.2,
+      -0.15,
+      -0.1,
+      -0.05,
+      -0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "components": 753,
+    "largest_components": [
+      {
+        "vertices": 757,
+        "min": [
+          -0.2588541289603536,
+          0.23195695764826915,
+          0.42941075749204594
+        ],
+        "max": [
+          0.2586758058831374,
+          0.3551185129265179,
+          1.1311807235801785
+        ]
+      },
+      {
+        "vertices": 695,
+        "min": [
+          -0.27884542475566304,
+          -0.32260705814551616,
+          0.412394013507592
+        ],
+        "max": [
+          0.2791454519042085,
+          0.2511611242355541,
+          0.4307284264322048
+        ]
+      },
+      {
+        "vertices": 563,
+        "min": [
+          -0.28483803749357006,
+          -0.2538617257901655,
+          0.4292933400331498
+        ],
+        "max": [
+          -0.14607307007182457,
+          0.3452641982129589,
+          1.114733634666311
+        ]
+      },
+      {
+        "vertices": 506,
+        "min": [
+          0.19636224970946292,
+          -0.2525396630722627,
+          0.429319416925451
+        ],
+        "max": [
+          0.2842378760311684,
+          0.3386584212882699,
+          1.0907501809903026
+        ]
+      },
+      {
+        "vertices": 382,
+        "min": [
+          -0.3132050524871878,
+          -0.3205066180533064,
+          0.0716199346529749
+        ],
+        "max": [
+          0.3108523809750614,
+          0.26825615247956713,
+          0.08586213301834669
+        ]
+      },
+      {
+        "vertices": 368,
+        "min": [
+          -0.13868450413419953,
+          0.11373559817295051,
+          0.6782343919678409
+        ],
+        "max": [
+          0.13908457010040198,
+          0.20596435086399054,
+          0.9265970727199984
+        ]
+      },
+      {
+        "vertices": 334,
+        "min": [
+          -0.18222877055192516,
+          -0.30830398988359464,
+          0.523231129379489
+        ],
+        "max": [
+          0.17169601011640534,
+          -0.08098064594486463,
+          0.5639443383375564
+        ]
+      },
+      {
+        "vertices": 317,
+        "min": [
+          0.12616436300939243,
+          0.08185909785859893,
+          0.5040182824020271
+        ],
+        "max": [
+          0.2497782273428718,
+          0.27726680828364036,
+          1.109623849758997
+        ]
+      }
+    ]
+  },
+  "chair_static_fit": {
+    "scope": "one neutral static pose; projected posterior-skin points; surface intersections only, not volume or continuous animated contact",
+    "candidate_count": 181,
+    "sample_points": 62,
+    "best": {
+      "scale": 0.47,
+      "y_m": 0.3999999999999999,
+      "surface_pairs": 0,
+      "near_support_points": 6,
+      "min_gap_m": 0.002209573984146118,
+      "bounds_xyz_m": [
+        0.570066829919815,
+        0.5569911539554595,
+        0.8940253639221191
+      ]
+    },
+    "qualified": true,
+    "top5": [
+      {
+        "scale": 0.47,
+        "y_m": 0.3999999999999999,
+        "surface_pairs": 0,
+        "near_support_points": 6,
+        "min_gap_m": 0.002209573984146118,
+        "bounds_xyz_m": [
+          0.570066829919815,
+          0.5569911539554595,
+          0.8940253639221191
+        ]
+      },
+      {
+        "scale": 0.47,
+        "y_m": 0.42,
+        "surface_pairs": 0,
+        "near_support_points": 5,
+        "min_gap_m": 0.00031870603561401367,
+        "bounds_xyz_m": [
+          0.570066829919815,
+          0.5569911539554596,
+          0.8940253639221191
+        ]
+      },
+      {
+        "scale": 0.47,
+        "y_m": 0.38,
+        "surface_pairs": 0,
+        "near_support_points": 5,
+        "min_gap_m": 0.004709780216217041,
+        "bounds_xyz_m": [
+          0.570066829919815,
+          0.5569911539554597,
+          0.8940253639221191
+        ]
+      },
+      {
+        "scale": 0.47,
+        "y_m": 0.36,
+        "surface_pairs": 20,
+        "near_support_points": 3,
+        "min_gap_m": 0.008077055215835571,
+        "bounds_xyz_m": [
+          0.570066829919815,
+          0.5569911539554597,
+          0.8940253639221191
+        ]
+      },
+      {
+        "scale": 0.47,
+        "y_m": 0.33999999999999997,
+        "surface_pairs": 28,
+        "near_support_points": 0,
+        "min_gap_m": 0.010250896215438843,
+        "bounds_xyz_m": [
+          0.570066829919815,
+          0.5569911539554597,
+          0.8940253639221191
+        ]
+      }
+    ],
+    "derived_glb_sha256": "1bec2a78965a84fea7c8e036d4b17cb2cd0f51311dd17a4ab1acdf060b658fe0",
+    "verified_reimport": {
+      "derived_reimport_triangles": 19796,
+      "bounds_xyz_m": [
+        0.5700668096542358,
+        0.5569911599159241,
+        0.8940253853797913
+      ],
+      "floor_min_m": 0.0,
+      "triangle_pairs": 0,
+      "near_support_points": 6,
+      "min_gap_m": 0.0022095441818237305
+    }
+  },
+  "limits": [
+    "No target-engine graphical test, no interactive chair motion, no production scene or boardroom table acceptance",
+    "Material sphere meshes are shader sample geometry, not scene assets; original maps are the recommended handoff",
+    "PBR export retains image maps but cannot guarantee equivalent lighting or appearance across engines",
+    "No new source or runtime admission, no code installed or activated, no project dependencies",
+    "Optional repository screening helper NOT_RUN; only bounded static data, no upstream scripts; governance evaluation NOT_RUN due unavailable CLI and registration-closed hosted connection"
+  ]
+}

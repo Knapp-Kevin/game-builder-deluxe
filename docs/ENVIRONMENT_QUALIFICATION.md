@@ -51,3 +51,7 @@ Static selected environment meshes exported to GLB (5,218,388 bytes, SHA-256 rec
 ## Governance and evidence
 
 Research-only isolated scratch fixture and evidence; no publisher geometry or native scene, code, dependencies or runtime integrations admitted into toolkit. Documentation and machine receipt only. Baseline `fbd54b22976fe374d543c8ca453582bf271ba34a`; existing AGENTS/GOVERNANCE/SECURITY and architecture owner register read; Qortara CLI absent, hosted capability 403 registration-closed; aggregate and hosted governance evaluation NOT_RUN, no lifecycle seal or protected act. Feature freeze and downstream independence preserved. No CI requested; no architecture decision.
+
+## Additional realistic furniture and material qualification
+
+See [realistic meeting-room asset intake](BOARDROOM_ASSET_QUALIFICATION.md) for seven actual portable assets, three higher-fidelity furnishing/lighting candidates, separate notebook variants, two PBR surfaces, and a static chair-fit sweep and independent GLB reimport. Compressed catalogue assets remain held when native importer compatibility fails; acquisition-prohibited responses are stopped, not bypassed. Full conference-table, room, multi-character animation and target-renderer acceptance remain outstanding.
