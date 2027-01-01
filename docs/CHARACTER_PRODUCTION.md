@@ -57,3 +57,5 @@ Keep the originating project independent. Return generally reusable methods, ver
 ## Research and qualification queue
 
 See [character gaps in the capability crosswalk](CAPABILITY_COVERAGE.md#character-production-capability-gaps) and the [research matrix](../RESEARCH_MATRIX.md#character-production-research-leads). Prioritize an original, legally cleared, appropriately scoped example of mouth/eye articulation, independently skinned garments and a real animation-plus-export handoff; source references and earlier diagnostic cube/two-bone tests do not qualify these outcomes. These are proposed investigations, not authority to acquire assets, activate models/MCP, install tools, expand the manifest or implement product features.
+
+See the [zero-cost character tool qualification](CHARACTER_TOOL_QUALIFICATION.md) for ranked pattern, asset, material, rig and expression-capture leads and the executed native seam/skin/morph handoff diagnostics. These checks do not replace Gates V, A or P; explicitly bind and verify simultaneous imported clips.

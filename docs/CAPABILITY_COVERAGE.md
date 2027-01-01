@@ -83,3 +83,5 @@ January 1, 2027 — targeted workflow-gap observations, not additional source co
 | Real character interchange and qualification | P1 | Structural GLB and diagnostic export checks; no approved character-scale export/animation parity or visual runtime gate | Same accepted character and clips across candidate engines, compare material/groom/cloth/morph/skin fidelity and performance only at accepted quality |
 
 P0 here denotes a dependency for the stated project class, not a new global priority, source count, feature approval or claim of general interoperability. No project-specific asset, implementation or evidence is added.
+
+Follow-up, January 1: [zero-cost tool qualification](CHARACTER_TOOL_QUALIFICATION.md) records independently reviewed pattern and garment/material sources, automated rigging and facial capture leads, and five repeatable native Blender diagnostic checks including an inactive default morph clip on import. Actual tailored character, full collision/drape, realistic face, speech and target-engine acceptance remain outstanding. No source count or runtime promotion.

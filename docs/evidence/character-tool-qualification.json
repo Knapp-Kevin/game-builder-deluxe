@@ -1,0 +1,73 @@
+{
+  "date": "2027-01-01",
+  "scope": "native diagnostics only; no external acquisition/activation",
+  "environment": "Linux x86_64 / Blender 4.3.2",
+  "initial_run": {
+    "exit_code": 1,
+    "default_morph_value": 0,
+    "observation": "GLB contained weights channel; imported morph NLA track muted, no active shape-key action; default facial motion assertion failed"
+  },
+  "corrected_runs": [
+    {
+      "exit_code": 0,
+      "glb_sha256": "ec95990d5c48bae544bd5167c3e9d39877cf2c4adddd7fc5ceb1113e8d01f508",
+      "receipt_sha256": "1faec999b34635a752cf1760d06ef0ea5b1eefc607f7c4dc96523122d017cbdc"
+    },
+    {
+      "exit_code": 0,
+      "glb_sha256": "ec95990d5c48bae544bd5167c3e9d39877cf2c4adddd7fc5ceb1113e8d01f508",
+      "receipt_sha256": "1faec999b34635a752cf1760d06ef0ea5b1eefc607f7c4dc96523122d017cbdc"
+    }
+  ],
+  "receipt_byte_identical": true,
+  "glb_byte_identical": true,
+  "warning": "Optional Draco library absent; uncompressed GLB only.",
+  "result": {
+    "blender": "4.3.2",
+    "fixture": "original synthetic seam, two-bone sleeve and morph",
+    "checks": {
+      "native_seam_closure": {
+        "pass": true,
+        "initial_mean_m": 0.12,
+        "final_mean_m": 0.016483,
+        "frame": 40,
+        "reduction_pct": 86.26
+      },
+      "independent_garment_weight_transfer": {
+        "pass": true,
+        "garment_vertices": 144,
+        "max_weight_error": 0,
+        "max_normalization_error": 0
+      },
+      "skinned_garment_pose": {
+        "pass": true,
+        "max_vertex_motion_m": 0.70527,
+        "min_paired_vertex_separation_m": 0.037575,
+        "note": "Paired-vertex separation is not surface collision detection."
+      },
+      "glb_skin_and_morph_animation": {
+        "pass": true,
+        "skinned_nodes": 2,
+        "channel_paths": [
+          "rotation",
+          "scale",
+          "translation",
+          "weights"
+        ],
+        "bytes": 33032
+      },
+      "glb_reimport_motion": {
+        "pass": true,
+        "max_vertex_motion_m": 0.70527,
+        "morph_value": 1,
+        "default_morph_value": 0,
+        "binding": "explicit imported shape-key action",
+        "vertex_groups": 2,
+        "actions": 2
+      }
+    },
+    "script_sha256": "21448e891426643d6f73c4e7a07b7c05be7b3ca395e24886638d641d99fcfee4",
+    "pass": true
+  },
+  "limitations": "Synthetic two panels, separate cylindrical sleeve and morph. No visual human acceptance, no cloth collisions, no general fit, no target engine or speech qualification."
+}

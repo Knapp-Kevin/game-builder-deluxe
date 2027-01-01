@@ -660,3 +660,5 @@ January 1, 2027 — gap-driven leads, not newly admitted source scopes or execut
 | [Fab](https://www.fab.com/), other legitimate independently cleared asset libraries | Can ready-made apparel and motion satisfy project quality, format, cost and license constraints before authoring from scratch? | Asset discovery only. No asset or catalogue runtime admission; check per-listing terms and free/paid status; prioritize cost-compliant and permitted assets. |
 
 See [character production](docs/CHARACTER_PRODUCTION.md) for evaluation gates and [capability gaps](docs/CAPABILITY_COVERAGE.md#character-production-capability-gaps). No feature expansion or runtime activity is authorized by these entries.
+
+Follow-up: [zero-cost character tool qualification](docs/CHARACTER_TOOL_QUALIFICATION.md) adds pinned research for FreeSewing, GarmentCode, OpenSew-2, UniRig, SkinTokens and MediaPipe, free garment/material listings, and independently executed native Blender diagnostics. No external source admission or runtime activation.
