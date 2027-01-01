@@ -644,3 +644,19 @@ Stars not re-observed; exact source pins and grants inspected on admitted scopes
 | [GodotInputRecorder](https://github.com/bitwes/GodotInputRecorder/tree/c86544f0b4c8efbbd5bc80572265c36eef793546) | Not established | Held; no controlling LICENSE found, no runtime or asset admission. |
 | [Godot Input Helper](https://github.com/nathanhoad/godot_input_helper/tree/f2ea55d5a770478d397a91eea6c7851d7c331ebc) | MIT root and addon | Mixed artwork, editor update/download code and overlapping remapping scope; held. |
 | [godot-ci](https://github.com/abarichello/godot-ci/tree/22a1d65c9eeb61b560cf3b1782a0c8d553d54333) | MIT root | Build/publish container and actions require separately authorized downloads/credentials and no distinct bounded source subtree identified; reference only. |
+
+
+## Character production research leads
+
+January 1, 2027 — gap-driven leads, not newly admitted source scopes or executed tools. Exact release/rights, dependency, local resource, security, cost and output/export qualification remain separate. Existing pins, license holds and count totals are unchanged.
+
+| Lead / existing route | Differentiated question | Disposition / next evidence |
+|---|---|---|
+| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2), existing GameFactory-3A object generation routes | Can a general textured mesh be retopologized into a valid expression-ready original character? | Existing scoped source only; no model/runtime promotion. Check GPU prerequisites at the exact pin and evaluate identity/functional mouth and eyes, not just GLB import. |
+| [GameFactory-3A motion](https://github.com/OpenDCAI/GameFactory-3A), [Reverse Animate Anything](https://github.com/GameFXAI/reverse-animate-anything) | Can original motion be retargeted with physically credible rig and cloth deformation? | Existing scoped sources only; no automatic motion capture, skinning or facial animation acceptance. Maintain current held sources. |
+| [Blender](https://www.blender.org/), existing Blender skills, TextureCraft, OpenABF | Can an independently cleared garment be fitted with realistic layered geometry, materials and reproducible skin weights? | Existing separate authoring/diagnostic routes; apply original or independently cleared garment fixture when authorized. |
+| [MetaHuman](https://www.metahuman.com/), [Headshot](https://www.reallusion.com/character-creator/headshot/) | Does specialized topology materially improve realistic character identity and expression-ready anatomy over generic generation? | Official external research leads only. Proprietary/runtime terms, account/cloud, export, cost and portable output unqualified. No bundled code or asset; not a universal preference. |
+| [NVIDIA Audio2Face-3D](https://github.com/NVIDIA/Audio2Face-3D), existing Rhubarb/Three-VRM and Kokoro/Sonic Rift references | Can expressive facial performance be synchronized to the intended authorized voice with stable interaction and interruption? | Audio2Face external research lead, other existing scope/adapter dispositions unchanged. Verify exact weights, runtime rights and dependencies independently. |
+| [Fab](https://www.fab.com/), other legitimate independently cleared asset libraries | Can ready-made apparel and motion satisfy project quality, format, cost and license constraints before authoring from scratch? | Asset discovery only. No asset or catalogue runtime admission; check per-listing terms and free/paid status; prioritize cost-compliant and permitted assets. |
+
+See [character production](docs/CHARACTER_PRODUCTION.md) for evaluation gates and [capability gaps](docs/CAPABILITY_COVERAGE.md#character-production-capability-gaps). No feature expansion or runtime activity is authorized by these entries.

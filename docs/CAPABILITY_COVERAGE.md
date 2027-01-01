@@ -67,3 +67,19 @@ All 16 lifecycle domains retain coverage, but acceptance maturity is uneven. [Pr
 ## Official release packaging and representative performance (December 31)
 
 [Current evidence](GODOT_RELEASE_PERFORMANCE.md) qualifies 2/2 byte-identical official-template single-file Linux x86-64 2D exports and same-host smoke, plus an original integrated gameplay CPU diagnostic (2,160 measured ticks, six independent runs). Physical/human review, actual project GPU/frame-time and target budgets, clean-machine and other-platform distribution remain open. [Active build readiness](ACTIVE_BUILD_READINESS.md) identifies the repository as a reference, not an autonomous production integration. Inventory and feature freeze unchanged.
+
+
+## Character production capability gaps
+
+January 1, 2027 — targeted workflow-gap observations, not additional source coverage or runtime promotion. The existing counts and machine-readable crosswalk remain unchanged. The [character production workflow](CHARACTER_PRODUCTION.md) addresses the methodological gap; the following are proposed qualifications, subject to the current freeze and independent rights/runtime authorization.
+
+| Gap | Priority | Existing route / evidence boundary | Proposed distinguishing evidence |
+|---|---|---|---|
+| Specialized human creation / portrait-conditioned identity | P0 for realistic character-led work | General 3D generation and DCC source references, no identity-matched expression-ready human acceptance | Original cleared reference, multiple views and actual anatomical facial geometry; reviewer acceptance against the brief |
+| Budget-aware authored-asset sourcing | P0 for cost-constrained builds | Scoped generator and catalogue test references, external catalogue/download wrappers held; no qualified wardrobe catalogue | Independently cleared asset retrieval/manual referral, exact grant and cost, reproducible provenance and use in an isolated project |
+| Garment construction, fitting and skinning | P1 | Separate Blender authoring and limited geometric diagnostics; no fitted cloth/wardrobe runtime acceptance | Independent blazer/shirt or equivalent original layered garment meshes, realistic materials, weights, pose-range and seated/arm collision checks |
+| Hair/grooms and complex PBR export | P1 | Diagnostic four-map bake only; no character groom or multi-material parity | Independent hair/material representation with comparison under neutral and target scene lighting, actual reimport |
+| Full body/face/voice behavior | P1 | Retarget fixture, scoped motion/expression/lip timing source and bounded speech WAV adapter; no integrated character | Known rig mapping, editable facial/mouth/eye geometry, speech from intended authorized voice, gestures, interruption/recovery, interactive review |
+| Real character interchange and qualification | P1 | Structural GLB and diagnostic export checks; no approved character-scale export/animation parity or visual runtime gate | Same accepted character and clips across candidate engines, compare material/groom/cloth/morph/skin fidelity and performance only at accepted quality |
+
+P0 here denotes a dependency for the stated project class, not a new global priority, source count, feature approval or claim of general interoperability. No project-specific asset, implementation or evidence is added.

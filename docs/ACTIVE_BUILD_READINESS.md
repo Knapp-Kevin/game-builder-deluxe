@@ -19,7 +19,7 @@ See [engine starter evidence](ENGINE_STARTERS.md), [asset production evidence](P
 ## Using the repository during an active build
 
 1. Pin a reviewed main revision as a **reference checkout**, separate from the actual game repository. Read [AGENTS.md](../AGENTS.md), [the governance and licensing policy](../GOVERNANCE.md), and the [workflow evidence](WORKFLOW_REPRODUCTION.md). Validate source pins and licenses locally. Do not activate the curated upstream source references by default.
-2. Agree an original game brief, genre, target platform, controls, art direction, acceptance metrics and project-specific content rights. Choose **one** engine; start with the strongest verified route unless the game requires another.
+2. Agree an original game brief, genre, target platform, controls, art direction, acceptance metrics and project-specific content rights. Choose **one** production engine; start with the strongest verified route unless the game requires another. For character-led builds where rendering depends on asset fidelity, first compare isolated authoring candidates under the [character production playbook](CHARACTER_PRODUCTION.md). Select the production target after visual and motion acceptance and test the approved asset's actual export/runtime quality, rather than inferring a renderer decision from a diagnostic mesh. An authoring environment is not the shipping architecture.
 3. Use the existing factory to create a new project directory outside this checkout. For a Godot vertical slice:
    ```sh
    python pipelines/create_project.py --engine godot-2d --output ../my-original-game
