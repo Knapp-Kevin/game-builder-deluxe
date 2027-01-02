@@ -1,0 +1,463 @@
+{
+  "speed": {
+    "all": {
+      "actor_samples": 1692,
+      "rest_palms": [
+        3253,
+        3253
+      ],
+      "feet": [
+        3384,
+        3384
+      ],
+      "feet_range_mm": [
+        0.9996662847697735,
+        1.0001834016293287
+      ],
+      "seat": [
+        1692,
+        1692
+      ],
+      "environment_pairs": 0,
+      "table_pairs": 0,
+      "chair_pairs": 0,
+      "body_pairs": 0,
+      "peak_wrist_m_s": 0.3529389837570667,
+      "peak_wrist_accel_m_s2": 4.340068640700941,
+      "peak_foot_m_s": 8.387116956395082e-06,
+      "max_limb_length_variation_rig_units": 0.0010448172476635875
+    },
+    "profiles": {
+      "1": {
+        "actor_samples": 188,
+        "rest_palms": [
+          360,
+          360
+        ],
+        "feet": [
+          376,
+          376
+        ],
+        "feet_range_mm": [
+          0.9998019086197019,
+          1.000107149593532
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 0,
+        "table_pairs": 0,
+        "chair_pairs": 0,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.33928893341129246,
+        "peak_wrist_accel_m_s2": 3.484840764162848,
+        "peak_foot_m_s": 6.44722808980463e-06,
+        "max_limb_length_variation_rig_units": 0.0008194064507591747
+      },
+      "6": {
+        "actor_samples": 188,
+        "rest_palms": [
+          358,
+          358
+        ],
+        "feet": [
+          376,
+          376
+        ],
+        "feet_range_mm": [
+          0.9998019086197019,
+          1.000107149593532
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 0,
+        "table_pairs": 0,
+        "chair_pairs": 0,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.30144385667238066,
+        "peak_wrist_accel_m_s2": 4.113645504254271,
+        "peak_foot_m_s": 7.208220137624636e-06,
+        "max_limb_length_variation_rig_units": 0.0008578475356770809
+      },
+      "7": {
+        "actor_samples": 188,
+        "rest_palms": [
+          353,
+          353
+        ],
+        "feet": [
+          376,
+          376
+        ],
+        "feet_range_mm": [
+          0.9998021414503455,
+          1.0001834016293287
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 0,
+        "table_pairs": 0,
+        "chair_pairs": 0,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.3250022126681144,
+        "peak_wrist_accel_m_s2": 3.2059144100167374,
+        "peak_foot_m_s": 6.44722808980463e-06,
+        "max_limb_length_variation_rig_units": 0.0005617296947235673
+      }
+    }
+  },
+  "combined": {
+    "all": {
+      "actor_samples": 1692,
+      "rest_palms": [
+        3253,
+        3253
+      ],
+      "feet": [
+        2541,
+        3384
+      ],
+      "feet_range_mm": [
+        -9.816788136959076,
+        12.440092861652374
+      ],
+      "seat": [
+        1692,
+        1692
+      ],
+      "environment_pairs": 22383,
+      "table_pairs": 2064,
+      "chair_pairs": 13320,
+      "body_pairs": 0,
+      "peak_wrist_m_s": 0.3529389837570667,
+      "peak_wrist_accel_m_s2": 4.340068640700941,
+      "peak_foot_m_s": 0.00020942806769741622,
+      "max_limb_length_variation_rig_units": 0.0010448172476635875
+    },
+    "profiles": {
+      "1": {
+        "actor_samples": 188,
+        "rest_palms": [
+          360,
+          360
+        ],
+        "feet": [
+          188,
+          376
+        ],
+        "feet_range_mm": [
+          -6.44368352368474,
+          2.7609611861407757
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 13632,
+        "table_pairs": 1032,
+        "chair_pairs": 10344,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.3392978200949177,
+        "peak_wrist_accel_m_s2": 3.4862657061640796,
+        "peak_foot_m_s": 0.00015837908614830097,
+        "max_limb_length_variation_rig_units": 0.0008103225023425864
+      },
+      "6": {
+        "actor_samples": 188,
+        "rest_palms": [
+          358,
+          358
+        ],
+        "feet": [
+          0,
+          376
+        ],
+        "feet_range_mm": [
+          -5.256224889308214,
+          12.440092861652374
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 3069,
+        "table_pairs": 1032,
+        "chair_pairs": 0,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.30146266932514393,
+        "peak_wrist_accel_m_s2": 4.112893712756633,
+        "peak_foot_m_s": 0.00020942806769741622,
+        "max_limb_length_variation_rig_units": 0.0008652138560272249
+      },
+      "7": {
+        "actor_samples": 188,
+        "rest_palms": [
+          353,
+          353
+        ],
+        "feet": [
+          97,
+          376
+        ],
+        "feet_range_mm": [
+          -9.816788136959076,
+          10.144834406673908
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 5682,
+        "table_pairs": 0,
+        "chair_pairs": 2976,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.3249939727568121,
+        "peak_wrist_accel_m_s2": 3.205470561054426,
+        "peak_foot_m_s": 0.00015973599982829542,
+        "max_limb_length_variation_rig_units": 0.0005580576358497069
+      }
+    }
+  },
+  "corrected": {
+    "all": {
+      "actor_samples": 1692,
+      "rest_palms": [
+        3253,
+        3253
+      ],
+      "feet": [
+        2851,
+        3384
+      ],
+      "feet_range_mm": [
+        -2.328836126253009,
+        12.57612556219101
+      ],
+      "seat": [
+        1692,
+        1692
+      ],
+      "environment_pairs": 3696,
+      "table_pairs": 0,
+      "chair_pairs": 2504,
+      "body_pairs": 0,
+      "peak_wrist_m_s": 0.3529389837570667,
+      "peak_wrist_accel_m_s2": 4.340068640700941,
+      "peak_foot_m_s": 0.00020979416762721917,
+      "max_limb_length_variation_rig_units": 0.0010448172476635875
+    },
+    "profiles": {
+      "1": {
+        "actor_samples": 188,
+        "rest_palms": [
+          360,
+          360
+        ],
+        "feet": [
+          31,
+          376
+        ],
+        "feet_range_mm": [
+          9.631884284317493,
+          12.57612556219101
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 0,
+        "table_pairs": 0,
+        "chair_pairs": 0,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.33929219873808564,
+        "peak_wrist_accel_m_s2": 3.4861444632301315,
+        "peak_foot_m_s": 0.00016043506662481748,
+        "max_limb_length_variation_rig_units": 0.0008167048814975431
+      },
+      "6": {
+        "actor_samples": 188,
+        "rest_palms": [
+          358,
+          358
+        ],
+        "feet": [
+          188,
+          376
+        ],
+        "feet_range_mm": [
+          -2.328836126253009,
+          5.67518500611186
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 1192,
+        "table_pairs": 0,
+        "chair_pairs": 0,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.3014541129300598,
+        "peak_wrist_accel_m_s2": 4.1126525495971284,
+        "peak_foot_m_s": 0.00020979416762721917,
+        "max_limb_length_variation_rig_units": 0.0008689172570335302
+      },
+      "7": {
+        "actor_samples": 188,
+        "rest_palms": [
+          353,
+          353
+        ],
+        "feet": [
+          376,
+          376
+        ],
+        "feet_range_mm": [
+          5.992765538394451,
+          7.4134343303740025
+        ],
+        "seat": [
+          188,
+          188
+        ],
+        "environment_pairs": 2504,
+        "table_pairs": 0,
+        "chair_pairs": 2504,
+        "body_pairs": 0,
+        "peak_wrist_m_s": 0.3249930713355851,
+        "peak_wrist_accel_m_s2": 3.2054742494413673,
+        "peak_foot_m_s": 0.00016511024542077262,
+        "max_limb_length_variation_rig_units": 0.0005651596484916865
+      }
+    }
+  },
+  "scope": "Actual independently reopened Blender 4.3.2 scenes; 30Hz joint tracks, 10Hz skin samples. Diagnostic synthetic stress scale of same stock rig; no human naturalness or runtime acceptance.",
+  "baseline": {
+    "peak_wrist_m_s": 0.695512312567276,
+    "peak_vector_wrist_accel_m_s2": 13.946244091500729,
+    "rest_palms": [
+      3276,
+      3276
+    ],
+    "environment_pairs": 0
+  },
+  "profiles": {
+    "1": [
+      0.99,
+      0.91,
+      0.94
+    ],
+    "6": [
+      1.04,
+      1.08,
+      1.06
+    ],
+    "7": [
+      1.1,
+      0.88,
+      1.0
+    ]
+  },
+  "disposition": {
+    "speed_only": "PASS sampled speed and contact",
+    "diverse_anisometric_body_fit": "FAIL; partial mechanism; independent distinct body rigs not tested",
+    "art_naturalness": "NOT_RUN human acceptance",
+    "runtime": "NOT_RUN"
+  },
+  "cost_usd": 0,
+  "freeze": "docs and manual recipe only",
+  "source_sha256": {
+    "attention_v3": "726d81216fbd91490c75adadf679159d61df817550fbe952a2fd433735a2ca22",
+    "conversation": "53514538e9355954a5330f81c21447bd1687fe2a740f305543007ee53fe21e4b"
+  },
+  "artifact_sha256": {
+    "speed.blend": "aad2065952b86e73acb20ac62411ada666d9dabc7f4ab3b1140255cd4a1cf7d7",
+    "combined.blend": "0c7cf69328d5d7a738f0a07d972d2e359b47899cef4b8027ea40d681c002aa94",
+    "corrected.blend": "02d99e86952850b6266e5763e775ca604c4ecb34040a5841bd8a4d452f0c8341",
+    "speed-evaluation.json": "3feb3d982fbdeb9474054d97b3a1d587c4491b3a5beba72cc4d98304e2f21ff2",
+    "combined-evaluation.json": "b5e160f71c561418e247a0c47187c464dd858f465cf285da10636d2b4ff3efed",
+    "corrected-evaluation.json": "d74089d8eabc64b59de9232dff199d150c27aa6b472f587df130fa11895cc264",
+    "corrected-wide.png": "96a4b5d1eb5df946e4142b0668179b7fcfe31b1b8a722588d5ccf42c350adc5d",
+    "scaled-control.json": "24614129df3ffbb6c3009411f1301754b947783978d408c4decd79e7f3cbc81a",
+    "localize.json": "fc7ad94ca6c667a37581cb831d7dc01c16e07121dd156443440b75c0d6d481ca",
+    "localize-corrected.json": "42a4a634c4f7bfc59ff367899cc1b44bd56baded8666f5dd979244e5e76a2c65"
+  },
+  "corrected_targets": {
+    "chair_offsets": {
+      "1": {
+        "delta_m": [
+          0.0,
+          0.0,
+          -0.006
+        ],
+        "frame1_pairs": 0
+      },
+      "7": {
+        "delta_m": [
+          0.0,
+          0.0,
+          -0.002
+        ],
+        "frame1_pairs": 0
+      }
+    },
+    "skin_target_offsets_m": {
+      "1": {
+        "foot_l": [
+          0.0,
+          0.0,
+          0.00026043865364044905
+        ],
+        "foot_r": [
+          0.0,
+          0.0,
+          0.008201085031032562
+        ],
+        "hand_r": [
+          0.0,
+          0.0,
+          0.004000000189989805
+        ]
+      },
+      "6": {
+        "foot_l": [
+          0.0,
+          0.0,
+          -0.009343232028186321
+        ],
+        "foot_r": [
+          0.0,
+          0.0,
+          0.006757410243153572
+        ],
+        "hand_r": [
+          0.0,
+          0.0,
+          0.004000000189989805
+        ]
+      },
+      "7": {
+        "foot_l": [
+          0.0,
+          0.0,
+          -0.00714829470962286
+        ],
+        "foot_r": [
+          0.0,
+          0.0,
+          0.011436985805630684
+        ],
+        "hand_r": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "max_reach_mm": 0.023561049608029655
+  }
+}
