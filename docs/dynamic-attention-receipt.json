@@ -1,0 +1,1307 @@
+{
+  "date": "2027-01-01",
+  "incremental_cost_usd": 0,
+  "source_scene_sha256": "53514538e9355954a5330f81c21447bd1687fe2a740f305543007ee53fe21e4b",
+  "scope": "reopened diagnostic fixture, 10Hz actual geometry/30Hz joint tracks; not live or art acceptance",
+  "variants": {
+    "baseline": {
+      "samples": 188,
+      "seat_cases": 1692,
+      "open_eye_cases": 1615,
+      "direct_listener": {
+        "cases": 947,
+        "visible": 789,
+        "aligned": 321
+      },
+      "selected_open": {
+        "cases": 1615,
+        "visible": 1419,
+        "aligned": 563
+      },
+      "selected_settled": {
+        "cases": 0,
+        "visible": 0,
+        "aligned": 0
+      },
+      "shared_attention": {
+        "shared_A": {
+          "samples": 13,
+          "max_simultaneous_aligned": 0,
+          "samples_at_least_6": 0
+        },
+        "shared_B": {
+          "samples": 20,
+          "max_simultaneous_aligned": 0,
+          "samples_at_least_6": 0
+        }
+      },
+      "selection_reasons": {
+        "unchanged": 1692
+      },
+      "unresolved": 0,
+      "body_pairs": 0,
+      "environment_pairs": 0,
+      "rest_palms": 3206,
+      "rest_palms_pass": 3206,
+      "rest_palms_min_gap_mm": 2.0608901977539062,
+      "rest_palms_max_gap_mm": 9.947061538696289,
+      "seat_min_support": 6,
+      "sole_mm": [
+        0.9996662847697735,
+        1.0001073824241757
+      ],
+      "head_peak_deg_s": 63.334564493803065,
+      "head_p95_deg_s": 46.72381365993377,
+      "eye_peak_deg_s": 120.00890598152958,
+      "jaw_max_local_delta_deg": 0,
+      "gesture": [
+        {
+          "seat": 1,
+          "max_excursion_mm": 141.36220267007997,
+          "peaks": [
+            {
+              "t": 1.3,
+              "mm": 141.36220267007997
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 30.10788129585867,
+          "listener_right_wrist_peak_mm": 0.008937715987198815
+        },
+        {
+          "seat": 6,
+          "max_excursion_mm": 141.33051301895296,
+          "peaks": [
+            {
+              "t": 3.4,
+              "mm": 141.33051301895296
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 26.26055116703517,
+          "listener_right_wrist_peak_mm": 0.0083224819544349
+        },
+        {
+          "seat": 3,
+          "max_excursion_mm": 141.32514619741056,
+          "peaks": [
+            {
+              "t": 5.266666666666667,
+              "mm": 141.32514619741056
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 39.707941583224404,
+          "listener_right_wrist_peak_mm": 0.009417734283566268
+        },
+        {
+          "seat": 8,
+          "max_excursion_mm": 141.31916673766742,
+          "peaks": [
+            {
+              "t": 6.8,
+              "mm": 141.31916673766742
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 31.936337333332073,
+          "listener_right_wrist_peak_mm": 0.00828933261859364
+        },
+        {
+          "seat": 9,
+          "max_excursion_mm": 153.45390221607025,
+          "peaks": [
+            {
+              "t": 8.766666666666667,
+              "mm": 153.45390221607025
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 42.618297777661674,
+          "listener_right_wrist_peak_mm": 0.008587207061506274
+        },
+        {
+          "seat": 2,
+          "max_excursion_mm": 141.32718346594575,
+          "peaks": [
+            {
+              "t": 10.733333333333333,
+              "mm": 141.32718346594575
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 27.38084051647804,
+          "listener_right_wrist_peak_mm": 0.008649248056016324
+        },
+        {
+          "seat": 5,
+          "max_excursion_mm": 141.3354016247725,
+          "peaks": [
+            {
+              "t": 12.766666666666667,
+              "mm": 141.3354016247725
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 30.143999505262013,
+          "listener_right_wrist_peak_mm": 0.009260852897258642
+        },
+        {
+          "seat": 4,
+          "max_excursion_mm": 141.32657964913687,
+          "peaks": [
+            {
+              "t": 14.8,
+              "mm": 141.32657964913687
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 29.12419257919463,
+          "listener_right_wrist_peak_mm": 0.008613232090261592
+        },
+        {
+          "seat": 7,
+          "max_excursion_mm": 141.34659567313452,
+          "peaks": [
+            {
+              "t": 17.1,
+              "mm": 141.34659567313452
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 22.765424111854283,
+          "listener_right_wrist_peak_mm": 0.008478380979974316
+        }
+      ],
+      "listener_reactions": [],
+      "listener_lip_gap_abs_max_mm": 0.17070770263671875
+    },
+    "v1": {
+      "samples": 188,
+      "seat_cases": 1692,
+      "open_eye_cases": 1615,
+      "direct_listener": {
+        "cases": 947,
+        "visible": 789,
+        "aligned": 406
+      },
+      "selected_open": {
+        "cases": 1615,
+        "visible": 1615,
+        "aligned": 1414
+      },
+      "selected_settled": {
+        "cases": 1242,
+        "visible": 1242,
+        "aligned": 1209
+      },
+      "shared_attention": {
+        "shared_A": {
+          "samples": 13,
+          "max_simultaneous_aligned": 9,
+          "samples_at_least_6": 9
+        },
+        "shared_B": {
+          "samples": 20,
+          "max_simultaneous_aligned": 9,
+          "samples_at_least_6": 16
+        }
+      },
+      "selection_reasons": {
+        "preferred": 1282,
+        "fallback": 6,
+        "retained_fallback": 404
+      },
+      "unresolved": 0,
+      "body_pairs": 0,
+      "environment_pairs": 33484,
+      "rest_palms": 3276,
+      "rest_palms_pass": 2510,
+      "rest_palms_min_gap_mm": -9.880542755126953,
+      "rest_palms_max_gap_mm": 15.49220085144043,
+      "seat_min_support": 6,
+      "sole_mm": [
+        0.9996662847697735,
+        1.0001073824241757
+      ],
+      "head_peak_deg_s": 85.00085945325966,
+      "head_p95_deg_s": 85.00016178125158,
+      "eye_peak_deg_s": 180.03723860146786,
+      "jaw_max_local_delta_deg": 0,
+      "gesture": [
+        {
+          "seat": 1,
+          "max_excursion_mm": 141.88902669875722,
+          "peaks": [
+            {
+              "t": 1.2,
+              "mm": 141.88902669875722
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 5.512429113396929,
+          "listener_right_wrist_peak_mm": 9.631180862820925
+        },
+        {
+          "seat": 6,
+          "max_excursion_mm": 100.43446332769558,
+          "peaks": [
+            {
+              "t": 3.4,
+              "mm": 100.43446332769558
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 3.3266226657603326,
+          "listener_right_wrist_peak_mm": 9.895130511084801
+        },
+        {
+          "seat": 3,
+          "max_excursion_mm": 141.3970535794305,
+          "peaks": [
+            {
+              "t": 5.233333333333333,
+              "mm": 141.3970535794305
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 7.892247809400513,
+          "listener_right_wrist_peak_mm": 9.986761565067006
+        },
+        {
+          "seat": 8,
+          "max_excursion_mm": 94.00788666590267,
+          "peaks": [
+            {
+              "t": 6.433333333333334,
+              "mm": 94.00788666590267
+            },
+            {
+              "t": 7.2,
+              "mm": 90.1668684320054
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 9.39771200199963,
+          "listener_right_wrist_peak_mm": 9.220935076682663
+        },
+        {
+          "seat": 9,
+          "max_excursion_mm": 7.320349999184079,
+          "peaks": [],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 7.320349999184079,
+          "listener_right_wrist_peak_mm": 9.177290546433547
+        },
+        {
+          "seat": 2,
+          "max_excursion_mm": 137.2862216441492,
+          "peaks": [
+            {
+              "t": 10.633333333333333,
+              "mm": 137.2862216441492
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 1.7229620835551005,
+          "listener_right_wrist_peak_mm": 9.630910124289944
+        },
+        {
+          "seat": 5,
+          "max_excursion_mm": 100.15626579997834,
+          "peaks": [
+            {
+              "t": 12.366666666666667,
+              "mm": 100.15626579997834
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 7.076539619986058,
+          "listener_right_wrist_peak_mm": 9.895387367716419
+        },
+        {
+          "seat": 4,
+          "max_excursion_mm": 141.3016120557665,
+          "peaks": [
+            {
+              "t": 14.733333333333333,
+              "mm": 141.3016120557665
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 7.43440571035356,
+          "listener_right_wrist_peak_mm": 9.663285567585117
+        },
+        {
+          "seat": 7,
+          "max_excursion_mm": 140.27559369135645,
+          "peaks": [
+            {
+              "t": 16.333333333333332,
+              "mm": 114.78914764251823
+            },
+            {
+              "t": 17.533333333333335,
+              "mm": 140.27559369135645
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 1.1170033933339452,
+          "listener_right_wrist_peak_mm": 9.221256455808158
+        }
+      ],
+      "listener_reactions": [
+        {
+          "turn": 0,
+          "seat": 4,
+          "start": 0.8,
+          "end": 1.35,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 3.526174114587967,
+          "brow_local_delta_mm": 1.31701160104703,
+          "listener_only": true
+        },
+        {
+          "turn": 1,
+          "seat": 1,
+          "start": 2.8016875000000003,
+          "end": 3.3516875000000006,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 4.995285272279945,
+          "brow_local_delta_mm": 1.5548947342617145,
+          "listener_only": true
+        },
+        {
+          "turn": 2,
+          "seat": 8,
+          "start": 5.1033125,
+          "end": 5.6533125,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 5.527366325989501,
+          "brow_local_delta_mm": 1.792046911471411,
+          "listener_only": true
+        },
+        {
+          "turn": 3,
+          "seat": 5,
+          "start": 6.5333125,
+          "end": 7.0833125,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 20.66391314770335,
+          "brow_local_delta_mm": 1.3170265361130131,
+          "listener_only": true
+        },
+        {
+          "turn": 4,
+          "seat": 7,
+          "start": 8.435,
+          "end": 8.985000000000001,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 5.615847108715158,
+          "brow_local_delta_mm": 1.5549159430942339,
+          "listener_only": true
+        },
+        {
+          "turn": 5,
+          "seat": 1,
+          "start": 10.203312500000001,
+          "end": 10.753312500000002,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 5.739086625695901,
+          "brow_local_delta_mm": 1.792046911471411,
+          "listener_only": true
+        },
+        {
+          "turn": 6,
+          "seat": 6,
+          "start": 12.3,
+          "end": 12.850000000000001,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 4.251377932892597,
+          "brow_local_delta_mm": 1.31701160104703,
+          "listener_only": true
+        },
+        {
+          "turn": 7,
+          "seat": 5,
+          "start": 14.3016875,
+          "end": 14.8516875,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 5.37299734088555,
+          "brow_local_delta_mm": 1.5548947342617145,
+          "listener_only": true
+        },
+        {
+          "turn": 8,
+          "seat": 9,
+          "start": 16.37,
+          "end": 16.92,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 18.069627880074613,
+          "brow_local_delta_mm": 1.7920185337058712,
+          "listener_only": true
+        }
+      ],
+      "listener_lip_gap_abs_max_mm": 0.17070770263671875
+    },
+    "v2": {
+      "samples": 188,
+      "seat_cases": 1692,
+      "open_eye_cases": 1615,
+      "direct_listener": {
+        "cases": 947,
+        "visible": 789,
+        "aligned": 406
+      },
+      "selected_open": {
+        "cases": 1615,
+        "visible": 1615,
+        "aligned": 1414
+      },
+      "selected_settled": {
+        "cases": 1242,
+        "visible": 1242,
+        "aligned": 1209
+      },
+      "shared_attention": {
+        "shared_A": {
+          "samples": 13,
+          "max_simultaneous_aligned": 9,
+          "samples_at_least_6": 9
+        },
+        "shared_B": {
+          "samples": 20,
+          "max_simultaneous_aligned": 9,
+          "samples_at_least_6": 16
+        }
+      },
+      "selection_reasons": {
+        "preferred": 1282,
+        "fallback": 6,
+        "retained_fallback": 404
+      },
+      "unresolved": 0,
+      "body_pairs": 0,
+      "environment_pairs": 0,
+      "rest_palms": 3276,
+      "rest_palms_pass": 3276,
+      "rest_palms_min_gap_mm": 2.228677272796631,
+      "rest_palms_max_gap_mm": 9.932219982147217,
+      "seat_min_support": 6,
+      "sole_mm": [
+        0.9996662847697735,
+        1.0001073824241757
+      ],
+      "head_peak_deg_s": 85.0009168832071,
+      "head_p95_deg_s": 85.0001548001706,
+      "eye_peak_deg_s": 180.0350032582761,
+      "jaw_max_local_delta_deg": 0,
+      "gesture": [
+        {
+          "seat": 1,
+          "max_excursion_mm": 141.36245968453255,
+          "peaks": [
+            {
+              "t": 1.0333333333333334,
+              "mm": 141.36245968453255
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0006107658604359387,
+          "listener_right_wrist_peak_mm": 0.008810405278312238
+        },
+        {
+          "seat": 6,
+          "max_excursion_mm": 100.53067977174601,
+          "peaks": [
+            {
+              "t": 3.4,
+              "mm": 100.53067977174601
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.00032646808475563893,
+          "listener_right_wrist_peak_mm": 0.008328882715722354
+        },
+        {
+          "seat": 3,
+          "max_excursion_mm": 141.32494015400695,
+          "peaks": [
+            {
+              "t": 5.1,
+              "mm": 141.32494015400695
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0005331201499700045,
+          "listener_right_wrist_peak_mm": 0.009408487448341428
+        },
+        {
+          "seat": 8,
+          "max_excursion_mm": 95.66415792047312,
+          "peaks": [
+            {
+              "t": 6.433333333333334,
+              "mm": 95.66415792047312
+            },
+            {
+              "t": 7.2,
+              "mm": 86.62019216229464
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0004951133646320149,
+          "listener_right_wrist_peak_mm": 0.008252606934939141
+        },
+        {
+          "seat": 9,
+          "max_excursion_mm": 0.0003478711107352004,
+          "peaks": [],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0003478711107352004,
+          "listener_right_wrist_peak_mm": 0.008605804398676236
+        },
+        {
+          "seat": 2,
+          "max_excursion_mm": 136.6811134486707,
+          "peaks": [
+            {
+              "t": 10.6,
+              "mm": 136.6811134486707
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.00043800289799866284,
+          "listener_right_wrist_peak_mm": 0.00862518547244536
+        },
+        {
+          "seat": 5,
+          "max_excursion_mm": 100.4450073940606,
+          "peaks": [
+            {
+              "t": 12.366666666666667,
+              "mm": 100.4450073940606
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0005364418029785156,
+          "listener_right_wrist_peak_mm": 0.009093029947445668
+        },
+        {
+          "seat": 4,
+          "max_excursion_mm": 141.32650176693537,
+          "peaks": [
+            {
+              "t": 14.833333333333334,
+              "mm": 141.32650176693537
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.00034240261593687703,
+          "listener_right_wrist_peak_mm": 0.008666482555427051
+        },
+        {
+          "seat": 7,
+          "max_excursion_mm": 141.34119421452363,
+          "peaks": [
+            {
+              "t": 16.333333333333332,
+              "mm": 114.37027315757909
+            },
+            {
+              "t": 17.466666666666665,
+              "mm": 141.34119421452363
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0005196212462831347,
+          "listener_right_wrist_peak_mm": 0.008444528936588687
+        }
+      ],
+      "listener_reactions": [
+        {
+          "turn": 0,
+          "seat": 4,
+          "start": 0.8,
+          "end": 1.35,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 3.526174114587967,
+          "brow_local_delta_mm": 1.31701160104703,
+          "listener_only": true
+        },
+        {
+          "turn": 1,
+          "seat": 1,
+          "start": 2.8016875000000003,
+          "end": 3.3516875000000006,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 4.993436352642667,
+          "brow_local_delta_mm": 1.5548947342617145,
+          "listener_only": true
+        },
+        {
+          "turn": 2,
+          "seat": 8,
+          "start": 5.1033125,
+          "end": 5.6533125,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 5.542649363918283,
+          "brow_local_delta_mm": 1.792046911471411,
+          "listener_only": true
+        },
+        {
+          "turn": 3,
+          "seat": 5,
+          "start": 6.5333125,
+          "end": 7.0833125,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 20.663616391085537,
+          "brow_local_delta_mm": 1.3170265361130131,
+          "listener_only": true
+        },
+        {
+          "turn": 4,
+          "seat": 7,
+          "start": 8.435,
+          "end": 8.985000000000001,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 5.60646357829622,
+          "brow_local_delta_mm": 1.5549159430942339,
+          "listener_only": true
+        },
+        {
+          "turn": 5,
+          "seat": 1,
+          "start": 10.203312500000001,
+          "end": 10.753312500000002,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 5.739318387534794,
+          "brow_local_delta_mm": 1.792046911471411,
+          "listener_only": true
+        },
+        {
+          "turn": 6,
+          "seat": 6,
+          "start": 12.3,
+          "end": 12.850000000000001,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 4.251352945173432,
+          "brow_local_delta_mm": 1.31701160104703,
+          "listener_only": true
+        },
+        {
+          "turn": 7,
+          "seat": 5,
+          "start": 14.3016875,
+          "end": 14.8516875,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 5.373517198039826,
+          "brow_local_delta_mm": 1.5548947342617145,
+          "listener_only": true
+        },
+        {
+          "turn": 8,
+          "seat": 9,
+          "start": 16.37,
+          "end": 16.92,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 18.072784760900777,
+          "brow_local_delta_mm": 1.7920185337058712,
+          "listener_only": true
+        }
+      ],
+      "listener_lip_gap_abs_max_mm": 0.17070770263671875
+    },
+    "v3": {
+      "samples": 188,
+      "seat_cases": 1692,
+      "open_eye_cases": 1615,
+      "direct_listener": {
+        "cases": 947,
+        "visible": 789,
+        "aligned": 374
+      },
+      "selected_open": {
+        "cases": 1615,
+        "visible": 1615,
+        "aligned": 1353
+      },
+      "selected_settled": {
+        "cases": 1242,
+        "visible": 1242,
+        "aligned": 1191
+      },
+      "shared_attention": {
+        "shared_A": {
+          "samples": 13,
+          "max_simultaneous_aligned": 8,
+          "samples_at_least_6": 7
+        },
+        "shared_B": {
+          "samples": 20,
+          "max_simultaneous_aligned": 9,
+          "samples_at_least_6": 15
+        }
+      },
+      "selection_reasons": {
+        "preferred": 1282,
+        "fallback": 6,
+        "retained_fallback": 404
+      },
+      "unresolved": 0,
+      "body_pairs": 0,
+      "environment_pairs": 0,
+      "rest_palms": 3276,
+      "rest_palms_pass": 3276,
+      "rest_palms_min_gap_mm": 2.228677272796631,
+      "rest_palms_max_gap_mm": 9.932219982147217,
+      "seat_min_support": 6,
+      "sole_mm": [
+        0.9996662847697735,
+        1.0001073824241757
+      ],
+      "head_peak_deg_s": 85.00082140590949,
+      "head_p95_deg_s": 85.00019622737652,
+      "eye_peak_deg_s": 180.04399176548267,
+      "jaw_max_local_delta_deg": 0,
+      "gesture": [
+        {
+          "seat": 1,
+          "max_excursion_mm": 141.36245968453255,
+          "peaks": [
+            {
+              "t": 1.0333333333333334,
+              "mm": 141.36245968453255
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0006107658604359387,
+          "listener_right_wrist_peak_mm": 0.008810405278312238
+        },
+        {
+          "seat": 6,
+          "max_excursion_mm": 100.53067977174601,
+          "peaks": [
+            {
+              "t": 3.4,
+              "mm": 100.53067977174601
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.00032646808475563893,
+          "listener_right_wrist_peak_mm": 0.008328882715722354
+        },
+        {
+          "seat": 3,
+          "max_excursion_mm": 141.32494015400695,
+          "peaks": [
+            {
+              "t": 5.1,
+              "mm": 141.32494015400695
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0005331201499700045,
+          "listener_right_wrist_peak_mm": 0.009408487448341428
+        },
+        {
+          "seat": 8,
+          "max_excursion_mm": 95.66415792047312,
+          "peaks": [
+            {
+              "t": 6.433333333333334,
+              "mm": 95.66415792047312
+            },
+            {
+              "t": 7.2,
+              "mm": 86.62019216229464
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0004951133646320149,
+          "listener_right_wrist_peak_mm": 0.008252606934939141
+        },
+        {
+          "seat": 9,
+          "max_excursion_mm": 0.0003478711107352004,
+          "peaks": [],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0003478711107352004,
+          "listener_right_wrist_peak_mm": 0.008605804398676236
+        },
+        {
+          "seat": 2,
+          "max_excursion_mm": 136.6811134486707,
+          "peaks": [
+            {
+              "t": 10.6,
+              "mm": 136.6811134486707
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.00043800289799866284,
+          "listener_right_wrist_peak_mm": 0.00862518547244536
+        },
+        {
+          "seat": 5,
+          "max_excursion_mm": 100.4450073940606,
+          "peaks": [
+            {
+              "t": 12.366666666666667,
+              "mm": 100.4450073940606
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0005364418029785156,
+          "listener_right_wrist_peak_mm": 0.009093029947445668
+        },
+        {
+          "seat": 4,
+          "max_excursion_mm": 141.32650176693537,
+          "peaks": [
+            {
+              "t": 14.833333333333334,
+              "mm": 141.32650176693537
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.00034240261593687703,
+          "listener_right_wrist_peak_mm": 0.008666482555427051
+        },
+        {
+          "seat": 7,
+          "max_excursion_mm": 141.34119421452363,
+          "peaks": [
+            {
+              "t": 16.333333333333332,
+              "mm": 114.37027315757909
+            },
+            {
+              "t": 17.466666666666665,
+              "mm": 141.34119421452363
+            }
+          ],
+          "peaks_inside_audio": true,
+          "post_audio_max_mm": 0.0005196212462831347,
+          "listener_right_wrist_peak_mm": 0.008444528936588687
+        }
+      ],
+      "listener_reactions": [
+        {
+          "turn": 0,
+          "seat": 4,
+          "start": 0.8,
+          "end": 1.35,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 3.4810058308423706,
+          "brow_local_delta_mm": 1.31701160104703,
+          "listener_only": true
+        },
+        {
+          "turn": 1,
+          "seat": 1,
+          "start": 2.8016875000000003,
+          "end": 3.3516875000000006,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 4.97288478274357,
+          "brow_local_delta_mm": 1.5548947342617145,
+          "listener_only": true
+        },
+        {
+          "turn": 2,
+          "seat": 8,
+          "start": 5.1033125,
+          "end": 5.6533125,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 5.570453324896713,
+          "brow_local_delta_mm": 1.792046911471411,
+          "listener_only": true
+        },
+        {
+          "turn": 3,
+          "seat": 5,
+          "start": 6.5333125,
+          "end": 7.0833125,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 22.83560078344755,
+          "brow_local_delta_mm": 1.3170265361130131,
+          "listener_only": true
+        },
+        {
+          "turn": 4,
+          "seat": 7,
+          "start": 8.435,
+          "end": 8.985000000000001,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 5.47507294687393,
+          "brow_local_delta_mm": 1.5549159430942339,
+          "listener_only": true
+        },
+        {
+          "turn": 5,
+          "seat": 1,
+          "start": 10.203312500000001,
+          "end": 10.753312500000002,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 5.684349728407065,
+          "brow_local_delta_mm": 1.792046911471411,
+          "listener_only": true
+        },
+        {
+          "turn": 6,
+          "seat": 6,
+          "start": 12.3,
+          "end": 12.850000000000001,
+          "peak_deg": 5.5,
+          "measured_pitch_range_deg": 4.202571711013038,
+          "brow_local_delta_mm": 1.31701160104703,
+          "listener_only": true
+        },
+        {
+          "turn": 7,
+          "seat": 5,
+          "start": 14.3016875,
+          "end": 14.8516875,
+          "peak_deg": 6.5,
+          "measured_pitch_range_deg": 5.112916574575889,
+          "brow_local_delta_mm": 1.5548947342617145,
+          "listener_only": true
+        },
+        {
+          "turn": 8,
+          "seat": 9,
+          "start": 16.37,
+          "end": 16.92,
+          "peak_deg": 7.5,
+          "measured_pitch_range_deg": 22.31603950335554,
+          "brow_local_delta_mm": 1.7920185337058712,
+          "listener_only": true
+        }
+      ],
+      "listener_lip_gap_abs_max_mm": 0.17070770263671875
+    }
+  },
+  "dynamics": {
+    "baseline": {
+      "peak_wrist_m_s": 0.3091531299781241,
+      "wrist_95_m_s": 0.14893684834920262,
+      "peak_scalar_head_speed_change_deg_s2": 240.01355810636284,
+      "peak_vector_head_angular_velocity_change_deg_s2": 242.05802945461076,
+      "peak_scalar_wrist_speed_change_m_s2": 9.271244143496236,
+      "peak_vector_wrist_acceleration_proxy_m_s2": 9.273932131837972
+    },
+    "v2": {
+      "peak_wrist_m_s": 0.695512312567276,
+      "wrist_95_m_s": 0.018264153114539945,
+      "peak_scalar_head_speed_change_deg_s2": 2549.986897023345,
+      "peak_vector_head_angular_velocity_change_deg_s2": 4855.579455690527,
+      "peak_scalar_wrist_speed_change_m_s2": 13.940365307083256,
+      "peak_vector_wrist_acceleration_proxy_m_s2": 13.946244091500729
+    },
+    "v3": {
+      "peak_wrist_m_s": 0.695512312567276,
+      "wrist_95_m_s": 0.018264153114539945,
+      "peak_scalar_head_speed_change_deg_s2": 300.0539828461199,
+      "peak_vector_head_angular_velocity_change_deg_s2": 300.0541554903309,
+      "peak_scalar_wrist_speed_change_m_s2": 13.940365307083256,
+      "peak_vector_wrist_acceleration_proxy_m_s2": 13.946244091500729
+    }
+  },
+  "portable": {
+    "v2": {
+      "clock_offset_s": 0.03333333333333333,
+      "actual_skeletons": 9,
+      "actual_meshes": 9,
+      "tracks": [
+        {
+          "length_s": 18.7666664123535,
+          "name": "Animation",
+          "tracks": 1029
+        }
+      ],
+      "right_wrist_max_error_mm": 2.784549644538764,
+      "seats": [
+        {
+          "seat": 1,
+          "right_wrist_max_error_mm": 2.358294200423291,
+          "actual_import_eye_excursion_peak_deg": [
+            28.494150028194735,
+            29.73606206417411
+          ],
+          "head_peak_deg_s": 85.0073243808761,
+          "morph_peaks": [
+            1.00000023841858,
+            1.00000023841858
+          ]
+        },
+        {
+          "seat": 2,
+          "right_wrist_max_error_mm": 2.784549644538764,
+          "actual_import_eye_excursion_peak_deg": [
+            33.296359213527026,
+            34.75228093265604
+          ],
+          "head_peak_deg_s": 85.156366086431,
+          "morph_peaks": [
+            0.999998569488525,
+            0.999998569488525
+          ]
+        },
+        {
+          "seat": 3,
+          "right_wrist_max_error_mm": 2.3790836632069676,
+          "actual_import_eye_excursion_peak_deg": [
+            33.81206724015898,
+            41.47176485994874
+          ],
+          "head_peak_deg_s": 85.1480928343535,
+          "morph_peaks": [
+            1.0000011920929,
+            1.0000011920929
+          ]
+        },
+        {
+          "seat": 4,
+          "right_wrist_max_error_mm": 2.2508739213233397,
+          "actual_import_eye_excursion_peak_deg": [
+            31.723805257449936,
+            43.49561593645769
+          ],
+          "head_peak_deg_s": 85.090157551162,
+          "morph_peaks": [
+            0.999999403953552,
+            0.999999403953552
+          ]
+        },
+        {
+          "seat": 5,
+          "right_wrist_max_error_mm": 2.482983390550975,
+          "actual_import_eye_excursion_peak_deg": [
+            35.95497793790248,
+            22.514453327465564
+          ],
+          "head_peak_deg_s": 85.0653160676063,
+          "morph_peaks": [
+            0.999764323234558,
+            0.999764323234558
+          ]
+        },
+        {
+          "seat": 6,
+          "right_wrist_max_error_mm": 1.885644024184965,
+          "actual_import_eye_excursion_peak_deg": [
+            42.30371120853239,
+            28.065364570423032
+          ],
+          "head_peak_deg_s": 85.0404673289955,
+          "morph_peaks": [
+            0.998218536376953,
+            0.998218536376953
+          ]
+        },
+        {
+          "seat": 7,
+          "right_wrist_max_error_mm": 1.7590826936620936,
+          "actual_import_eye_excursion_peak_deg": [
+            45.87941646570831,
+            30.349119841166416
+          ],
+          "head_peak_deg_s": 85.708855166605,
+          "morph_peaks": [
+            0.994252741336823,
+            0.994252741336823
+          ]
+        },
+        {
+          "seat": 8,
+          "right_wrist_max_error_mm": 2.293733994468289,
+          "actual_import_eye_excursion_peak_deg": [
+            48.49455702383978,
+            32.6739640519828
+          ],
+          "head_peak_deg_s": 85.5525415196035,
+          "morph_peaks": [
+            0.998217105865479,
+            0.998217105865479
+          ]
+        },
+        {
+          "seat": 9,
+          "right_wrist_max_error_mm": 2.0758839896482026,
+          "actual_import_eye_excursion_peak_deg": [
+            34.49609958258573,
+            39.88952412703865
+          ],
+          "head_peak_deg_s": 85.1149917860147,
+          "morph_peaks": [
+            0.99976658821106,
+            0.99976658821106
+          ]
+        }
+      ]
+    },
+    "v3": {
+      "clock_offset_s": 0.03333333333333333,
+      "actual_skeletons": 9,
+      "actual_meshes": 9,
+      "tracks": [
+        {
+          "length_s": 18.7666664123535,
+          "name": "Animation",
+          "tracks": 1030
+        }
+      ],
+      "right_wrist_max_error_mm": 2.784549644538764,
+      "seats": [
+        {
+          "seat": 1,
+          "right_wrist_max_error_mm": 2.358294200423291,
+          "actual_import_eye_excursion_peak_deg": [
+            35.05950228516012,
+            35.64327593645672
+          ],
+          "head_peak_deg_s": 85.0321828027914,
+          "morph_peaks": [
+            1.00000023841858,
+            1.00000023841858
+          ]
+        },
+        {
+          "seat": 2,
+          "right_wrist_max_error_mm": 2.784549644538764,
+          "actual_import_eye_excursion_peak_deg": [
+            40.386669066345135,
+            33.98800900317011
+          ],
+          "head_peak_deg_s": 85.090157551162,
+          "morph_peaks": [
+            0.999998569488525,
+            0.999998569488525
+          ]
+        },
+        {
+          "seat": 3,
+          "right_wrist_max_error_mm": 2.3790836632069676,
+          "actual_import_eye_excursion_peak_deg": [
+            33.03950286872711,
+            42.60657780840283
+          ],
+          "head_peak_deg_s": 85.0156113289677,
+          "morph_peaks": [
+            1.0000011920929,
+            1.0000011920929
+          ]
+        },
+        {
+          "seat": 4,
+          "right_wrist_max_error_mm": 2.2508739213233397,
+          "actual_import_eye_excursion_peak_deg": [
+            31.84217330536428,
+            43.53108466803332
+          ],
+          "head_peak_deg_s": 85.1811810223948,
+          "morph_peaks": [
+            0.999999403953552,
+            0.999999403953552
+          ]
+        },
+        {
+          "seat": 5,
+          "right_wrist_max_error_mm": 2.482983390550975,
+          "actual_import_eye_excursion_peak_deg": [
+            37.18568929954419,
+            22.812582585704842
+          ],
+          "head_peak_deg_s": 85.0073243808761,
+          "morph_peaks": [
+            0.999764323234558,
+            0.999764323234558
+          ]
+        },
+        {
+          "seat": 6,
+          "right_wrist_max_error_mm": 1.885644024184965,
+          "actual_import_eye_excursion_peak_deg": [
+            42.72723531738046,
+            30.979083380551312
+          ],
+          "head_peak_deg_s": 85.0487510483755,
+          "morph_peaks": [
+            0.998218536376953,
+            0.998218536376953
+          ]
+        },
+        {
+          "seat": 7,
+          "right_wrist_max_error_mm": 1.7590826936620936,
+          "actual_import_eye_excursion_peak_deg": [
+            46.71931003258411,
+            31.181775220370255
+          ],
+          "head_peak_deg_s": 85.0487510483755,
+          "morph_peaks": [
+            0.994252741336823,
+            0.994252741336823
+          ]
+        },
+        {
+          "seat": 8,
+          "right_wrist_max_error_mm": 2.293733994468289,
+          "actual_import_eye_excursion_peak_deg": [
+            49.14886114198839,
+            33.322266193385595
+          ],
+          "head_peak_deg_s": 85.4948802538147,
+          "morph_peaks": [
+            0.998217105865479,
+            0.998217105865479
+          ]
+        },
+        {
+          "seat": 9,
+          "right_wrist_max_error_mm": 2.0758839896482026,
+          "actual_import_eye_excursion_peak_deg": [
+            35.52424180853077,
+            40.04223330103687
+          ],
+          "head_peak_deg_s": 84.9990366250163,
+          "morph_peaks": [
+            0.99976658821106,
+            0.99976658821106
+          ]
+        }
+      ]
+    }
+  },
+  "glb": {
+    "sha256": "1253f966d09c727420426dcc350b85c2e7daa93f30b3558ade60c29146fa8dd0",
+    "bytes": 28759500,
+    "skins": 9,
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": {
+          "translation": 720,
+          "rotation": 720,
+          "scale": 720,
+          "weights": 9
+        },
+        "duration_s": 18.766666666666666
+      }
+    ]
+  },
+  "preferred": "v3, qualification only",
+  "sha256": {
+    "baseline-evaluation.json": "54e4f77ab775e241560bf72f697c996cf078ad8ff36c65ab5f0f27939bbfb186",
+    "candidate-evaluation.json": "a7d490c7ed4d6eb0ff27b87ec564ef56fd31f70110d55e742857e682a3a97f36",
+    "v2/candidate-evaluation.json": "5186468ed4f6fa79cc1f1297477ac5bdbcb8019d0577c76652437eb43310effb",
+    "v3/candidate-evaluation.json": "93b19fdbbe857fecebb705eae79c3e2405d9fd0dd4088057e8962fdfe2bbe004",
+    "v3/attention.blend": "726d81216fbd91490c75adadf679159d61df817550fbe952a2fd433735a2ca22",
+    "v3/attention.glb": "1253f966d09c727420426dcc350b85c2e7daa93f30b3558ade60c29146fa8dd0",
+    "v3/commands.json": "5293c0dac9f2416d1926d34ffb8fda5ed880ef3f521d1cb14b7d26c838c36e01",
+    "v3/godot-playback.json": "8f035be3db7d171384b3cf30f4fb2a1dfd61dfadaa266d71e776c18831217463",
+    "v2/attention.glb": "740b775f7b0e000d3ac0e347e3456d8485b5b4e431733592ebdb681c2aa0f4bd",
+    "v3/attention-wide.png": "e960e352c8b4a5f1d900fec03723e120b07eb0dd230a280eb4e20a95fa7c6f29",
+    "v3/attention-face.png": "2d7aa1829ab54cbf7ee8dc199a16dc02bdf9886997ef46f9cfa59af107f9344d"
+  }
+}
